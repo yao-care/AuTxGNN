@@ -56,7 +56,7 @@ This is a model-only prediction.
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for norgestimate and ethinyl estradiol (a combination product containing ethinylestradiol): "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), label version 2026-10-12; accessed 2026-12-01.) Based on known information, ethinylestradiol is a synthetic estrogen used in combined hormonal products (oral contraceptives and a vaginal ring). Its effects in its established uses are well known, but a mechanistic link to elevated plasma zinc cannot be verified from the data compiled for this report.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethinylestradiol as: Estrogen receptor alpha agonist ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, ethinylestradiol is a synthetic estrogen used in combined hormonal products (oral contraceptives and a vaginal ring). Its effects in its established uses are well known, but a mechanistic link to elevated plasma zinc cannot be verified from the data compiled for this report.
 
 One plausible but unconfirmed link is that estrogens are known to alter circulating zinc and copper levels, as seen in oral contraceptive users. This is not supported by the data supplied here, and the direction of effect (raising or lowering zinc) is not established.
 
@@ -143,7 +143,7 @@ Below is the review log for this page: statements checked against official Austr
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-17 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-11-17; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
-| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
 
 <!-- review:end log -->
 
