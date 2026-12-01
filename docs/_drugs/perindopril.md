@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 562
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Perindopril: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Australia: at least 20 PBS items"
@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **malignant hypertensive renal 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, perindopril is an angiotensin-converting enzyme (ACE) inhibitor. Its efficacy in hypertension is established, and blocking the renin-angiotensin-aldosterone system (RAAS) is mechanistically plausible in hypertensive kidney injury.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for perindopril: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), label version 2024-03-13; accessed 2026-12-01.) Based on known information, perindopril is an angiotensin-converting enzyme (ACE) inhibitor. Its efficacy in hypertension is established, and blocking the renin-angiotensin-aldosterone system (RAAS) is mechanistically plausible in hypertensive kidney injury.
 
 Hypertension and malignant hypertensive renal disease sit very close together in the disease network. The very high TxGNN score is probably driven by this proximity to the original indication rather than by independent evidence. The only linked paper (PMID 36382821) covers solitary kidney function after nephrectomy for renal cancer. It does not test perindopril in malignant hypertensive nephropathy.
 
@@ -84,7 +84,6 @@ Currently no related clinical trials registered for malignant hypertensive renal
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
 | [36382821](https://pubmed.ncbi.nlm.nih.gov/36382821/) | 2022 | Cohort/Observational | Urologiia | Functional state of a solitary kidney after nephrectomy for renal cancer. Off-target: perindopril in malignant hypertensive nephropathy was not tested. |
-
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
@@ -160,6 +159,19 @@ Moderate-level examples include corticosteroids (hydrocortisone, dexamethasone, 
 - TGA Product Information warnings and contraindications to complete safety screening
 - Targeted literature review of ACE inhibitors in malignant hypertensive nephropathy
 - Safety assessment for renal impairment, renal artery stenosis, hyperkalaemia and angioedema risk in the target population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

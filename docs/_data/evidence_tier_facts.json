@@ -9,7 +9,7 @@
   "with_current": 41,
   "none_current": 0,
   "without_data": 7,
-  "with_reviews": 39,
+  "with_reviews": 40,
   "rows": [
    {
     "t": "Atorvastatin",
@@ -95,8 +95,8 @@
     "i": "hypertensive disorder",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for this product is not available in the data compiled for this report\"…",
     "x": 0
    },
    {
@@ -482,7 +482,7 @@
   "with_current": 66,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 60,
+  "with_reviews": 62,
   "rows": [
    {
     "t": "Abatacept",
@@ -535,8 +535,8 @@
     "i": "seborrheic keratosis",
     "lt": 8,
     "lv": 8,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -634,7 +634,7 @@
     "i": "thrombotic disease",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "„Magnesium sulfate is a magnesium salt that has long been marketed in Australia.“ → „Magnesium sulfate is a…",
     "x": 0
    },
@@ -722,8 +722,8 @@
     "i": "gastroparesis (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for arginine is not available in the compiled data. The rationale below…",
     "x": 0
    },
    {
@@ -997,7 +997,7 @@
     "i": "renal tubular acidosis",
     "lt": 10,
     "lv": 10,
-    "r": 1,
+    "r": 2,
     "rs": "Corrected: the only single-ingredient product is distinguished from combination products",
     "x": 0
    },
@@ -1229,7 +1229,7 @@
   "with_current": 482,
   "none_current": 2,
   "without_data": 44,
-  "with_reviews": 448,
+  "with_reviews": 450,
   "rows": [
    {
     "t": "Adalimumab",
@@ -1601,8 +1601,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -1645,8 +1645,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -2096,7 +2096,7 @@
     "i": "zinc, elevated plasma",
     "lt": 13,
     "lv": 13,
-    "r": 1,
+    "r": 2,
     "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
@@ -6353,7 +6353,7 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)…“ → „The table…",
     "x": 0
    },

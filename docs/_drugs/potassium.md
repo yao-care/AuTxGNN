@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 586
 evidence_level: L1
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium: predicted new indication Hypertensive disorder (evidence level L1). Approved use: Not available in the data compiled for this report"
 monitor_inn: "potassium"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant renovascular hypertension", "malignant hypertensive renal disease"]
@@ -58,7 +58,7 @@ The evidence includes **23 registered clinical trials** and **20 publications**,
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data for this product is not available in the data compiled for this report. Based on the published literature, increased potassium intake promotes sodium excretion (natriuresis), may relax blood vessels through effects on potassium channels and Na+/K+-ATPase in endothelial and vascular smooth muscle cells, and blunts the blood-pressure-raising effect of sodium.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on the published literature, increased potassium intake promotes sodium excretion (natriuresis), may relax blood vessels through effects on potassium channels and Na+/K+-ATPase in endothelial and vascular smooth muscle cells, and blunts the blood-pressure-raising effect of sodium.
 
 Dose-response meta-analyses of randomised controlled trials, together with a systematic review and meta-analysis, support a blood-pressure-lowering effect of higher potassium intake. This is a nutritional and electrolyte mechanism, so the relationship to the original indication is unclear. The original indication could not be determined from the data available.
 
@@ -135,6 +135,19 @@ Meta-analyses of randomised trials support a blood-pressure-lowering effect of h
 - A patient selection and monitoring plan (serum potassium, renal function, concomitant RAAS inhibitors and potassium-sparing diuretics)
 - Review of dose and formulation, since the Australian products are oral powders and may not suit chronic blood pressure management
 - Adequately powered trials of potassium supplementation specifically in hypertension, ideally including Australian patients
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data for this product is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

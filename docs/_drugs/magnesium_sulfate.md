@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "Magnesium sulfate"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: predicted new indication Thrombotic disease (evidence level L3). In Australia: 1 PBS item (1 currently listed)"
 ---
 
@@ -60,7 +60,7 @@ Magnesium sulfate is a magnesium salt with a long history of clinical use, and i
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available for this drug. The following reasoning is drawn from the published studies compiled for this report.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for magnesium sulfate: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a), label version 2026-09-30; accessed 2026-12-01.) The following reasoning is drawn from the published studies compiled for this report.
 
 Animal studies from 1980 to 2001 suggest that magnesium sulfate reduces platelet deposition and thrombus formation after vascular injury. In a rat carotid thrombosis model, intravenous magnesium prevented or delayed clot formation, and the authors also noted impaired coagulation. Magnesium acts as a physiological calcium antagonist, so it may modulate calcium-dependent coagulation, platelet activation and vascular tone.
 
@@ -129,12 +129,13 @@ The model score is very high, but the only clinical trial targets a single rare 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „The Australian register lists one valid single-ingredient licence for this drug.“ → „The PBS items in the table above are single-ingredient magnesium sulfate items; the table …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 | 2026-12-01 | „Magnesium sulfate is a magnesium salt that has long been marketed in Australia.“ → „Magnesium sulfate is a magnesium salt with a long history of clinical use, and it appears …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 
 <!-- review:end log -->
 

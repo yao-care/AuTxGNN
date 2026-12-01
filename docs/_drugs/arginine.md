@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 58
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: predicted new indication Gastroparesis (evidence level L4). Approved use: Not available"
 monitor_inn: "arginine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -60,7 +60,7 @@ Support is limited to **0 clinical trials** and **9 publications**, all preclini
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data for arginine is not available in the compiled data. The rationale below rests on general nitric oxide (NO) biology rather than on drug-specific mechanism data.
+The rationale below rests on general nitric oxide (NO) biology rather than on drug-specific mechanism data. According to the Clinical Pharmacology section of the US FDA-approved prescribing information for arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-01.)
 
 L-arginine is the substrate for nitric oxide synthase (nNOS) in the nitrergic neurons of the gut. NO-mediated relaxation is important for gastric accommodation and for relaxation of the pyloric sphincter. If this pathway is impaired, gastric emptying may be delayed.
 
@@ -141,6 +141,19 @@ The prediction is supported only by animal studies and general NO biology (Evide
 - Human evidence, starting with a small pilot or proof-of-concept study of arginine in gastroparesis (for example, diabetic or Parkinson's-related)
 - A safety review against the knowledge-graph contraindication signals, especially renal, cardiac and electrolyte conditions
 - Assessment of route and formulation suitability (currently only oral products are registered, and these may be affected by delayed gastric emptying)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data for arginine is not available in the compiled data. The rationale below rests on general nitric oxide (NO) biology rather than on drug-specific mechanism data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
