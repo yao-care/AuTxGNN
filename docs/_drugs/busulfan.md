@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Busulfan is an oral alkylating agent marketed in Australia as Myleran 2 mg tablets. The approved indication text was not available in the data compiled for this report.
+Busulfan is an oral alkylating agent that appears in the PBS data compiled for this report as Myleran 2 mg tablets. The approved indication text was not available in the data compiled for this report.
 The TxGNN model predicts it may be useful for **myelodysplastic syndrome (MDS)**, where it is already used as a conditioning agent before allogeneic stem cell transplant.
 The data compiled for this report include **36 clinical trials** and **20 publications** linked to this prediction, including a completed Phase 3 randomised trial.
+
+<!-- review:begin au-lic-20261201s-busulfan-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Busulfan is an oral alkylating agent marketed in Australia as Myleran 2 mg tablets." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-busulfan-2 -->
 
 ## Quick Overview
 
@@ -108,7 +114,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The data list one valid single-ingredient licence and no cancelled licences. The intravenous formulation used in most of the conditioning trials above is not listed in the data compiled for this report.
+The PBS items in the table above are single-ingredient busulfan tablets (Myleran 2 mg); the table shows the current PBS Schedule status of each. The intravenous formulation used in most of the conditioning trials above is not listed in the data compiled for this report.
+
+<!-- review:begin au-lic-20261201s-busulfan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data list one valid single-ingredient licence and no cancelled licences." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-busulfan-1 -->
 
 ## Cytotoxicity
 
@@ -140,10 +152,16 @@ Busulfan-based conditioning for MDS is supported by completed Phase 2 and Phase 
 
 **To proceed, the following is needed:**
 - The TGA-approved Product Information (warnings, contraindications and approved indications), since label data were missing from the data compiled for this report
-- Confirmation of the intravenous busulfan products and indications available in Australia, as the oral Myleran tablet is the only ARTG entry listed
+- Confirmation of the intravenous busulfan products and indications available in Australia, as the busulfan product in the PBS data compiled for this report is the oral Myleran tablet
 - Pharmacokinetic-guided dosing, with intensity matched to age and comorbidity
 - A monitoring plan for hepatic sinusoidal obstruction syndrome, seizures and late effects
 - Detailed mechanism of action data
+
+<!-- review:begin au-lic-20261201s-busulfan-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the intravenous busulfan products and indications available in Australia, as the oral Myleran tablet is the only ARTG entry listed" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-busulfan-3 -->
 
 ## Other Predicted Indications (Brief Notes)
 
@@ -163,11 +181,14 @@ Busulfan-based conditioning for MDS is supported by completed Phase 2 and Phase 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-01 | „The data list one valid single-ingredient licence and no cancelled licences.“ → „The PBS items in the table above are single-ingredient busulfan tablets (Myleran 2 mg); th…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „Busulfan is an oral alkylating agent marketed in Australia as Myleran 2 mg tablets.“ → „Busulfan is an oral alkylating agent that appears in the PBS data compiled for this report…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „- Confirmation of the intravenous busulfan products and indications available in Australia…“ → „- Confirmation of the intravenous busulfan products and indications available in Australia…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

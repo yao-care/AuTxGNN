@@ -40,8 +40,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 4,
+    "rs": "„- Confirmation of the intravenous busulfan products and indications available in Australia…“ → „-…",
     "x": 0
    },
    {
@@ -250,7 +250,7 @@
     "lt": 12,
     "lv": 12,
     "r": 3,
-    "rs": "Corrected: dosage forms updated to the current PBS Schedule",
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -392,8 +392,8 @@
     "i": "seborrheic dermatitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„and pimecrolimus is already marketed in Australia as a topical cream“ → „and a topical pimecrolimus cream…",
     "x": 0
    },
    {
@@ -482,7 +482,7 @@
   "with_current": 66,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 58,
+  "with_reviews": 60,
   "rows": [
    {
     "t": "Abatacept",
@@ -602,7 +602,7 @@
     "lt": 6,
     "lv": 6,
     "r": 2,
-    "rs": "Corrected: strengths updated to the current PBS Schedule",
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -634,8 +634,8 @@
     "i": "thrombotic disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Magnesium sulfate is a magnesium salt that has long been marketed in Australia.“ → „Magnesium sulfate is a…",
     "x": 0
    },
    {
@@ -755,8 +755,8 @@
     "i": "多毛症",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The drug is marketed in Australia with 1 valid single-ingredient licence.“ → „The PBS items in the table…",
     "x": 0
    },
    {
@@ -821,8 +821,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Elvitegravir is an HIV-1 integrase inhibitor, marketed in Australia as part of the Genvoya…“ → „Elvitegravir…",
     "x": 0
    },
    {
@@ -854,8 +854,8 @@
     "i": "migraine disorder",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„The registration data list 2 valid single-ingredient entries.“ → „The PBS items in the table below are…",
     "x": 0
    },
    {
@@ -887,8 +887,8 @@
     "i": "HIV infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Fulvestrant is an estrogen receptor antagonist and degrader, marketed in Australia as an i…“ → „Fulvestrant…",
     "x": 0
    },
    {
@@ -1229,7 +1229,7 @@
   "with_current": 482,
   "none_current": 2,
   "without_data": 44,
-  "with_reviews": 441,
+  "with_reviews": 448,
   "rows": [
    {
     "t": "Adalimumab",
@@ -2349,8 +2349,8 @@
     "i": "stomach disease",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
+    "r": 3,
+    "rs": "„Citric acid is an organic acid widely used as an acidulant and buffering agent, and it is …“ → „Citric acid…",
     "x": 0
    },
    {
@@ -2735,7 +2735,7 @@
     "lt": 8,
     "lv": 8,
     "r": 3,
-    "rs": "Corrected: removed the assumption that there are only two entries",
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -2944,7 +2944,7 @@
     "lt": 6,
     "lv": 6,
     "r": 3,
-    "rs": "Corrected: removed the assumption that only one entry was found",
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -3163,8 +3163,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The licence is a valid single-ingredient product.“ → „The PBS items in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3406,7 +3406,7 @@
     "lt": 4,
     "lv": 4,
     "r": 3,
-    "rs": "Corrected: a product table is now shown; product details are missing only for the single-ingredient entries",
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -4923,8 +4923,8 @@
     "i": "anorectal stricture",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„The only listed product is a topical cream.“ → „The panthenol products in the table above are topical creams…",
     "x": 0
    },
    {
@@ -5000,8 +5000,8 @@
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both listed licences are valid single-ingredient products.“ → „The PBS items in the table above are…",
     "x": 0
    },
    {
@@ -5220,8 +5220,8 @@
     "i": "alopecia",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
+    "r": 3,
+    "rs": "„ Number of approvals  1 licence record (single-ingredient product) “ → „(removed)“",
     "x": 0
    },
    {
@@ -5792,8 +5792,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Acetazolamide is an oral carbonic anhydrase inhibitor marketed in Australia as Diamox tabl…“ →…",
     "x": 0
    },
    {
@@ -5803,8 +5803,8 @@
     "i": "glaucoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Amifampridine is a potassium channel blocker that is marketed in Australia as an oral tabl…“ →…",
     "x": 0
    },
    {
@@ -5858,8 +5858,8 @@
     "i": "papillary conjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„The local data lists 1 valid single-ingredient licence for benzocaine.“ → „The benzocaine PBS items in the…",
     "x": 0
    },
    {
@@ -5880,8 +5880,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "„Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal…“ → „Brolucizumab…",
     "x": 0
    },
    {
@@ -5891,8 +5891,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Camphor is a topical counter-irritant, marketed in Australia as an ingredient of Goanna He…“ → „Camphor is a…",
     "x": 0
    },
    {
@@ -5913,8 +5913,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for captopril is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Captopril is an angiotensin-converting enzyme (ACE) inhibitor that is currently marketed i…“ → „Captopril is…",
     "x": 0
    },
    {
@@ -5957,8 +5957,8 @@
     "i": "ALK-positive large B-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Chlorambucil is an oral alkylating agent that is marketed in Australia as a 2 mg tablet.“ → „Chlorambucil is…",
     "x": 0
    },
    {
@@ -5968,8 +5968,8 @@
     "i": "erectile dysfunction (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„- Assessment of route and formulation compatibility, since the only marketed product is an…“ → „- Assessment…",
     "x": 0
    },
    {
@@ -6023,8 +6023,8 @@
     "i": "moderate multiminicore disease with hand involvement",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for dantrolene is not available in the data compiled for this report\"…",
+    "r": 3,
+    "rs": "„The local data shows one valid single-ingredient licence and no cancelled licences.“ → „The PBS items in the…",
     "x": 0
    },
    {
@@ -6034,8 +6034,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Dienogest is an oral progestin marketed in Australia as a 2 mg tablet (Visanne).“ → „Dienogest is an oral…",
     "x": 0
    },
    {
@@ -6045,8 +6045,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Diroximel fumarate is an oral prodrug of monomethyl fumarate and is marketed in Australia …“ → „Diroximel…",
     "x": 0
    },
    {
@@ -6078,8 +6078,8 @@
     "i": "proximal 16p11.2 microdeletion syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Fenfluramine was originally used to treat obesity, including monogenic obesity, and is now…“ → „Fenfluramine…",
     "x": 0
    },
    {
@@ -6100,8 +6100,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„It is marketed as a hypnotic in many countries, so this is not a new indication.“ → „It is used as a…",
     "x": 0
    },
    {
@@ -6133,8 +6133,8 @@
     "i": "hemoglobinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Glatiramer (glatiramer acetate) is an immunomodulator marketed in Australia as Copaxone.“ → „Glatiramer…",
     "x": 0
    },
    {
@@ -6177,8 +6177,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available for this report\" replaced with a sourced…",
+    "r": 3,
+    "rs": "„One valid single-ingredient entry is recorded, and the product is currently marketed.“ → „The PBS items in…",
     "x": 0
    },
    {
@@ -6232,8 +6232,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and is marketed in Au…“ → „Lanadelumab…",
     "x": 0
    },
    {
@@ -6254,8 +6254,8 @@
     "i": "relapsing-remitting multiple sclerosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "„The only marketed Australian form is a topical gel. It is a single-ingredient product with…“ → „The…",
     "x": 0
    },
    {
@@ -6276,8 +6276,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Modafinil is a wake-promoting agent that is already marketed in Australia.“ → „Modafinil is a wake-promoting…",
     "x": 0
    },
    {
@@ -6353,8 +6353,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)…“ → „The table…",
     "x": 0
    },
    {
@@ -6408,8 +6408,8 @@
     "i": "papillary conjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Only one valid single-ingredient licence is on record, and the product name, dosage form a…“ → „The PBS…",
     "x": 0
    },
    {
@@ -6419,8 +6419,8 @@
     "i": "medulloblastoma with extensive nodularity",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„and the drug is already marketed in Australia“ → „and the drug appears in the PBS data compiled for this…",
     "x": 0
    },
    {
@@ -6441,8 +6441,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Austr…“ → „Thyrotropin…",
     "x": 0
    },
    {
@@ -6507,8 +6507,8 @@
     "i": "pharyngitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„At least one valid single-ingredient licence is recorded, and no licences are cancelled.“ → „The PBS items…",
     "x": 0
    },
    {
@@ -6518,8 +6518,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for zolmitriptan is not recorded in the data compiled for this…",
+    "r": 3,
+    "rs": "„zolmitriptan is already marketed in Australia for migraine“ → „zolmitriptan is an established migraine…",
     "x": 0
    },
    {

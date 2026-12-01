@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Citric acid is an organic acid widely used as an acidulant and buffering agent, and it is currently listed as a marketed single-ingredient product in Australia.
+Citric acid is an organic acid widely used as an acidulant and buffering agent, and it appears in the PBS data compiled for this report both as a single-ingredient item and in combination products.
 The TxGNN model predicts it may be relevant to **stomach disease**, but the data compiled for this report contain **0 clinical trials** and **20 publications**, none of which tests citric acid as a treatment for stomach disease.
+
+<!-- review:begin au-lic-20261201s-citric_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Citric acid is an organic acid widely used as an acidulant and buffering agent, and it is currently listed as a marketed single-ingredient product in Australia." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-citric_acid-1 -->
 
 ## Quick Overview
 
@@ -98,11 +104,11 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The data compiled for this report list ten current PBS items: one single-ingredient citric acid entry (108Q, with no product name or dosage form recorded) and nine combination products (Ural and Trust Cystitis Relief oral sachets, Micolette enemas and O.R.S. oral rehydration salts). Approved indication text is not recorded.
+The PBS items in the data compiled for this report are a single-ingredient citric acid entry (108Q, with no product name or dosage form recorded) and combination products (Ural and Trust Cystitis Relief oral sachets, Micolette enemas and O.R.S. oral rehydration salts); the table above shows the current PBS Schedule status of each. Approved indication text is not recorded.
 
 <!-- review:begin au-lic-20261117-citric_acid-1 -->
 
-> **Review correction (2026-11-17)**: Originally stated: "The data compiled for this report list one valid single-ingredient licence (108Q). Product name, dosage form and approved indication text are not recorded, so no product table can be shown." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list one valid single-ingredient licence (108Q). Product name, dosage form and approved indication text are not recorded, so no product table can be shown." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-citric_acid-1 -->
 
@@ -137,8 +143,9 @@ Below is the review log for this page: statements checked against official Austr
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-17 | Corrected: PBS item count updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5) |
+| 2026-12-01 | „Citric acid is an organic acid widely used as an acidulant and buffering agent, and it is …“ → „Citric acid is an organic acid widely used as an acidulant and buffering agent, and it app…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

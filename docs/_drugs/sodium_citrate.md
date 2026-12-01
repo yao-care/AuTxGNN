@@ -107,7 +107,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-Only one valid single-ingredient licence is on record, and the product name, dosage form and indication text are not available in the data compiled for this report.
+The PBS items in the table above are single-ingredient sodium citrate items, and their product name, dosage form and indication text are not available in the data compiled for this report; the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-sodium_citrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Only one valid single-ingredient licence is on record, and the product name, dosage form and indication text are not available in the data compiled for this report." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-sodium_citrate-1 -->
 
 ---
 
@@ -136,6 +142,19 @@ The prediction for papillary conjunctivitis rests on a model score alone. There 
 - Route and formulation compatibility assessment, since an ocular indication would need a suitable topical ophthalmic product
 - A systematic literature search for any direct evidence in papillary conjunctivitis
 - If a repurposing direction is pursued, consideration of better-supported candidates such as stomach disease, which would still need clinical-level evidence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Only one valid single-ingredient licence is on record, and the product name, dosage form a…“ → „The PBS items in the table above are single-ingredient sodium citrate items, and their pro…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

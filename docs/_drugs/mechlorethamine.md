@@ -92,7 +92,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The only marketed Australian form is a topical gel. It is a single-ingredient product with a valid licence. A topical product is not suited to the systemic exposure that an RRMS indication would probably require.
+The chlormethine PBS items in the table above are single-ingredient topical gels (Ledaga); the table shows the current PBS Schedule status of each. A topical product is not suited to the systemic exposure that an RRMS indication would probably require.
+
+<!-- review:begin au-lic-20261201s-mechlorethamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only marketed Australian form is a topical gel. It is a single-ingredient product with a valid licence." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-mechlorethamine-2 -->
 
 ---
 
@@ -135,18 +141,26 @@ The prediction rests on the model score alone (evidence level L5). No trials or 
 - Direct preclinical or clinical evidence in MS, for example animal models of neuroinflammation
 - Mechanism of action data to support the proposed immunological link
 - A benefit-risk comparison against approved MS disease-modifying therapies
-- Route and formulation feasibility, since only a topical gel is marketed in Australia
+- Route and formulation feasibility, since the chlormethine product in the PBS data compiled for this report is a topical gel (Ledaga)
 - Review of the TGA Product Information for warnings and contraindications
+
+<!-- review:begin au-lic-20261201s-mechlorethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Route and formulation feasibility, since only a topical gel is marketed in Australia" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-mechlorethamine-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Valchlor (mechlorethamine hydrochloride) prescribing information, Helsinn Therapeutics (U.S.), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a52e4c2-6a9f-4ebb-bc77-046b4f8bcd57) |
+| 2026-12-01 | „- Route and formulation feasibility, since only a topical gel is marketed in Australia“ → „- Route and formulation feasibility, since the chlormethine product in the PBS data compil…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „The only marketed Australian form is a topical gel. It is a single-ingredient product with…“ → „The chlormethine PBS items in the table above are single-ingredient topical gels (Ledaga);…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

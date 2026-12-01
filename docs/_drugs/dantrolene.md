@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Dantrolene is an oral skeletal muscle ryanodine receptor inhibitor that is currently marketed in Australia.
+Dantrolene is an oral skeletal muscle ryanodine receptor inhibitor that appears in the PBS data compiled for this report (Dantrium capsules).
 The TxGNN model predicts it may be relevant to **moderate multiminicore disease with hand involvement**, with a score of 0.9990.
 There are currently **no clinical trials** and **no publications** in the data compiled for this report that directly support this prediction, so it rests on the model output alone.
+
+<!-- review:begin au-lic-20261201s-dantrolene-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dantrolene is an oral skeletal muscle ryanodine receptor inhibitor that is currently marketed in Australia." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-dantrolene-1 -->
 
 ## Quick Overview
 
@@ -82,7 +88,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The local data shows one valid single-ingredient licence and no cancelled licences. The only route recorded is oral.
+The PBS items in the table above are single-ingredient dantrolene capsules (Dantrium 25 mg); the table shows the current PBS Schedule status of each. The only route recorded is oral.
+
+<!-- review:begin au-lic-20261201s-dantrolene-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The local data shows one valid single-ingredient licence and no cancelled licences." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-dantrolene-2 -->
 
 ## Safety Considerations
 
@@ -112,11 +124,13 @@ The prediction is supported only by a high model score. There are no clinical tr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for dantrolene is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ryanodex Dantrolene Sodium (dantrolene sodium) prescribing information, Eagle Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f7b3ac0-604d-4c78-b545-5e0f8ea3d698) |
+| 2026-12-01 | „Dantrolene is an oral skeletal muscle ryanodine receptor inhibitor that is currently marke…“ → „Dantrolene is an oral skeletal muscle ryanodine receptor inhibitor that appears in the PBS…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „The local data shows one valid single-ingredient licence and no cancelled licences.“ → „The PBS items in the table above are single-ingredient dantrolene capsules (Dantrium 25 mg…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

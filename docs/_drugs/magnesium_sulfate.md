@@ -38,7 +38,13 @@ Evidence Level: **L3** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Magnesium sulfate is a magnesium salt that has long been marketed in Australia. The TxGNN model predicts it may be useful for **thrombotic disease**. Support is limited to **1 clinical trial** (a Phase 3 study in thrombotic thrombocytopenic purpura, with status unknown and no results available) and a small body of mostly animal and early human literature.
+Magnesium sulfate is a magnesium salt with a long history of clinical use, and it appears in the PBS data compiled for this report. The TxGNN model predicts it may be useful for **thrombotic disease**. Support is limited to **1 clinical trial** (a Phase 3 study in thrombotic thrombocytopenic purpura, with status unknown and no results available) and a small body of mostly animal and early human literature.
+
+<!-- review:begin au-lic-20261201s-magnesium_sulfate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Magnesium sulfate is a magnesium salt that has long been marketed in Australia." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-magnesium_sulfate-2 -->
 
 ## Quick Overview
 
@@ -90,7 +96,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The Australian register lists one valid single-ingredient licence for this drug.
+The PBS items in the table above are single-ingredient magnesium sulfate items; the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-magnesium_sulfate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The Australian register lists one valid single-ingredient licence for this drug." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-magnesium_sulfate-1 -->
 
 ## Safety Considerations
 
@@ -112,6 +124,19 @@ The model score is very high, but the only clinical trial targets a single rare 
 - Controlled human studies with thrombotic endpoints and defined dosing
 - Detailed mechanism of action data
 - A review of the TGA Product Information for safety and interaction guidance, particularly for the major interactions listed above
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „The Australian register lists one valid single-ingredient licence for this drug.“ → „The PBS items in the table above are single-ingredient magnesium sulfate items; the table …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „Magnesium sulfate is a magnesium salt that has long been marketed in Australia.“ → „Magnesium sulfate is a magnesium salt with a long history of clinical use, and it appears …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

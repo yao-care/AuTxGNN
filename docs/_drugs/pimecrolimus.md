@@ -110,7 +110,13 @@ Product Information warnings and contraindications were not available. Please re
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-A completed Phase 2 active-comparator trial and two systematic reviews of RCTs support efficacy in facial seborrheic dermatitis, and pimecrolimus is already marketed in Australia as a topical cream. However, there is no Phase 3 trial in this indication, and the boxed malignancy warning limits the strength of the recommendation.
+A completed Phase 2 active-comparator trial and two systematic reviews of RCTs support efficacy in facial seborrheic dermatitis, and a topical pimecrolimus cream (Elidel) appears in the PBS data compiled for this report. However, there is no Phase 3 trial in this indication, and the boxed malignancy warning limits the strength of the recommendation.
+
+<!-- review:begin au-lic-20261201s-pimecrolimus-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and pimecrolimus is already marketed in Australia as a topical cream" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-pimecrolimus-1 -->
 
 **To proceed, the following is needed:**
 - The TGA-approved Product Information, to confirm warnings, contraindications and the registered indication
@@ -125,11 +131,12 @@ A completed Phase 2 active-comparator trial and two systematic reviews of RCTs s
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
+| 2026-12-01 | „and pimecrolimus is already marketed in Australia as a topical cream“ → „and a topical pimecrolimus cream (Elidel) appears in the PBS data compiled for this report“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

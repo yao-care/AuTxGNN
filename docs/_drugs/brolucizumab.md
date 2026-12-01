@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal injection and marketed in Australia as Beovu.
+Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal injection; it appears in the PBS data compiled for this report as Beovu.
 The TxGNN model predicts it may be relevant to **mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies**, but there are **0 clinical trials** and **0 publications** supporting this direction in the data compiled for this report.
+
+<!-- review:begin au-lic-20261201s-brolucizumab-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal injection and marketed in Australia as Beovu." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-brolucizumab-2 -->
 
 ---
 
@@ -89,7 +95,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The data show one valid single-ingredient licence, supplied as an injectable (intravitreal) product.
+The PBS items in the table above are single-ingredient intravitreal injections (Beovu); the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-brolucizumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data show one valid single-ingredient licence, supplied as an injectable (intravitreal) product." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-brolucizumab-1 -->
 
 ---
 
@@ -118,11 +130,13 @@ The prediction rests on a model score alone (evidence level L5). There are no cl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beovu (brolucizumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d1dc1fa-a2d3-46ed-9e9a-c1a036590d3d) |
+| 2026-12-01 | „The data show one valid single-ingredient licence, supplied as an injectable (intravitreal…“ → „The PBS items in the table above are single-ingredient intravitreal injections (Beovu); th…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal…“ → „Brolucizumab is an anti-VEGF-A single-chain antibody fragment (scFv) given by intravitreal…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

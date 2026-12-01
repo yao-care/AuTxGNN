@@ -143,7 +143,13 @@ Label warnings and contraindications were not available. Please refer to the TGA
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-A randomised, double-blind Phase 2 trial (n=230) and consensus guidelines support sonidegib in advanced BCC, and the drug is already marketed in Australia. This is a confirmation of an existing use rather than a new indication. It does not support use in non-BCC skin cancers, and the other predicted indications remain at Hold or research-question level.
+A randomised, double-blind Phase 2 trial (n=230) and consensus guidelines support sonidegib in advanced BCC, and the drug appears in the PBS data compiled for this report (Odomzo capsules). This is a confirmation of an existing use rather than a new indication. It does not support use in non-BCC skin cancers, and the other predicted indications remain at Hold or research-question level.
+
+<!-- review:begin au-lic-20261201s-sonidegib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the drug is already marketed in Australia" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-sonidegib-1 -->
 
 **To proceed, the following is needed:**
 - TGA Product Information warnings and contraindications (a blocking gap for safety screening)
@@ -156,11 +162,12 @@ A randomised, double-blind Phase 2 trial (n=230) and consensus guidelines suppor
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Odomzo (sonidegib) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=028312dc-d155-4fd5-8abd-6bb9f011d3cc) |
+| 2026-12-01 | „and the drug is already marketed in Australia“ → „and the drug appears in the PBS data compiled for this report (Odomzo capsules)“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

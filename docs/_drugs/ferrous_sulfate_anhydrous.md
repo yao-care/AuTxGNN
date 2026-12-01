@@ -80,7 +80,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-Both listed licences are valid single-ingredient products.
+The PBS items in the table above are single-ingredient products; the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-ferrous_sulfate_anhydrous-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both listed licences are valid single-ingredient products." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-ferrous_sulfate_anhydrous-1 -->
 
 ## Safety Considerations
 
@@ -107,6 +113,18 @@ The prediction has no supporting trials or publications (evidence level L5), and
 - Mechanism of action data for the drug and a plausible mechanistic link to the predicted disease
 - Review of the TGA-approved Product Information for warnings and contraindications
 - Expert clinical review to exclude a non-iron cause of the condition before any use is considered
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Both listed licences are valid single-ingredient products.“ → „The PBS items in the table above are single-ingredient products; the table shows the curre…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

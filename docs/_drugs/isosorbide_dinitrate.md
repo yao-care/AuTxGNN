@@ -51,7 +51,6 @@ Isosorbide dinitrate is a nitric oxide (NO) donor and vasodilator, currently mar
 | Evidence Level | L5 (model prediction only) |
 | Australia Market Status | Listed on the PBS Schedule (2 of 2 items) – TGA (ARTG) registration status is not included in this data |
 | Number of PBS Items | 2 (valid: 2) |
-| Number of approvals | 1 licence record (single-ingredient product) |
 | Recommended Decision | Hold |
 
 The licence record compiled for this report has no approved indication text, so the original indication is not shown.
@@ -91,11 +90,17 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-Two current PBS items are listed (Isordil Sublingual 5 mg tablets). No approved indication text is recorded for it, and only the sublingual tablet route is available. A formulation suited to scalp use has not been identified.
+<!-- review:begin au-lic-20261201s-isosorbide_dinitrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Number of approvals / 1 licence record (single-ingredient product)" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-isosorbide_dinitrate-1 -->
+
+The PBS items in the table above are Isordil Sublingual 5 mg tablets; the table shows the current PBS Schedule status of each. No approved indication text is recorded for it, and only the sublingual tablet route is available. A formulation suited to scalp use has not been identified.
 
 <!-- review:begin au-lic-20261117-isosorbide_dinitrate-1 -->
 
-> **Review correction (2026-11-17)**: Originally stated: "Only one licence record is listed." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
+> **Review correction (2026-12-01)**: Originally stated: "Only one licence record is listed." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-isosorbide_dinitrate-1 -->
 
@@ -151,8 +156,9 @@ Below is the review log for this page: statements checked against official Austr
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-17 | Corrected: PBS item count updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bidil (hydralazine hydrochloride and isosorbide dinitrate) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e1e63cd5-d1e4-4af5-bad5-1ad41ea46b00) |
+| 2026-12-01 | „&#124; Number of approvals &#124; 1 licence record (single-ingredient product) &#124;“ → „(removed)“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

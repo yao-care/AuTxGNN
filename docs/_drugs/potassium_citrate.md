@@ -78,7 +78,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled).
+The table above shows the current PBS Schedule status of each potassium citrate PBS item in the data compiled for this report.
+
+<!-- review:begin au-lic-20261201s-potassium_citrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-potassium_citrate-1 -->
 
 ## Safety Considerations
 
@@ -106,6 +112,18 @@ The prediction has no supporting trials or publications and no plausible mechani
 - A plausible mechanistic rationale linking potassium citrate to visceral smooth muscle dysfunction
 - Preclinical or clinical studies that directly address familial visceral myopathy
 - Mechanism of action data and product-specific safety information from the TGA-approved PI
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)…“ → „The table above shows the current PBS Schedule status of each potassium citrate PBS item i…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

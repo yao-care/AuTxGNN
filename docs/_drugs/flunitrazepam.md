@@ -61,7 +61,13 @@ The TxGNN model's top prediction is **insomnia**, which is an existing use rathe
 
 Flunitrazepam is a benzodiazepine. It acts on GABA-A receptors (including the α1, α2, α3 and α5 subunits), enhancing inhibitory neurotransmission and producing sedative-hypnotic effects. This description is based on receptor-binding data and general pharmacology. ChEMBL (EMBL-EBI) records the mechanism of action of flunitrazepam as: GABA-A receptor; anion channel positive allosteric modulator ([ChEMBL CHEMBL13280 (flunitrazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL13280), CC BY-SA 3.0; accessed 2026-11-19.)
 
-**Insomnia:** The top prediction reflects the drug's existing use. It is marketed as a hypnotic in many countries, so this is not a new indication.
+**Insomnia:** The top prediction reflects the drug's existing use. It is used as a hypnotic in many countries, so this is not a new indication.
+
+<!-- review:begin au-lic-20261201s-flunitrazepam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed as a hypnotic in many countries, so this is not a new indication." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-flunitrazepam-1 -->
 
 **Alcohol withdrawal delirium:** Chronic alcohol exposure alters GABA-A and NMDA receptor function, and withdrawal produces GABAergic hypofunction. Benzodiazepines are standard therapy for this condition, so a mechanistic link is strong. However, flunitrazepam offers no clear advantage over established agents such as diazepam or lorazepam, and it carries abuse concerns.
 
@@ -154,11 +160,12 @@ For labelled warnings and contraindications, please refer to the TGA-approved Pr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description is based on receptor-binding data and general pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [ChEMBL CHEMBL13280 (flunitrazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL13280) |
+| 2026-12-01 | „It is marketed as a hypnotic in many countries, so this is not a new indication.“ → „It is used as a hypnotic in many countries, so this is not a new indication.“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

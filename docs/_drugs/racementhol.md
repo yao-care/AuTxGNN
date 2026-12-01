@@ -58,7 +58,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The entry is a valid single-ingredient licence. Manufacturer and indication text are not recorded in the data compiled for this report.
+The PBS items in the table above are single-ingredient menthol items; the table shows the current PBS Schedule status of each. Manufacturer and indication text are not recorded in the data compiled for this report.
+
+<!-- review:begin au-lic-20261201s-racementhol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The entry is a valid single-ingredient licence." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-racementhol-1 -->
 
 ## Safety Considerations
 
@@ -74,6 +80,18 @@ The TxGNN knowledge graph lists the following conditions as drug-disease contrai
 - **Skin infections:** anogenital human papillomavirus infection, common wart
 
 Menthol should also be used with caution in infants and young children.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „The entry is a valid single-ingredient licence.“ → „The PBS items in the table above are single-ingredient menthol items; the table shows the …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

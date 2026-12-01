@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Zolmitriptan is a triptan (5-HT1B/1D receptor agonist) that is already marketed in Australia for acute migraine.
+Zolmitriptan is a triptan (5-HT1B/1D receptor agonist) used for acute migraine; it appears in the PBS data compiled for this report as Zomig tablets.
 Evidence is limited to **0 registered clinical trials** and general migraine and triptan literature. None of the supporting literature is specific to brainstem aura.
+
+<!-- review:begin au-lic-20261201s-zolmitriptan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zolmitriptan is a triptan (5-HT1B/1D receptor agonist) that is already marketed in Australia for acute migraine." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-zolmitriptan-1 -->
 
 ## Quick Overview
 
@@ -128,7 +134,13 @@ Product Information warnings and contraindications were not available in the dat
 **Decision: Hold**
 
 **Rationale:**
-The mechanistic argument is plausible, and zolmitriptan is already marketed in Australia for migraine. However, there are no clinical trials for brainstem aura, and none of the literature is specific to this subtype (evidence level L4). The vascular contraindication signals, including vertebrobasilar insufficiency, add to the safety uncertainty.
+The mechanistic argument is plausible, and zolmitriptan is an established migraine treatment. However, there are no clinical trials for brainstem aura, and none of the literature is specific to this subtype (evidence level L4). The vascular contraindication signals, including vertebrobasilar insufficiency, add to the safety uncertainty.
+
+<!-- review:begin au-lic-20261201s-zolmitriptan-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "zolmitriptan is already marketed in Australia for migraine" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-zolmitriptan-2 -->
 
 **To proceed, the following is needed:**
 - Review of the TGA Product Information, including the approved indication and the warnings and contraindications for aura subtypes
@@ -145,11 +157,13 @@ The mechanistic argument is plausible, and zolmitriptan is already marketed in A
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Currently, detailed mechanism of action data for zolmitriptan is not recorded in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4) |
+| 2026-12-01 | „Zolmitriptan is a triptan (5-HT1B/1D receptor agonist) that is already marketed in Austral…“ → „Zolmitriptan is a triptan (5-HT1B/1D receptor agonist) used for acute migraine; it appears…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „zolmitriptan is already marketed in Australia for migraine“ → „zolmitriptan is an established migraine treatment“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

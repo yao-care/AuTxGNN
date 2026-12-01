@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Australia as Thyrogen; no approved indication text was available in the data compiled for this report. The TxGNN model predicts it may be effective for **migraine disorder**, but there are **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on model output alone.
+Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH) that appears in the PBS data compiled for this report as Thyrogen; no approved indication text was available in the data compiled for this report. The TxGNN model predicts it may be effective for **migraine disorder**, but there are **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on model output alone.
+
+<!-- review:begin au-lic-20261201s-thyrotropin_alfa-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Australia as Thyrogen;" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-thyrotropin_alfa-1 -->
 
 ## Quick Overview
 
@@ -112,11 +118,12 @@ The prediction is supported only by the TxGNN model (Evidence Level L5). There a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
+| 2026-12-01 | „Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Austr…“ → „Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH) that appears in th…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

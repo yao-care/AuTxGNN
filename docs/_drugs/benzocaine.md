@@ -90,7 +90,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The local data lists 1 valid single-ingredient licence for benzocaine. The data compiled for this report do not include product name, dosage form or approved indication text for this entry.
+The benzocaine PBS items in the table above are single-ingredient items; the table shows the current PBS Schedule status of each. The data compiled for this report do not include product name, dosage form or approved indication text for this entry.
+
+<!-- review:begin au-lic-20261201s-benzocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The local data lists 1 valid single-ingredient licence for benzocaine." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-benzocaine-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ The only support for this prediction is a high TxGNN score (0.9938), with no cli
 - Product Information (warnings and contraindications) for the registered Australian product
 - Assessment of an ocular-suitable formulation and route, including corneal safety
 - Evaluation of whether symptomatic relief would be clinically meaningful given the immune-mediated or mechanical causes
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „The local data lists 1 valid single-ingredient licence for benzocaine.“ → „The benzocaine PBS items in the table above are single-ingredient items; the table shows t…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

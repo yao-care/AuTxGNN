@@ -83,7 +83,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-At least one valid single-ingredient licence is recorded, and no licences are cancelled.
+The PBS items in the table above are single-ingredient zinc sulfate items; the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-zinc_sulfate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least one valid single-ingredient licence is recorded, and no licences are cancelled." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-zinc_sulfate-1 -->
 
 ## Safety Considerations
 
@@ -115,11 +121,12 @@ The only randomised trial in pharyngitis itself found no benefit, and the other 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
+| 2026-12-01 | „At least one valid single-ingredient licence is recorded, and no licences are cancelled.“ → „The PBS items in the table above are single-ingredient zinc sulfate items; the table shows…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

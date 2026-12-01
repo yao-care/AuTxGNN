@@ -38,7 +38,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 {: .text-alpha }
 
 ## Summary
-The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Temazepam, but every candidate that can be traced to a source is already a known use. There is therefore currently no new predicted indication for this drug. In Australia, Temazepam is listed as "Marketed (valid licences: 1 of 1)".
+The TxGNN deep-learning model (score ≥ 0.99) produced candidates for Temazepam, but every candidate that can be traced to a source is already a known use. There is therefore currently no new predicted indication for this drug. The Quick Overview and the PBS item table under Australia Market Information show the current PBS Schedule status of Temazepam.
+
+<!-- review:begin au-lic-20261201s-temazepam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In Australia, Temazepam is listed as "Marketed (valid licences: 1 of 1)"." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-temazepam-1 -->
 
 ## Quick overview
 
@@ -92,6 +98,18 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 - **Literature signals**: rebound insomnia on discontinuation, dependence risk after short prescriptions, abuse and injecting misuse (including gel capsule formulations in Australia), and safety concerns in older adults.
 
 Please also refer to the TGA-approved Product Information (PI) for full warnings and precautions.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „In Australia, Temazepam is listed as "Marketed (valid licences: 1 of 1)".“ → „The Quick Overview and the PBS item table under Australia Market Information show the curr…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

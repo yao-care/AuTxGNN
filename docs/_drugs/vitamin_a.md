@@ -91,11 +91,11 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-One of the two entries (12191P, Renastep) is still listed on the PBS Schedule; 14426G (Tearsagain) is no longer listed (absent from the PBS Schedule since 1 June 2026). Approved indication text was not available in the data compiled for this report.
+The entries are 12191P (Renastep) and 14426G (Tearsagain); 14426G was absent from the PBS Schedule from 1 June 2026, and the table above shows the current status of each. Approved indication text was not available in the data compiled for this report.
 
 <!-- review:begin au-lic-20261106-vitamin_a-1 -->
 
-> **Review correction (2026-11-17)**: Originally stated: "Both entries are valid single-ingredient products." Corrected: the earlier wording described both PBS items as current. Item 14426G is no longer on the PBS Schedule (PBS public data API, current Schedule effective 2026-11-01); this concerns PBS listing only, not TGA (ARTG) registration. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) and the previous 12 monthly Schedules (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
+> **Review correction (2026-12-01)**: Originally stated: "Both entries are valid single-ingredient products." Corrected: the earlier wording described both PBS items as current. Item 14426G is no longer on the PBS Schedule (PBS public data API, current Schedule effective 2026-11-01); this concerns PBS listing only, not TGA (ARTG) registration. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) and the previous 12 monthly Schedules (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261106-vitamin_a-1 -->
 
@@ -142,7 +142,7 @@ Below is the review log for this page: statements checked against official Austr
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-17 | Corrected: one of the two PBS items is no longer listed | Corrected (revised 2026-11-17; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) and the previous 12 monthly Schedules (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-01 | Corrected: one of the two PBS items is no longer listed | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) and the previous 12 monthly Schedules (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Chlorobutanol is a preservative with mild sedative and local anaesthetic properties. It is marketed in Australia as an ingredient of Cerumol ear drops, and the data compiled for this report do not state an approved indication.
+Chlorobutanol is a preservative with mild sedative and local anaesthetic properties. It appears in the PBS data compiled for this report as an ingredient of Cerumol ear drops, and these data do not state an approved indication.
 The TxGNN model predicts it may be effective for **erectile dysfunction**, but **no clinical trials** and **no publications** currently support this prediction.
+
+<!-- review:begin au-lic-20261201s-chlorobutanol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in Australia as an ingredient of Cerumol ear drops, and the data compiled for this report do not state an approved indication." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-chlorobutanol-1 -->
 
 ## Quick Overview
 
@@ -98,8 +104,28 @@ The prediction rests on a model score alone (Evidence Level L5). There are no cl
 - Mechanism of action data for chlorobutanol
 - Approved indication text and Product Information (warnings and contraindications) for Cerumol
 - A literature and trial search to find any supporting evidence for erectile dysfunction, or for the migraine predictions if these are prioritised
-- Assessment of route and formulation compatibility, since the only marketed product is an ear drop
+- Assessment of route and formulation compatibility, since the chlorobutanol product in the PBS data compiled for this report is an ear drop (Cerumol)
 - Review of whether the predicted indications are clinically meaningful treatment targets (for example, a genetic susceptibility phenotype is not one)
+
+<!-- review:begin au-lic-20261201s-chlorobutanol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of route and formulation compatibility, since the only marketed product is an ear drop" Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-chlorobutanol-2 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „It is marketed in Australia as an ingredient of Cerumol ear drops, and the data compiled f…“ → „It appears in the PBS data compiled for this report as an ingredient of Cerumol ear drops,…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „- Assessment of route and formulation compatibility, since the only marketed product is an…“ → „- Assessment of route and formulation compatibility, since the chlorobutanol product in th…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

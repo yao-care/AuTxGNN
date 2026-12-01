@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Dienogest is an oral progestin marketed in Australia as a 2 mg tablet (Visanne). The data compiled for this report did not include approved indication text, and the literature points to endometriosis as its established use. The TxGNN model predicts it may be effective for **amenorrhoea**, but there are **0 registered clinical trials** and only **7 publications**, none of which directly tests dienogest as a treatment for amenorrhoea.
+Dienogest is an oral progestin that appears in the PBS data compiled for this report as a 2 mg tablet (Visanne). The data compiled for this report did not include approved indication text, and the literature points to endometriosis as its established use. The TxGNN model predicts it may be effective for **amenorrhoea**, but there are **0 registered clinical trials** and only **7 publications**, none of which directly tests dienogest as a treatment for amenorrhoea.
+
+<!-- review:begin au-lic-20261201s-dienogest-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dienogest is an oral progestin marketed in Australia as a 2 mg tablet (Visanne)." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-dienogest-1 -->
 
 ## Quick Overview
 
@@ -116,11 +122,12 @@ The high model score (0.9971) is not supported by direct evidence. Amenorrhoea i
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201864 (dienogest): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201864) |
+| 2026-12-01 | „Dienogest is an oral progestin marketed in Australia as a 2 mg tablet (Visanne).“ → „Dienogest is an oral progestin that appears in the PBS data compiled for this report as a …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

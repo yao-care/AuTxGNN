@@ -38,7 +38,13 @@ Evidence Level: **L4** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Fulvestrant is an estrogen receptor antagonist and degrader, marketed in Australia as an injectable. The original indication text was not available in the data compiled for this report. The TxGNN model predicts it may be effective for **HIV infectious disease**, but there are **no registered clinical trials** and only **2 publications** (one preclinical study and one unrelated to HIV), so the evidence is very weak.
+Fulvestrant is an estrogen receptor antagonist and degrader that appears in the PBS data compiled for this report as an injectable. The original indication text was not available in the data compiled for this report. The TxGNN model predicts it may be effective for **HIV infectious disease**, but there are **no registered clinical trials** and only **2 publications** (one preclinical study and one unrelated to HIV), so the evidence is very weak.
+
+<!-- review:begin au-lic-20261201s-fulvestrant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Fulvestrant is an estrogen receptor antagonist and degrader, marketed in Australia as an injectable." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-fulvestrant-1 -->
 
 ## Quick Overview
 
@@ -120,11 +126,12 @@ The only supporting evidence for HIV is a single indirect preclinical study, wit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-01 | „Fulvestrant is an estrogen receptor antagonist and degrader, marketed in Australia as an i…“ → „Fulvestrant is an estrogen receptor antagonist and degrader that appears in the PBS data c…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

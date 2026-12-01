@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Camphor is a topical counter-irritant, marketed in Australia as an ingredient of Goanna Heat Cream. No approved indication text is recorded in the data compiled for this report.
+Camphor is a topical counter-irritant that appears in the PBS data compiled for this report as an ingredient of Goanna Heat Cream. No approved indication text is recorded in the data compiled for this report.
 The TxGNN model predicts it may be relevant to **migraine disorder**, but there are **no registered clinical trials** and only **3 low-tier publications** (two case reports or series and one unrelated historical review), plus one preclinical animal study found under a related migraine entry.
 This is a research question, not a treatment recommendation.
+
+<!-- review:begin au-lic-20261201s-camphor-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Camphor is a topical counter-irritant, marketed in Australia as an ingredient of Goanna Heat Cream." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-camphor-1 -->
 
 ## Quick Overview
 
@@ -131,6 +137,19 @@ Evidence for migraine is limited to one animal study, anecdotal case reports (wh
 - Verification of the 2026 animal study, including mechanism and effect size
 - Human safety and pharmacokinetic data for topical or inhaled camphor in headache populations
 - A pilot clinical study design, if the preclinical findings are confirmed, with seizure and neurotoxicity monitoring
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Camphor is a topical counter-irritant, marketed in Australia as an ingredient of Goanna He…“ → „Camphor is a topical counter-irritant that appears in the PBS data compiled for this repor…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

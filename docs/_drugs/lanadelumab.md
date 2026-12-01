@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and is marketed in Australia as Takhzyro.
+Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and appears in the PBS data compiled for this report as Takhzyro.
 The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**, with a score of **0.9999**.
 There are **no clinical trials and no publications** supporting this prediction, so it rests on model output alone.
+
+<!-- review:begin au-lic-20261201s-lanadelumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and is marketed in Australia as Takhzyro." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-lanadelumab-1 -->
 
 ## Quick Overview
 
@@ -102,11 +108,12 @@ The prediction has no supporting clinical trials or publications (evidence level
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
+| 2026-12-01 | „Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and is marketed in Au…“ → „Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and appears in the PB…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

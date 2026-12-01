@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Icatibant is a synthetic peptide that blocks bradykinin receptors and is marketed in Australia as an injection. The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**. No clinical trials or publications in the data compiled for this report support this prediction, so it rests on the model alone.
+Icatibant is a synthetic peptide that blocks bradykinin receptors and appears in the PBS data compiled for this report as an injection. The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**. No clinical trials or publications in the data compiled for this report support this prediction, so it rests on the model alone.
+
+<!-- review:begin au-lic-20261201s-icatibant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Icatibant is a synthetic peptide that blocks bradykinin receptors and is marketed in Australia as an injection." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-icatibant-1 -->
 
 ## Quick Overview
 
@@ -78,7 +84,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-One valid single-ingredient entry is recorded, and the product is currently marketed.
+The PBS items in the table above are single-ingredient icatibant injections; the table shows the current PBS Schedule status of each.
+
+<!-- review:begin au-lic-20261201s-icatibant-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "One valid single-ingredient entry is recorded, and the product is currently marketed." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-icatibant-2 -->
 
 ## Safety Considerations
 
@@ -103,11 +115,13 @@ The prediction is supported by a model score only (0.9999). There are no clinica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-01 | „Icatibant is a synthetic peptide that blocks bradykinin receptors and is marketed in Austr…“ → „Icatibant is a synthetic peptide that blocks bradykinin receptors and appears in the PBS d…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-01 | „One valid single-ingredient entry is recorded, and the product is currently marketed.“ → „The PBS items in the table above are single-ingredient icatibant injections; the table sho…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

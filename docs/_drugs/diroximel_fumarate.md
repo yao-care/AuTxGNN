@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Diroximel fumarate is an oral prodrug of monomethyl fumarate and is marketed in Australia as Vumerity, but the data compiled for this report do not record its approved indication.
+Diroximel fumarate is an oral prodrug of monomethyl fumarate that appears in the PBS data compiled for this report as Vumerity, but these data do not record its approved indication.
 The TxGNN model predicts it may be effective for **diabetic cataract**, although there are currently **0 clinical trials** and **0 publications** supporting this direction.
 The prediction is therefore model-based only.
+
+<!-- review:begin au-lic-20261201s-diroximel_fumarate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Diroximel fumarate is an oral prodrug of monomethyl fumarate and is marketed in Australia as Vumerity, but the data compiled for this report do not record its approved indication." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-diroximel_fumarate-1 -->
 
 ## Quick Overview
 
@@ -112,11 +118,12 @@ The prediction is supported only by the TxGNN score, with no registered trials o
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vumerity (diroximel fumarate) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d74414f-6b83-4ea2-9a95-3cecabbce774) |
+| 2026-12-01 | „Diroximel fumarate is an oral prodrug of monomethyl fumarate and is marketed in Australia …“ → „Diroximel fumarate is an oral prodrug of monomethyl fumarate that appears in the PBS data …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

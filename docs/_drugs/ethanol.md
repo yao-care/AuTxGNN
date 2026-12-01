@@ -85,7 +85,13 @@ Several other retrieved papers are unrelated to ethanol as a treatment (for exam
 
 ## Australia Market Information
 
-The registration data list 2 valid single-ingredient entries. Product names, dosage forms and approved indication text are not available for either entry.
+The PBS items in the table below are single-ingredient ethanol items (for additive use); the table shows the current PBS Schedule status of each. Product names, dosage forms and approved indication text are not available for either entry.
+
+<!-- review:begin au-lic-20261201s-ethanol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The registration data list 2 valid single-ingredient entries." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-ethanol-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,19 @@ The prediction rests on model score alone. The literature indicates ethanol trig
 - Detailed mechanism of action data
 - TGA Product Information warnings and contraindications
 - Controlled clinical evidence of benefit in migraine, which is currently absent and contradicted by existing data
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „The registration data list 2 valid single-ingredient entries.“ → „The PBS items in the table below are single-ingredient ethanol items (for additive use); t…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

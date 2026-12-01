@@ -85,7 +85,13 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-The only listed product is a topical cream. No rectal or anal formulation appears in the local data, so route compatibility with an anorectal indication is unconfirmed.
+The panthenol products in the table above are topical creams (SebiRinse); the table shows the current PBS Schedule status of each. No rectal or anal formulation appears in the local data, so route compatibility with an anorectal indication is unconfirmed.
+
+<!-- review:begin au-lic-20261201s-dexpanthenol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only listed product is a topical cream." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-dexpanthenol-1 -->
 
 ## Safety Considerations
 
@@ -103,6 +109,19 @@ The prediction has a high model score (0.9972) and a plausible but unproven tiss
 - Mechanism of action data to support the proposed link
 - Assessment of whether a suitable rectal or anal formulation exists, since the only local product is a topical cream
 - Product Information review for warnings and contraindications
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „The only listed product is a topical cream.“ → „The panthenol products in the table above are topical creams (SebiRinse); the table shows …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

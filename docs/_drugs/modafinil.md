@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Modafinil is a wake-promoting agent that is already marketed in Australia. The TxGNN model predicts it may be relevant to **insomnia**, but the supporting evidence is weak: 2 registered clinical trials and 19 retrieved publications, none of which shows a demonstrated benefit in insomnia. The evidence level is **L5** and the recommended decision is **Hold**.
+Modafinil is a wake-promoting agent that appears in the PBS data compiled for this report. The TxGNN model predicts it may be relevant to **insomnia**, but the supporting evidence is weak: 2 registered clinical trials and 19 retrieved publications, none of which shows a demonstrated benefit in insomnia. The evidence level is **L5** and the recommended decision is **Hold**.
+
+<!-- review:begin au-lic-20261201s-modafinil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Modafinil is a wake-promoting agent that is already marketed in Australia." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-modafinil-1 -->
 
 ---
 
@@ -140,11 +146,12 @@ The only insomnia-specific trial of modafinil (NCT00124384) has no available res
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
+| 2026-12-01 | „Modafinil is a wake-promoting agent that is already marketed in Australia.“ → „Modafinil is a wake-promoting agent that appears in the PBS data compiled for this report.“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

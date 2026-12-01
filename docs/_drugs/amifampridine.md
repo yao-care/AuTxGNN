@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Amifampridine is a potassium channel blocker that is marketed in Australia as an oral tablet. The TxGNN model predicts it may be useful for **glaucoma** with a score of 0.9971, but there are currently **no clinical trials** and **no publications** supporting this prediction, so it rests on model output alone.
+Amifampridine is a potassium channel blocker that appears in the PBS data compiled for this report as an oral tablet (Ruzurgi). The TxGNN model predicts it may be useful for **glaucoma** with a score of 0.9971, but there are currently **no clinical trials** and **no publications** supporting this prediction, so it rests on model output alone.
+
+<!-- review:begin au-lic-20261201s-amifampridine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Amifampridine is a potassium channel blocker that is marketed in Australia as an oral tablet." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-amifampridine-1 -->
 
 ## Quick Overview
 
@@ -106,11 +112,12 @@ The glaucoma prediction has no supporting clinical trials or publications and no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firdapse (amifampridine phosphate) prescribing information, Catalyst Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f) |
+| 2026-12-01 | „Amifampridine is a potassium channel blocker that is marketed in Australia as an oral tabl…“ → „Amifampridine is a potassium channel blocker that appears in the PBS data compiled for thi…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

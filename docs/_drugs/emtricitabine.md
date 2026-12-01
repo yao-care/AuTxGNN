@@ -115,17 +115,17 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
-Genvoya (11114Y) and Symtuza (11955F) are also on the PBS Schedule. The data compiled for this report contain 17 PBS items in all (generic tenofovir disoproxil with emtricitabine, Descovy, Odefsey, Biktarvy, Genvoya, Symtuza and efavirenz combination items); all are oral combination tablets and currently listed.
+Genvoya (11114Y) and Symtuza (11955F) are also PBS items in these data. The PBS items in the data compiled for this report are oral combination tablets (generic tenofovir disoproxil with emtricitabine, Descovy, Odefsey, Biktarvy, Genvoya, Symtuza and efavirenz combination items); the table above shows the current PBS Schedule status of each.
 
 <!-- review:begin au-lic-20261117-emtricitabine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All 7 entries are oral tablets and currently valid." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
+> **Review correction (2026-12-01)**: Originally stated: "All 7 entries are oral tablets and currently valid." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-emtricitabine-1 -->
 
 <!-- review:begin au-lic-20261124-emtricitabine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Two further entries are registered: Genvoya (ARTG 11114Y) and Symtuza (ARTG 11955F)." Corrected: 11114Y and 11955F are PBS item codes, not ARTG numbers, and the table now lists all PBS items in the data, so they are no longer "further" entries beyond the table. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
+> **Review correction (2026-12-01)**: Originally stated: "Two further entries are registered: Genvoya (ARTG 11114Y) and Symtuza (ARTG 11955F)." Corrected: 11114Y and 11955F are PBS item codes, not ARTG numbers, and the table now lists all PBS items in the data, so they are no longer "further" entries beyond the table. PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261124-emtricitabine-1 -->
 
@@ -160,9 +160,9 @@ Below is the review log for this page: statements checked against official Austr
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-11-24; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
-| 2026-11-24 | Corrected: Genvoya and Symtuza codes are PBS item codes; wording no longer refers to the old table | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-01 | Corrected: Genvoya and Symtuza codes are PBS item codes; wording no longer refers to the old table | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 
 <!-- review:end log -->
 

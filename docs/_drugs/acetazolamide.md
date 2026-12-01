@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Acetazolamide is an oral carbonic anhydrase inhibitor marketed in Australia as Diamox tablets.
+Acetazolamide is an oral carbonic anhydrase inhibitor that appears in the PBS data compiled for this report as Diamox tablets.
 The TxGNN model predicts it may be effective for **exercise-induced malignant hyperthermia**, with a score of 0.9995.
 However, there are **0 clinical trials** and **0 publications** supporting this prediction, so it rests on computational prediction alone.
+
+<!-- review:begin au-lic-20261201s-acetazolamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Acetazolamide is an oral carbonic anhydrase inhibitor marketed in Australia as Diamox tablets." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-acetazolamide-1 -->
 
 ## Quick Overview
 
@@ -106,11 +112,12 @@ The prediction has a very high score but no supporting clinical trials, publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
+| 2026-12-01 | „Acetazolamide is an oral carbonic anhydrase inhibitor marketed in Australia as Diamox tabl…“ → „Acetazolamide is an oral carbonic anhydrase inhibitor that appears in the PBS data compile…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

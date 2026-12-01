@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Fenfluramine was originally used to treat obesity, including monogenic obesity, and is now marketed in Australia as an oral solution (Fintepla). The TxGNN model predicts it may be effective for **proximal 16p11.2 microdeletion syndrome**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the model score alone.
+Fenfluramine was originally used to treat obesity, including monogenic obesity, and now appears in the PBS data compiled for this report as an oral solution (Fintepla). The TxGNN model predicts it may be effective for **proximal 16p11.2 microdeletion syndrome**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the model score alone.
+
+<!-- review:begin au-lic-20261201s-fenfluramine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Fenfluramine was originally used to treat obesity, including monogenic obesity, and is now marketed in Australia as an oral solution (Fintepla)." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201s-fenfluramine-1 -->
 
 ## Quick Overview
 
@@ -127,11 +133,12 @@ The prediction has no supporting clinical trials or literature (Evidence Level L
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
+| 2026-12-01 | „Fenfluramine was originally used to treat obesity, including monogenic obesity, and is now…“ → „Fenfluramine was originally used to treat obesity, including monogenic obesity, and now ap…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 
