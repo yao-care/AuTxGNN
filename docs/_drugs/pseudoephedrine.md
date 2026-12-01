@@ -56,7 +56,7 @@ There are **no registered clinical trials** and **7 publications** for this pred
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, pseudoephedrine is an indirect sympathomimetic with alpha-adrenergic activity. It constricts blood vessels in the nasal mucosa and relieves congestion. This is the basis of its existing rhinitis and common cold uses.
+ChEMBL (EMBL-EBI) records the mechanism of action of pseudoephedrine as: Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, pseudoephedrine is an indirect sympathomimetic with alpha-adrenergic activity. It constricts blood vessels in the nasal mucosa and relieves congestion. This is the basis of its existing rhinitis and common cold uses.
 
 Nasal cavity disease is a broad category that largely overlaps with these approved uses. The prediction therefore mostly restates the current indication rather than identifying a genuinely new one. The supporting literature is a review of nonallergic rhinitis, a comparison of oral and topical decongestant effects (phenylpropanolamine vs d-pseudoephedrine), and several dog and cat models of nasal congestion.
 
@@ -107,7 +107,6 @@ Please refer to the TGA-approved Product Information (PI) for official warnings 
 |------|------|------|------|------|
 | 3 | Allergic urticaria | 0.9914 | L4 | Literature concerns antihistamines, not pseudoephedrine |
 
-
 ## Conclusion and Next Steps
 
 **Decision: Hold**
@@ -118,6 +117,19 @@ The top prediction (nasal cavity disease) mostly overlaps with pseudoephedrine's
 **To proceed, the following is needed:**
 - Mechanism of action data and the TGA Product Information warnings and contraindications (a blocking gap for safety screening)
 - Confirmation of the approved indication text for the ARTG entry
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

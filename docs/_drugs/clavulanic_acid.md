@@ -62,7 +62,7 @@ This is largely a historical indication, so the evidence is limited in current r
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, clavulanic acid is a beta-lactamase inhibitor. It has little antibacterial activity of its own, but it protects amoxicillin from being broken down by bacterial beta-lactamase enzymes.
+ChEMBL (EMBL-EBI) records the mechanism of action of clavulanic acid as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, clavulanic acid is a beta-lactamase inhibitor. It has little antibacterial activity of its own, but it protects amoxicillin from being broken down by bacterial beta-lactamase enzymes.
 
 Penicillinase-producing *Neisseria gonorrhoeae* (PPNG) resists plain amoxicillin by destroying it with beta-lactamase. Adding clavulanic acid restores amoxicillin activity against these strains. This is mechanistically coherent with the drug's existing use in other bacterial infections, including urinary tract infections.
 
@@ -140,6 +140,19 @@ The mechanism is sound, and 1980s studies showed high cure rates for gonococcal 
 - Comparison with current guideline-recommended therapy
 - Mechanism of action data and TGA Product Information warnings and contraindications (currently missing)
 - The approved indication text for the ARTG entry
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

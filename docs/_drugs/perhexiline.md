@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **migraine disorder**, but ther
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. From general pharmacological knowledge, perhexiline inhibits carnitine palmitoyltransferase (CPT-1/CPT-2). This shifts myocardial energy metabolism from fatty acids towards glucose, which is why it was used for angina.
+ChEMBL (EMBL-EBI) records the mechanism of action of perhexiline as: Carnitine O-palmitoyltransferase 1, muscle isoform inhibitor; Carnitine palmitoyltransferase 2 inhibitor; Serine/threonine-protein kinase mTOR inhibitor ([ChEMBL CHEMBL1334033 (perhexiline maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1334033), CC BY-SA 3.0; accessed 2026-12-01.) From general pharmacological knowledge, perhexiline inhibits carnitine palmitoyltransferase (CPT-1/CPT-2). This shifts myocardial energy metabolism from fatty acids towards glucose, which is why it was used for angina.
 
 A link between this mechanism and migraine is speculative. Possible angles include altered neuronal energy metabolism or calcium-channel-related effects, but the data compiled for this report do not substantiate either. The high TxGNN score (0.9904) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -97,6 +97,19 @@ The migraine prediction rests solely on a model score (L5), with no supporting t
 - Preclinical or early-phase clinical data in migraine
 - The approved indication and full safety information (warnings, contraindications, interactions) from the TGA Product Information
 - A risk-benefit assessment, including therapeutic drug monitoring requirements, for a non-cardiac indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1334033 (perhexiline maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1334033) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

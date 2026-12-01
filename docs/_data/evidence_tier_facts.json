@@ -482,7 +482,7 @@
   "with_current": 66,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 62,
+  "with_reviews": 63,
   "rows": [
    {
     "t": "Abatacept",
@@ -689,8 +689,8 @@
     "i": "irritable bowel syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -1229,7 +1229,7 @@
   "with_current": 482,
   "none_current": 2,
   "without_data": 44,
-  "with_reviews": 450,
+  "with_reviews": 456,
   "rows": [
    {
     "t": "Adalimumab",
@@ -1876,8 +1876,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 16,
     "lv": 16,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -2360,8 +2360,8 @@
     "i": "Ureaplasma urethritis",
     "lt": 10,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -3812,8 +3812,8 @@
     "i": "gastroduodenitis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -5011,8 +5011,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -6309,8 +6309,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 1
    },
    {
@@ -6375,8 +6375,8 @@
     "i": "nasal cavity disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {

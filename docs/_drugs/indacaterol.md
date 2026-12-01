@@ -60,7 +60,7 @@ That bronchial disease evidence is largely label-adjacent rather than true repur
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Indacaterol is known to be an ultra-long-acting beta-2 adrenergic agonist. It relaxes bronchial smooth muscle through cAMP signalling, which allows once-daily dosing.
+ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.) Indacaterol is known to be an ultra-long-acting beta-2 adrenergic agonist. It relaxes bronchial smooth muscle through cAMP signalling, which allows once-daily dosing.
 
 **Rank 1 prediction (nephrogenic syndrome of inappropriate antidiuresis):** The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. A link to the V2 receptor gain-of-function signalling that drives this condition is not supported. Beta-2 agonism would be expected to raise cAMP rather than counter it. The same applies to the other top-ranked predictions (headache disorder, trigeminal autonomic cephalalgia, paratenonitis, calcific tendinitis, hypertrichosis, myositis, anaphylaxis and Ambras-type hypertrichosis). None has any trial or literature support, and beta agonists may actually cause headache as an adverse effect. Anaphylaxis is managed first-line with epinephrine, and indacaterol's slow onset makes it unsuitable for an acute emergency.
 
@@ -164,6 +164,19 @@ Warnings and contraindications from the product label were not available in the 
 - Label warnings and contraindications from the TGA PI
 - Clarification of which asthma population and which combination product (indacaterol/mometasone or the triple combination) would be considered, with confirmation of their ARTG status
 - No further work is recommended for the unsupported predictions unless new mechanistic or clinical evidence emerges
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

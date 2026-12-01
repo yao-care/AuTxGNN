@@ -55,7 +55,7 @@ The supporting evidence is **0 clinical trials** and **2 publications** (mostly 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, magnesium trisilicate neutralises gastric acid and forms a silica gel that may coat the ulcer surface.
+ChEMBL (EMBL-EBI) records the mechanism of action of magnesium trisilicate as: Neutralises acid ([ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, magnesium trisilicate neutralises gastric acid and forms a silica gel that may coat the ulcer surface.
 
 The other top predictions follow the same pattern. Several lower-ranked predictions are not mechanistically plausible:
 
@@ -63,7 +63,6 @@ The other top predictions follow the same pattern. Several lower-ranked predicti
 - **Duodenogastric reflux and hiatus hernia:** at best, symptomatic relief only.
 
 ## Clinical Trial Evidence
-
 
 | Trial Number | Phase | Status | Enrolment | Key Findings |
 |---------|------|------|------|---------|
@@ -132,6 +131,19 @@ The top predictions overlap with the existing indications, so there is no genuin
 - Clarification of whether any predicted indication differs meaningfully from the existing labelled indications
 - Modern controlled evidence for magnesium trisilicate alone, compared with current standard care
 - A review of the safety issues flagged in the knowledge graph (renal impairment, heart failure, bowel disorders, impaired transit)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

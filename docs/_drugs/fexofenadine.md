@@ -58,10 +58,9 @@ but there are currently **0 clinical trials** and **0 publications** supporting 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Fexofenadine is known to be a selective peripheral H1-receptor antagonist. It is already used for allergic and atopic conjunctivitis, and mechanistically it may relieve a histamine-mediated component of ocular surface inflammation.
+ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-01.) Fexofenadine is known to be a selective peripheral H1-receptor antagonist. It is already used for allergic and atopic conjunctivitis, and mechanistically it may relieve a histamine-mediated component of ocular surface inflammation.
 
 The link to rosacea conjunctivitis is weak. Ocular rosacea is driven mainly by meibomian gland dysfunction, Demodex mites, and neutrophil- and MMP-mediated inflammation, not primarily by histamine. At best, an antihistamine might ease itch or allergic-type symptoms. The prediction rests only on the TxGNN score, with no supporting trials or literature.
-
 
 | Rank | Predicted Indication | Score | Plausibility |
 |---|------|------|------|
@@ -110,6 +109,19 @@ The prediction is supported only by a model score, with no clinical trials or li
 - A literature and trial search specific to antihistamines in ocular rosacea
 - Clarification of the approved indication text for ARTG 4237B
 - A route and formulation assessment (oral versus ocular)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
