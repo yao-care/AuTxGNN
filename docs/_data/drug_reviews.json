@@ -20226,6 +20226,106 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "au-lic-20261201p-aflibercept-1",
+   "drug": "aflibercept",
+   "file": "aflibercept.md",
+   "action": "correct",
+   "claim": "The only registered form is an intravitreal injection.",
+   "replacement": "The PBS items in the table above are intravitreal injections; the Quick Overview and the table show their current PBS Schedule status.",
+   "summary": "„The only registered form is an intravitreal injection“ → „The PBS items in the table above are intravitreal injections; see Quick Overview and table for status“",
+   "note": "Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status.",
+   "finding": "universal form/registration claim (only + registered, ARTG wording outside the PBS data) on a partial page; the PBS items stored (20 of 32) are all intravitreal injections, so the form fact is kept as a description of the table",
+   "sources": [
+    {
+     "title": "PBS public data API – items (Department of Health, Disability and Ageing)",
+     "url": "https://data-api.health.gov.au/pbs/api/v3/items",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "au-lic-20261201p-apomorphine-1",
+   "drug": "apomorphine",
+   "file": "apomorphine.md",
+   "action": "correct",
+   "claim": "since only a subcutaneous injectable is marketed in Australia",
+   "replacement": "since the apomorphine PBS items in the data compiled for this report are subcutaneous injection and infusion products",
+   "summary": "„only a subcutaneous injectable is marketed in Australia“ → „the PBS items in the data are subcutaneous injection and infusion products“",
+   "note": "Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status.",
+   "finding": "to-do bullet: \"only ... marketed\" status premise; replaced by the data fact (Movapo/Apomine pens, pre-filled syringes and infusion solutions); recommendation kept",
+   "sources": [
+    {
+     "title": "PBS public data API – items (Department of Health, Disability and Ageing)",
+     "url": "https://data-api.health.gov.au/pbs/api/v3/items",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "au-lic-20261201p-certolizumab_pegol-1",
+   "drug": "certolizumab_pegol",
+   "file": "certolizumab_pegol.md",
+   "action": "correct",
+   "claim": "The product is a single-ingredient injectable, and the licence is currently valid.",
+   "replacement": "The PBS items in the table above are single-ingredient injections (Cimzia pre-filled syringes and pens); the Quick Overview and the table show their current PBS Schedule status.",
+   "summary": "„The product … and the licence is currently valid“ → „The PBS items in the table above are single-ingredient Cimzia injections; status in the Quick Overview and table“",
+   "note": "Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status.",
+   "finding": "singular licence-status claim (\"the licence is currently valid\") on a page with 26 PBS items (20 stored); status pointer instead",
+   "sources": [
+    {
+     "title": "PBS public data API – items (Department of Health, Disability and Ageing)",
+     "url": "https://data-api.health.gov.au/pbs/api/v3/items",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "au-lic-20261201p-durvalumab-1",
+   "drug": "durvalumab",
+   "file": "durvalumab.md",
+   "action": "correct",
+   "claim": "This is a single-ingredient product and its licence status is valid.",
+   "replacement": "The PBS items in the table above are single-ingredient Imfinzi infusion concentrates; the Quick Overview and the table show their current PBS Schedule status.",
+   "summary": "„This is a single-ingredient product and its licence status is valid“ → „The PBS items in the table above are single-ingredient Imfinzi infusion concentrates; status in the Quick Overview and table“",
+   "note": "Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status.",
+   "finding": "singular licence-status claim (\"its licence status is valid\") on a page with 22 PBS items (20 stored); status pointer instead",
+   "sources": [
+    {
+     "title": "PBS public data API – items (Department of Health, Disability and Ageing)",
+     "url": "https://data-api.health.gov.au/pbs/api/v3/items",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "au-lic-20261201p-sunitinib-1",
+   "drug": "sunitinib",
+   "file": "sunitinib.md",
+   "action": "correct",
+   "claim": "The Australian licence is marketed, but its approved indication text and the label safety data are missing.",
+   "replacement": "Sunitinib appears in the PBS data compiled for this report, but its approved indication text and the label safety data are missing.",
+   "summary": "„The Australian licence is marketed, but …“ → „Sunitinib appears in the PBS data compiled for this report, but …“",
+   "note": "Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status.",
+   "finding": "decision rationale: singular \"the Australian licence is marketed\" on a page with 24 PBS items; premise replaced by the data fact, decision (Hold) unchanged",
+   "sources": [
+    {
+     "title": "PBS public data API – items (Department of Health, Disability and Ageing)",
+     "url": "https://data-api.health.gov.au/pbs/api/v3/items",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

@@ -135,7 +135,13 @@ Label warnings and contraindications were not available. Please refer to the TGA
 **Decision: Hold**
 
 **Rationale:**
-Two completed Phase 2 trials and one published Phase 2 study give a direct clinical signal, but liposarcoma is only one subgroup, activity appears limited, and no histology-specific results were available in the data compiled. The Australian licence is marketed, but its approved indication text and the label safety data are missing. The data therefore support a research question rather than a clinical recommendation.
+Two completed Phase 2 trials and one published Phase 2 study give a direct clinical signal, but liposarcoma is only one subgroup, activity appears limited, and no histology-specific results were available in the data compiled. Sunitinib appears in the PBS data compiled for this report, but its approved indication text and the label safety data are missing. The data therefore support a research question rather than a clinical recommendation.
+
+<!-- review:begin au-lic-20261201p-sunitinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The Australian licence is marketed, but its approved indication text and the label safety data are missing." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
+
+<!-- review:end au-lic-20261201p-sunitinib-1 -->
 
 **To proceed, the following is needed:**
 - Liposarcoma-specific response and survival data from NCT00474994, NCT00400569 and PMID 21154746
@@ -151,11 +157,12 @@ Two completed Phase 2 trials and one published Phase 2 study give a direct clini
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-01 | „The Australian licence is marketed, but …“ → „Sunitinib appears in the PBS data compiled for this report, but …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->
 

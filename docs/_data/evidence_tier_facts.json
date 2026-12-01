@@ -436,8 +436,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The Australian licence is marketed, but …“ → „Sunitinib appears in the PBS data compiled for this report…",
     "x": 0
    },
    {
@@ -1249,8 +1249,8 @@
     "i": "esotropia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„The only registered form is an intravitreal injection“ → „The PBS items in the table above are intravitreal…",
     "x": 0
    },
    {
@@ -1282,8 +1282,8 @@
     "i": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„only a subcutaneous injectable is marketed in Australia“ → „the PBS items in the data are subcutaneous…",
     "x": 0
    },
    {
@@ -1326,8 +1326,8 @@
     "i": "hypermobility of coccyx",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The product … and the licence is currently valid“ → „The PBS items in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -1370,8 +1370,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„This is a single-ingredient product and its licence status is valid“ → „The PBS items in the table above are…",
     "x": 0
    },
    {
