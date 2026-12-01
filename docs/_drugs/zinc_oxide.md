@@ -60,7 +60,7 @@ This is a computational prediction at an early research stage.
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for miconazole nitrate, zinc oxide, white petrolatum (a combination product containing zinc oxide): "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown." ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), label version 2018-08-15; accessed 2026-11-19.) Based on known information, zinc oxide is a topical agent with established use as a skin protectant and soothing agent. It also has plausible anti-inflammatory, sebum-modulating and antibacterial activity, including against *Cutibacterium acnes*.
+ChEMBL (EMBL-EBI) records the mechanism of action of zinc oxide as: Sunscreen/skin protectant ([ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, zinc oxide is a topical agent with established use as a skin protectant and soothing agent. It also has plausible anti-inflammatory, sebum-modulating and antibacterial activity, including against *Cutibacterium acnes*.
 
 Acne is an inflammatory skin condition driven partly by bacterial colonisation. Zinc oxide's existing uses in inflammatory and infective skin conditions (dermatitis, tinea, candidiasis) make a link to acne mechanistically conceivable.
 
@@ -146,7 +146,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900) |
 
 <!-- review:end log -->
 

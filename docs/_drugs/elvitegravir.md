@@ -61,7 +61,7 @@ The TxGNN model predicts it may be effective for **simian immunodeficiency virus
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (a combination product containing elvitegravir): "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF." ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), label version 2025-02-04; accessed 2026-11-19.) Based on known information, elvitegravir belongs to the integrase strand transfer inhibitor (INSTI) class and is used as part of a fixed-dose combination with cobicistat, emtricitabine and tenofovir alafenamide. Its efficacy in HIV-1 infection is established, and mechanistically it may be applicable to SIV.
+ChEMBL (EMBL-EBI) records the mechanism of action of elvitegravir as: Human immunodeficiency virus type 1 integrase inhibitor ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, elvitegravir belongs to the integrase strand transfer inhibitor (INSTI) class and is used as part of a fixed-dose combination with cobicistat, emtricitabine and tenofovir alafenamide. Its efficacy in HIV-1 infection is established, and mechanistically it may be applicable to SIV.
 
 HIV-1 and SIV are closely related lentiviruses with a conserved integrase active site. Laboratory studies show that integrase inhibitors are active against SIVmac239 and simian-tropic HIV, and that resistance mutations behave similarly in both viruses.
 
@@ -126,7 +126,7 @@ Below is the review log for this page: statements checked against official Austr
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656) |
 | 2026-12-01 | „Elvitegravir is an HIV-1 integrase inhibitor, marketed in Australia as part of the Genvoya…“ → „Elvitegravir is an HIV-1 integrase inhibitor that appears in the PBS data compiled for thi…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 
 <!-- review:end log -->

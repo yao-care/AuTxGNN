@@ -58,7 +58,7 @@ Most of this evidence comes from labelled skin uses or small, underpowered studi
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for imiquimod: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), label version 2025-05-23; accessed 2026-11-19.) Imiquimod is, however, a well-known Toll-like receptor 7 (TLR7) agonist. It triggers local release of type I interferon and pro-inflammatory cytokines and activates cell-mediated immunity. This is a plausible way to clear dysplastic and pre-malignant lesions.
+ChEMBL (EMBL-EBI) records the mechanism of action of imiquimod as: Toll-like receptor 7 agonist ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; accessed 2026-12-01.) Imiquimod is, however, a well-known Toll-like receptor 7 (TLR7) agonist. It triggers local release of type I interferon and pro-inflammatory cytokines and activates cell-mediated immunity. This is a plausible way to clear dysplastic and pre-malignant lesions.
 
 Many of the original indications are HPV-driven or sun-induced skin lesions. These include warts, anogenital HPV infection and actinic keratosis. Pre-malignant lesions at other sites, such as cervical, vulval and anal intraepithelial neoplasia, share the same HPV-related biology. Actinic keratosis, itself a pre-malignant lesion, is already an established use. The prediction is therefore best read as an extension of a known mechanism to related lesions.
 
@@ -141,7 +141,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 
 <!-- review:end log -->
 
