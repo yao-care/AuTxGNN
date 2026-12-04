@@ -1,7 +1,1555 @@
 {
-  "generated": "2026-12-03T13:57:13.584619+00:00",
-  "count": 61,
+  "generated": "2026-12-04T14:56:17.459561+00:00",
+  "count": 112,
   "news": [
+    {
+      "id": "61aa57f8d659",
+      "title": "Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues",
+      "published": "2026-12-04T14:45:51+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dupilumab",
+          "name": "Dupilumab",
+          "slug": "dupilumab",
+          "url": "/drugs/dupilumab/"
+        },
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4382e529b465",
+      "title": "Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times",
+      "published": "2026-12-04T13:13:04+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6483a3b1b0fb",
+      "title": "Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-04T13:08:04+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ee02f237ede",
+      "title": "Eczema Market Expansion Fueled by Shifts in Industry Demand",
+      "published": "2026-12-04T12:47:48+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLS02OGZ2MFp1QnhoZzk2ekU4aFZHRHhsMEs5ZGh4SDYxbXpkODhacjlWNjVkaFZMNWhDN3RZa3ZCZ2Y0TEUtZ2R2VERJNG5yZjdlS1l2ZlFOSUc4ZGcycTNjRlkwSmNoRU1oRkJZX2JvMVlnMUNxTXJXbkFEclNaR0c5Tk9YWk9oU2JZT1RSV1JEVXVkVGFUcUJmMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4c6bb10bb4c8",
+      "title": "Tralokinumab may offer efficacy advantages over dupilumab in atopic hand eczema - Hospital Healthcare Europe",
+      "published": "2026-12-04T11:57:37+00:00",
+      "sources": [
+        {
+          "name": "Hospital Healthcare Europe",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dupilumab",
+          "name": "Dupilumab",
+          "slug": "dupilumab",
+          "url": "/drugs/dupilumab/"
+        },
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8613a93d1c1a",
+      "title": "Dia Care: Can diabetes affect your eyesight? Why regular eye check-ups matter",
+      "published": "2026-12-04T10:46:11+00:00",
+      "sources": [
+        {
+          "name": "Udayavani",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEZZOHJnWmt6VnR2RWFVRG1scmZfZ05jQWg5cUM5OUxydVZJa1BlMnhGb05CX01ka19DY3ZXQ1l5VHFWRDZVX1ZSaU94YW1QVlpZTjA3enRHdXVaNkswWnlJM3BIRGMxU1dXNjJlSTBFWUJoWE9LZk1CVGZ0WS1INTdBTWZhSVd0anRsV0dkZFM3T0tJYkRvV1RxVVFsTFNoYkZVOU9zQjlOMF9UdlhvV0hpVlY3Ry1hWVlfQUJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "39ec1c1a41d1",
+      "title": "Case survey launches amid dry eye food link fear - Vet Times",
+      "published": "2026-12-04T08:52:03+00:00",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9df3866d31e",
+      "title": "Expert Panel Issues Pediatric Eczema Care Consensus",
+      "published": "2026-12-04T00:41:07+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlNLQkh4eGgtbHFWUlE1T1ZCa09mYmhnTDVEVG9vbG9UNXdoQm5iREpmcHNkbzBHa2htSmVBejdzWkN3U3BZYmxTaDdDcDRWdmRKU19hb1pXeDMwLTI0S3pNZ05rbF9YTlVMeHRQVXh1aGd5d24yQ2FnWmNsanpPWXBjZEFkZFkxaXZTZjNObk5KWDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1f4a3f46f34a",
+      "title": "Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online",
+      "published": "2026-12-03T22:42:12+00:00",
+      "sources": [
+        {
+          "name": "Patient Care Online",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "393eb8ae2d16",
+      "title": "Amlitelimab Improves Skin Clearance in New Phase 3 Atopic Dermatitis Data - Dermatology Times",
+      "published": "2026-12-03T21:06:50+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d281d7a099fa",
+      "title": "Mistaking it for common dermatitis, the man contracted leprosy for two years.",
+      "published": "2026-12-03T20:14:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cb6e61860aa",
+      "title": "Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times",
+      "published": "2026-12-03T19:09:57+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9d4a56e4100",
+      "title": "How to prevent dry eye in the winter",
+      "published": "2026-12-03T18:52:23+00:00",
+      "sources": [
+        {
+          "name": "kare11.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlRCVF9RQnQ4QUhjNmRNWVpmVWR4WDRKcm1wSTlCQzB4YlhydTBTcjk4OENBdzZYUjA5S3BVSWVSZHhtS2VlSVU0cnd5Q2M0SXBITFJxcWxVYm5MVm9oVU9IYlh0WkVUenVST3VEWUlINEw2a3Rzak1nLTJ3M1pwLWUtTFZablQyS1hEYU43RkUzaUR2MXZxbGc2OHV5cjA5QjFpX3d3QjFMMTQ1T0NDUF9ISDlpYlJROERIU0oxWVBVWU9vbWh0Ug?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85QWR4Z3JTTnZPbmFkLUF4aEkxaTdUN0FRRlJCN3ZaalppNUNDU0hMNFBSd3A1VUFKNWNUcGJxNlhHNHAzUGlnZHF5bjdLM0xFZ1ByMzlJRHE1RTNsaW4taG0tdDE1cW1ST01kdzFUbWt3SjB5RWZmNU05SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7417fb6fd88",
+      "title": "How to treat dry eye during the winter months",
+      "published": "2026-12-03T17:48:37+00:00",
+      "sources": [
+        {
+          "name": "kare11.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFF5dEpnSmR0V0FrNUczYlJxN1dhT2pFTmhiVktJN0lLdzdGUUF5SXdWSUdURUo0MDNva3NWV2VBNl9VTng4bllLWkwwYm1BNm1zbXF5NmlEajVfRWM0M0hvSEtXWEhfbUlTSGFqY1ZUUnowM3A5Tk4yRFpUQzllZng1ZG9PTDM1dG44cE8xRm05VlhSVjBDZE5lWXRWYzI3WkF1OWF2aDhRWlFheUsyRjhBZXY0N1F6RTM2RzRyQS00N1lCdXQ5ZFZ6a2d0YnBrNlNibUhFQQ?oc=5"
+        },
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHNvZHNpaHJ6MkNLcnhCRVFEd3ZHczlWNGljNVMwVGUzRUw0TmRZa2hkZ3NxcnNsSml2Ym1wWlBkWWdJRGpCWVQ3d3BVcTFPVzg0TTc1SEtWOVU0MGtSZDJhVlZtdFUzSXBVZFVNNVFadzQzMW8yT2lyenlWbk04UjBadDJITnU3bzZYa0ZXR0NwUUtBUkhfZVJ0MmZlS2lYRWExTXJPdF9iZmcxOTRrN2hablRGUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec2cbbd673e3",
+      "title": "SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome",
+      "published": "2026-12-03T17:46:00+00:00",
+      "sources": [
+        {
+          "name": "KY3",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye syndrome",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6de83d9f8629",
+      "title": "Annexin Reports Vanexin Results in 3 Patients With Diabetic Retinopathy",
+      "published": "2026-12-03T16:30:07+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak1iUjlnVFdiSExwbUF0ZWw4NkwzcDlnckJwOVB2VEtVN1dpMlFfRW5hOUlVbDVoV01tdmk2eWFMcjY3dUlIa1pZemVCNElHNi1TRWNMb053b0Q3UHNndHMyMWZpYVRlemJQQUhBbFpaODlGbUVMVzdzR0gwN2V5Y3haWEluOWNmWVpXTGw4aG13V2JHT2c1QlB1THlXdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3178c72bc070",
+      "title": "Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN Presswire",
+      "published": "2026-12-03T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWdyLVVGdmN6ZWt2azNuNEdSSkQwUzk2WjBGLVpwX1AyZ2luRGNOQ3B1Z2hfS3NhQjc1YzJfemRRUTlRZGNWUkZCWGVjMTVHVkFSakZmT3FDQnU1V0hjZVRMWFZRSEVzNlJwc0dGblFhMVE4M3YxWE5TVTdEdFJoS0Rwb21CdXRhaHo2Y05qYi1QS1BJc0FCQUF5ZDJJZ1JsSHZ3c2hlUHJWdnRTY3g2Tl9MZXJIanhzVlRHVm1GU3RuRS0zdWVXUjJPZEdqQV9RdjQ4N0hucHVTZEp4TlZnOC1BUDFLTjhscHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye syndrome",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38f709d14e98",
+      "title": "Dry Eyes, Dry Mouth, and Bumpy Arms May Be One Message, Not Three Problems. The Vitamin Behind It Is One You Think You're Getting - BoxLife Magazine",
+      "published": "2026-12-03T14:21:11+00:00",
+      "sources": [
+        {
+          "name": "BoxLife Magazine",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b12371fb751",
+      "title": "Non-Proliferative Diabetic Retinopathy Market to Reach",
+      "published": "2026-12-03T12:48:35+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHV4V1BIRmFVN0dORE5HZEZZUXhyT2tyUHFfNjBhY3dPWVBkb09WTFRSVmpXUm5qVmtkM2dETTU3UWczUUNNeWFLdjhVYlVvU3FndE9yaWpyRDEtZ1hYVkt1aXpjbjVHU3B2a3dQQkRzS2RLTXNoMVlkemU4R1ZtZnNXVVVCZV91aTVxZmcxYlZVYTND?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebec9fcb9904",
+      "title": "Sun Pharma Aflibercept Gets CDSCO Panel Nod for Wet AMD, Diabetic Retinopathy, Other Eye Disorders - Medical Dialogues",
+      "published": "2026-12-03T12:45:14+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU1wZXNCVGQ3UVgzZlBhcnIxQ1MxaGFnU0Q5YzQ0cFNBb0psQ3BFamFGMGR4YXU1dXZJZDBNTVg2SVdwaDZqdlpGWl9kSlFjQjliNWpwcHFDdzZ0TGVGY0hrVy0xQlRSQ00tTWp5bXF3Vy1uZVo3VEJXTXRmMXBNblNLT3BrTFA5d3RsNWZxTGVYU2dNR0RJT2NoM0ZOZDNoMDdmVV9iemNpS1RpYTQzSDhMVVFoSUtaZVZEblZvUk10TXV4VXpxX0lFcTN0aEdPbHlQbXMwaUFUNWJ4bEVoai04dFA0RFnSAewBQVVfeXFMT181aE8wTzV0UWlwZDhFX0loMHVORy1IT3dtVnV5blRES1dNMU40R3JPekdJYWZsdnJwTzBnLTd0ZFgxQ0pLRGJEOTFuUmtDdkxzYVZHUE1Kd0k5RXRIRUF6NXpSOVc0ZDNiSHZ1cWJlNXFISzlMVExXa21vcWFqb05qNHdsN0xOV3F1cHZZYWFaT2JRVHdFR2dNbTBqbldKbDVSc3hXekVIdlI3RGNlaUwxVFQ1b2ZPSWV3U2ppcEVBT2VIODBFQlE3LTBsaFhmZDhIa0xLZWk5VkRZcWtDb0FrVjNLS2lqenZNNXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "aflibercept",
+          "name": "Aflibercept",
+          "slug": "aflibercept",
+          "url": "/drugs/aflibercept/"
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1280837b5b9e",
+      "title": "Factors Driving Growth in Diabetic Retinopathy: Analyzing",
+      "published": "2026-12-03T12:31:05+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzFDWDRWWEYxRDRySkoyVEhEWTljQjk5b00xTTJyeW13LXlGV1JsWmlwTkJWMnI1MmxLZVltRlliNS1qd0Q2MzJkQ3o2czE4VFRBby0yRjlIWFVtUUZYUXlKZkExcEw2cjVBQ3R2RE03SjZDdXVhSkNiNDZ4QWhGLTkwR20xSXQyaXVZTTZvMlNRdEhpekFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6ca653962cf",
+      "title": "Recent Dry Eye Medication Market Analysis by The Business Research Company, Emphasizing Future Industry Trends - EIN News",
+      "published": "2026-12-03T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbGptMGhsWkVoWHd3aURHUVNsOTM5WHREcDJvTFhkZTVJS190OEVULW91VWZwd0JTWmZJeVJINFFJeEE1Y1RkMEJOdWQtNHNsaEx2M3JpOEpfZU52ekx2ZXB1VnlXOXBaSi1mMXBJSjRDV2l6QV9MejJBVThDRm9QTlRSMktmT1V5bmZXZmJsWlRxbXJuZmo3eXk0NnNsODl5azdrMWhRd0pzZi1UamQ3YTZWc2V5LXZkYU1GbVFfSGF2NXBtMHUyNXJfSlJQWUwxc09ObE9WYTZSc3FGQU9WVUNhdTRuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10d589531118",
+      "title": "Updated dialysis guideline recommends wider use of continuous glucose monitoring - The Diabetes Times",
+      "published": "2026-12-03T12:19:26+00:00",
+      "sources": [
+        {
+          "name": "The Diabetes Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1139588551e9",
+      "title": "Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight",
+      "published": "2026-12-03T11:11:38+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf2ce62edd52",
+      "title": "This is Miranda. She thought she had the flu until notifications from her Apple watch led to her getting her heart checked. Weeks later, she was on the operating table having open heart surgery 😯\n\nIn May this year the 23-year-old animator and artist started feeling exhausted, nauseous, feverish, and began vomiting, so she stayed away from the doctor believing it was just the flu.\n\nYet her Apple Watch kept sending notifications alerting her to a high heart rate.\n\nWhen she finally went to the doctor and showed the statistics proving her heart rate was consistently staying around 120bpm, medical staff rushed her through for checks and diagnosed endocarditis, an infection and inflammation of the inner lining of the heart 💔\n\nWeeks later, Miranda was undergoing open heart surgery to repair the damage before spending around a month recovering at Liverpool Heart and Chest Hospital.\n\nThen in August, just months after being discharged, Miranda felt slightly off one day and ran an ECG on her watc",
+      "published": "2026-12-03T07:02:03+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWtGZzJyX2Y5R1poa0Myd3djUGJLaExPNVBVVlFJdFllX0praEhoTGo0QUZocFRCLTE4SnIzdGRRdWliVk9kNlUyX1B1c0ZkbnJ5TmtMVDVBYlpWTHZpUXpGeFd2RC1aRXh6YjQ3SUtub1AxbDB5bm5MRTI5M3hObEliZElDbGVLWWpFeGRTcEprTnc3RmRSbDNLR1NIcllRNm4wODhTQzd6TlhhZzV3MjNBbHRTTGg0LTVhbVlPVWF5OWhkVEhkbnNLbWVNLXBJR20zQ1dKcU1ncnJ6N2JpTzRwVjdNeTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9458f5d22228",
+      "title": "Explainable Graph Transformer Model Grades Diabetic Retinopathy Severity on Public Dataset",
+      "published": "2026-12-02T19:59:06+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a3e0c8ef280",
+      "title": "MoistureVue Clear eye guards bring moisture chamber design to dry eye care - Optometry Times",
+      "published": "2026-12-02T19:00:25+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2tiajkxT3dyakw3ZWhNdWZWODBZalNRcDZOcm5nZUc1TUxIR0l3RWdEY09Ja3JmOE4zWTlCSHBoQVB2NzVoNG5yV2FwRElIYm5PYmNrY2ZTVUx4Rk5rMHJrcnM2UnZLbkFWMGRoaEREN3dKSDlzamY4WXB4MUJ6ZTFva0tKT1pJNGZfeWpoQkJxSEtwOEZtT2FvYldVMnE0UGRj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecbd9e00ada4",
+      "title": "Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire",
+      "published": "2026-12-02T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c1104b5c2a1",
+      "title": "Probiotic Therapies Show Promise as Adjunctive Interventions for Hepatic Echinococcosis in Animals",
+      "published": "2026-12-02T16:10:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "echinococcosis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "griseofulvin",
+              "name": "Griseofulvin",
+              "url": "/drugs/griseofulvin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00e117cd7fff",
+      "title": "Choroidal Neovascularization Market: Progress in Eye Disease",
+      "published": "2026-12-02T13:45:47+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGQyeGxzdWV0ZHk3ZGZVUjVudEdUcjl5UmRfQ2UxcHB2SEtGLWJ3VUh1M1E3ckV1X2t6ZGxJRWhWYlg2SFVUM09Hd3BPRkVnQWpLM1ZzbHdZYWk3X3JZS3doZjBtNkxJeXBqTGF0TkFjU3BMRUh0LUlzckNTamJYSi1POE0wWUFvVUVld1RmclhqREp1d1hEVFQ3bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b638ad351c1",
+      "title": "Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib",
+      "published": "2026-12-02T13:24:59+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "lenvatinib",
+          "name": "Lenvatinib",
+          "slug": "lenvatinib",
+          "url": "/drugs/lenvatinib/"
+        },
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56d1f45960ed",
+      "title": "Paralytic ileus resolves after plasma exchange in pembrolizumab-treated melanoma patient",
+      "published": "2026-12-02T13:09:58+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzV4QlZMb3ZtY29XZXZ2eHIwSWZuaWc2RlBkVzdSejVKX096b25YZVhoVGZkdTQxclFmOUdwaGNvWWtUQ3dCYlNDM2Q2eVVCYkNVdDNXblhUODMyRjk2YmpLQWpWNU53VFBDMHpidEdJbUZaems2OWdNdEZFbXA2N3pXZVJUeTNhVmtRODc5akFFYTlxWGJpMHVobU5kOTNvTlJyVGYxcE1jZDYxMzlRX2gyMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanoma",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93c0566c4185",
+      "title": "Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN Presswire",
+      "published": "2026-12-02T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "93efbb75f80a",
+      "title": "Analysis of Dysthymia Market Segmentation Highlights Significant Growth Prospects Through 2030 - EIN News",
+      "published": "2026-12-02T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2pJMUtyYm55dWNNUERzQTd2RDR0NmlZS0Q0SXZkZGFEWi1Ud1dWa1I5MjVJV2tyS19HMjBGS1ljM2dka1R2WXBBVnFpNVllT3F1MkVwZ3JDVXJXUDJSQTN1WlduaFdSb050ZWZkdTN1UXQ2MnRlRUdTckFHYVMtOHB3QWJKZFAxUHJkaHdtOHNyeDN4R2ZDUTEwSGlZZm1HekRhdkdWcy1CaVZONU5KLVV3Zi1pSTRBakFwSGc0b2FNUk5JSkJmdHlMajJGNzNwSmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dysthymic disorder",
+          "keyword": "dysthymia",
+          "related_drugs": [
+            {
+              "slug": "methylphenidate",
+              "name": "Methylphenidate",
+              "url": "/drugs/methylphenidate/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0e6815ec577",
+      "title": "Case report details infectious cerebral aneurysm found two days after normal MRI",
+      "published": "2026-12-02T08:02:00+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "cerebral aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9417c69232e3",
+      "title": "Zantac (Ranitidine) & Zantac 360 (Famotidine) | Uses & How They Work",
+      "published": "2026-12-02T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Drugwatch.com",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcjlhRVhteEVhV1NhdURZelVEdlFWVzJiTkxYeGgzTU5WZVI1Z015REpGVktZWWFiV2NzeTZLQ3REQUYzcFQ4Sw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "famotidine",
+          "name": "Famotidine",
+          "slug": "famotidine",
+          "url": "/drugs/famotidine/"
+        },
+        {
+          "type": "drug",
+          "keyword": "ranitidine",
+          "name": "Ranitidine",
+          "slug": "ranitidine",
+          "url": "/drugs/ranitidine/"
+        }
+      ]
+    },
+    {
+      "id": "b2696494fe24",
+      "title": "Thousands to join groundbreaking dementia blood test study involving London - London Now",
+      "published": "2026-12-02T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "London Now",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ffc34a65965f",
+      "title": "Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions",
+      "published": "2026-12-02T02:44:49+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "22cd28d0ece5",
+      "title": "Single-Dose Intravenous Dexamethasone Reduces Postoperative Analgesic Requirement After PCNL: Trial Finds - Medical Dialogues",
+      "published": "2026-12-01T16:30:56+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMUhTX2dLSzJBeERjdjJFS2l4djNJU0xIWXBNaTZ2WkZXeEcwSC03cG9taGZSbGR3WTZreG5UUDhYMzAzeWZmaDlqSFVwQnVkZEFDOFN2Z0VZN0Z6aFhrZ2FKdk91RFFnSlJwa1I3T1ZGYS1oOXAwVEdnZWQ0dWlGODZrOFVhRmxpN2FGSmx4U2hYSXlVdG9UMnl4dVVKeWVkSFdoZG5OTkhKNG9kXzFsakZjTDhIZzVWSWM4MlZGajAtckRYbkNJZ2VzLUVEUDRRV1dVekJLeXRPcnh2TzRURk9oa2xhaU81VENBc1lsZkjSAfABQVVfeXFMTjFIU19nS0syQXhEY3YyRUtpeHYzSVNMSFlwTWk2dlpGV3hHMEgtN3BvbWhmUmxkd1k2a3huVFA4WDMwM3lmZmg5akhVcEJ1ZGRBQzhTdmdFWTdGemhYa2dhSnZPdURRZ0pScGtSN09WRmEtaDlwMFRHZ2VkNHVpRjg2azhVYUZsaTdhRkpseFNoWEl5VXRvVDJ5eHVVSnllZEhXaGRuTk5ISjRvZF8xbGpGY0w4SGc1VkljODJWRmowLXJEWG5DSWdlcy1FRFA0UVdXVXpCS3l0T3J4dk80VEZPaGtsYWlPNVRDQXNZbGZI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dexamethasone",
+          "name": "Dexamethasone",
+          "slug": "dexamethasone",
+          "url": "/drugs/dexamethasone/"
+        }
+      ]
+    },
+    {
+      "id": "801100cf2280",
+      "title": "50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me",
+      "published": "2026-12-01T15:29:26+00:00",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "81fd8bae0c34",
+      "title": "Mesothelioma Study Finds Flexibility in Treatment Order",
+      "published": "2026-12-01T14:36:57+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma.net",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFhcnNxVlBVMllSYjVqUzRRakhkZ0MyMmhSNjlEUzZSRGlCZkFoakl1TDhaMDZKMlJBbjE1WGRLeHZUenJEMFlEQmFVSGlOeFQtR0FHSnZZb2ZMSGhmVENicW12eGNfb1ZSY0t6VnFBMk1NOFZrdkRhQ0JhZDZUcXVoU04zTC00VnJ2U0RhSGFKNERMSHJranh4LXliUi1l?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1de2f0c70996",
+      "title": "Inquest into death of dentist after meningitis missed and he was treated for an ear infection",
+      "published": "2026-12-01T08:06:37+00:00",
+      "sources": [
+        {
+          "name": "ITVX",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhHWXFZX3J0QTVuVmVFMjBXcC0wdWhOX1Itc05qMlFmQzhMT3FlQV9udmFNcVRoN0ZHUG9YaGd1MnNKMGlpMFc0SHNpY1lWMHp5MHFMTlhWWWx3NEJPd2FnQ1BMeUpDbHluZTAyRUJVWVoxaS1sdEhpQ0xnMjItWTZvMUNXYXFGNjFpVHVvZUhYNXNSZGpYUkQyMnVhR0VhcjBMYnVKUkxySlkzdThkV0FKT1JWNUFUT0F3Z3R1NGpuWkRXd1ZHb0pTR28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "ear infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2b1b38e4af6e",
+      "title": "Clinicians Document Rare Dual Echinococcosis Involving Liver and Lung Infections",
+      "published": "2026-11-30T23:24:36+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "echinococcosis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "griseofulvin",
+              "name": "Griseofulvin",
+              "url": "/drugs/griseofulvin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2dc442baacc2",
+      "title": "Maintenance Hemodialysis Linked to Improved Survival in Advanced Diabetic Kidney Disease",
+      "published": "2026-11-30T11:19:11+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc5eb01a6780",
+      "title": "The Best Humidifiers for Coughs, Allergies, and Dry Skin - Good Housekeeping",
+      "published": "2026-11-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Good Housekeeping",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuSDVsOF8tbi1Hc0wtQ1g5QldsT2RLYkh0a2IzVGx6VGhRVzZfU1ZhZXVuTEdkaC0wWmlNMzhKZ1Z5aHlmUEJLdnlySGNBU3JFWDFaTkZIUHdPdllUMkM4SzJ5YmhXQ1RwbnY1ZmkzaXE5eFNhbXYyRFVZRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5c1fa874dc14",
+      "title": "Bridging the Evidence-to-Practice Gap in Cardiorenal-Metabolic Care: A Kuwait Expert Opinion on Optimizing Chronic Kidney Disease Management in Patients With Type 2 Diabetes",
+      "published": "2026-11-29T17:45:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOTAwOUlzWjAyclZLODd0WUhOZDNHMHM0aENqZEkzVVFzblFQR1p0V3puUEh4QnlxQUlOTWRwVFhiTGVtU0FzVXQ4dFBNSEJyNEFaSmpkekRtYjBfMEZrTGhFV0JNS05KOVE5UEJpY1BCcEJieTZnLXFiMU5DbWo0cmljZ053NHR1OWxMQ1BHSHpjSm83WmFUemtDVHFwTDRUSzhBNHpvZnM1endUTXo2UEVHeERuQmxRYmItVU82VHcyci04MVVNb1dfSVZGWmIzSS1SMXE4TXZkMm9veVlHREl0OGM0QlJPbVZfN2VYOXBCa1JhaUpncXV0cWtUOFpGb1lyWTNhaGVaZkdRenBNTTdnTWVIeWJRR293UFR1NnN1dEptbUQ4VzJBQXhyb3Bn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6a7635c99fd4",
+      "title": "Invasive Pasteurella multocida Infection: A Case Report of Endocarditis and C1-C2 Atlantoaxial Osteomyelitis Presenting Following a Cat Bite",
+      "published": "2026-11-29T09:10:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa03d2446a17",
+      "title": "Father-of-two dies of meningitis days after being diagnosed with 'swimmer's ear' - Yorkshire Post",
+      "published": "2026-11-28T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yorkshire Post",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "swimmer's ear",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edef7f891510",
+      "title": "Highest Dose of Diabetes Drug Class Linked to Lower Kidney Disease Risk",
+      "published": "2026-11-27T23:27:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEI5MkdZdmRLWHNLd1M4QzRuaWFubDllclY1UDVuNVpwVU9PemtEV05YeU9RbTVvQk9ZekxjcnFOcFd0dlMwSWJkcG8tWDVncnZRSnZodFJFRUFLRXN0V1BoUHl4cFB4cTdzMkdSTVJ1bFVFY05nUzRuaV9zV0xxcE41dlU3S0cwSXo3NTN0Z1lZeDFNYlFsTDJjNFc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "601f49a75742",
+      "title": "Diabetes silently damages kidneys for years: One yearly urine test can catch it early and help prevent di - The Times of India",
+      "published": "2026-11-27T16:57:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVlV4dmJpa1RLMHlGejdfdUNJWnduejF2S2lPb3IxWmswazVia1dPZG8zaXl5ajdhdXJmaXJ4OWlvWjR0SHB1TjdydWZsbzAtQlZOTkRHUHA0VHZ0R3pzYk03MTRxa0pNRFl1Z0dSYXMyR2FSQjhRMjBNQXF1SnhicllvZlA1MEV4MTEzSF9jMWY1bzFna2xObDRfUlJPelU4ZjJzTWxJVUNHUXZoRW5WaDQxcWJPNEZfMzRwcXdiOHl6c2NSQ3Rwb3lCbTBfMTdyLTYtWWxQaEg0TklaYXNmamNSZXFMeWphVTY2RGdZLUs1V2xWRXFsQXN4dXU2UFhHTFp0X0Q4cGpoU03SAZACQVVfeXFMTWJqcUtZNnlVUnRuWkF3OFQ4d0wyQXlSMThkUm1ZUmVKX1RFbEFvWlhVNHRnWGVTQzBpT0djS1E1RWZGYkFSSVJ1cjhqX3N2SlNBWmE0bTdqVjQycFh3bDAzZHlBbTBiSlYzSlNRSVNSTHc4OHMwREZ5NFFndzQ0QWVVWXFfMHJxcTZJTUlpWXVROHV5bzNqM1A0OFNlay11U3FhcF85MFZkTGZoZkE0YjB1Nkl6ZmhPZUlmdF9POHBsZDJHcU5ISVpfSUhWU1BsX3FlWVdScTQ2Q3ZUZFdfYXlKdjE3VlVLdzhMRDJaNW8wSDM4SFZ5V2NYSnJ1enM3MlVySTR5dU0ySU5TSElfV3I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a9a79541a887",
+      "title": "# Can Low Blood Sugar Cause Dry Eyes?",
+      "published": "2026-11-27T16:41:54+00:00",
+      "sources": [
+        {
+          "name": "Tuniscope",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "blood sugar",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0bdd6ff6537c",
       "title": "Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India",

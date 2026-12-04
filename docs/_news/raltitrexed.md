@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/raltitrexed/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Raltitrexed News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Raltitrexed. 10 predicted indications."
+permalink: /news/raltitrexed/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/raltitrexed/">
-<meta http-equiv="refresh" content="0; url=/drugs/raltitrexed/">
-<script>location="/drugs/raltitrexed/"</script>
-<a href="/drugs/raltitrexed/">/drugs/raltitrexed/</a>
-</html>
+
+# Raltitrexed News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Raltitrexed?">
+<strong>Raltitrexed</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Raltitrexed with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>sclerosing cholangitis</li>
+<li>myelodysplastic syndrome</li>
+<li>sickle cell-hemoglobin d disease syndrome</li>
+<li>sickle cell-hemoglobin E disease syndrome</li>
+<li>sickle cell-beta-thalassemia disease syndrome</li>
+<li>sickle cell-hemoglobin c disease syndrome</li>
+<li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
+<li>unclassified myelodysplastic syndrome</li>
+<li>refractory cytopenia of childhood</li>
+<li>partial deletion of the long arm of chromosome 5</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Lenvatinib</span> <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
+
+---
+
+### [Mesothelioma Study Finds Flexibility in Treatment Order](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFhcnNxVlBVMllSYjVqUzRRakhkZ0MyMmhSNjlEUzZSRGlCZkFoakl1TDhaMDZKMlJBbjE1WGRLeHZUenJEMFlEQmFVSGlOeFQtR0FHSnZZb2ZMSGhmVENicW12eGNfb1ZSY0t6VnFBMk1NOFZrdkRhQ0JhZDZUcXVoU04zTC00VnJ2U0RhSGFKNERMSHJranh4LXliUi1l?oc=5)
+
+2026-12-01 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFhcnNxVlBVMllSYjVqUzRRakhkZ0MyMmhSNjlEUzZSRGlCZkFoakl1TDhaMDZKMlJBbjE1WGRLeHZUenJEMFlEQmFVSGlOeFQtR0FHSnZZb2ZMSGhmVENicW12eGNfb1ZSY0t6VnFBMk1NOFZrdkRhQ0JhZDZUcXVoU04zTC00VnJ2U0RhSGFKNERMSHJranh4LXliUi1l?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

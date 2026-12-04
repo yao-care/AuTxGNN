@@ -1,16 +1,289 @@
 ---
-layout: id_redirect
-permalink: /news/phenol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Phenol News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Phenol. 8 predicted indications."
+permalink: /news/phenol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/phenol/">
-<meta http-equiv="refresh" content="0; url=/drugs/phenol/">
-<script>location="/drugs/phenol/"</script>
-<a href="/drugs/phenol/">/drugs/phenol/</a>
-</html>
+
+# Phenol News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Phenol?">
+<strong>Phenol</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Phenol with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li>acrodermatitis chronica atrophicans</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+<li>neonatal dermatomyositis</li>
+<li>amyopathic dermatomyositis</li>
+<li>acne keloid</li>
+<li>hydroa vacciniforme, familial</li>
+<li>severe nonproliferative diabetic retinopathy</li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eyes</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (20)
+
+### [Dupilumab Effective and Safe for Pediatric Atopic Dermatitis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOenhGNmhhNjRUZG4tOHRENUI1dlZ2NzRCeTRnRTk5VkFKeDI0eVltM3BPdE5WUU9RNHlUVEF2VTJrX0RVMUdMaGVWWWYwaTU5Q1dZM2ZNV3lyZ0F2SDVKVXFxYXhXWV8wWjFGWTAxajEwN3lfa0cyR0prcmRCUjZwSkRxTENyM2FJQUdJSlN3R0ExQnVUZkJla0lJV2pVanNLZExqY2ZFSkFQQW9pNGhjckM5Tmx4Y0VzaWc0Yl9PdXVJb3BkN2ZV0gHMAUFVX3lxTFBCUDV3QzVLRzhiR3NDYXhZSkRScGJWNXptZ01USkxZZ0ZoWEFCdzdRSzdwRENJb1k4MVE2Y1lOSTJTVFFVTzFQNTNkRTNfNUdPRzVxRlE3STVvbHhBRkhHd1pSTkdyc0x5SlI3cFRTZGNibFVzZm85SzZTRVJUak1MaVRkRkZOeXhCSkVTWGVaODJMNGwxbnVZMkk5QU9wdGZMRFRyTm45YUJuc1E3Y2d0cXBtUzdORmZmMGEtZDhhMzZpRmFZSy1aZV85Sw?oc=5)
+
+---
+
+### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
+
+---
+
+### [Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjJ6LUF6NTl0QTN4dTNBYjFrNXdPUnltejZXNEhfVmh3UHcxOVpiT0tDWXFRb1cyLXMzSW1lcDBtTkZCNUNReU9PS05oRTk0am5ONFZpbzdKUU0xRkdwdjN2OWRLVmxrZ19KNFEtbGFkckI4bjhmb1FUNGtOTXE4WEJuVEJ3WFJkOEhITldjTVd1TUN4M1BYUnZ1dmZLSEU?oc=5)
+
+---
+
+### [Eczema Market Expansion Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLS02OGZ2MFp1QnhoZzk2ekU4aFZHRHhsMEs5ZGh4SDYxbXpkODhacjlWNjVkaFZMNWhDN3RZa3ZCZ2Y0TEUtZ2R2VERJNG5yZjdlS1l2ZlFOSUc4ZGcycTNjRlkwSmNoRU1oRkJZX2JvMVlnMUNxTXJXbkFEclNaR0c5Tk9YWk9oU2JZT1RSV1JEVXVkVGFUcUJmMA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLS02OGZ2MFp1QnhoZzk2ekU4aFZHRHhsMEs5ZGh4SDYxbXpkODhacjlWNjVkaFZMNWhDN3RZa3ZCZ2Y0TEUtZ2R2VERJNG5yZjdlS1l2ZlFOSUc4ZGcycTNjRlkwSmNoRU1oRkJZX2JvMVlnMUNxTXJXbkFEclNaR0c5Tk9YWk9oU2JZT1RSV1JEVXVkVGFUcUJmMA?oc=5)
+
+---
+
+### [Tralokinumab may offer efficacy advantages over dupilumab in atopic hand eczema - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHlZUWNqYk0zSDFCVGtOREFtek5BdlFtalNtV1R0dm9wUExDWC16VEVqcnhBdm04ZW9fdjZrRDJuaEx6QmVQOC1lZUlFN09ZWFlzSmZOUk40eXNkWm80VXVBbjBHZWh4aFVLMi14ZnE4S3dmU0ZQNW9YRG41cHpTY1ZQM21rd1UtbkxfTF9QeEF5WEZrTDhMTDRYRUNueURYclFuVVlaQmV4RF9vcTZWX0ptOF9xRVFGc1p4aW9pc2RhOElYbGdYa05sWGxKTlEw?oc=5)
+
+---
+
+### [Case survey launches amid dry eye food link fear - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
+
+---
+
+### [Expert Panel Issues Pediatric Eczema Care Consensus](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlNLQkh4eGgtbHFWUlE1T1ZCa09mYmhnTDVEVG9vbG9UNXdoQm5iREpmcHNkbzBHa2htSmVBejdzWkN3U3BZYmxTaDdDcDRWdmRKU19hb1pXeDMwLTI0S3pNZ05rbF9YTlVMeHRQVXh1aGd5d24yQ2FnWmNsanpPWXBjZEFkZFkxaXZTZjNObk5KWDQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlNLQkh4eGgtbHFWUlE1T1ZCa09mYmhnTDVEVG9vbG9UNXdoQm5iREpmcHNkbzBHa2htSmVBejdzWkN3U3BZYmxTaDdDcDRWdmRKU19hb1pXeDMwLTI0S3pNZ05rbF9YTlVMeHRQVXh1aGd5d24yQ2FnWmNsanpPWXBjZEFkZFkxaXZTZjNObk5KWDQ?oc=5)
+
+---
+
+### [Expert Consensus: Managing Pediatric Atopic Dermatitis in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUV4eGhPT3ROVExPbjF5OW1rM1hTWDNvVDg4VWdMTm51THQ1VTdab194c0trb2NPRzN0RGJNcy1JbWZvbzEyenROZ2ZoWVV0bnBDOXhMallKQXRkSDR3R1N5bkZfeWJCdlYzc1J3enVua0VPajFwOHc4N1h5N2h0bzZVSk5rMUNZWTEyaWViOG5hd3lfcXFHNjJJYVBlblNVVHl4WVVvZVBCVG1L?oc=5)
+
+---
+
+### [Amlitelimab Improves Skin Clearance in New Phase 3 Atopic Dermatitis Data - Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcyLXlReFJqaVZ2UHhkRmU5U1RwQzY1X1pRT2FwSU1qMDZUek9BNXBUelN5b0Q4LThaYjNhRThORXJodFJGWTBFOXQyUkszaVVwV0VHSGdNVWpSS3B2OXlOUGxRX2tCZHdoSF9vQjNEbEpxWTA1SUt2OWZBQVloTk1FQ0xwNlA0dWctQWFob2dQdXlzQmdILWJfa0ljdDNKS3AyZWVsRHdpUTUw?oc=5)
+
+---
+
+### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
+### [Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
+
+---
+
+### [How to prevent dry eye in the winter](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlRCVF9RQnQ4QUhjNmRNWVpmVWR4WDRKcm1wSTlCQzB4YlhydTBTcjk4OENBdzZYUjA5S3BVSWVSZHhtS2VlSVU0cnd5Q2M0SXBITFJxcWxVYm5MVm9oVU9IYlh0WkVUenVST3VEWUlINEw2a3Rzak1nLTJ3M1pwLWUtTFZablQyS1hEYU43RkUzaUR2MXZxbGc2OHV5cjA5QjFpX3d3QjFMMTQ1T0NDUF9ISDlpYlJROERIU0oxWVBVWU9vbWh0Ug?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [kare11.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlRCVF9RQnQ4QUhjNmRNWVpmVWR4WDRKcm1wSTlCQzB4YlhydTBTcjk4OENBdzZYUjA5S3BVSWVSZHhtS2VlSVU0cnd5Q2M0SXBITFJxcWxVYm5MVm9oVU9IYlh0WkVUenVST3VEWUlINEw2a3Rzak1nLTJ3M1pwLWUtTFZablQyS1hEYU43RkUzaUR2MXZxbGc2OHV5cjA5QjFpX3d3QjFMMTQ1T0NDUF9ISDlpYlJROERIU0oxWVBVWU9vbWh0Ug?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMie0FVX3lxTE85QWR4Z3JTTnZPbmFkLUF4aEkxaTdUN0FRRlJCN3ZaalppNUNDU0hMNFBSd3A1VUFKNWNUcGJxNlhHNHAzUGlnZHF5bjdLM0xFZ1ByMzlJRHE1RTNsaW4taG0tdDE1cW1ST01kdzFUbWt3SjB5RWZmNU05SQ?oc=5)
+
+---
+
+### [How to treat dry eye during the winter months](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFF5dEpnSmR0V0FrNUczYlJxN1dhT2pFTmhiVktJN0lLdzdGUUF5SXdWSUdURUo0MDNva3NWV2VBNl9VTng4bllLWkwwYm1BNm1zbXF5NmlEajVfRWM0M0hvSEtXWEhfbUlTSGFqY1ZUUnowM3A5Tk4yRFpUQzllZng1ZG9PTDM1dG44cE8xRm05VlhSVjBDZE5lWXRWYzI3WkF1OWF2aDhRWlFheUsyRjhBZXY0N1F6RTM2RzRyQS00N1lCdXQ5ZFZ6a2d0YnBrNlNibUhFQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [kare11.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFF5dEpnSmR0V0FrNUczYlJxN1dhT2pFTmhiVktJN0lLdzdGUUF5SXdWSUdURUo0MDNva3NWV2VBNl9VTng4bllLWkwwYm1BNm1zbXF5NmlEajVfRWM0M0hvSEtXWEhfbUlTSGFqY1ZUUnowM3A5Tk4yRFpUQzllZng1ZG9PTDM1dG44cE8xRm05VlhSVjBDZE5lWXRWYzI3WkF1OWF2aDhRWlFheUsyRjhBZXY0N1F6RTM2RzRyQS00N1lCdXQ5ZFZ6a2d0YnBrNlNibUhFQQ?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHNvZHNpaHJ6MkNLcnhCRVFEd3ZHczlWNGljNVMwVGUzRUw0TmRZa2hkZ3NxcnNsSml2Ym1wWlBkWWdJRGpCWVQ3d3BVcTFPVzg0TTc1SEtWOVU0MGtSZDJhVlZtdFUzSXBVZFVNNVFadzQzMW8yT2lyenlWbk04UjBadDJITnU3bzZYa0ZXR0NwUUtBUkhfZVJ0MmZlS2lYRWExTXJPdF9iZmcxOTRrN2hablRGUQ?oc=5)
+
+---
+
+### [SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
+
+<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [KY3](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVJtWUdCenhPZHk5QS1RSGhpeU81S1oxWW82aXkxOHUwWVJwdnplVWtZZVhhbDF1SkR4dmZfanVlODBJNHJNV2RjYUVUSVhUSDRueW9BeVR3ajJpcXliei1qMlFrbjlfbHhPQ3RkNk5seGJBY2pUTE1iblhqR3BKWEYzOEt1ZGh4WU1aZmhGankyX0hPTVR3Z0tlQTByNDhyaGF0VXQtWk0xcWtscTZIOVJn0gHGAUFVX3lxTE9zSUV4Ti00bUVCYnVmT0NlZ2hTNDd1cWxqU3dNMUU2V245TUNNQnM0UHI1MnhQZTVTQUlveUo3YUZNcWVKYklpcWt2YnhoMHNmY3MyTVVqSTJVT1JPY080ZTBPeFdHa2NJWjlhZGZ6Y0R0N1ZIcDNLbWhqaHRnNUkxWEM1VG5zbVA5MkV5T1UzUWNoaElNUjZaRVpta0xpdzhRYVQyb29hN0dHMy1NRXpmdjlFYnpvSFdrTUh4bENfMV9GWjVxUQ?oc=5)
+
+---
+
+### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWdyLVVGdmN6ZWt2azNuNEdSSkQwUzk2WjBGLVpwX1AyZ2luRGNOQ3B1Z2hfS3NhQjc1YzJfemRRUTlRZGNWUkZCWGVjMTVHVkFSakZmT3FDQnU1V0hjZVRMWFZRSEVzNlJwc0dGblFhMVE4M3YxWE5TVTdEdFJoS0Rwb21CdXRhaHo2Y05qYi1QS1BJc0FCQUF5ZDJJZ1JsSHZ3c2hlUHJWdnRTY3g2Tl9MZXJIanhzVlRHVm1GU3RuRS0zdWVXUjJPZEdqQV9RdjQ4N0hucHVTZEp4TlZnOC1BUDFLTjhscHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
+
+<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWdyLVVGdmN6ZWt2azNuNEdSSkQwUzk2WjBGLVpwX1AyZ2luRGNOQ3B1Z2hfS3NhQjc1YzJfemRRUTlRZGNWUkZCWGVjMTVHVkFSakZmT3FDQnU1V0hjZVRMWFZRSEVzNlJwc0dGblFhMVE4M3YxWE5TVTdEdFJoS0Rwb21CdXRhaHo2Y05qYi1QS1BJc0FCQUF5ZDJJZ1JsSHZ3c2hlUHJWdnRTY3g2Tl9MZXJIanhzVlRHVm1GU3RuRS0zdWVXUjJPZEdqQV9RdjQ4N0hucHVTZEp4TlZnOC1BUDFLTjhscHc?oc=5)
+
+---
+
+### [Dry Eyes, Dry Mouth, and Bumpy Arms May Be One Message, Not Three Problems. The Vitamin Behind It Is One You Think You're Getting - BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOakF3NXpGa3pzQzRwaGxlRHlQUm1qUVVDS0Mzd2x2aGV2ZmUxX2dVdmZhOHUySl9JU2FzTDdjRTgwYkpfbmwwcGVRaUx3dDgzMVBlaTNkWndGbG9ia3RaNGhjSG9Pa3FSSERUM2xJLXl6V0tRSXNlUlJpdEVhMHcxRnRkTWFvdw?oc=5)
+
+---
+
+### [Recent Dry Eye Medication Market Analysis by The Business Research Company, Emphasizing Future Industry Trends - EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbGptMGhsWkVoWHd3aURHUVNsOTM5WHREcDJvTFhkZTVJS190OEVULW91VWZwd0JTWmZJeVJINFFJeEE1Y1RkMEJOdWQtNHNsaEx2M3JpOEpfZU52ekx2ZXB1VnlXOXBaSi1mMXBJSjRDV2l6QV9MejJBVThDRm9QTlRSMktmT1V5bmZXZmJsWlRxbXJuZmo3eXk0NnNsODl5azdrMWhRd0pzZi1UamQ3YTZWc2V5LXZkYU1GbVFfSGF2NXBtMHUyNXJfSlJQWUwxc09ObE9WYTZSc3FGQU9WVUNhdTRuZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbGptMGhsWkVoWHd3aURHUVNsOTM5WHREcDJvTFhkZTVJS190OEVULW91VWZwd0JTWmZJeVJINFFJeEE1Y1RkMEJOdWQtNHNsaEx2M3JpOEpfZU52ekx2ZXB1VnlXOXBaSi1mMXBJSjRDV2l6QV9MejJBVThDRm9QTlRSMktmT1V5bmZXZmJsWlRxbXJuZmo3eXk0NnNsODl5azdrMWhRd0pzZi1UamQ3YTZWc2V5LXZkYU1GbVFfSGF2NXBtMHUyNXJfSlJQWUwxc09ObE9WYTZSc3FGQU9WVUNhdTRuZw?oc=5)
+
+---
+
+### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
+
+---
+
+### [MoistureVue Clear eye guards bring moisture chamber design to dry eye care - Optometry Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2tiajkxT3dyakw3ZWhNdWZWODBZalNRcDZOcm5nZUc1TUxIR0l3RWdEY09Ja3JmOE4zWTlCSHBoQVB2NzVoNG5yV2FwRElIYm5PYmNrY2ZTVUx4Rk5rMHJrcnM2UnZLbkFWMGRoaEREN3dKSDlzamY4WXB4MUJ6ZTFva0tKT1pJNGZfeWpoQkJxSEtwOEZtT2FvYldVMnE0UGRj?oc=5)
+
+2026-12-02 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2tiajkxT3dyakw3ZWhNdWZWODBZalNRcDZOcm5nZUc1TUxIR0l3RWdEY09Ja3JmOE4zWTlCSHBoQVB2NzVoNG5yV2FwRElIYm5PYmNrY2ZTVUx4Rk5rMHJrcnM2UnZLbkFWMGRoaEREN3dKSDlzamY4WXB4MUJ6ZTFva0tKT1pJNGZfeWpoQkJxSEtwOEZtT2FvYldVMnE0UGRj?oc=5)
+
+---
+
+### [# Can Low Blood Sugar Cause Dry Eyes?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Tuniscope](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
