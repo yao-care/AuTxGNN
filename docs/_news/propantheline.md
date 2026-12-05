@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propantheline. 1 predicted indications."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Propantheline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Propantheline?">
-<strong>Propantheline</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Propantheline</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ This page combines the AI-predicted indications for Propantheline with the lates
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (6)
+
+### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
+
+---
+
+### [Mouth Ulcer Treatment Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">mouth ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
+
+---
+
+### [The Diabetic Foot Ulcer Biologics Market is Expected to Experience Steady Growth at a CAGR of 8.3% Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01EZFRncmFZTjViUUVmWl9Qb1BsSDN1SkcxZzdaZVBXREYyQUJSVVF3VFhHUDRzWW5ZQ25uZEdDNENGN09HelhuQkk5LWZwZk5NX3doa2lEaTFLanFzV2NKM2RFSl9wNHc3YUxiSkdOVUF2VzV2VHBaeXl3eTVFTEFKMkZYTnNGVEladWVCSzhJMTlWZ0VuQlNqUDc5RDdTVHU1WmhOSUp0WVR2T2d3cG5QeG5vQTdraWREdmpkQXhweUR0UHotZzZkQUtpMXBWd0tjTDY2bG1ET2R5U0pyNmI4Q3dVTlZBT2F0V0hn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ01EZFRncmFZTjViUUVmWl9Qb1BsSDN1SkcxZzdaZVBXREYyQUJSVVF3VFhHUDRzWW5ZQ25uZEdDNENGN09HelhuQkk5LWZwZk5NX3doa2lEaTFLanFzV2NKM2RFSl9wNHc3YUxiSkdOVUF2VzV2VHBaeXl3eTVFTEFKMkZYTnNGVEladWVCSzhJMTlWZ0VuQlNqUDc5RDdTVHU1WmhOSUp0WVR2T2d3cG5QeG5vQTdraWREdmpkQXhweUR0UHotZzZkQUtpMXBWd0tjTDY2bG1ET2R5U0pyNmI4Q3dVTlZBT2F0V0hn?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Treatment Market: How On101 Cream is Transforming the Industry and Driving Market Innovations](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1Y0c3YzeWVVZmQtQXdQVVI4WUlZTFRpZTdUOElwV3ZDVWpTWVZUSEtWX0lZNnhWV3VGYkJYUW9RLUVEcjZhcXR0WDFkX2t3UFhLME9pdm9RZVQ2ekRwWG91WlFBUEl1QURvcVdnQzdyc0RxaXpwSFhJNDFoQThmZ2hJQWlBZW0tMXZDN1hwNGlYZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1Y0c3YzeWVVZmQtQXdQVVI4WUlZTFRpZTdUOElwV3ZDVWpTWVZUSEtWX0lZNnhWV3VGYkJYUW9RLUVEcjZhcXR0WDFkX2t3UFhLME9pdm9RZVQ2ekRwWG91WlFBUEl1QURvcVdnQzdyc0RxaXpwSFhJNDFoQThmZ2hJQWlBZW0tMXZDN1hwNGlYZw?oc=5)
+
+---
+
+### [Key Drivers of the Diabetic Foot Ulcer Market: Impact of the Aging](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
+
+---
 
 ### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 

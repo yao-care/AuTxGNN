@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Ribociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ribociclib?">
-<strong>Ribociclib</strong> currently has <strong>18 news articles</strong>, with 4 predicted indications.
+<strong>Ribociclib</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>myeloid leukemia</li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 low platelet count</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Hemostasis on the Edge: Study Finds High Rates of Thrombocytopenia in Pregnant Women in Gabon - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNel9rNVZwdzFialhnNWtOM3k5TVVIZF9NNExkUWZvaUhqQTdEeDAtSDd2MFl6WTgwX2trUS01SDFWS2s2QUppNS13Z3g0ell6Z3lRWHpUYlhGV1RUUnZ5ei1vRmd5Q1RkMzlFd05CSDdqbWROV0tHaV81SzRsQzA3enRXeUpjWWVIN2ZSNjhUX3V0ZVBNM2QwbU1rUDJGSVREeXBvdmJpNmwxSElWNHVyVlJLYUJPdFNJdF9WaVNIOTJwSC1WeHdieXQ4dU1zcldCN1Z6ejhoLVRwaWxSQWxET0l3aHR1WGJNaUxfV1UyRTDSAfABQVVfeXFMTXpfazVWcHcxYmpYZzVrTjN5OU1VSGRfTTRMZFFmb2lIakE3RHgwLUg3djBZelk4MF9ra1EtNUgxVktrNkFKaTUtd2d4NHpZemd5UVh6VGJYRldUVFJ2eXotb0ZneUNUZDM5RXdOQkg3am1kTldLR2lfNUs0bEMwN3p0V3lKY1llSDdmUjY4VF91dGVQTTNkMG1Na1AyRklURHlwb3ZiaTZsMUhJVjR1clZSS2FCT3RTSXRfVmlTSDkycEgtVnh3Ynl0OHVNc3JXQjdWeno4aC1UcGlsUkFsRE9Jd2h0dVhiTWlMX1dVMkUw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNel9rNVZwdzFialhnNWtOM3k5TVVIZF9NNExkUWZvaUhqQTdEeDAtSDd2MFl6WTgwX2trUS01SDFWS2s2QUppNS13Z3g0ell6Z3lRWHpUYlhGV1RUUnZ5ei1vRmd5Q1RkMzlFd05CSDdqbWROV0tHaV81SzRsQzA3enRXeUpjWWVIN2ZSNjhUX3V0ZVBNM2QwbU1rUDJGSVREeXBvdmJpNmwxSElWNHVyVlJLYUJPdFNJdF9WaVNIOTJwSC1WeHdieXQ4dU1zcldCN1Z6ejhoLVRwaWxSQWxET0l3aHR1WGJNaUxfV1UyRTDSAfABQVVfeXFMTXpfazVWcHcxYmpYZzVrTjN5OU1VSGRfTTRMZFFmb2lIakE3RHgwLUg3djBZelk4MF9ra1EtNUgxVktrNkFKaTUtd2d4NHpZemd5UVh6VGJYRldUVFJ2eXotb0ZneUNUZDM5RXdOQkg3am1kTldLR2lfNUs0bEMwN3p0V3lKY1llSDdmUjY4VF91dGVQTTNkMG1Na1AyRklURHlwb3ZiaTZsMUhJVjR1clZSS2FCT3RTSXRfVmlTSDkycEgtVnh3Ynl0OHVNc3JXQjdWeno4aC1UcGlsUkFsRE9Jd2h0dVhiTWlMX1dVMkUw?oc=5)
+
+---
+
+### [Sustained Remission vs. Continuous Control for Immune Thrombocytopenia (ITP) - Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+---
 
 ### [SABCS 2026 Preview: Key Breast Cancer Data to Watch - Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
 
@@ -45,6 +65,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
+
+---
+
+### [Role of animal hosts in the transmission of severe fever with thrombocytopenia syndrome](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWVJ3bGlSUE91WHkxSGFYYzIwakh4cm1DdUtkUWl0U2pEbGdISy1GbDR0Tk1aU3dSNVZyUVF6U3pOR2dCYUJCdWNsM3ZNTW5FUjRrempmenB0Mzd3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWVJ3bGlSUE91WHkxSGFYYzIwakh4cm1DdUtkUWl0U2pEbGdISy1GbDR0Tk1aU3dSNVZyUVF6U3pOR2dCYUJCdWNsM3ZNTW5FUjRrempmenB0Mzd3?oc=5)
 
 ---
 
@@ -115,6 +145,16 @@ Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywF
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5)
+
+---
+
+### [ITP Diagnosis Requires More Than a Low Platelet Count](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
+
+2026-12-02 <span class="news-indication-tag">low platelet count</span>
+
+<span class="news-basis">Link: “low platelet count” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 3 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 4 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # dementia (Alzheimer's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Dementia risk was more than twice as high one year after a first stroke—even as rates declined over time - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
+
+2026-12-04
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
+
+---
 
 ### [Thousands to join groundbreaking dementia blood test study involving London - London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
 
