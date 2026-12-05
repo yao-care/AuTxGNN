@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "T2DM (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 8 articles, 2 related drugs."
+description: "Health news about T2DM (diabetes mellitus). 9 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# diabetes (diabetes mellitus) News
+# T2DM (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about T2DM (diabetes mellitus)?">
+<strong>T2DM (diabetes mellitus)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “T2DM” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM - BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
+
+2026-12-04
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
+
+---
 
 ### [Dia Care: Can diabetes affect your eyesight? Why regular eye check-ups matter](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEZZOHJnWmt6VnR2RWFVRG1scmZfZ05jQWg5cUM5OUxydVZJa1BlMnhGb05CX01ka19DY3ZXQ1l5VHFWRDZVX1ZSaU94YW1QVlpZTjA3enRHdXVaNkswWnlJM3BIRGMxU1dXNjJlSTBFWUJoWE9LZk1CVGZ0WS1INTdBTWZhSVd0anRsV0dkZFM3T0tJYkRvV1RxVVFsTFNoYkZVOU9zQjlOMF9UdlhvV0hpVlY3Ry1hWVlfQUJB?oc=5)
 

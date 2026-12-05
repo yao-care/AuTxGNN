@@ -1,7 +1,1843 @@
 {
-  "generated": "2026-12-05T01:02:01.628801+00:00",
-  "count": 153,
+  "generated": "2026-12-05T15:43:19.282424+00:00",
+  "count": 209,
   "news": [
+    {
+      "id": "f1a322cb6a22",
+      "title": "Will Shipley gave $10,000 in 2022 to the hospital that treated his fellow Charlotte native Isabella Santos, who died of neuroblastoma at 7; he's now raising $250,000 more for CHOP - Athlon Sports",
+      "published": "2026-12-05T11:43:56+00:00",
+      "sources": [
+        {
+          "name": "Athlon Sports",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ac650e92702",
+      "title": "Back-to-School Anxiety: 3 Ways to Help Kids - Trend Hunter",
+      "published": "2026-12-05T10:09:08+00:00",
+      "sources": [
+        {
+          "name": "Trend Hunter",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3FiVTM4cjk2c2xNVmUzdHFCVmRvUDJyeDZJQkoxVEtnVExZV0tTZ2p0VDBUVDU1UU8ybmgwU1UxeDFDMzZVR3BZTTJqZzYyRE03VmN1RldJNGRXbUpsVEpPbGtPeThhNXBaMHV2bW54c0N4V0QzUmdVYl8yUXRMR3M1NzlGSFB6c3hhb3gyQ2VBNGNSMXZLQThXLV9xUkxyTjdSb0h4V09FOWpjazAwT1YtR3ZzNkF1TE9KT1pzRFZxT3htQTBSZkFLdFJzSUlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f915e6a87235",
+      "title": "ACS launches first national registry to collect standardized clinical data on obesity treatment",
+      "published": "2026-12-05T02:46:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "526a98791f9f",
+      "title": "Enlarged lymph nodes turned out to be a symptom of advanced cancer. 2-year-old Leon is fighting stage IV neuroblastoma - Cancer Fighters",
+      "published": "2026-12-04T22:17:53+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5800abefeeec",
+      "title": "Carter’s Climb for Neuroblastoma Research - Fox 10 News",
+      "published": "2026-12-04T21:24:00+00:00",
+      "sources": [
+        {
+          "name": "Fox 10 News",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ef4522202d1",
+      "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus",
+      "published": "2026-12-04T20:22:04+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWZRNWk5UWR4cER3VmFTX1I2enBXdjVUZjdpMXJmNWVQRnpZS3ExZlY2Y1JHX1dNNXJUTFlKTC1nZkNjRUE4Y3FMcWlSdXpabWZHYmZuWE5nVmxnbDJ4ZnNpaTBDbmpJNWMxc3REZkRpeFR4UTRtUl85Tks1TVlhQjFiUG4xZGtvRDlqRWxYRTBZVzFMcnhaLV9RUF9lem1qZUlfSkRDdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "obinutuzumab",
+          "name": "Obinutuzumab",
+          "slug": "obinutuzumab",
+          "url": "/drugs/obinutuzumab/"
+        }
+      ]
+    },
+    {
+      "id": "b04dca6b3eb7",
+      "title": "Free obesity drugs return for 43,500 patients",
+      "published": "2026-12-04T18:26:34+00:00",
+      "sources": [
+        {
+          "name": "eKathimerini.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1pnNHJzSGVnaWhOcm9zcTN3MjlyMXZnNGFkWDN5d0ZOdzAtZ1p3blNNaUNodWMzTE5kSEYwcjZCUlF1bTc1ekZqMTl1bnM3TTNrMlQ1alo3VGRGNmU3QW1NUi1UMlhnNnV6S2lWcEp1OFR0ZUduTUZ6dHRBczJDZ0ZlQWYwQmRDQ2FrQVZGRWNBWlQ5ZGZYSE5sRkVlUXpWd3RxYmZKMjM3R0NU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1655fbce4afd",
+      "title": "Obinutuzumab Receives FDA Approval for Systemic Lupus Erythematosus",
+      "published": "2026-12-04T18:00:40+00:00",
+      "sources": [
+        {
+          "name": "HCPLive",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTByS19aSGJEV2NISlZsN2xxaXFPd0VZaXNMVUl5Q09vdnJ3em5EUjRYcWJONzAtWnpzSjFMT2ZlSnEyTktwRGZGSWdzLTZJRFhwOVQxN0FuYy1qaVRsb1BzbTA2VkZsUkxlUE5td0lPc2dWemNFQ29PU19IVko2RnY5OGxwRkZ0U2x5QWQtbWk2QzZNWnhFREQ2SzI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "obinutuzumab",
+          "name": "Obinutuzumab",
+          "slug": "obinutuzumab",
+          "url": "/drugs/obinutuzumab/"
+        }
+      ]
+    },
+    {
+      "id": "4ace6ae770a7",
+      "title": "ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM - BioPharm International",
+      "published": "2026-12-04T17:24:30+00:00",
+      "sources": [
+        {
+          "name": "BioPharm International",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "T2DM",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15cbb634fc8d",
+      "title": "Resalis’ next-gen anti-obesity drug selectively cuts excessive fat by metabolically increasing energy consumption - The Pharma Letter",
+      "published": "2026-12-04T16:53:04+00:00",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb24605ed7f0",
+      "title": "Flagship starts first-in-human trial of MC4R agonist for obesity",
+      "published": "2026-12-04T16:20:26+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0267afdfdac8",
+      "title": "Why do communitarians support some public campaigns against smoking and obesity?",
+      "published": "2026-12-04T16:01:36+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df525a138bb1",
+      "title": "Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News",
+      "published": "2026-12-04T14:57:00+00:00",
+      "sources": [
+        {
+          "name": "Endpoints News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34cd89b42396",
+      "title": "Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study",
+      "published": "2026-12-04T14:46:19+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2df0b39dfb1d",
+      "title": "Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine - NAVLIN DAILY",
+      "published": "2026-12-04T14:38:36+00:00",
+      "sources": [
+        {
+          "name": "NAVLIN DAILY",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd22d9b0ee16",
+      "title": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire",
+      "published": "2026-12-04T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "epilepsy",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "596716a105da",
+      "title": "The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030",
+      "published": "2026-12-04T13:40:19+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d19d6049177",
+      "title": "Drug Combination Shows Promise Against Neuroblastoma",
+      "published": "2026-12-04T09:39:31+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4bd6fbd55012",
+      "title": "Three months without a budget is bearable, longer than that brings nervousness",
+      "published": "2026-12-04T07:52:23+00:00",
+      "sources": [
+        {
+          "name": "vreme.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "nervousness",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "085ff2467b20",
+      "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
+      "published": "2026-12-04T07:18:10+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd220eaf6416",
+      "title": "A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute",
+      "published": "2026-12-04T02:55:29+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e7a51557c28",
+      "title": "Latanoprostene bunod linked to higher macular vessel density in normal-tension glaucoma",
+      "published": "2026-12-04T01:49:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edc5581e44ae",
+      "title": "Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income",
+      "published": "2026-12-03T23:33:21+00:00",
+      "sources": [
+        {
+          "name": "KFXL",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdk9XSzFlRzhSSzZrX1FpaTVMYndvZHoyV0xlUHdDcUJ4eHFCWEU5ZjgxWUFFcDZTVUlfYm5WcUZFcmNfTG5Cc0xwZHVhRzA2UDIzN3dvb0E1R04zRWRVMGJZcE5BQkhQcHlHT0QzWGd3WHNqTkNJcFNlR2FZZHBQeWNERnduOENPbkppdFJ2NkpEcjJRU2pSTXNBZDVueURyUXdBZFVXWUxXSW5LNFhaNkJxendNVWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d96e5229fe86",
+      "title": "Vocal, You Beautiful Neurosis Inducing Bastard",
+      "published": "2026-12-03T20:37:52+00:00",
+      "sources": [
+        {
+          "name": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91467226a894",
+      "title": "Trichotillomania Linked to Higher Hospital Use",
+      "published": "2026-12-03T19:20:27+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7747ea583f6",
+      "title": "Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times",
+      "published": "2026-12-03T18:39:38+00:00",
+      "sources": [
+        {
+          "name": "Tech Times",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1fdc428dd0f",
+      "title": "Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases",
+      "published": "2026-12-03T15:04:00+00:00",
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye diseases",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d84091db7b6",
+      "title": "From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News",
+      "published": "2026-12-03T07:18:45+00:00",
+      "sources": [
+        {
+          "name": "Drug Discovery News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "benzatropine",
+              "name": "Benzatropine",
+              "url": "/drugs/benzatropine/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7514246a015",
+      "title": "Can Tho launches the second phase of the high-dose vitamin A supplementation campaign in 2026.",
+      "published": "2026-12-03T00:59:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF8tQV85ZUJSZmx1SEgzS2s2XzVNZlVZNk9RLUs0VXgzMUVZd1kyTEM4V2Y4TXEwUHBtNHRyUXNwTjdqMlhwSjdRZXhLWlNfRnNnb3Vac2I2eUt0RklwMG9KLVIyTmtlc3RKNVlrVHI0cnlNWGlhTkNRdnZnRWM0TDdRSXowN0I3b0g1RFN2RmlqVGN4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "494565d821bf",
+      "title": "Study explains how air pollution can trigger COPD airway inflammation - COPD News Today",
+      "published": "2026-12-02T23:06:43+00:00",
+      "sources": [
+        {
+          "name": "COPD News Today",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b13276031c5e",
+      "title": "Zuberitamab Shows No Significant Remission Difference From Rituximab in Retrospective Study",
+      "published": "2026-12-02T21:30:33+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFWMllydjM3cVdBZnpqVFhUS2JlZ2h3WGFmNnNXcjU5clVUT2FBS2xDaFJGUTJyYUlkWGRWX3ZaNkpLdUdibVdJNnZCaVVVa0ZVUS1JaXdKLVN5TFRRd2tUNENjMzZTOWQ2RHV4ejAtWnN1TVZLY0xFdVQtZm1EZXREV09MQXpZSGVZdFNNcmNZQU9tcEhWNmEyd0lBVGJrSzNkY1NHTy1uRm1PR0dZYU9TNHV1QW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "rituximab",
+          "name": "Rituximab",
+          "slug": "rituximab",
+          "url": "/drugs/rituximab/"
+        }
+      ]
+    },
+    {
+      "id": "73bbfe5d45d7",
+      "title": "Owner Shares What Life Is Like for Dog with Narcolepsy and Cataplexy (Exclusive)",
+      "published": "2026-12-02T21:14:11+00:00",
+      "sources": [
+        {
+          "name": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20b12ef21ee9",
+      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma",
+      "published": "2026-12-02T16:03:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "sirolimus",
+          "name": "Sirolimus",
+          "slug": "sirolimus",
+          "url": "/drugs/sirolimus/"
+        },
+        {
+          "type": "indication",
+          "name": "hemangioendothelioma",
+          "keyword": "hemangioendothelioma",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ffd3745ffea",
+      "title": "New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA - Medical Dialogues",
+      "published": "2026-12-02T15:00:45+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b24342646fc3",
+      "title": "Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan",
+      "published": "2026-12-02T13:24:07+00:00",
+      "sources": [
+        {
+          "name": "| Associated Press Of Pakistan",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ab8c30c40618",
+      "title": "Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette",
+      "published": "2026-12-02T12:46:39+00:00",
+      "sources": [
+        {
+          "name": "Bantu Gazette",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b55a9cfdd076",
+      "title": "Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions",
+      "published": "2026-12-02T11:00:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91d4dbf0051b",
+      "title": "Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine",
+      "published": "2026-12-02T06:10:22+00:00",
+      "sources": [
+        {
+          "name": "Rock DNA Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00dfa2609b1e",
+      "title": "Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension",
+      "published": "2026-12-02T03:34:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b9e0a1960cfd",
+      "title": "Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent",
+      "published": "2026-12-02T02:34:48+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aae7954ee2a8",
+      "title": "World Aids Day Enlightening Oral Signs - Daily Excelsior",
+      "published": "2026-12-01T22:30:01+00:00",
+      "sources": [
+        {
+          "name": "Daily Excelsior",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0ad1043c4d8c",
+      "title": "Suven Starts Phase 3 Narcolepsy Trial of Samelisant",
+      "published": "2026-12-01T18:58:56+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2R2TnpLblNuY0ROaEJCR180OEg0TzZGTUpKclY5YXVINC1Cc0laTGM1V05OUnBQYWVsVTBHR3UwcmZPRHpHZ201YXhrdm1lTlh2bkdieENHX3RhR2RJUmhwbTdqWTRrT3VtakdWdTE0TEZGV09kbmhkTTRINllUalRNTzFEZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "380346dfb785",
+      "title": "First Patient Randomized in Global Phase 3 Study for Narcolepsy Drug Candidate - Sleep Review",
+      "published": "2026-12-01T18:38:14+00:00",
+      "sources": [
+        {
+          "name": "Sleep Review",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlU0Ym9GdEUtemM3VFduQ2QwOGRyZDhSeHBaZVVPZXp2UlJGRktocHhQMXFDWkpvYWhObGx6V2tkV3k2WGJoN2Zra1hQQWt6SVlaLTQ0N1p2N19CWi1xQ2NzNVNJbUVWNGNjRGRxdWYzNVoyZXhsanZMWlgyWmNqOGplak1PbEROdDNvMW42T2RkcWdDWVIxb0hMc0xaSGRxVUFEQ2tXd09KLW14MlBJMlE5enVUTXNjV2gtM3hlMUc3ZDdyQzNPb0Q2WjhjZlF4dnNFRTZpUTJBRDY5NUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33ad72acf1cc",
+      "title": "Does nicotine improve concentration? What studies show - Gazeta Express",
+      "published": "2026-12-01T18:12:00+00:00",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamRZMDlHc0VaUjBiNEQ5RTNEVVVFakp0X09ScThBVE9UeUliWlU4MHEyNldMSmhDVU9JdVhoTzZraXZGVFJwWThkVmZtRlprZnkzc3RLam9wcVFHRjB5RFlGLTJJTGJBUnhHdGVDUVduZVJHd083VmRSMWNFREFDOXNRcEYxVHpHcmZuZHFweWVIOVRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "5806780b2c94",
+      "title": "Efgartigimod Meets Primary Endpoint in Myositis Trial",
+      "published": "2026-12-01T13:17:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc1c0dcb69a0",
+      "title": "Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial",
+      "published": "2026-12-01T12:29:26+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4cb21f2ca34",
+      "title": "New drug takes aim at root cause of narcolepsy",
+      "published": "2026-12-01T10:32:00+00:00",
+      "sources": [
+        {
+          "name": "Ideastream",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWQ5UjBkbGZBT0ZES0F1ZEoxY0pBOWJwWV9Tc2lfWXR0TVpreG5iSlBPQjN6b25tZ2t6c3FPOWtacVppTmllRjVBOHpuTFJ2T3lQbnVkblIwZHFKdVYxeHRON2VSX0lCNm5wSDEtb3N6TFp3dy05RnRJdEJNWi0wbEpiTzFSekdoM1NXWEwxaFl5YzVpTUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68f90bd2891a",
+      "title": "Working Toward a Vaccine to Stop Nicotine Addiction",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3535c05029e",
+      "title": "retinitis pigmentosa",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "retinitis",
+          "keyword": "retinitis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6d1b5c64dd2",
+      "title": "Vapes, nicotine pouches: Hidden dangers many consumers overlook - K24 Digital",
+      "published": "2026-12-01T06:40:30+00:00",
+      "sources": [
+        {
+          "name": "K24 Digital",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWFoTy1DVEt2QTZGQnVYdGcyUEJ3eHJIZFgxa0d4MDBBSEszYnZYZ0xadkFrR1JlNWdfLTRIRExGbmtoZlZiRVVoTDdHZ2VhY1hiaS1ybVVRSFU0WlBaY25RT1VyY0hOc3JKLXdMZkE3dUM2b1o3d2xaQklUMUg5LXNibElqVWNWNHlfaHhkQlZMVWFLYXNjaFVfOXlKTFc2S1RSN2lOTmlyWDRLRFZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "0148f07d7403",
+      "title": "Concert Review: Neurosis - Spectrum Culture",
+      "published": "2026-12-01T06:13:00+00:00",
+      "sources": [
+        {
+          "name": "Spectrum Culture",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee4c1044819a",
+      "title": "Putting down the vape: the startup targeting the habit, not just the nicotine - Startups Magazine",
+      "published": "2026-11-30T14:40:15+00:00",
+      "sources": [
+        {
+          "name": "Startups Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlkzZGo3REJ2UnRvMjZHQ244YnR3MXVZaU9Wa0xUa2lWRmt6clZhajlNY2d6eWxLNlFvOEdKZi1yY3d3WUx4a3FIMlBfZ1RjU3hoS1UtbEQ4NDEzMDE5X0QweVBubjVSOXNpb0RqLWJCdE9maEhvb3BDTFZKVzJid3FxM1Z2MXhxeGg2SU1BRDJVV1VuSHU0V3ZUczdsc2FoVXBBNHBTTFU5dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "0e412ea26eee",
+      "title": "Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes",
+      "published": "2026-11-30T13:05:36+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85236cf84e95",
+      "title": "Infusion-Aligned Oral Cryotherapy Reduces Severe Mucositis in Split-Dose Melphalan Conditioning",
+      "published": "2026-11-30T10:19:09+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnY3Q215QUU4Smd6cUlITXE1WlIwR2VNMlFDWFRGYjktenNWS2w5SGd3VnZmS1FicW5vbnozMVA5NjJ5VXpOeVBudnRxQVVjUzUyOFhTU1lTZ2YyVzZwaHhGZ0RBNFlxbC0yWlcxM0VSbzJLRGVCY2szeWtjLXVwd0tOZE82WGpLamFzREFzeWRCbzBfYV81aE0zeWtkYkM2WTVfZlRWcHJUWW9FSjIzN3d5aGh4SnJXVUZ6Vg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "melphalan",
+          "name": "Melphalan",
+          "slug": "melphalan",
+          "url": "/drugs/melphalan/"
+        }
+      ]
+    },
+    {
+      "id": "2580aa3f94f7",
+      "title": "Glaucoma Therapeutics Market to Reach US$9.97 Billion by 2033 as",
+      "published": "2026-11-30T09:52:07+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb06bf1a93d2",
+      "title": "Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care",
+      "published": "2026-11-29T15:40:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "66235a38c939",
+      "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study - CityNews Toronto",
+      "published": "2026-11-29T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "CityNews Toronto",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJMSGw0R2VaWHZoRmdpT3FZZEp0bGFZMUl5ZjZkQ0tudTNmU1U0Q1FiajZzdFNMNWVaRlRNSTB4UjRBRElIZW9qYXBGOEFsZ3lFWmFoWDNmeE1Bd3VtOW9tSklDdHlIYV9BanNvdTBIMTFLMDFHb09RQXNsOUpGNVhfZzVQZThjWDIyNzNvdWdQWXFaRjRaa2g5dHpQMXpFam0wODhxbXVPY1ZXYlB2MQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "f5e21bcfc46a",
+      "title": "COPD is world’s 3rd leading cause of death. Are better treatments coming? - Oman Observer",
+      "published": "2026-11-29T05:51:42+00:00",
+      "sources": [
+        {
+          "name": "Oman Observer",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUtNVlBFLVBsd1lrcTNfZDNXZzVaaU9pUFpzWUdDVFFiSFJVTzJWRm1OUDAyQ1BuOURBTWx4MF9ZYjFXRTBwS0pPblNjNlVuVV9yWVlXclhMR25zZmotczQyUDJ6ckFPOXNLaWFUTU14VmNZZ3FIRUJtMVQ0UlAzUnhOYXRZSWRPc3ZscGg1RmdiMThadnVDdExHekxGeS04ZDZNYzBlRFJGSm1ZWWs5YU9lQ19ydUMxUmRUZVh5bTQtWjBjeWVMMWNR0gFaQVVfeXFMUFhoSEJlWmRrMjM1ZFRqbjZ2LUJvRU1hQjhRVWQxU2E1U2dJUVppc01sdmhpUEhaaFNEVTFqUk04NTdNN1lNR0R5QnRnTlY0ZXhmaXlPVXhRMzhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "b34bba125a86",
       "title": "A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society",
@@ -604,116 +2440,6 @@
               "slug": "ribociclib",
               "name": "Ribociclib",
               "url": "/drugs/ribociclib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91467226a894",
-      "title": "Trichotillomania Linked to Higher Hospital Use",
-      "published": "2026-12-03T19:20:27+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lisdexamfetamine",
-              "name": "Lisdexamfetamine",
-              "url": "/drugs/lisdexamfetamine/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "metoprolol",
-              "name": "Metoprolol",
-              "url": "/drugs/metoprolol/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -4593,25 +6319,6 @@
           "type": "indication",
           "name": "Alzheimer's disease",
           "keyword": "dementia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "aae7954ee2a8",
-      "title": "World Aids Day Enlightening Oral Signs - Daily Excelsior",
-      "published": "2026-12-01T22:30:01+00:00",
-      "sources": [
-        {
-          "name": "Daily Excelsior",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "AIDS",
           "related_drugs": []
         }
       ]

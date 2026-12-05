@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <li>Cryptococcal meningitis</li>
 <li>multiple endocrine neoplasia</li>
 <li>intracranial abscess</li>
-<li>retinitis</li>
+<li class="indication-matched">retinitis<span class="indication-tag">📰 retinitis</span></li>
 <li>Plasmodium falciparum malaria</li>
 <li class="indication-matched">echinococcus granulosus infectious disease<span class="indication-tag">📰 echinococcosis</span></li>
 <li>hyperargininemia</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBV
 <span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
+
+---
+
+### [retinitis pigmentosa](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
 
 ---
 

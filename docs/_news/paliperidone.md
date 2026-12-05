@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Paliperidone?">
-<strong>Paliperidone</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Paliperidone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Paliperidone with the latest
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [How This Mother-Daughter Duo Handles Schizophrenia as a Team](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNndpX1hjbGpIem43bUoyQ0RDa0VkTTNHb0lsVFdod25oY3IyNDlLUkNici1RS29ONU9sMWN3dFBPYUY3Sy1SUGI3MHY2V3RLemFtNkx3bTE1UklxM1Q1SGxneWlsdURUeGluc2JlVE03ZVk?oc=5)
 
@@ -60,6 +60,16 @@ Source: [theSkimm](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNndpX1hj
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJPeGg4cUZLaWQ0TFBCSkd6RVQwVTBjNmpuYURodjJvR2tZa2ZkU05XRU95cWZZSl9DOUlHdDVwcWlnNU1pSzZlTUstd1ZqelByWkw4QmVPS0o5bWhwWWtKZWk4bUo0Ymx6QmpBWXJ4WHE2WE5QZUxLR1I2cElCMmtTbElibG0tdkljb21TaFZCUllYZGNuR1RSMFB3VjU4NFUzaGFVSU5UUnZFbGNtUDBCamV3ZVNBcEREUWZzU21IX20xa0lmRFF3Yw?oc=5)
+
+---
+
+### [Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
 
 ---
 

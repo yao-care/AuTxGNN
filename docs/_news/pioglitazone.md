@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM - BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
+
+2026-12-04 <span class="news-indication-tag">T2DM</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “T2DM” → original (approved) indication</span>
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
+
+---
 
 ### [Dia Care: Can diabetes affect your eyesight? Why regular eye check-ups matter](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEZZOHJnWmt6VnR2RWFVRG1scmZfZ05jQWg5cUM5OUxydVZJa1BlMnhGb05CX01ka19DY3ZXQ1l5VHFWRDZVX1ZSaU94YW1QVlpZTjA3enRHdXVaNkswWnlJM3BIRGMxU1dXNjJlSTBFWUJoWE9LZk1CVGZ0WS1INTdBTWZhSVd0anRsV0dkZFM3T0tJYkRvV1RxVVFsTFNoYkZVOU9zQjlOMF9UdlhvV0hpVlY3Ry1hWVlfQUJB?oc=5)
 
