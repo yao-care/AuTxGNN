@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Lula undergoes skin cancer surgery as Bolsonaro returns to house arrest - NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2c9IBvAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2cw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2c9IBvAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2cw?oc=5)
+
+---
 
 ### [A novel small molecule drug did not appear to delay progression of amyotrophic lateral sclerosis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
 

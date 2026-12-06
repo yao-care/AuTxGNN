@@ -3,7 +3,7 @@ layout: default
 title: "Alzheimer's (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer's disease). 6 articles, 1 related drugs."
+description: "Health news about Alzheimer's (Alzheimer's disease). 7 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
-<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2
 2026-12-04
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
+
+---
+
+### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
+
+2026-12-02
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
 
 ---
 

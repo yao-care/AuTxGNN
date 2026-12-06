@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cortisone. 7 predicted indications."
 permalink: /news/cortisone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cortisone?">
-<strong>Cortisone</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Cortisone</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Cortisone with the latest he
 <li>primary cutaneous T-cell lymphoma</li>
 <li>myelodysplastic syndrome</li>
 <li>lymphosarcoma</li>
-<li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
+<li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
 <li>refractory cytopenia of childhood</li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cortisone with the latest he
 <p><a href="{{ '/drugs/cortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU5JaG1IVmNxbUh6cXp5bVJfMjhTUGNIVlBaUFZCQjN6eF9ibnlvY2M1TTFlVlc1U0M3SmowR0RGRXBVVndQNzZWUUhYUUtUV2p2RXFVd1ROMWMxNXhITllmdG9NZEhfLVBKc0hGOGxDMjZXSG1ndlFfQlFBU2pFNEM2aVpVU0RqWXZDR1ZrOENpLVBt?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Cortisone with the latest he
 <span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
 
 Source: [National Audubon Society](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU5JaG1IVmNxbUh6cXp5bVJfMjhTUGNIVlBaUFZCQjN6eF9ibnlvY2M1TTFlVlc1U0M3SmowR0RGRXBVVndQNzZWUUhYUUtUV2p2RXFVd1ROMWMxNXhITllmdG9NZEhfLVBKc0hGOGxDMjZXSG1ndlFfQlFBU2pFNEM2aVpVU0RqWXZDR1ZrOENpLVBt?oc=5)
+
+---
+
+### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
+
+2026-12-01 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">candidiasis</span> <span class="news-indication-tag">invasive candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

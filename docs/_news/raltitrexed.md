@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [A 34-year-old man was diagnosed with colorectal cancer because he ignored warning signs.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXFFa2txdl9NckxPaV9iUkV6REUxR3JfSFJBa01Ya0Nyd3ZtUUNueFhHdXl3SmpMM3c5WDdmbXg3Wjc0UEJlaDMya202M2FKaWQtajFQZFFuamI4RjlIYWZROUNEZ3JoYlZsMkRBLTZ2bC1lbzc1TXJ4clNaYlJtWDItUVh5UnFvQVJfSHFEampkQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXFFa2txdl9NckxPaV9iUkV6REUxR3JfSFJBa01Ya0Nyd3ZtUUNueFhHdXl3SmpMM3c5WDdmbXg3Wjc0UEJlaDMya202M2FKaWQtajFQZFFuamI4RjlIYWZROUNEZ3JoYlZsMkRBLTZ2bC1lbzc1TXJ4clNaYlJtWDItUVh5UnFvQVJfSHFEampkQQ?oc=5)
+
+---
 
 ### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
 

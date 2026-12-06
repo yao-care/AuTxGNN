@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
 
 ### [A novel small molecule drug did not appear to delay progression of amyotrophic lateral sclerosis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
 
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <span class="news-basis">Link: “amyotrophic lateral sclerosis” → original (approved) indication</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
+
+---
+
+### [Basking receives US FDA fast-track designation for BB-031 in acute ischaemic stroke treatment - NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → original (approved) indication</span>
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
+
+---
+
+### [Case report details simultaneous cerebral infarction and hemorrhage in polycythemia vera](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cerebral infarction</span>
+
+<span class="news-basis">Link: “cerebral infarction” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
 
 ---
 
