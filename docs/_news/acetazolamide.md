@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
+
+---
+
+### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 
 ---
 

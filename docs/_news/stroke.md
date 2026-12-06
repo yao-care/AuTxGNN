@@ -3,7 +3,7 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 22 articles, 1 related drugs."
+description: "Health news about stroke. 28 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### [Luther Blissett, 68, reveals stroke and brain bleed recovery: 'I was so lucky'](https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aWVVOWNiSGVaQzkzdmIxUGpJQnAyc3g2VktvQjJEOW1KUWxYTl9jd1RTVE5XM19Jd29xUS1Ecl8yZ3dYUHppRnVLNkRkNG8?oc=5)
+
+2026-12-06
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aWVVOWNiSGVaQzkzdmIxUGpJQnAyc3g2VktvQjJEOW1KUWxYTl9jd1RTVE5XM19Jd29xUS1Ecl8yZ3dYUHppRnVLNkRkNG8?oc=5)
+
+---
+
+### ['I had no warning signs... I am so lucky': England hat-trick hero Luther Blissett, 68, on his recovery from a stroke and bleed on the brain, the glory days at Watford under Graham Taylor... and rejecting a move to Man United - Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
+
+2026-12-06
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
+
+---
 
 ### [Elon Musk's Father Errol Hospitalised After Suspected Mini-Stroke: Signs Of Transient Ischemic Attack Explained - Health and Me](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYm92ZExzMmdEeG82TkRicUFOU2htRVY2RWIzeDZWWEVhNmF5NlZsTnhJc0xLaG95QWRFU1QwalVocC14NHdTZ1VrZV9RYjh4b0FfeElHNHpmNXpsZVpWaHZDZTlTSEVla25lZEs3RlRxNHNNWTdyVXFjVTdGOU5DUnVLN3lTdEFnSHQ4NHpVVWJEdGxsQlFxR1l0UU9mcW9xTWszNm9QM2d3TVlpLVM0dEY5elNFYUJZZ3N5b0c0VTVEczJkZ1A3THZFcy1xNEw1cnpfWTcwZVFMSG8zckJ5YW9CYld6WkpPeHJmX1ZxSC1sX3U5V09qNERHbw?oc=5)
 
@@ -160,11 +176,27 @@ Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxN
 
 ---
 
+### [Silent Signals: The Simple Neck Ultrasound That Can Help Prevent a Stroke](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
+
+2026-12-03
+
+Source: [TAPinto](https://news.google.com/rss/articles/CBMijAJBVV95cUxPbFV3dEpnczVGY2dkcDhZSTRIQmRUZXlNUkg1cmliWGNlZE9SaEtQU2hZNmZBQ054QjRrX1h2a1B0WjN0bGFaNlpZb1pGUTFwbTF5TmZrRUpGVTVQNVdjVUZ2aHM2VEhaZnRZd05jVGwtTFo0UWZPRUYtaUZzcWtlWjhPc05sQVM3UDh6bnUtVUZuSFk3aDZQbFhJdmxzLTliMVhUOWZUSHlobGUta3VHdnVjc2g4ZjZ5MFZlUzNlWEdTbk1BRW5IekRUSy14enp0cDFNUHFaeHBVVWZ5SHRRNWVwLUhHT05rRGx6WXdYX2dQeXA0ZVRTbnA5cHZNSkllblRkVHhyQmZ3MDNw?oc=5)
+
+---
+
 ### [Basking receives US FDA fast-track designation for BB-031 in acute ischaemic stroke treatment - NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
 
 2026-12-03
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
+
+---
+
+### [Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
+
+2026-12-02
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
 
 ---
 
@@ -205,6 +237,22 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ
 2026-12-01
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
+
+---
+
+### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
+
+2026-11-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
+
+---
+
+### [Arnold Clavio reveals he suffered a hemorrhagic stroke, shares his realizations - GMA Network](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlh5TkM5X0xtSUtrYjJSbXltT3FCd1hpa3V0RmVIUm9vMHpxdFNxbWFjRHRLaFN2Vi12YXhkeEJTSVZiRzF1MHNTcVdhSmZuQVNBUTAyV3RqNlRDblVxMm9acmtVRmVJdGRzdUwxRXlMUERFNFRocDNzZ2JCTjFEdHZwODlTZkYyVkV2UDhrLThMMFVJbkVmdkd4ajRGdVF5dkJpa1JFR2owUmctcENnMzJnWTRWNEhYS1p6czdTQllnNlJPMXVYWWdxLTJPSlNqT0lJU2VR?oc=5)
+
+2026-11-30
+
+Source: [GMA Network](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlh5TkM5X0xtSUtrYjJSbXltT3FCd1hpa3V0RmVIUm9vMHpxdFNxbWFjRHRLaFN2Vi12YXhkeEJTSVZiRzF1MHNTcVdhSmZuQVNBUTAyV3RqNlRDblVxMm9acmtVRmVJdGRzdUwxRXlMUERFNFRocDNzZ2JCTjFEdHZwODlTZkYyVkV2UDhrLThMMFVJbkVmdkd4ajRGdVF5dkJpa1JFR2owUmctcENnMzJnWTRWNEhYS1p6czdTQllnNlJPMXVYWWdxLTJPSlNqT0lJU2VR?oc=5)
 
 ---
 

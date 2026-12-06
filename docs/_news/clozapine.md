@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Clozapine?">
-<strong>Clozapine</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Clozapine</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li>Tourette syndrome</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>schizophreniform disorder</li>
-<li>bipolar disorder</li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [City lawyer SAMUEL OCHIENG celebrates 5 months of dating his voluptuous Kikuyu girlfriend WAITHERA - Confesses most of his relationships last 3 months because his bipolar (PHOTOs) - DAILY POST](https://news.google.com/rss/articles/CBMihwFBVV95cUxNam1kOFZCSU16cWxEamJLLTR2alo1eDYwWEYwdDU4dkxKNnRSRkg4cWt0N2NabTV4dGZoV2ozMGV1U1VvbTlrWmR6SmxpLW1hbzVqYzg1YjU5WHFwNGpDUzY1SzhPY0ZXX3JTMzJFTEJIT1BzclRhZG9mX0p2LVRxYmstakNSeWM?oc=5)
+
+2026-12-06 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [DAILY POST](https://news.google.com/rss/articles/CBMihwFBVV95cUxNam1kOFZCSU16cWxEamJLLTR2alo1eDYwWEYwdDU4dkxKNnRSRkg4cWt0N2NabTV4dGZoV2ozMGV1U1VvbTlrWmR6SmxpLW1hbzVqYzg1YjU5WHFwNGpDUzY1SzhPY0ZXX3JTMzJFTEJIT1BzclRhZG9mX0p2LVRxYmstakNSeWM?oc=5)
+
+---
+
+### [NDA vs INDIA alliance: Is Indian politics becoming bipolar, threatening future of regional parties? A look at 2027 Assembly Elections after passage of Delimitation Bill - News24 Bharat ek soch](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [News24Online](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+---
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
@@ -230,6 +250,16 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “clozapine” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTlZVFhuU2s3RkdId1lGQ2VzNXJWMFp5NS1QWUFqRGh5b0FOelA5OE9LQ3p0VEJDanJxbnRNRE5oNC1XTDBxZDNQUkN2NHk4UjgxeW9xWmNUVU1xR252VDhwOVo0Z2ZuMGlIb0RTa25RN3l6b2d6ZXBKbHdqaDJFb19jQWwwUHFScFEyWWVjZWxaMlo0QXlGMm1pc2JXVjJsc0ow?oc=5)
+
+---
+
+### [Bipolar Disorder Market to Reach US$ 6.39 Billion by 2033 at 2.7% CAGR | Persistence Market Research](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
+
+2026-12-01 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcy1CZmFKaWd3ZV9oblBwWVkxLURyRVBSUTJnVEdzTnRWWm1zTDdDVG1vNnlobTBaNWRwcWNKWnNYTV9wRGd3VlRsazcweUtNS3VUNE45MjRKeDZHS1laZzNFZmo1cmtHN25yR291c01xZzQ4MlJ4ekgzQUE0dkJ5ZVFVcDl5WEhxR3dxRVRDc2ExRnVjU0lxVldQS1BzczBD?oc=5)
 
 ---
 

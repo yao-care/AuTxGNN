@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer. 18 articles, 1 related drugs."
+description: "Health news about breast cancer. 28 articles, 1 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # breast cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer?">
-<strong>breast cancer</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>breast cancer</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (28)
+
+### [GLP-1 Safety in Breast Cancer Survivors: GI Events, Fracture, and Mortality - Targeted Oncology](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmtrc243TWRGdl9rQzAzODFXT3JpU0QybFNWQkY0bkhpU2JqVmg4LXZJck1lSFpEUGhaRUhSUzB3MDZmQXg1ZURmb2d5dVRSbzdkMUVjWDdlSDBQRWN1a1BLUHRhSERPYVFXcUlxUmM3bFJjQTdiMThkR0VxSDNXMUtlN1BUNEdv?oc=5)
+
+2026-12-06
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmtrc243TWRGdl9rQzAzODFXT3JpU0QybFNWQkY0bkhpU2JqVmg4LXZJck1lSFpEUGhaRUhSUzB3MDZmQXg1ZURmb2d5dVRSbzdkMUVjWDdlSDBQRWN1a1BLUHRhSERPYVFXcUlxUmM3bFJjQTdiMThkR0VxSDNXMUtlN1BUNEdv?oc=5)
+
+---
+
+### [Toulsie Ramtohul։ Discussion on Breast Cancer Treatment De-escalation and the Role of Cryoablation at MD Anderson](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrN3oxU3dSNWtoWlVJRy1TLVNTTVFZMHkxT29wQm1IczdNVDZVLWdYcWY1TUdURlE4ckR3SDNsNFpTcjZXSkdOT3l3X1UzVU4wczlQTFRWNllQSkVsdlY4eF90ZlBnVXZaeS0xUEpCdXBlLUIwS0ZHVw?oc=5)
+
+2026-12-06
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrN3oxU3dSNWtoWlVJRy1TLVNTTVFZMHkxT29wQm1IczdNVDZVLWdYcWY1TUdURlE4ckR3SDNsNFpTcjZXSkdOT3l3X1UzVU4wczlQTFRWNllQSkVsdlY4eF90ZlBnVXZaeS0xUEpCdXBlLUIwS0ZHVw?oc=5)
+
+---
+
+### [Life after breast cancer surgery is not incomplete: How a woman's own body tissue can rebuild the breast - The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOQVNnWEUyb1phQW8yTm5lLWJNT1lFQk5qTFdMVEc2MV85dnJyOFU0c1BiOUc1UWVYYkEtMEk0ZmVWemFSVVdqVGdIRU5RTTl2QWNQTFluVDF2VVVCTTA4ZVphYlh3VEtpUGVfckoxNEN2LW5iYkR3c3FWVjNnTDhURTR6TGoxS0ticHRPQmJ6X041d0xKcld6ekFUVDhLRVFNWWRTaEdEQUZtV0otVGR6ZHNCM3NFUVVIeTRCVjVzR0M4T1h0VDZkOW1IOFo4X1NrSzVJOVU4SWJyYkd2cXpEVjdSY0hjQzhDUF84VkR0Q1kycmhIR1F5MkMwUVFINHhobHJrUEtSbGxveEJ3SU9EcEtaOFBCd1c3NWJTMW9YYUJHWDdvNjY2UGphN3VsOWE1Qk9rN0pIUWk5d9IBvwJBVV95cUxPNFcydzBSVER3SDdWcWxqWjQweGtFbExWTFRoWHAyWkl1NThxM0gtYmVGX2kxenUtVzR5RXAwLVBPLXlOTFVTNmFKTGxuZTQ2STdGb28wNk9LSDlEeHBBWWR3NU5nT3V1Nlp6U0plMUNwWFU4MzBvVEU3TER3b0dOdzNxencwQ1NCbU16MldXbzJDN2JVYW16S1RKdVVPcmxBdU1FZkRHOXltSkxLMEQ3d0lDN2R0TksxdmhpSVlCTW1VVFROZFNDQjJuU1gwWFpWS1dCYTNDMHlmLXJ4aVVkSmJkYmhzNVNtQW1QaE5GMldLWjdCcjFnOGQ2TkQzcFhQX2NqeFVaSFhtMVA4NUM4MnNBZ0RrUThoMG1KczFhSWFWVmV5dTU2YmxGQXZnNG4yMW9lOE93U05seXpfbFFZ?oc=5)
+
+2026-12-06
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOQVNnWEUyb1phQW8yTm5lLWJNT1lFQk5qTFdMVEc2MV85dnJyOFU0c1BiOUc1UWVYYkEtMEk0ZmVWemFSVVdqVGdIRU5RTTl2QWNQTFluVDF2VVVCTTA4ZVphYlh3VEtpUGVfckoxNEN2LW5iYkR3c3FWVjNnTDhURTR6TGoxS0ticHRPQmJ6X041d0xKcld6ekFUVDhLRVFNWWRTaEdEQUZtV0otVGR6ZHNCM3NFUVVIeTRCVjVzR0M4T1h0VDZkOW1IOFo4X1NrSzVJOVU4SWJyYkd2cXpEVjdSY0hjQzhDUF84VkR0Q1kycmhIR1F5MkMwUVFINHhobHJrUEtSbGxveEJ3SU9EcEtaOFBCd1c3NWJTMW9YYUJHWDdvNjY2UGphN3VsOWE1Qk9rN0pIUWk5d9IBvwJBVV95cUxPNFcydzBSVER3SDdWcWxqWjQweGtFbExWTFRoWHAyWkl1NThxM0gtYmVGX2kxenUtVzR5RXAwLVBPLXlOTFVTNmFKTGxuZTQ2STdGb28wNk9LSDlEeHBBWWR3NU5nT3V1Nlp6U0plMUNwWFU4MzBvVEU3TER3b0dOdzNxencwQ1NCbU16MldXbzJDN2JVYW16S1RKdVVPcmxBdU1FZkRHOXltSkxLMEQ3d0lDN2R0TksxdmhpSVlCTW1VVFROZFNDQjJuU1gwWFpWS1dCYTNDMHlmLXJ4aVVkSmJkYmhzNVNtQW1QaE5GMldLWjdCcjFnOGQ2TkQzcFhQX2NqeFVaSFhtMVA4NUM4MnNBZ0RrUThoMG1KczFhSWFWVmV5dTU2YmxGQXZnNG4yMW9lOE93U05seXpfbFFZ?oc=5)
+
+---
+
+### [Development of an accelerated HER2-positive breast cancer tumor model and testing the efficacy of SHP2 targeting with an active-site inhibitor](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rOEZXTDZ3Uzc4aTlOVzhheUZvSjNpZGlwWmxqelBzR2ZwMFI1SHVFZDNUNVR1Y3hFUEZXcXRiX1V2cGhNVFpHa29yNkNsN25ZNE90WDF6dlNGaGQ5ZmNn?oc=5)
+
+2026-12-06
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rOEZXTDZ3Uzc4aTlOVzhheUZvSjNpZGlwWmxqelBzR2ZwMFI1SHVFZDNUNVR1Y3hFUEZXcXRiX1V2cGhNVFpHa29yNkNsN25ZNE90WDF6dlNGaGQ5ZmNn?oc=5)
+
+---
+
+### [Breast Cancer Recurrence: GLP-1s, Hormone Therapy May Lower Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
+
+2026-12-06
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
+
+---
+
+### [Armando Orlandi: 5 Key Questions Shaping the Future of Breast Cancer Care at SABCS 2026](https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZW9WdTlqOEFMcmZ4VVJ5Qjg2MGVhakdFSk5SVWpLaW90dW5neUZLTlNnVnc1dmlYcVdGeW40T0E3c2RrVXhwYWFJd0N1dld3bUdkb29RbHM3Yy1CTkJjTHJfYjBLa2hHTmJyRjJjLWJNVTg?oc=5)
+
+2026-12-05
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZW9WdTlqOEFMcmZ4VVJ5Qjg2MGVhakdFSk5SVWpLaW90dW5neUZLTlNnVnc1dmlYcVdGeW40T0E3c2RrVXhwYWFJd0N1dld3bUdkb29RbHM3Yy1CTkJjTHJfYjBLa2hHTmJyRjJjLWJNVTg?oc=5)
+
+---
+
+### [Another delay means possible breast cancer risk for regional women - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFgzcE9SU3gwSUpWZmQxMmpWd3dDMmM3RVBxejBXRTlDNkQwaTA2SmFFaTJKZW82STQyV3RnM1EwSVB2a3l0UmtGbE56WWZjZVB4NmxsdTlnVjZVYUozNVozQktsN1JZZHdfdW00V3JWRFpralRvakw1MjF3bFlYMkJjZXlxSkIwTzNHaVJ1cEZGaE9WU2JMbkxWMGYzNmgy?oc=5)
+
+2026-12-05
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFgzcE9SU3gwSUpWZmQxMmpWd3dDMmM3RVBxejBXRTlDNkQwaTA2SmFFaTJKZW82STQyV3RnM1EwSVB2a3l0UmtGbE56WWZjZVB4NmxsdTlnVjZVYUozNVozQktsN1JZZHdfdW00V3JWRFpralRvakw1MjF3bFlYMkJjZXlxSkIwTzNHaVJ1cEZGaE9WU2JMbkxWMGYzNmgy?oc=5)
+
+---
+
+### [Two Common 'Forever Chemicals' Linked to Higher Risk of Aggressive Breast Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnhMaXJIMzQ3cktSdDdNcWQ0RVJoaFV4aUR6OXA0RTdYeVFkSjJJWXVNZDl6ZUpPYi01VmpHSTFOcVh6dDRuMnlYeGFURkloTjhHZXZXOFhycHBSaXk4QjRTZFBSZ3RyTFZqQVN5Y2hhdzNpTV8teHM4a3RPLVVoTk9hTzlBNjQ4d3F4eHM5b0FEdHQ1SVRZM0xSUjJ1Vlg3QWZRTWpMSEVNMVE?oc=5)
+
+2026-12-05
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnhMaXJIMzQ3cktSdDdNcWQ0RVJoaFV4aUR6OXA0RTdYeVFkSjJJWXVNZDl6ZUpPYi01VmpHSTFOcVh6dDRuMnlYeGFURkloTjhHZXZXOFhycHBSaXk4QjRTZFBSZ3RyTFZqQVN5Y2hhdzNpTV8teHM4a3RPLVVoTk9hTzlBNjQ4d3F4eHM5b0FEdHQ1SVRZM0xSUjJ1Vlg3QWZRTWpMSEVNMVE?oc=5)
+
+---
+
+### [Jenny's Story: Navigating the Emotional Impact After Treatment - Breast Cancer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjZBcUtoaTZwcWVJVmplT1dUQzV4c1ZiWFBoUmIwTzU4aHFfRXJDQVZxRTJheFlwTmp4MGxOZHYxdXU3d0RiaFBNamM5RmkzR1gxZjVMX25kSlRnU2VGQ3JNVlN5bGhyd005VXRTVVVFZWd4UHJiaHlFN1JvRmNUaHdVQk0?oc=5)
+
+2026-12-05
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjZBcUtoaTZwcWVJVmplT1dUQzV4c1ZiWFBoUmIwTzU4aHFfRXJDQVZxRTJheFlwTmp4MGxOZHYxdXU3d0RiaFBNamM5RmkzR1gxZjVMX25kSlRnU2VGQ3JNVlN5bGhyd005VXRTVVVFZWd4UHJiaHlFN1JvRmNUaHdVQk0?oc=5)
+
+---
+
+### [Exposure to fine particulate matter from wildfires may be associated with breast cancer risk - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JxWnM4NzNLVEdMSDJqbnM2NkFwMlVRZm9WMDlUb1ZpVzU2ZExmdHRoc19pOHBPaFhSVnNZSlRGZ0ZqamVzbHFWc19ldmlELVpXTmNEY3RZNmRtbmZXclVSeThPTzBCb0ctRmdMb3RYZDE2cVBXaTZUTVpubGtEcEh3Y0x6R1VXSTd1SjI4QQ?oc=5)
+
+2026-12-05
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0JxWnM4NzNLVEdMSDJqbnM2NkFwMlVRZm9WMDlUb1ZpVzU2ZExmdHRoc19pOHBPaFhSVnNZSlRGZ0ZqamVzbHFWc19ldmlELVpXTmNEY3RZNmRtbmZXclVSeThPTzBCb0ctRmdMb3RYZDE2cVBXaTZUTVpubGtEcEh3Y0x6R1VXSTd1SjI4QQ?oc=5)
+
+---
 
 ### [SABCS 2026 Preview: Key Breast Cancer Data to Watch - Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
 

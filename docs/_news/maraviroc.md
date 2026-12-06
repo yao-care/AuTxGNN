@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Development of an accelerated HER2-positive breast cancer tumor model and testing the efficacy of SHP2 targeting with an active-site inhibitor](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rOEZXTDZ3Uzc4aTlOVzhheUZvSjNpZGlwWmxqelBzR2ZwMFI1SHVFZDNUNVR1Y3hFUEZXcXRiX1V2cGhNVFpHa29yNkNsN25ZNE90WDF6dlNGaGQ5ZmNn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">HER2-positive breast cancer</span>
+
+<span class="news-basis">Link: “HER2-positive breast cancer” → predicted indication “HER2 positive breast carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rOEZXTDZ3Uzc4aTlOVzhheUZvSjNpZGlwWmxqelBzR2ZwMFI1SHVFZDNUNVR1Y3hFUEZXcXRiX1V2cGhNVFpHa29yNkNsN25ZNE90WDF6dlNGaGQ5ZmNn?oc=5)
+
+---
 
 ### [A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU5JaG1IVmNxbUh6cXp5bVJfMjhTUGNIVlBaUFZCQjN6eF9ibnlvY2M1TTFlVlc1U0M3SmowR0RGRXBVVndQNzZWUUhYUUtUV2p2RXFVd1ROMWMxNXhITllmdG9NZEhfLVBKc0hGOGxDMjZXSG1ndlFfQlFBU2pFNEM2aVpVU0RqWXZDR1ZrOENpLVBt?oc=5)
 

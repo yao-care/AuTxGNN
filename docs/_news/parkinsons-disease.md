@@ -1,0 +1,47 @@
+---
+layout: default
+title: "parkinson's disease (Parkinson's disease) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about parkinson's disease (Parkinson's disease). 1 articles, 2 related drugs."
+permalink: /news/parkinsons-disease/
+last_modified_at: 2026-12-06
+---
+
+# parkinson's disease (Parkinson's disease) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about parkinson's disease (Parkinson's disease)?">
+<strong>parkinson's disease (Parkinson's disease)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “parkinson's disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [Stephen Hung Admits to Having Parkinson's Disease, Reveals a Lifetime of Hardship in a Thousand-word Essay](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
+
+2026-12-06
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

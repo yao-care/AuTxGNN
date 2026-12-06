@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>thrombotic disease</li>
+<li class="indication-matched">thrombotic disease<span class="indication-tag">📰 blood clots</span></li>
 <li>nasal cavity disease</li>
 <li>laryngotracheitis</li>
 <li>tracheal disease</li>
@@ -38,7 +38,87 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (13)
+
+### [What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
+
+---
+
+### [Scientists spent 14 years asking why hibernating bears don't get deadly blood clots. Then the answer showed up in people too - A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
+
+---
+
+### [Vinod Kambli hospitalised in Thane after blood clots detected in his brain - Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
+
+---
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+---
+
+### [Circumstances of Jalen Hurts’s blood clots diagnosis to be reviewed by NFL, NFLPA - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
+
+---
+
+### [NFL and NFLPA launch independent investigation into handling of Jalen Hurts’ blood clots - American Football International](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYl9xWUtMSGgwQW5ncW9QQzdZN1JJWUozQm41cDJuSFFOSUNRLU4wRDNrSV85NFNsc2MtX3RHNzRfcWl6QkVKdlhvakZlbV8wMFJfM01WeTJOSG9VWUpoYkpuYnpWLUlqTDdib2ZsRVNIVWFSS1RKY0gzSTlpQ0t0YkFZRmsxbERGR0pGOWxybmVQdWRmaFZlSElqYl9Pel9BNmJrSy1KTHlhNjFhcENhbkd0aEQtandDSmVyb05oWlRfOWNGMjFHQkFxT2pab1nSAdQBQVVfeXFMTTRyTFRQWTJJT2FIUnM0a05uQmtjVU0xcU9XX3YyOGpUem43OGJmTDlkUzdfWm9PbFZRWXNfb2duclFWWG1RLXpUQ0JvSWNJb2xKeUpyTzZ5SWp1X2FtSkNQMXhsRlpRb3RuXzVsR1hJcmNzVnkzc0pTT2VWckVEMkR4aGtkWGxGWURIcmhtNXZVd3Z4c1Z2WVJrNFBhVFZHazRNVE04VHdtbWhJTjM0YS1fRGlwX2xvV1hEWVBVNXNjaXdaM1ZpX1BhZldWZ0JsT2Z2aWc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [American Football International](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYl9xWUtMSGgwQW5ncW9QQzdZN1JJWUozQm41cDJuSFFOSUNRLU4wRDNrSV85NFNsc2MtX3RHNzRfcWl6QkVKdlhvakZlbV8wMFJfM01WeTJOSG9VWUpoYkpuYnpWLUlqTDdib2ZsRVNIVWFSS1RKY0gzSTlpQ0t0YkFZRmsxbERGR0pGOWxybmVQdWRmaFZlSElqYl9Pel9BNmJrSy1KTHlhNjFhcENhbkd0aEQtandDSmVyb05oWlRfOWNGMjFHQkFxT2pab1nSAdQBQVVfeXFMTTRyTFRQWTJJT2FIUnM0a05uQmtjVU0xcU9XX3YyOGpUem43OGJmTDlkUzdfWm9PbFZRWXNfb2duclFWWG1RLXpUQ0JvSWNJb2xKeUpyTzZ5SWp1X2FtSkNQMXhsRlpRb3RuXzVsR1hJcmNzVnkzc0pTT2VWckVEMkR4aGtkWGxGWURIcmhtNXZVd3Z4c1Z2WVJrNFBhVFZHazRNVE04VHdtbWhJTjM0YS1fRGlwX2xvV1hEWVBVNXNjaXdaM1ZpX1BhZldWZ0JsT2Z2aWc?oc=5)
+
+---
+
+### [NFL, union launch probe into Jalen Hurts’ blood clots diagnosis](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Breitbart](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
+
+---
+
+### [Doctors weigh in as NFLPA, NFL launch review of Jalen Hurts' blood clots diagnosis - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5)
+
+---
 
 ### [Study explains how air pollution can trigger COPD airway inflammation - COPD News Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5)
 

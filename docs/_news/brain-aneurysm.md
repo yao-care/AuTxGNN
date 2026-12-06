@@ -3,7 +3,7 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 5 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 11 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (5)
+## Related News (11)
+
+### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
+
+2026-12-04
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
+
+---
+
+### [11-Year-Old Survives Brain Aneurysm at Nemours Hospital](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtCUHZKRFRoTVpSUDN1cGdsUmdmMnRUREhKM3M4TFZTRVRyVnd5Z2t4LTFrRWZseE1TajZBX0FPQlNUUUJpeUxoUlBsY2RSTEpRUm54VURMbnR1SU1MZzIzekl1MzJ6Q2Y5OTd6STlidjNEX3FFZXBaenFQd29jaDJaaW1rUm9raGtqODZ4MUR1SGNUQmlGMUhKZkpZWVpvdElSZ2R3eV9Z?oc=5)
+
+2026-12-04
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dJaGtCUHZKRFRoTVpSUDN1cGdsUmdmMnRUREhKM3M4TFZTRVRyVnd5Z2t4LTFrRWZseE1TajZBX0FPQlNUUUJpeUxoUlBsY2RSTEpRUm54VURMbnR1SU1MZzIzekl1MzJ6Q2Y5OTd6STlidjNEX3FFZXBaenFQd29jaDJaaW1rUm9raGtqODZ4MUR1SGNUQmlGMUhKZkpZWVpvdElSZ2R3eV9Z?oc=5)
+
+---
 
 ### [Smoking Linked to Higher Risk of Brain Aneurysm](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGpsVDhsRFN2TkpZY3VJMzJZNGh3Qk9XWWRXLU9nYld2NTNGVTdNNTVxUFZDZ0RHOEZicnBySkhNakstN242WG1vQm5uQTFPSjFWV1Zja1VOcXlpMFVueXFEcFl1eE91YjFXb0toNVQzTVFldzhvSzBSS2NCc1hwMWNtVFhTM1U?oc=5)
 
@@ -48,11 +64,43 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 
 ---
 
+### [Penélope Cruz opens up about brain aneurysm scare - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+2026-12-02
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+---
+
+### [Penélope Cruz opens up about brain aneurysm scare - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
+
+2026-12-02
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5)
+
+---
+
+### [Penélope Cruz Reveals She Was 'Diagnosed' With A Brain Aneurysm - Ireland's Classic Hits Radio](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQ1djb2pCVk0wMzIyZGFJRU9RMFZNTlNlYzl1R3lVQXdkOWJyeHVnT1BDUkNIR1NoQUh0azlBSkVyOW9kclktbUdMM2NlQUJXazF0RDBIQVlUeWNXTEtVajk2QTZ2ekp0ZFE1dnVmbmtCNEc5MnlNeVpMekxidw?oc=5)
+
+2026-12-02
+
+Source: [Ireland's Classic Hits Radio](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQ1djb2pCVk0wMzIyZGFJRU9RMFZNTlNlYzl1R3lVQXdkOWJyeHVnT1BDUkNIR1NoQUh0azlBSkVyOW9kclktbUdMM2NlQUJXazF0RDBIQVlUeWNXTEtVajk2QTZ2ekp0ZFE1dnVmbmtCNEc5MnlNeVpMekxidw?oc=5)
+
+---
+
 ### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
 
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
+
+---
+
+### [In 2023, a rare brain aneurysm nearly killed her. Now, she’s taking on a marathon](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanNUYXdXbm83SF82T1J6SHdXTmJ6c3FicnpBVG1TZVZ3YUVCUDJMWERTeUlkczRMR3VMMGJaYmtBSGs3UmgwOUhvU0Z0YmRhd3lxdG1mVWxqZzNTUVFhN0ZUQnVnR2lwWENDV3dfUDRMYU9kLUFrTUpVWFk4UWlsQVN3R2Y4SU5GN1dBdDVLN2l6TjVYcXlVdnBERFlhb1dKYkZuUHpJQnZqNGhScUo1dW9xZTVpUzF2T212MHhMMUhTMHhQYmMyX0NGaDg4RmJiQ2VR?oc=5)
+
+2026-12-02
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanNUYXdXbm83SF82T1J6SHdXTmJ6c3FicnpBVG1TZVZ3YUVCUDJMWERTeUlkczRMR3VMMGJaYmtBSGs3UmgwOUhvU0Z0YmRhd3lxdG1mVWxqZzNTUVFhN0ZUQnVnR2lwWENDV3dfUDRMYU9kLUFrTUpVWFk4UWlsQVN3R2Y4SU5GN1dBdDVLN2l6TjVYcXlVdnBERFlhb1dKYkZuUHpJQnZqNGhScUo1dW9xZTVpUzF2T212MHhMMUhTMHhQYmMyX0NGaDg4RmJiQ2VR?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Mannitol?">
-<strong>Mannitol</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Mannitol</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Mannitol with the latest hea
 <p><a href="{{ '/drugs/mannitol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
 
@@ -110,6 +110,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQO
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
+
+---
+
+### [Left Thoracic Erector Spinae Block Lowers Blood Pressure While Preserving Myocardial Function](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1rdjlWZW9ZUUQ2V3ppbkFJUEpiVjE0VEJYX0hrWmhBand3N1BuOG5Zajh2eXFRN29kT1p5bmFfZmZUN2JXa1Z1dlZReUM1dE9DaEtPaTJWY1RSS0xZWm9iY3dCU25hWDEzZTFOTEp2X3ZkZkZKY3VhSUg1Q1I4UUhTcmJmaVk1aVhJTnlDWGhHY01uTHZfX0JvUGxtV0xxSk5heDZDaURka29UM0tfN3VDM0kzdXZRdXc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1rdjlWZW9ZUUQ2V3ppbkFJUEpiVjE0VEJYX0hrWmhBand3N1BuOG5Zajh2eXFRN29kT1p5bmFfZmZUN2JXa1Z1dlZReUM1dE9DaEtPaTJWY1RSS0xZWm9iY3dCU25hWDEzZTFOTEp2X3ZkZkZKY3VhSUg1Q1I4UUhTcmJmaVk1aVhJTnlDWGhHY01uTHZfX0JvUGxtV0xxSk5heDZDaURka29UM0tfN3VDM0kzdXZRdXc?oc=5)
 
 ---
 

@@ -27,7 +27,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "cardiomyopathy News",
+      "count": 2
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -37,11 +42,6 @@
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "hypertrophic cardiomyopathy News",
-      "count": 1
-    },
-    {
-      "url": "/news/cardiomyopathy/",
-      "title": "cardiomyopathy News",
       "count": 1
     }
   ],
@@ -55,6 +55,18 @@
       "url": "/news/colorectal-cancer/",
       "title": "colorectal cancer News",
       "count": 1
+    }
+  ],
+  "/drugs/alectinib/": [
+    {
+      "url": "/news/alectinib/",
+      "title": "Alectinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
     }
   ],
   "/drugs/allopurinol/": [
@@ -109,12 +121,17 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
     }
   ],
   "/drugs/anakinra/": [
@@ -145,12 +162,17 @@
     {
       "url": "/news/apomorphine/",
       "title": "Apomorphine News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
       "count": 6
+    },
+    {
+      "url": "/news/parkinsons-disease/",
+      "title": "parkinson's disease (Parkinson's disease) News",
+      "count": 1
     }
   ],
   "/drugs/aprepitant/": [
@@ -222,12 +244,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/atezolizumab/": [
@@ -252,6 +274,25 @@
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
       "count": 2
+    }
+  ],
+  "/drugs/atorvastatin/": [
+    {
+      "url": "/news/atorvastatin/",
+      "title": "Atorvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
+    }
+  ],
+  "/drugs/atropine/": [
+    {
+      "url": "/news/atropine/",
+      "title": "Atropine News",
+      "count": 1
     }
   ],
   "/drugs/avatrombopag/": [
@@ -384,6 +425,25 @@
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 8
+    }
+  ],
+  "/drugs/bisoprolol/": [
+    {
+      "url": "/news/bisoprolol/",
+      "title": "Bisoprolol News",
+      "count": 1
+    }
+  ],
+  "/drugs/brigatinib/": [
+    {
+      "url": "/news/brigatinib/",
+      "title": "Brigatinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
     }
   ],
   "/drugs/bromocriptine/": [
@@ -525,6 +585,18 @@
       "count": 2
     }
   ],
+  "/drugs/ceritinib/": [
+    {
+      "url": "/news/ceritinib/",
+      "title": "Ceritinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
+    }
+  ],
   "/drugs/chloramphenicol/": [
     {
       "url": "/news/chloramphenicol/",
@@ -585,7 +657,7 @@
     {
       "url": "/news/clonidine/",
       "title": "Clonidine News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -600,7 +672,7 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/glaucoma/",
@@ -639,12 +711,17 @@
     {
       "url": "/news/clozapine/",
       "title": "Clozapine News",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 14
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "bipolar (bipolar disorder) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -698,16 +775,28 @@
       "count": 2
     }
   ],
+  "/drugs/crizotinib/": [
+    {
+      "url": "/news/crizotinib/",
+      "title": "Crizotinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
+    }
+  ],
   "/drugs/cyclosporine/": [
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "intracranial aneurysm (brain aneurysm) News",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/cytarabine/": [
@@ -897,6 +986,11 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
+      "count": 6
+    },
+    {
+      "url": "/news/chronic-gingivitis/",
+      "title": "bleeding gums (chronic gingivitis) News",
       "count": 3
     },
     {
@@ -974,12 +1068,12 @@
     {
       "url": "/news/eplerenone/",
       "title": "Eplerenone News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/eribulin/": [
@@ -1017,12 +1111,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/fenfluramine/": [
@@ -1065,19 +1159,24 @@
     {
       "url": "/news/flecainide/",
       "title": "Flecainide News",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/stroke/",
       "title": "stroke News",
-      "count": 22
+      "count": 28
     }
   ],
   "/drugs/flucloxacillin/": [
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin News",
-      "count": 4
+      "count": 12
+    },
+    {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
@@ -1159,12 +1258,12 @@
     {
       "url": "/news/formaldehyde/",
       "title": "Formaldehyde News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/influenza/",
       "title": "influenza News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -1213,6 +1312,18 @@
       "count": 2
     }
   ],
+  "/drugs/gefitinib/": [
+    {
+      "url": "/news/gefitinib/",
+      "title": "Gefitinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
+    }
+  ],
   "/drugs/gilteritinib/": [
     {
       "url": "/news/gilteritinib/",
@@ -1222,6 +1333,13 @@
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Glucagon News",
       "count": 1
     }
   ],
@@ -1430,6 +1548,18 @@
       "count": 6
     }
   ],
+  "/drugs/larotrectinib/": [
+    {
+      "url": "/news/larotrectinib/",
+      "title": "Larotrectinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/her2-positive-breast-carcinoma/",
+      "title": "HER2-positive breast cancer (her2 positive breast carcinoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
@@ -1507,6 +1637,18 @@
       "count": 4
     }
   ],
+  "/drugs/lorlatinib/": [
+    {
+      "url": "/news/lorlatinib/",
+      "title": "Lorlatinib News",
+      "count": 3
+    },
+    {
+      "url": "/news/junctional-epidermolysis-bullosa/",
+      "title": "butterfly skin (junctional epidermolysis bullosa) News",
+      "count": 3
+    }
+  ],
   "/drugs/lumacaftor/": [
     {
       "url": "/news/lumacaftor/",
@@ -1523,24 +1665,29 @@
     {
       "url": "/news/mannitol/",
       "title": "Mannitol News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/maraviroc/": [
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
       "count": 2
+    },
+    {
+      "url": "/news/her2-positive-breast-carcinoma/",
+      "title": "HER2-positive breast cancer (her2 positive breast carcinoma) News",
+      "count": 1
     }
   ],
   "/drugs/melphalan/": [
@@ -1660,17 +1807,17 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil News",
-      "count": 15
+      "count": 16
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 8
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
-      "count": 7
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -1740,11 +1887,18 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/psoriasis/",
-      "title": "psoriasis News",
+      "title": "skin condition (psoriasis) News",
+      "count": 3
+    }
+  ],
+  "/drugs/nebivolol/": [
+    {
+      "url": "/news/nebivolol/",
+      "title": "Nebivolol News",
       "count": 1
     }
   ],
@@ -1752,7 +1906,7 @@
     {
       "url": "/news/nicorandil/",
       "title": "Nicorandil News",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1767,7 +1921,7 @@
     {
       "url": "/news/coronary-artery-disease/",
       "title": "heart disease (coronary artery disease) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/nicotine/": [
@@ -1847,6 +2001,18 @@
       "count": 2
     }
   ],
+  "/drugs/ocrelizumab/": [
+    {
+      "url": "/news/ocrelizumab/",
+      "title": "Ocrelizumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/her2-positive-breast-carcinoma/",
+      "title": "HER2-positive breast cancer (her2 positive breast carcinoma) News",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
@@ -1922,6 +2088,18 @@
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
       "count": 6
+    }
+  ],
+  "/drugs/palbociclib/": [
+    {
+      "url": "/news/palbociclib/",
+      "title": "Palbociclib News",
+      "count": 8
+    },
+    {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 8
     }
   ],
   "/drugs/paliperidone/": [
@@ -2195,12 +2373,17 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 2
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
     }
   ],
   "/drugs/ranitidine/": [
@@ -2255,12 +2438,12 @@
     {
       "url": "/news/ribociclib/",
       "title": "Ribociclib News",
-      "count": 22
+      "count": 32
     },
     {
       "url": "/news/breast-cancer/",
       "title": "breast cancer News",
-      "count": 18
+      "count": 28
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -2364,11 +2547,23 @@
       "count": 7
     }
   ],
+  "/drugs/rosuvastatin/": [
+    {
+      "url": "/news/rosuvastatin/",
+      "title": "Rosuvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
+    }
+  ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2379,6 +2574,11 @@
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
       "count": 6
+    },
+    {
+      "url": "/news/parkinsons-disease/",
+      "title": "parkinson's disease (Parkinson's disease) News",
+      "count": 1
     }
   ],
   "/drugs/roxithromycin/": [
@@ -2441,6 +2641,18 @@
       "count": 6
     }
   ],
+  "/drugs/simvastatin/": [
+    {
+      "url": "/news/simvastatin/",
+      "title": "Simvastatin News",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
+    }
+  ],
   "/drugs/sirolimus/": [
     {
       "url": "/news/sirolimus/",
@@ -2500,12 +2712,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 2
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/brain-stem-infarction/",
+      "title": "brainstem stroke (brain stem infarction) News",
+      "count": 1
     }
   ],
   "/drugs/tezacaftor/": [
@@ -2524,7 +2741,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 5
+      "count": 13
+    },
+    {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 8
     },
     {
       "url": "/news/chronic-obstructive-pulmonary-disease/",
@@ -2620,12 +2842,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/glaucoma/",
@@ -2727,6 +2949,18 @@
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
       "count": 5
+    }
+  ],
+  "/drugs/warfarin/": [
+    {
+      "url": "/news/warfarin/",
+      "title": "Warfarin News",
+      "count": 8
+    },
+    {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 8
     }
   ],
   "/drugs/zanubrutinib/": [

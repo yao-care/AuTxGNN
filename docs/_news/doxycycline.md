@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,43 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li>Chagas cardiomyopathy</li>
 <li>infection-related hemolytic uremic syndrome</li>
 <li>exposure keratitis</li>
-<li>chronic gingivitis</li>
+<li class="indication-matched">chronic gingivitis<span class="indication-tag">📰 bleeding gums</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+---
+
+### [Bleeding gums may be a sign of a deficiency of this vitamin - World Today News - Bota Sot](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmxGQ0JSREw2YzhDamFpcnBMcC1KckdMSnVLZFlhMEdBeU52aUJxSk80OWc4QVhYS25RdVc2Ry16YWx3VVV2cjNmZzhLZmFhVTJPUzVESzBuYnNmWUNQVWdsd05iSTFJcnhLY3hfalMxUUVCckZHNkJvZC0wNWtFMUQxNDZhcDIzdE5CSWJFdWdheG5GSjJoX1d3RHpUcTJTTGdWZDlQeUJVM1FMZ0pKdjdfWk5fWUtBc3haWlo2N1duNG9sZG85Vnc0ZGxUOUU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Bota Sot](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmxGQ0JSREw2YzhDamFpcnBMcC1KckdMSnVLZFlhMEdBeU52aUJxSk80OWc4QVhYS25RdVc2Ry16YWx3VVV2cjNmZzhLZmFhVTJPUzVESzBuYnNmWUNQVWdsd05iSTFJcnhLY3hfalMxUUVCckZHNkJvZC0wNWtFMUQxNDZhcDIzdE5CSWJFdWdheG5GSjJoX1d3RHpUcTJTTGdWZDlQeUJVM1FMZ0pKdjdfWk5fWUtBc3haWlo2N1duNG9sZG85Vnc0ZGxUOUU?oc=5)
+
+---
+
+### [Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
+
+---
 
 ### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
