@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nicorandil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Nicorandil?">
-<strong>Nicorandil</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Nicorandil</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,153 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li>osteoarthritis</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (18)
+
+### [Apollo Launches Low-Dose Radiation Therapy For Arthritis - Deccan Chronicle](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFBzTVpDV3MyVlhXMDJ5TFBVOUVGdTVFalZpTEg3S3pUNjZ0MmFJQ3ZFY3Utb21HT3ZMQkhJN3Q2VjdxQXdyaFdTajNHTS1WcW9oTWtfNk91WlVEbU1SUC0tVzdwZC0tMi1nWGI3RW9pU0ZfMVRkYzZmVzIyRnVvQ2M1a01NWmZvNmtKU2c3RWpvZGQxUFBlOXlyZVFab0NKRzBTUkRsSkZCTVhsS0dPVXVUbnJFYlBabDFLNjd0Y9IBxAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFBzTVpDV3MyVlhXMDJ5TFBVOUVGdTVFalZpTEg3S3pUNjZ0MmFJQ3ZFY3Utb21HT3ZMQkhJN3Q2VjdxQXdyaFdTajNHTS1WcW9oTWtfNk91WlVEbU1SUC0tVzdwZC0tMi1nWGI3RW9pU0ZfMVRkYzZmVzIyRnVvQ2M1a01NWmZvNmtKU2c3RWpvZGQxUFBlOXlyZVFab0NKRzBTUkRsSkZCTVhsS0dPVXVUbnJFYlBabDFLNjd0Y9IBxAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf?oc=5)
+
+---
+
+### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+---
+
+### [Ohio State Wexner Debuts New Thumb Arthritis Implant](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
+
+---
+
+### [Arthritis Foundation hosts Jingle Bell Run for research and support](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
+
+---
+
+### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
+
+---
+
+### [Ronnie Wood gives update on Keith Richards' arthritis battle - Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
+
+---
+
+### [5-year-old arthritis patient to be honored at Jingle Bell Run - News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
+
+---
+
+### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
+
+---
+
+### [New thumb joint implant offers relief from painful thumb arthritis](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [WKYC](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
+
+---
+
+### [Thea Hail Explains Why She Turned Down Alopecia Treatment Despite Potential Hair Regrowth - Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
+
+---
+
+### [Assessing Alopecia Areata Severity in Practice Beyond the SALT Score](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
+
+---
+
+### [Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
+
+---
+
+### [Ritlecitinib for severe alopecia areata: real-world prescribing and treatment outcomes - Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
+
+---
+
+### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
 
 ### [Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
 
@@ -47,6 +187,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
+
+---
+
+### [Angina Market Outlook Analyzes Industry Expansion and Emerging Market Opportunities](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTUxS2Nfc1E5REY0Z0RYUTBIZ3ZFNGxZQl9GcWIzaFdEMTNfdnNuVS1INmdBUENYaThyZW1kOFJHNVh2azU1SjI2X2pnal9HbW1qYUxneGpUb1hkalNEZnFzcGw1bUJndjF5RVZxdnFMc3N2UnBIN3ltTHYwWDR6Rk52bENtQzk2R1FpbnFwYmNGNlBvaEVOT0lCMXVfdEk?oc=5)
+
+2026-12-01 <span class="news-indication-tag">angina</span>
+
+<span class="news-basis">Link: “angina” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTUxS2Nfc1E5REY0Z0RYUTBIZ3ZFNGxZQl9GcWIzaFdEMTNfdnNuVS1INmdBUENYaThyZW1kOFJHNVh2azU1SjI2X2pnal9HbW1qYUxneGpUb1hkalNEZnFzcGw1bUJndjF5RVZxdnFMc3N2UnBIN3ltTHYwWDR6Rk52bENtQzk2R1FpbnFwYmNGNlBvaEVOT0lCMXVfdEk?oc=5)
 
 ---
 

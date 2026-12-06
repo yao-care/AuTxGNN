@@ -1,16 +1,196 @@
 ---
-layout: id_redirect
-permalink: /news/tocilizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tocilizumab News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Tocilizumab. 5 predicted indications."
+permalink: /news/tocilizumab/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tocilizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/tocilizumab/">
-<script>location="/drugs/tocilizumab/"</script>
-<a href="/drugs/tocilizumab/">/drugs/tocilizumab/</a>
-</html>
+
+# Tocilizumab News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Tocilizumab?">
+<strong>Tocilizumab</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Tocilizumab with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L3</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
+<li>hypermobility of coccyx</li>
+<li>inflammatory spondylopathy</li>
+<li>Kummell disease</li>
+<li>vertebral disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (11)
+
+### [Apollo Launches Low-Dose Radiation Therapy For Arthritis - Deccan Chronicle](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFBzTVpDV3MyVlhXMDJ5TFBVOUVGdTVFalZpTEg3S3pUNjZ0MmFJQ3ZFY3Utb21HT3ZMQkhJN3Q2VjdxQXdyaFdTajNHTS1WcW9oTWtfNk91WlVEbU1SUC0tVzdwZC0tMi1nWGI3RW9pU0ZfMVRkYzZmVzIyRnVvQ2M1a01NWmZvNmtKU2c3RWpvZGQxUFBlOXlyZVFab0NKRzBTUkRsSkZCTVhsS0dPVXVUbnJFYlBabDFLNjd0Y9IBxAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFBzTVpDV3MyVlhXMDJ5TFBVOUVGdTVFalZpTEg3S3pUNjZ0MmFJQ3ZFY3Utb21HT3ZMQkhJN3Q2VjdxQXdyaFdTajNHTS1WcW9oTWtfNk91WlVEbU1SUC0tVzdwZC0tMi1nWGI3RW9pU0ZfMVRkYzZmVzIyRnVvQ2M1a01NWmZvNmtKU2c3RWpvZGQxUFBlOXlyZVFab0NKRzBTUkRsSkZCTVhsS0dPVXVUbnJFYlBabDFLNjd0Y9IBxAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf?oc=5)
+
+---
+
+### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
+
+---
+
+### [Ohio State Wexner Debuts New Thumb Arthritis Implant](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
+
+---
+
+### [Arthritis Foundation hosts Jingle Bell Run for research and support](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
+
+---
+
+### [Ronnie Wood gives update on Keith Richards' arthritis battle - Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
+
+---
+
+### [5-year-old arthritis patient to be honored at Jingle Bell Run - News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
+
+---
+
+### [New thumb joint implant offers relief from painful thumb arthritis](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [WKYC](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
+
+---
+
+### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
+
+### [Applying 2026 Guidance to Axial Spondyloarthritis Care - Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+---
+
+### [What’s Changing in Axial Spondyloarthritis Management - Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
+
+---
+
+### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

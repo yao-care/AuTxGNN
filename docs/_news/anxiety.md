@@ -3,9 +3,9 @@ layout: default
 title: "nervousness (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nervousness (anxiety). 1 articles, 7 related drugs."
+description: "Health news about nervousness (anxiety). 2 articles, 7 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # nervousness (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about nervousness (anxiety)?">
-<strong>nervousness (anxiety)</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>nervousness (anxiety)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “nervousness” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+2026-12-05
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+---
 
 ### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
 

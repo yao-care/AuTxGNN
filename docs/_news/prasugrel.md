@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Prasugrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Prasugrel?">
-<strong>Prasugrel</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Prasugrel</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQW
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
+
+---
+
+### [The efficacy and safety of ticagrelor and prasugrel versus clopidogrel in post-PCI dual antiplatelet therapy in chronic coronary syndrome: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Prasugrel</span> <span class="news-drug-tag">Ticagrelor</span>
+
+<span class="news-basis">Link: “prasugrel” → the news mentions this drug</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcnNOeGpjX3BUU19nNGxzUW9CX2dGM2UtZC1sTzMxVHRfRF8xS295cE5aZFJpVnZlcU44T3Q0dE9UcmEtNHFLLTUtWHVqSmlEd2tEaXozLVlMRzhwbFM4UDV4SlMxMFVscUNTaUVmcTNmRFkxa05XenFrMVJXa1hwMFJkTHBFdDF2QjI5YVF3SE9ESFM0VHBNWjNxQ0VnVjR0blladVduSEcwVWJWZ0NSd3U1anVUTElqcXpiRkZack8tczljTEJxWUdZUFpfNk42YjFna2o0dw?oc=5)
 
 ---
 
