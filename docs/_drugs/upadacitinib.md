@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 761
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Upadacitinib"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
 description: "Upadacitinib: predicted new indication Colobomatous microphthalmia-rhizomelic dysplasia syndrome (evidence level L5). In Australia: at least 20 PBS items"
@@ -97,7 +97,7 @@ Currently no related literature available.
 | 13350P | Rinvoq | Upadacitinib | Tablet 15 mg | Valid |
 | 13746L | Rinvoq | Upadacitinib | Tablet 30 mg | Valid |
 
-The table shows 20 of 25 PBS items for this ingredient in these data (items on the current PBS Schedule first).
+The table shows 20 of 26 PBS items for this ingredient in these data (items on the current PBS Schedule first).
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

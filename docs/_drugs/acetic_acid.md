@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 20
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Acetic Acid: predicted new indication Post-bacterial disorder (evidence level L5). Approved use: Otitis externa"
 monitor_inn: "Acetic acid"
 predicted_indications: ["post-bacterial disorder", "postinfectious vasculitis", "post-infectious syndrome", "Chagas cardiomyopathy", "infective urethral stricture", "infection-related hemolytic uremic syndrome", "drug-induced osteoporosis", "pityriasis simplex", "tinea corporis"]
@@ -50,8 +50,8 @@ The prediction rests on model output alone.
 | Predicted New Indication | Post-bacterial disorder |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (4 of 4 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 4 (valid: 4) |
+| Australia Market Status | Listed on the PBS Schedule (3 of 4 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 4 (valid: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -103,7 +103,7 @@ One further retrieved paper (PMID 30941788) is an analytical chemistry study unr
 | 101H | – | Acetic Acid (33 per cent) | – | Valid |
 | 102J | – | Acetic Acid (6 per cent) | – | Valid |
 | 710J | – | Acetic Acid Glacial BP | – | Valid |
-| 4434J | Aci-Jel | acetic acid + oxyquinoline + ricinoleic acid | Vaginal jelly 7.5 mg-9.4 mg-250 micrograms per g (0.75%-0.94%-0.025%), 100 g | Valid |
+| 4434J | Aci-Jel | acetic acid + oxyquinoline + ricinoleic acid | Vaginal jelly 7.5 mg-9.4 mg-250 micrograms per g (0.75%-0.94%-0.025%), 100 g | No longer listed on the PBS Schedule |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Benzylpenicillin"
 predicted_indications: ["pericoronitis", "gingival recession", "canker sore", "ulcerative stomatitis", "denture stomatitis", "chemotherapy-induced oral mucositis", "leukoplakia of gingiva"]
-last_modified_at: 2026-11-24
-description: "Benzylpenicillin: predicted new indication pericoronitis (evidence level L5). In Australia: 6 PBS items (6 currently listed)"
+last_modified_at: 2026-12-07
+description: "Benzylpenicillin: predicted new indication pericoronitis (evidence level L5). In Australia: 8 PBS items (8 currently listed)"
 ---
 
 # Benzylpenicillin
@@ -48,8 +48,8 @@ Benzylpenicillin is a penicillin-class antibiotic given by injection. The TxGNN 
 | Predicted New Indication | pericoronitis |
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (6 of 6 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 6 (valid: 6) |
+| Australia Market Status | Listed on the PBS Schedule (8 of 8 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 8 (valid: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -78,6 +78,8 @@ Currently no related literature available.
 | 3399X | BenPen | Benzylpenicillin | Powder for injection 3 g (as sodium) | Valid |
 | 3486L | BenPen | Benzylpenicillin | Powder for injection 600 mg (as sodium) | Valid |
 | 3487M | BenPen | Benzylpenicillin | Powder for injection 3 g (as sodium) | Valid |
+| 15723M | PEN G Sandoz | Benzylpenicillin | Powder for injection 3 g (as sodium) | Valid |
+| 15734D | PEN G Sandoz | Benzylpenicillin | Powder for injection 3 g (as sodium) | Valid |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Cyclosporine: predicted new indication granulomatous disease, chronic, autosomal recessive (evidence level L5). In Australia: at least 20 PBS items"
 ---
 
@@ -48,7 +48,7 @@ Cyclosporine is a calcineurin inhibitor immunosuppressant. The TxGNN model predi
 | Predicted New Indication | granulomatous disease, chronic, autosomal recessive |
 | TxGNN Prediction Score | 0.9968 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (at least 20 items) – TGA (ARTG) registration status is not included in this data |
+| Australia Market Status | Listed on the PBS Schedule (at least 19 items) – TGA (ARTG) registration status is not included in this data |
 | Number of PBS Items | at least 20 |
 | Recommended Decision | Hold |
 
@@ -70,7 +70,6 @@ The single publication linked to this prediction reports survival after sibling 
 
 | PBS Item Code | Product Name | Ingredients | Dosage Form | Status |
 |------|------|------|------|------|
-| 5631J | Sandimmun | Ciclosporin | Solution concentrate for I.V. infusion 50 mg in 1 mL | Valid |
 | 5632K | Neoral 10 | Ciclosporin | Capsule 10 mg | Valid |
 | 12663L | Ikervis | Ciclosporin | Eye drops 1 mg per mL, single dose units 0.3 mL, 30 | Valid |
 | 13284E | Cequa | Ciclosporin | Eye drops 900 micrograms per mL, single dose units 0.25 mL, 60 | Valid |
@@ -90,6 +89,7 @@ The single publication linked to this prediction reports survival after sibling 
 | 15665L | Neoral 25 | Ciclosporin | Capsule 25 mg | Valid |
 | 15666M | Neoral 25 | Ciclosporin | Capsule 25 mg | Valid |
 | 15677D | Neoral 100 | Ciclosporin | Capsule 100 mg | Valid |
+| 5631J | Sandimmun | Ciclosporin | Solution concentrate for I.V. infusion 50 mg in 1 mL | No longer listed on the PBS Schedule |
 
 The table shows 20 of 35 PBS items for this ingredient in these data (items on the current PBS Schedule first).
 

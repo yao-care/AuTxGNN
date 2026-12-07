@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 245
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Eltrombopag"
 predicted_indications: ["HIV infectious disease"]
-description: "Eltrombopag: predicted new indication HIV infectious disease (evidence level L5). In Australia: 16 PBS items (16 currently listed)"
+description: "Eltrombopag: predicted new indication HIV infectious disease (evidence level L5). In Australia: at least 20 PBS items"
 ---
 
 # Eltrombopag
@@ -48,8 +48,8 @@ Eltrombopag is an oral thrombopoietin receptor (TPO-R) agonist marketed in Austr
 | Predicted New Indication | HIV infectious disease |
 | TxGNN Prediction Score | 0.9926 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (16 of 16 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 16 (valid: 16) |
+| Australia Market Status | Listed on the PBS Schedule (at least 20 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -101,6 +101,12 @@ One laboratory screen of approved drugs (PMID 32977702) suggests eltrombopag mig
 | 14136B | Revolade | Eltrombopag | Tablet 25 mg (as olamine) | Valid |
 | 14143J | Revolade | Eltrombopag | Tablet 50 mg (as olamine) | Valid |
 | 14144K | Revolade | Eltrombopag | Tablet 25 mg (as olamine) | Valid |
+| 15712Y | Revolade | Eltrombopag | Tablet 75 mg (as olamine) | Valid |
+| 15713B | Revolade | Eltrombopag | Tablet 75 mg (as olamine) | Valid |
+| 15724N | Revolade | Eltrombopag | Tablet 75 mg (as olamine) | Valid |
+| 15725P | Revolade | Eltrombopag | Tablet 75 mg (as olamine) | Valid |
+
+The table shows 20 of 24 PBS items for this ingredient in these data (items on the current PBS Schedule first).
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

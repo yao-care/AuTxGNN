@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 469
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Methylphenidate"
 predicted_indications: ["faciodigitogenital syndrome", "chondromyxoid fibroma", "specific developmental disorder", "dysthymic disorder"]
-description: "Methylphenidate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Australia: 15 PBS items (15 currently listed)"
+description: "Methylphenidate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Australia: 15 PBS items (13 currently listed)"
 ---
 
 # Methylphenidate
@@ -51,8 +51,8 @@ The TxGNN model ranks **faciodigitogenital syndrome** as its top predicted new i
 | Predicted New Indication | Faciodigitogenital syndrome |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (15 of 15 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 15 (valid: 15) |
+| Australia Market Status | Listed on the PBS Schedule (13 of 15 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 15 (valid: 13) |
 | Recommended Decision | Hold |
 
 ---
@@ -128,8 +128,8 @@ The publications below were retrieved for other predicted indications, with tric
 | 14857Y | Concerta (Switzerland) | Methylphenidate | Tablet containing methylphenidate hydrochloride 18 mg (extended release) Concerta (Switzerland) (S19A) | Valid |
 | 14862F | Concerta (Switzerland) | Methylphenidate | Tablet containing methylphenidate hydrochloride 36 mg (extended release) Concerta (Switzerland) (S19A) | Valid |
 | 14871Q | Concerta (Switzerland) | Methylphenidate | Tablet containing methylphenidate hydrochloride 54 mg (extended release) Concerta (Switzerland) (S19A) | Valid |
-| 15169J | Atenza (Spain) | Methylphenidate | Tablet containing methylphenidate hydrochloride 27 mg (modified release) (Spain) (S19A) | Valid |
-| 15198X | Atenza (Spain) | Methylphenidate | Tablet containing methylphenidate hydrochloride 54 mg (modified release) (Spain) (S19A) | Valid |
+| 15169J | Atenza (Spain) | Methylphenidate | Tablet containing methylphenidate hydrochloride 27 mg (modified release) (Spain) (S19A) | No longer listed on the PBS Schedule |
+| 15198X | Atenza (Spain) | Methylphenidate | Tablet containing methylphenidate hydrochloride 54 mg (modified release) (Spain) (S19A) | No longer listed on the PBS Schedule |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

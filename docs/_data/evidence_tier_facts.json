@@ -8,7 +8,7 @@
   },
   "with_current": 41,
   "none_current": 0,
-  "without_data": 7,
+  "without_data": 8,
   "with_reviews": 40,
   "rows": [
    {
@@ -170,8 +170,8 @@
     "u": "/drugs/clozapine/",
     "l": "L2",
     "i": "manic bipolar affective disorder",
-    "lt": 18,
-    "lv": 18,
+    "lt": 0,
+    "lv": 20,
     "r": 0,
     "rs": "",
     "x": 0
@@ -1050,8 +1050,8 @@
     "u": "/drugs/progesterone/",
     "l": "L4",
     "i": "breast fibrocystic disease",
-    "lt": 11,
-    "lv": 11,
+    "lt": 12,
+    "lv": 12,
     "r": 2,
     "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
@@ -1228,7 +1228,7 @@
   },
   "with_current": 482,
   "none_current": 2,
-  "without_data": 44,
+  "without_data": 45,
   "with_reviews": 456,
   "rows": [
    {
@@ -1331,17 +1331,6 @@
     "x": 0
    },
    {
-    "t": "Cyclosporine",
-    "u": "/drugs/cyclosporine/",
-    "l": "L5",
-    "i": "granulomatous disease, chronic, autosomal recessive",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "Corrected: dosage forms updated to the current PBS Schedule",
-    "x": 0
-   },
-   {
     "t": "Deferasirox",
     "u": "/drugs/deferasirox/",
     "l": "L5",
@@ -1372,6 +1361,17 @@
     "lv": 20,
     "r": 2,
     "rs": "„This is a single-ingredient product and its licence status is valid“ → „The PBS items in the table above are…",
+    "x": 0
+   },
+   {
+    "t": "Eltrombopag",
+    "u": "/drugs/eltrombopag/",
+    "l": "L5",
+    "i": "HIV infectious disease",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -1727,6 +1727,17 @@
     "x": 0
    },
    {
+    "t": "Cyclosporine",
+    "u": "/drugs/cyclosporine/",
+    "l": "L5",
+    "i": "granulomatous disease, chronic, autosomal recessive",
+    "lt": 0,
+    "lv": 19,
+    "r": 3,
+    "rs": "Corrected: dosage forms updated to the current PBS Schedule",
+    "x": 0
+   },
+   {
     "t": "Etanercept",
     "u": "/drugs/etanercept/",
     "l": "L5",
@@ -1826,6 +1837,17 @@
     "x": 0
    },
    {
+    "t": "Isoleucine",
+    "u": "/drugs/isoleucine/",
+    "l": "L5",
+    "i": "gastroparesis (disease)",
+    "lt": 17,
+    "lv": 17,
+    "r": 1,
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
+    "x": 0
+   },
+   {
     "t": "Rivaroxaban",
     "u": "/drugs/rivaroxaban/",
     "l": "L5",
@@ -1837,17 +1859,6 @@
     "x": 0
    },
    {
-    "t": "Venetoclax",
-    "u": "/drugs/venetoclax/",
-    "l": "L5",
-    "i": "Hodgkins lymphoma",
-    "lt": 17,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for venetoclax are not available in the data compiled for this report\"…",
-    "x": 0
-   },
-   {
     "t": "Desmopressin",
     "u": "/drugs/desmopressin/",
     "l": "L5",
@@ -1856,17 +1867,6 @@
     "lv": 16,
     "r": 2,
     "rs": "Corrected: current PBS items include nasal sprays, tablets and wafers",
-    "x": 0
-   },
-   {
-    "t": "Eltrombopag",
-    "u": "/drugs/eltrombopag/",
-    "l": "L5",
-    "i": "HIV infectious disease",
-    "lt": 16,
-    "lv": 16,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -1936,17 +1936,6 @@
     "x": 0
    },
    {
-    "t": "Methylphenidate",
-    "u": "/drugs/methylphenidate/",
-    "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 15,
-    "lv": 15,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": 0
-   },
-   {
     "t": "Olanzapine",
     "u": "/drugs/olanzapine/",
     "l": "L5",
@@ -1955,6 +1944,17 @@
     "lv": 15,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "x": 0
+   },
+   {
+    "t": "Venetoclax",
+    "u": "/drugs/venetoclax/",
+    "l": "L5",
+    "i": "Hodgkins lymphoma",
+    "lt": 17,
+    "lv": 15,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data for venetoclax are not available in the data compiled for this report\"…",
     "x": 0
    },
    {
@@ -2101,14 +2101,14 @@
     "x": 0
    },
    {
-    "t": "Isoleucine",
-    "u": "/drugs/isoleucine/",
+    "t": "Methylphenidate",
+    "u": "/drugs/methylphenidate/",
     "l": "L5",
-    "i": "gastroparesis (disease)",
-    "lt": 13,
+    "i": "faciodigitogenital syndrome",
+    "lt": 15,
     "lv": 13,
     "r": 1,
-    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -2574,6 +2574,17 @@
     "x": 0
    },
    {
+    "t": "Benzylpenicillin",
+    "u": "/drugs/benzylpenicillin/",
+    "l": "L5",
+    "i": "pericoronitis",
+    "lt": 8,
+    "lv": 8,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -2890,17 +2901,6 @@
     "lv": 6,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not otherwise available in the data compiled for this report\" replaced…",
-    "x": 0
-   },
-   {
-    "t": "Benzylpenicillin",
-    "u": "/drugs/benzylpenicillin/",
-    "l": "L5",
-    "i": "pericoronitis",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -3399,17 +3399,6 @@
     "x": 0
    },
    {
-    "t": "Acetic Acid",
-    "u": "/drugs/acetic-acid/",
-    "l": "L5",
-    "i": "post-bacterial disorder",
-    "lt": 4,
-    "lv": 4,
-    "r": 3,
-    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
-    "x": 0
-   },
-   {
     "t": "Albendazole",
     "u": "/drugs/albendazole/",
     "l": "L5",
@@ -3491,6 +3480,17 @@
     "u": "/drugs/clonidine/",
     "l": "L5",
     "i": "faciodigitogenital syndrome",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Clotrimazole",
+    "u": "/drugs/clotrimazole/",
+    "l": "L5",
+    "i": "acne (disease)",
     "lt": 4,
     "lv": 4,
     "r": 1,
@@ -4213,6 +4213,17 @@
     "x": 0
    },
    {
+    "t": "Acetic Acid",
+    "u": "/drugs/acetic-acid/",
+    "l": "L5",
+    "i": "post-bacterial disorder",
+    "lt": 4,
+    "lv": 3,
+    "r": 3,
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
+    "x": 0
+   },
+   {
     "t": "Adapalene",
     "u": "/drugs/adapalene/",
     "l": "L5",
@@ -4250,17 +4261,6 @@
     "u": "/drugs/bromocriptine/",
     "l": "L5",
     "i": "congenital disorder of glycosylation with defective fucosylation",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": 0
-   },
-   {
-    "t": "Clotrimazole",
-    "u": "/drugs/clotrimazole/",
-    "l": "L5",
-    "i": "acne (disease)",
     "lt": 3,
     "lv": 3,
     "r": 1,
@@ -4452,17 +4452,6 @@
     "lv": 3,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": 0
-   },
-   {
-    "t": "Phenobarbital",
-    "u": "/drugs/phenobarbital/",
-    "l": "L5",
-    "i": "trigeminal nerve neoplasm",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -5555,14 +5544,14 @@
     "x": 0
    },
    {
-    "t": "Phenoxybenzamine",
-    "u": "/drugs/phenoxybenzamine/",
+    "t": "Phenobarbital",
+    "u": "/drugs/phenobarbital/",
     "l": "L5",
-    "i": "primary hereditary glaucoma",
-    "lt": 2,
+    "i": "trigeminal nerve neoplasm",
+    "lt": 3,
     "lv": 2,
     "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -5706,17 +5695,6 @@
     "lv": 2,
     "r": 1,
     "rs": "\"Currently, detailed mechanism of action data is not available from the compiled data\" replaced with a…",
-    "x": 0
-   },
-   {
-    "t": "Terbutaline",
-    "u": "/drugs/terbutaline/",
-    "l": "L5",
-    "i": "respiratory malformation",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {
@@ -6325,6 +6303,17 @@
     "x": 0
    },
    {
+    "t": "Phenoxybenzamine",
+    "u": "/drugs/phenoxybenzamine/",
+    "l": "L5",
+    "i": "primary hereditary glaucoma",
+    "lt": 2,
+    "lv": 1,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": 0
+   },
+   {
     "t": "Phylloquinone",
     "u": "/drugs/phylloquinone/",
     "l": "L5",
@@ -6421,6 +6410,17 @@
     "lv": 1,
     "r": 2,
     "rs": "„and the drug is already marketed in Australia“ → „and the drug appears in the PBS data compiled for this…",
+    "x": 0
+   },
+   {
+    "t": "Terbutaline",
+    "u": "/drugs/terbutaline/",
+    "l": "L5",
+    "i": "respiratory malformation",
+    "lt": 2,
+    "lv": 1,
+    "r": 2,
+    "rs": "Corrected: PBS item count updated to the current PBS Schedule",
     "x": 0
    },
    {

@@ -5,10 +5,10 @@ parent: High Evidence (L1-L2)
 nav_order: 178
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Clozapine"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
-description: "Clozapine: predicted new indication Manic bipolar affective disorder (evidence level L2). In Australia: 18 PBS items (18 currently listed)"
+description: "Clozapine: predicted new indication Manic bipolar affective disorder (evidence level L2). In Australia: at least 20 PBS items"
 ---
 
 # Clozapine
@@ -48,8 +48,8 @@ Clozapine is an atypical antipsychotic with a broad receptor profile (dopamine, 
 | Predicted New Indication | Manic bipolar affective disorder |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L2 |
-| Australia Market Status | Listed on the PBS Schedule (18 of 18 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 18 (valid: 18) |
+| Australia Market Status | Listed on the PBS Schedule (at least 20 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | at least 20 |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
@@ -105,6 +105,10 @@ No Phase 3 trial of clozapine specific to mania is listed, which is why the evid
 | 11415T | Versacloz | Clozapine | Oral liquid 50 mg per mL, 100 mL | Valid |
 | 11422E | Versacloz | Clozapine | Oral liquid 50 mg per mL, 100 mL | Valid |
 | 11433R | Versacloz | Clozapine | Oral liquid 50 mg per mL, 100 mL | Valid |
+| 15686N | Clozaril ODT | Clozapine | Tablet 200 mg (orally disintegrating) | Valid |
+| 15696D | Clozaril ODT | Clozapine | Tablet 25 mg (orally disintegrating) | Valid |
+
+The table shows 20 of 30 PBS items for this ingredient in these data (items on the current PBS Schedule first).
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 774
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Venetoclax"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
-description: "Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L5). In Australia: 17 PBS items (17 currently listed)"
+description: "Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L5). In Australia: 17 PBS items (15 currently listed)"
 ---
 
 # Venetoclax
@@ -51,8 +51,8 @@ Venetoclax-azacitidine in AML is already a labelled use elsewhere, so this is be
 | Predicted New Indication | Hodgkins lymphoma |
 | TxGNN Prediction Score | 0.9951 |
 | Evidence Level | L5 (rank 1 prediction); L1 for myeloid leukaemia |
-| Australia Market Status | Listed on the PBS Schedule (17 of 17 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 17 (valid: 17) |
+| Australia Market Status | Listed on the PBS Schedule (15 of 17 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 17 (valid: 15) |
 | Recommended Decision | Hold for the rank 1 prediction; Proceed with Guardrails for myeloid leukaemia |
 
 **Note on the rank 1 prediction:** it has no linked trials and no relevant literature. It is a molecular subtype of CLL/SLL, which is already an approved venetoclax indication, so it is not true repurposing. Because it is rank 1 it is shown in the overview, but the detailed evidence below focuses on myeloid leukaemia, the best-supported prediction in the data.
@@ -128,14 +128,14 @@ No ANZCTR identifiers were available in the data compiled for this report.
 | 12773G | Venclexta | Venetoclax | Tablet 50 mg | Valid |
 | 12803W | Venclexta | Venetoclax | Tablet 100 mg | Valid |
 | 12999E | Venclexta | Venetoclax | Tablet 10 mg | Valid |
-| 14581K | Venclexta | Venetoclax | Tablet 100 mg | Valid |
 | 14584N | Venclexta | Venetoclax | Pack containing 14 tablets venetoclax 10 mg and 7 tablets venetoclax 50 mg and 7 tablets venetoclax 100 mg and 14 table… | Valid |
 | 14585P | Venclexta | Venetoclax | Tablet 100 mg | Valid |
 | 14595E | Venclexta | Venetoclax | Tablet 100 mg | Valid |
-| 14599J | Venclexta | Venetoclax | Pack containing 14 tablets venetoclax 10 mg and 7 tablets venetoclax 50 mg and 7 tablets venetoclax 100 mg and 14 table… | Valid |
 | 15357G | Venclexta | Venetoclax | Tablet 100 mg | Valid |
 | 15358H | Venclexta | Venetoclax | Tablet 100 mg | Valid |
 | 15361L | Venclexta | Venetoclax | Pack containing 14 tablets venetoclax 10 mg and 7 tablets venetoclax 50 mg and 7 tablets venetoclax 100 mg and 14 table… | Valid |
+| 14581K | Venclexta | Venetoclax | Tablet 100 mg | No longer listed on the PBS Schedule |
+| 14599J | Venclexta | Venetoclax | Pack containing 14 tablets venetoclax 10 mg and 7 tablets venetoclax 50 mg and 7 tablets venetoclax 100 mg and 14 table… | No longer listed on the PBS Schedule |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

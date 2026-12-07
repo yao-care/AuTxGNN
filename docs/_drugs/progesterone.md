@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 606
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Progesterone"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
-description: "Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In Australia: 11 PBS items (11 currently listed)"
+description: "Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In Australia: 12 PBS items (12 currently listed)"
 ---
 
 # Progesterone
@@ -50,8 +50,8 @@ Progesterone is a natural progestogen hormone that is marketed in Australia. The
 | Predicted New Indication | Breast fibrocystic disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L4 |
-| Australia Market Status | Listed on the PBS Schedule (11 of 11 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 11 (valid: 11) |
+| Australia Market Status | Listed on the PBS Schedule (12 of 12 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 12 (valid: 12) |
 | Recommended Decision | Hold |
 
 ---
@@ -106,6 +106,7 @@ Currently no related clinical trials registered.
 | 14721T | Estrogel Pro | progesterone (&) estradiol | Pack containing 30 capsules progesterone 100 mg (micronised) and transdermal gel (pump pack) estradiol 750 micrograms (… | Valid |
 | 14730G | Prometrium | Progesterone | Capsule 100 mg | Valid |
 | 14733K | Prometrium | Progesterone | Capsule 100 mg | Valid |
+| 15722L | Utrogestan | Progesterone | Pessary 400 mg | Valid |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

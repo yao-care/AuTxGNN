@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 709
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Terbutaline"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
-description: "Terbutaline: predicted new indication Respiratory malformation (evidence level L5). In Australia: 2 PBS items (2 currently listed)"
+description: "Terbutaline: predicted new indication Respiratory malformation (evidence level L5). In Australia: 2 PBS items (1 currently listed)"
 ---
 
 # Terbutaline
@@ -50,8 +50,8 @@ Terbutaline is a short-acting beta-2 adrenergic agonist (bronchodilator). The Tx
 | Predicted New Indication | Respiratory malformation |
 | TxGNN Prediction Score | 0.9952 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (2 of 2 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 2 (valid: 2) |
+| Australia Market Status | Listed on the PBS Schedule (1 of 2 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 2 (valid: 1) |
 | Recommended Decision | Hold |
 
 ---
@@ -97,8 +97,8 @@ None of these publications tests terbutaline in respiratory malformation.
 
 | PBS Item Code | Product Name | Ingredients | Dosage Form | Status |
 |------|------|------|------|------|
-| 1034K | Bricanyl | Terbutaline | Injection containing terbutaline sulfate 500 micrograms in 1 mL | Valid |
 | 12267P | Bricanyl Turbuhaler | Terbutaline | Powder for oral inhalation in breath actuated device containing terbutaline sulfate 500 micrograms per dose, 120 doses | Valid |
+| 1034K | Bricanyl | Terbutaline | Injection containing terbutaline sulfate 500 micrograms in 1 mL | No longer listed on the PBS Schedule |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

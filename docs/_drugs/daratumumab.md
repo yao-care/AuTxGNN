@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 197
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Daratumumab: known uses and market status in Australia; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -47,7 +47,7 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 | New predicted indications | None (no model candidate scored 0.99 or higher) |
 | Known uses recorded for this drug | 2 |
 | Evidence level | Not applicable |
-| Australia Market Status | Listed on the PBS Schedule (at least 20 items) – TGA (ARTG) registration status is not included in this data |
+| Australia Market Status | Listed on the PBS Schedule (at least 19 items) – TGA (ARTG) registration status is not included in this data |
 | Number of PBS Items | at least 20 |
 
 ## Known uses recorded for this drug
@@ -92,10 +92,10 @@ The TxGNN deep-learning model has no candidate indication with a score of 0.99 o
 | 13201T | Darzalex SC | Daratumumab | Solution for subcutaneous injection containing daratumumab 1800 mg in 15 mL | Valid |
 | 13202W | Darzalex SC | Daratumumab | Solution for subcutaneous injection containing daratumumab 1800 mg in 15 mL | Valid |
 | 13203X | Darzalex SC | Daratumumab | Solution for subcutaneous injection containing daratumumab 1800 mg in 15 mL | Valid |
-| 15065X | Darzalex | Daratumumab | Solution concentrate for I.V. infusion 100 mg in 5 mL | Valid |
 | 15066Y | Darzalex | Daratumumab | Solution concentrate for I.V. infusion 100 mg in 5 mL | Valid |
 | 15071F | Darzalex SC | Daratumumab | Solution for subcutaneous injection containing daratumumab 1800 mg in 15 mL | Valid |
 | 15072G | Darzalex | Daratumumab | Solution concentrate for I.V. infusion 100 mg in 5 mL | Valid |
+| 15065X | Darzalex | Daratumumab | Solution concentrate for I.V. infusion 100 mg in 5 mL | No longer listed on the PBS Schedule |
 
 The table shows 20 of 28 PBS items for this ingredient in these data (items on the current PBS Schedule first).
 

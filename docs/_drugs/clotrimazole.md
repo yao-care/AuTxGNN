@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Clotrimazole"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-11-24
-description: "Clotrimazole: predicted new indication acne (disease) (evidence level L5). In Australia: 3 PBS items (3 currently listed)"
+last_modified_at: 2026-12-07
+description: "Clotrimazole: predicted new indication acne (disease) (evidence level L5). In Australia: 4 PBS items (4 currently listed)"
 ---
 
 # Clotrimazole
@@ -48,8 +48,8 @@ Clotrimazole is a topical azole antifungal that is marketed in Australia. The Tx
 | Predicted New Indication | acne (disease) |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (3 of 3 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 3 (valid: 3) |
+| Australia Market Status | Listed on the PBS Schedule (4 of 4 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 4 (valid: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -77,6 +77,7 @@ Currently no related literature available.
 | 4004R | Pharmacy Action Anti-Fungal Cream | Clotrimazole | Cream 10 mg per g, 20 g | Valid |
 | 4016J | Pharmacy Action FemCream | Clotrimazole | Vaginal cream 50 mg per 5 g (1%), 35 g | Valid |
 | 4017K | Clonea 3 Day Cream | Clotrimazole | Vaginal cream 100 mg per 5 g (2%), 20 g | Valid |
+| 15716E | A-WON CLOTRIMAZOLE ANTIFUNGAL CREAM | Clotrimazole | Cream 10 mg per g, 50 g | Valid |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

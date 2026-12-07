@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 392
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Isoleucine: predicted new indication Gastroparesis (evidence level L5). Approved use: Not stated in the registration data"
 monitor_inn: "isoleucine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **gastroparesis**, but there ar
 | Predicted New Indication | Gastroparesis |
 | TxGNN Prediction Score | 0.9932 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (13 of 13 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 13 (valid: 13) |
+| Australia Market Status | Listed on the PBS Schedule (17 of 17 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 17 (valid: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -88,6 +88,10 @@ Currently no related literature available.
 | 12014H | MSUD Easy Tablet | amino acid formula with fat, carbohydrate without valine, leucine and isoleucine | Tablets containing 0.91 g protein, 462 (MSUD Easy Tablet) | Valid |
 | 12285N | MSUD Lophlex | amino acid formula with vitamins and minerals without valine, leucine and isoleucine | Sachets containing oral powder 28 g, 30 (MSUD Lophlex) | Valid |
 | 14118C | MSUD explore5 | amino acid formula with vitamins and minerals without valine, leucine, isoleucine and sup… | Sachets containing oral powder 12.5 g, 30 (MSUD Explore5) | Valid |
+| 15718G | MSUD explore5 | amino acid formula with vitamins and minerals without valine, leucine, isoleucine and sup… | Sachets containing oral powder 12.5 g, 30 (MSUD Explore5) | Valid |
+| 15728T | MSUD explore5 | amino acid formula with vitamins and minerals without valine, leucine, isoleucine and sup… | Sachets containing oral powder 12.5 g, 30 (MSUD Explore5) | Valid |
+| 15746R | MSUD express 15 | amino acid formula with vitamins and minerals without valine, leucine and isoleucine | Sachets containing oral powder 25 g, 30 (MSUD express 15) | Valid |
+| 15759K | MSUD express 15 | amino acid formula with vitamins and minerals without valine, leucine and isoleucine | Sachets containing oral powder 25 g, 30 (MSUD express 15) | Valid |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

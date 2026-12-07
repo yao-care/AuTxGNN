@@ -202,9 +202,9 @@
       "date": "2026-11-19"
     },
     "benzylpenicillin": {
-      "tail": "In Australia: 6 PBS items (6 currently listed)",
+      "tail": "In Australia: 8 PBS items (8 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "betamethasone": {
       "tail": "In Australia: at least 20 PBS items",
@@ -437,14 +437,14 @@
       "date": "2026-11-19"
     },
     "clotrimazole": {
-      "tail": "In Australia: 3 PBS items (3 currently listed)",
+      "tail": "In Australia: 4 PBS items (4 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "clozapine": {
-      "tail": "In Australia: 18 PBS items (18 currently listed)",
+      "tail": "In Australia: at least 20 PBS items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "cobicistat": {
       "tail": "In Australia: 4 PBS items (4 currently listed)",
@@ -607,9 +607,9 @@
       "date": "2026-11-19"
     },
     "eltrombopag": {
-      "tail": "In Australia: 16 PBS items (16 currently listed)",
+      "tail": "In Australia: at least 20 PBS items",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "empagliflozin": {
       "tail": "In Australia: at least 20 PBS items",
@@ -1237,9 +1237,9 @@
       "date": "2026-11-19"
     },
     "methylphenidate": {
-      "tail": "In Australia: 15 PBS items (15 currently listed)",
+      "tail": "In Australia: 15 PBS items (13 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "methylprednisolone": {
       "tail": "In Australia: at least 20 PBS items",
@@ -1447,14 +1447,14 @@
       "date": "2026-11-19"
     },
     "phenobarbital": {
-      "tail": "In Australia: 3 PBS items (3 currently listed)",
+      "tail": "In Australia: 3 PBS items (2 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "phenoxybenzamine": {
-      "tail": "In Australia: 2 PBS items (2 currently listed)",
+      "tail": "In Australia: 2 PBS items (1 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "phenoxymethylpenicillin": {
       "tail": "In Australia: 18 PBS items (18 currently listed)",
@@ -1567,9 +1567,9 @@
       "date": "2026-11-19"
     },
     "progesterone": {
-      "tail": "In Australia: 11 PBS items (11 currently listed)",
+      "tail": "In Australia: 12 PBS items (12 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "propranolol": {
       "tail": "In Australia: 4 PBS items (4 currently listed)",
@@ -1792,9 +1792,9 @@
       "date": "2026-11-19"
     },
     "terbutaline": {
-      "tail": "In Australia: 2 PBS items (2 currently listed)",
+      "tail": "In Australia: 2 PBS items (1 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tiotropium": {
       "tail": "In Australia: 14 PBS items (14 currently listed)",
@@ -1902,9 +1902,9 @@
       "date": "2026-11-19"
     },
     "venetoclax": {
-      "tail": "In Australia: 17 PBS items (17 currently listed)",
+      "tail": "In Australia: 17 PBS items (15 currently listed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "verapamil": {
       "tail": "In Australia: 10 PBS items (10 currently listed)",
@@ -4731,6 +4731,76 @@
       "date": "2026-11-25",
       "from": "\"Hydroxyurea: predicted new indication Female breast carcinoma (evidence level L5). In Australia: no PBS items in this data\"",
       "to": "\"Hydroxyurea: predicted new indication Female breast carcinoma (evidence level L5). In Australia: 1 PBS item (1 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzylpenicillin.md",
+      "date": "2026-12-07",
+      "from": "\"Benzylpenicillin: predicted new indication pericoronitis (evidence level L5). In Australia: 6 PBS items (6 currently listed)\"",
+      "to": "\"Benzylpenicillin: predicted new indication pericoronitis (evidence level L5). In Australia: 8 PBS items (8 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clotrimazole.md",
+      "date": "2026-12-07",
+      "from": "\"Clotrimazole: predicted new indication acne (disease) (evidence level L5). In Australia: 3 PBS items (3 currently listed)\"",
+      "to": "\"Clotrimazole: predicted new indication acne (disease) (evidence level L5). In Australia: 4 PBS items (4 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clozapine.md",
+      "date": "2026-12-07",
+      "from": "\"Clozapine: predicted new indication Manic bipolar affective disorder (evidence level L2). In Australia: 18 PBS items (18 currently listed)\"",
+      "to": "\"Clozapine: predicted new indication Manic bipolar affective disorder (evidence level L2). In Australia: at least 20 PBS items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/eltrombopag.md",
+      "date": "2026-12-07",
+      "from": "\"Eltrombopag: predicted new indication HIV infectious disease (evidence level L5). In Australia: 16 PBS items (16 currently listed)\"",
+      "to": "\"Eltrombopag: predicted new indication HIV infectious disease (evidence level L5). In Australia: at least 20 PBS items\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylphenidate.md",
+      "date": "2026-12-07",
+      "from": "\"Methylphenidate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Australia: 15 PBS items (15 currently listed)\"",
+      "to": "\"Methylphenidate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Australia: 15 PBS items (13 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenobarbital.md",
+      "date": "2026-12-07",
+      "from": "\"Phenobarbital: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Australia: 3 PBS items (3 currently listed)\"",
+      "to": "\"Phenobarbital: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Australia: 3 PBS items (2 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenoxybenzamine.md",
+      "date": "2026-12-07",
+      "from": "\"Phenoxybenzamine: predicted new indication Primary hereditary glaucoma (evidence level L5). In Australia: 2 PBS items (2 currently listed)\"",
+      "to": "\"Phenoxybenzamine: predicted new indication Primary hereditary glaucoma (evidence level L5). In Australia: 2 PBS items (1 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/progesterone.md",
+      "date": "2026-12-07",
+      "from": "\"Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In Australia: 11 PBS items (11 currently listed)\"",
+      "to": "\"Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In Australia: 12 PBS items (12 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/terbutaline.md",
+      "date": "2026-12-07",
+      "from": "\"Terbutaline: predicted new indication Respiratory malformation (evidence level L5). In Australia: 2 PBS items (2 currently listed)\"",
+      "to": "\"Terbutaline: predicted new indication Respiratory malformation (evidence level L5). In Australia: 2 PBS items (1 currently listed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/venetoclax.md",
+      "date": "2026-12-07",
+      "from": "\"Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L5). In Australia: 17 PBS items (17 currently listed)\"",
+      "to": "\"Venetoclax: predicted new indication Hodgkins lymphoma (evidence level L5). In Australia: 17 PBS items (15 currently listed)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "Phenoxybenzamine"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma"]
-description: "Phenoxybenzamine: predicted new indication Primary hereditary glaucoma (evidence level L5). In Australia: 2 PBS items (2 currently listed)"
+description: "Phenoxybenzamine: predicted new indication Primary hereditary glaucoma (evidence level L5). In Australia: 2 PBS items (1 currently listed)"
 ---
 
 # Phenoxybenzamine
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **primary hereditary glaucoma**
 | Predicted New Indication | Primary hereditary glaucoma |
 | TxGNN Prediction Score | 0.9955 |
 | Evidence Level | L5 |
-| Australia Market Status | Listed on the PBS Schedule (2 of 2 items) – TGA (ARTG) registration status is not included in this data |
-| Number of PBS Items | 2 (valid: 2) |
+| Australia Market Status | Listed on the PBS Schedule (1 of 2 items) – TGA (ARTG) registration status is not included in this data |
+| Number of PBS Items | 2 (valid: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -96,8 +96,8 @@ For subarachnoid haemorrhage (fifth-ranked), the preclinical literature includes
 
 | PBS Item Code | Product Name | Ingredients | Dosage Form | Status |
 |------|------|------|------|------|
-| 1166J | Amdipharm Mercury (Australia) Pty Limited | Phenoxybenzamine | Capsules containing phenoxybenzamine hydrochloride 10 mg, 30 | Valid |
 | 1862B | Dibenyline | Phenoxybenzamine | Capsule containing phenoxybenzamine hydrochloride 10 mg | Valid |
+| 1166J | Amdipharm Mercury (Australia) Pty Limited | Phenoxybenzamine | Capsules containing phenoxybenzamine hydrochloride 10 mg, 30 | No longer listed on the PBS Schedule |
 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 

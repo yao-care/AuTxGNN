@@ -12,13 +12,13 @@
  "public_pages": 749,
  "licence_snapshot": "au_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 682,
-  "drugs_with_current": 679,
+  "drugs_with_data": 680,
+  "drugs_with_current": 677,
   "drugs_none_current": 3,
-  "drugs_without_data": 67,
+  "drugs_without_data": 69,
   "drugs_partial": 0,
-  "items_total": 3519,
-  "items_current": 3505
+  "items_total": 3495,
+  "items_current": 3470
  },
  "reviews": {
   "records": 750,
@@ -80,15 +80,6 @@
    "i": ""
   },
   {
-   "t": "Ibrutinib",
-   "u": "/drugs/ibrutinib/",
-   "l": "N/A",
-   "lt": 19,
-   "lv": 19,
-   "r": 0,
-   "i": ""
-  },
-  {
    "t": "Cabozantinib",
    "u": "/drugs/cabozantinib/",
    "l": "L5",
@@ -98,13 +89,22 @@
    "i": "liposarcoma"
   },
   {
-   "t": "Clozapine",
-   "u": "/drugs/clozapine/",
-   "l": "L2",
+   "t": "Esketamine",
+   "u": "/drugs/esketamine/",
+   "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 0,
-   "i": "manic bipolar affective disorder"
+   "r": 1,
+   "i": "agoraphobia"
+  },
+  {
+   "t": "Lansoprazole",
+   "u": "/drugs/lansoprazole/",
+   "l": "L5",
+   "lt": 18,
+   "lv": 18,
+   "r": 1,
+   "i": "duodenal obstruction"
   }
  ],
  "no_current": [
@@ -179,7 +179,7 @@
    "u": "/drugs/acetic-acid/",
    "l": "L5",
    "lt": 4,
-   "lv": 4,
+   "lv": 3,
    "r": 3,
    "i": "post-bacterial disorder"
   },
