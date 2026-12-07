@@ -3,9 +3,9 @@ layout: default
 title: "eye diseases (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye diseases (eye disease). 4 articles, 1 related drugs."
+description: "Health news about eye diseases (eye disease). 5 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # eye diseases (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about eye diseases (eye disease)?">
-<strong>eye diseases (eye disease)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>eye diseases (eye disease)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “eye diseases” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+2026-12-05
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+---
 
 ### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 

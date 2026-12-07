@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>diffuse scleroderma</li>
 <li>paratyphoid fever</li>
-<li>salmonellosis</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella poisoning</span></li>
 <li>congenital analbuminemia</li>
 <li>polyclonal hyperviscosity syndrome</li>
 <li>hyperamylasemia</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [In Kostroma, a popular bakery was closed after a mass infection of visitors with salmonellosis](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2pwYVVOLUw2STNIRGk1TG5YMDNtM3VmTjlYN0UtVlIzZEdxLWNEWnJycHlGSnVnWThoZktHMnVJR3hoLTRJeXBCYVlIMkZKN3poZmlaT1BJZHVsdkxBWTdPTmZzMklKaTMxNXlFSmRnbndyeEFvdERDaUNpc2hwM2lVVDhIN0NKSW5qM0ZCblZ3LTYwb2FoTXpUa2ZXZFJTaU5qbEpnNG56UFFqQUpjQTFsekUtdm8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [eia.media](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2pwYVVOLUw2STNIRGk1TG5YMDNtM3VmTjlYN0UtVlIzZEdxLWNEWnJycHlGSnVnWThoZktHMnVJR3hoLTRJeXBCYVlIMkZKN3poZmlaT1BJZHVsdkxBWTdPTmZzMklKaTMxNXlFSmRnbndyeEFvdERDaUNpc2hwM2lVVDhIN0NKSW5qM0ZCblZ3LTYwb2FoTXpUa2ZXZFJTaU5qbEpnNG56UFFqQUpjQTFsekUtdm8?oc=5)
+
+---
+
+### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">salmonella poisoning</span>
+
+<span class="news-basis">Link: “salmonella poisoning” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [WPEC](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
+
+---
 
 ### [Avenacy releases vancomycin hydrochloride for injection - Drug Store News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcllfQng2em5ic1VyaF92VjVzU180MTZMMUI0cHYzTVNTcnp6VU5pM2ZjcEM3dUM2Z1lydjh0dUxEVXpmdTByaDR6Ym1JM1RRU1dpeE5aNm9sakJkVDg4VHo3MnlVZWxtZmNFOE05dnN1M0lXNGQwa3oyeVp4d3IxYU9Rbw?oc=5)
 

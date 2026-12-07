@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fulvestrant. 10 predicted indications."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Fulvestrant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Fulvestrant?">
-<strong>Fulvestrant</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Fulvestrant</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Fulvestrant with the latest 
 <li>simian immunodeficiency virus infection</li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li>rheumatoid arthritis</li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>acne (disease)</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>hemoglobinopathy</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fulvestrant with the latest 
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+---
 
 ### [Fulvestrant (Faslodex): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jMUcxQ1FnblRWTnZjVXBtN2xiajF5c1lJREt1SWxPdDJoRHp2b3gxUnBzTjZYTnl4WTZrbXhIZll1S1BGVnlrMFN4U0VCS1FGTmlJOTkyUGZLNEZrbzJMOGx3?oc=5)
 

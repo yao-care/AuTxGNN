@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>hyperthyroidism</li>
-<li>rheumatoid arthritis</li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 blood clots</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 </ul></li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
 
@@ -55,6 +55,16 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
+
+---
+
+### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
 
 ---
 

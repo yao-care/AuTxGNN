@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>pleural adenomatoid tumor</li>
-<li>relapsing-remitting multiple sclerosis</li>
+<li class="indication-matched">relapsing-remitting multiple sclerosis<span class="indication-tag">📰 relapsing-remitting multiple sclerosis</span></li>
 <li>pleural biphasic mesothelioma</li>
 <li>pleural epithelioid mesothelioma</li>
 <li>lymphohistiocytoid mesothelioma</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
+
+2026-12-03 <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
+
+<span class="news-basis">Link: “relapsing-remitting multiple sclerosis” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
+
+---
+
+### [Once-yearly rituximab controls relapsing-remitting multiple sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
+
+<span class="news-basis">Link: “relapsing-remitting multiple sclerosis” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5)
+
+---
 
 ### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
 

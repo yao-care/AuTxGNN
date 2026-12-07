@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Cabazitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cabazitaxel?">
-<strong>Cabazitaxel</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Cabazitaxel</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
-<li>rheumatoid arthritis</li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+---
 
 ### [Will Shipley gave $10,000 in 2022 to the hospital that treated his fellow Charlotte native Isabella Santos, who died of neuroblastoma at 7; he's now raising $250,000 more for CHOP - Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
 

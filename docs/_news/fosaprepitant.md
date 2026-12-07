@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
+### [Nanoscope to Present Four-Year Retinitis Pigmentosa Data and Geographic Atrophy Program at FLORetina 2026 in Florence, Italy - Business Wire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQaEcwODAwV0FNYWlwUDhLM1BEOXUzM3BELU9PbXRLREFnWFhXVUpqRTJNLUYzTUpBZ2tfZFRvTUZMV1Z6QUgtRFlmZl82R2hzdk1KRzU2RUE4SF9WaUhnTFZsbTNVWXFqVVdUYk1EbkJmcVZHSGxkUy1BSktWaG1WdFBDSXd6ZWMySHVBRldoT3llZjlhMEdKU1Z0QmhaN2N4NjY2SFVIUjRJMlFEX3cyZ3VWTlBqTnlndXZhbXpENzJVTGFQOHVEVHBHRGRNNFgtMzNVdUlQMmZaVVp2R3VwUmI4MGxYWkxHd053a2pWSmxFdlhEdFNLaEQ2QjBrdkJQNVBkbHdQM1JqX2Y1?oc=5)
+
+2026-12-03 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQaEcwODAwV0FNYWlwUDhLM1BEOXUzM3BELU9PbXRLREFnWFhXVUpqRTJNLUYzTUpBZ2tfZFRvTUZMV1Z6QUgtRFlmZl82R2hzdk1KRzU2RUE4SF9WaUhnTFZsbTNVWXFqVVdUYk1EbkJmcVZHSGxkUy1BSktWaG1WdFBDSXd6ZWMySHVBRldoT3llZjlhMEdKU1Z0QmhaN2N4NjY2SFVIUjRJMlFEX3cyZ3VWTlBqTnlndXZhbXpENzJVTGFQOHVEVHBHRGRNNFgtMzNVdUlQMmZaVVp2R3VwUmI4MGxYWkxHd053a2pWSmxFdlhEdFNLaEQ2QjBrdkJQNVBkbHdQM1JqX2Y1?oc=5)
 
 ---
 

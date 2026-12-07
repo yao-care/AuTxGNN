@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 2 articles, 1 related drugs."
+description: "Health news about allergies (allergic rhinitis). 5 articles, 1 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
+
+### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+2026-12-03
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+---
+
+### [Allergic Rhinitis and Nasal Irrigation: Quitting Smoking May Ease Runny Nose Symptoms](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
+
+2026-12-03
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
+
+---
 
 ### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
 

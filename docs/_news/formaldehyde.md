@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <li>leishmaniasis, diffuse cutaneous</li>
 <li>cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency</li>
 <li>mucocutaneous leishmaniasis</li>
-<li>pyelonephritis</li>
+<li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
 <li>streptococcal pneumonia</li>
 <li>X-linked lymphoproliferative syndrome</li>
 <li>trigonitis</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Risk of seasonal flu complications in the elderly](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">seasonal flu</span>
+
+<span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
+
+---
+
+### [Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">pyelonephritis</span>
+
+<span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
+
+---
 
 ### [Manila logs 52 new dengue cases, 41 influenza-like illnesses - Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
 

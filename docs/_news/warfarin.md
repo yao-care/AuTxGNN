@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <li>factor 5 excess with spontaneous thrombosis</li>
 <li>antithrombin deficiency type 2</li>
 <li>thrombophilia</li>
-<li>rheumatoid arthritis</li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>breast fibrocystic disease</li>
 <li>benign mammary dysplasia</li>
 </ul></li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
 
@@ -58,6 +58,16 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA
 <span class="news-basis">Link: “blood clots” → original (approved) indication</span>
 
 Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
+
+---
+
+### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
 
 ---
 

@@ -1,16 +1,181 @@
 ---
-layout: id_redirect
-permalink: /news/ofloxacin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Ofloxacin News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Ofloxacin. 10 predicted indications."
+permalink: /news/ofloxacin/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ofloxacin/">
-<meta http-equiv="refresh" content="0; url=/drugs/ofloxacin/">
-<script>location="/drugs/ofloxacin/"</script>
-<a href="/drugs/ofloxacin/">/drugs/ofloxacin/</a>
-</html>
+
+# Ofloxacin News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Ofloxacin?">
+<strong>Ofloxacin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Ofloxacin with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>polyclonal hyperviscosity syndrome</li>
+<li>hyperamylasemia</li>
+<li>congenital analbuminemia</li>
+<li>blood group incompatibility</li>
+<li>premalignant hematological system disease</li>
+<li>monoclonal gammopathy</li>
+<li>hematological disease associated with an acquired peripheral neuropathy</li>
+<li>septicemic plague</li>
+<li>congenital hematological disorder</li>
+<li>punctate epithelial keratoconjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (9)
+
+### [Population structure inflates genomic source attribution accuracy in three Salmonella serotypes](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUpIWlRTUF95Q1dkSm5hYjJLdTdzVXBQY0F4SmJURFZ2eG9XMDFqRzNtR3NuRVFjQnN5M244aVExM3gwX3daeXlweFpjdE4zLTU0VjZhd2JFUEhXUFhfUmZFenhaejY2MG5hbHM1TS1LTnJDUEI5THdwRG9WTGJoWEJXbC0xb051S2J5TnpwTzV2SVJiYVpQY0dsaHdOdmwyOTgtTDQyNVdaSi1mRFhpM0RUS2I2WXV2SWU2bA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUpIWlRTUF95Q1dkSm5hYjJLdTdzVXBQY0F4SmJURFZ2eG9XMDFqRzNtR3NuRVFjQnN5M244aVExM3gwX3daeXlweFpjdE4zLTU0VjZhd2JFUEhXUFhfUmZFenhaejY2MG5hbHM1TS1LTnJDUEI5THdwRG9WTGJoWEJXbC0xb051S2J5TnpwTzV2SVJiYVpQY0dsaHdOdmwyOTgtTDQyNVdaSi1mRFhpM0RUS2I2WXV2SWU2bA?oc=5)
+
+---
+
+### [Czech Republic increases Salmonella checks on imports - Food Safety News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDgwTndRM0tNWC1WWENiRUc3SUZiMHpqQmwzcWl6MmdwNkVDOV9ZeGdtN2FjZVVjRF9Zb05fc1MwN0kyNGdrR1J3dUlnUC11S0Uwck9acEw3eGN1X0c4b1E2S0RMemlaUjF1V2pqcjNlOFNzU2RvenVsMGFpZlZiaVd3QzRmd0ZHaWNKQ2JaSC05MlM0NzRGcg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Food Safety News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDgwTndRM0tNWC1WWENiRUc3SUZiMHpqQmwzcWl6MmdwNkVDOV9ZeGdtN2FjZVVjRF9Zb05fc1MwN0kyNGdrR1J3dUlnUC11S0Uwck9acEw3eGN1X0c4b1E2S0RMemlaUjF1V2pqcjNlOFNzU2RvenVsMGFpZlZiaVd3QzRmd0ZHaWNKQ2JaSC05MlM0NzRGcg?oc=5)
+
+---
+
+### [CDC Warns of Possible Salmonella Contamination in Jif Peanut Butter - The Santa Barbara Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0s4TjdsWS1FVktxWjRrbnU5bjVfRDhYamVhYW1KVk1Rd0tWNk1CMXZ3aU0zQVZaYjZCcFBzTVhJWnhWd3B1OUFMMWVQRktJd1NadXptRVh4dk9nOFdrVW1jYkY4Y2ZWY2RWTDFKN21sUnV6T3duQWdTNUM5aWI3NTUwVTktRmJsanA0ZkZpSzlibFZ6OWIwN3dxOU9fQjdDeFJn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [The Santa Barbara Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0s4TjdsWS1FVktxWjRrbnU5bjVfRDhYamVhYW1KVk1Rd0tWNk1CMXZ3aU0zQVZaYjZCcFBzTVhJWnhWd3B1OUFMMWVQRktJd1NadXptRVh4dk9nOFdrVW1jYkY4Y2ZWY2RWTDFKN21sUnV6T3duQWdTNUM5aWI3NTUwVTktRmJsanA0ZkZpSzlibFZ6OWIwN3dxOU9fQjdDeFJn?oc=5)
+
+---
+
+### [FDA locks horns with California Dairies, Inc. over Salmonella in milk powder](https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [eFoodAlert](https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5)
+
+---
+
+### [Children in Latvia get salmonella after eating raw instant noodles / Article - Latvian Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+2026-12-06 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Latvian Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+---
+
+### [Anyone buying eggs in UK supermarkets urged to check one thing or risk salmonella](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOExTbkhMdmtSNDVRb3NRNGFzZmx2dzh0blVKb01fQTBaS3laWFRNbThUY1kyQUxTa0tRMk1EMjhqTHNFODJOelNRVmlMYWpYdk9sSEJQbmtQakhtS2JhV3NWN2s1S3htTFBWU05PaHdBZTRnU3VlUkxpalFMSENEQ1M0alV3TG8?oc=5)
+
+2026-12-06 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOExTbkhMdmtSNDVRb3NRNGFzZmx2dzh0blVKb01fQTBaS3laWFRNbThUY1kyQUxTa0tRMk1EMjhqTHNFODJOelNRVmlMYWpYdk9sSEJQbmtQakhtS2JhV3NWN2s1S3htTFBWU05PaHdBZTRnU3VlUkxpalFMSENEQ1M0alV3TG8?oc=5) · [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0tHU1RZVm9VdHJ6OFVyTmtRdktfaURFc3Y1TWhDbDNObzRCMUhIM3NjMThyTlVRdW0wb29rOEpTcjgxdlp1QmdoMWRtMngxRXpVdkhCaHgtZUVaZXFwWEp1ZkJhTWs0a3F0YnY0TEVqUnpoVkpkamZMU2NSQnVoME1EVVQzUHdpUlphUDBEWVQ1TTI50gGUAUFVX3lxTE9jS0dTVFlWb1V0cno4VXJOa1F2S19pREVzdjVNaENsM05vNEIxSEgzc2MxOHJOVVF1bTBvb2s4SlNyODF2WnVCZ2gxZG0yeDFFelV2SEJoeC1lRVplcXBYSnVmQmFNazRrcXRidjRMRWpSemhWSmRqZkxTY1JCdWgwTURVVDNQd2lSWmFQMERZVDVNMjk?oc=5)
+
+---
+
+### [In Kostroma, a popular bakery was closed after a mass infection of visitors with salmonellosis](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2pwYVVOLUw2STNIRGk1TG5YMDNtM3VmTjlYN0UtVlIzZEdxLWNEWnJycHlGSnVnWThoZktHMnVJR3hoLTRJeXBCYVlIMkZKN3poZmlaT1BJZHVsdkxBWTdPTmZzMklKaTMxNXlFSmRnbndyeEFvdERDaUNpc2hwM2lVVDhIN0NKSW5qM0ZCblZ3LTYwb2FoTXpUa2ZXZFJTaU5qbEpnNG56UFFqQUpjQTFsekUtdm8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → original (approved) indication</span>
+
+Source: [eia.media](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2pwYVVOLUw2STNIRGk1TG5YMDNtM3VmTjlYN0UtVlIzZEdxLWNEWnJycHlGSnVnWThoZktHMnVJR3hoLTRJeXBCYVlIMkZKN3poZmlaT1BJZHVsdkxBWTdPTmZzMklKaTMxNXlFSmRnbndyeEFvdERDaUNpc2hwM2lVVDhIN0NKSW5qM0ZCblZ3LTYwb2FoTXpUa2ZXZFJTaU5qbEpnNG56UFFqQUpjQTFsekUtdm8?oc=5)
+
+---
+
+### [Efficacy of a new live attenuated Salmonella Infantis vaccine for chickens - All about feed](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXJSVzVIX2dSYWdLQm9lZ0xQRDB3bWZkc1FZc2M5SUs4ZG5nY24yVTdPMlhDSE16MnVVYk5zRnJWeVRqQk9ISFVkQ2F0d21YUVhQQ0FWS3ZWQ3dEbk03VVA0eEVNeERQVVJGbFRCMFZidjRTTTdwaWpMT3dLSTNZU25jNXFwRGlDeEtBWjljeGF0ZVI0NXpwXzhYNkZnV1hNTjJ1d0tOQnI5eEdyT1dHWlY1cUhkSVps?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [All about feed](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXJSVzVIX2dSYWdLQm9lZ0xQRDB3bWZkc1FZc2M5SUs4ZG5nY24yVTdPMlhDSE16MnVVYk5zRnJWeVRqQk9ISFVkQ2F0d21YUVhQQ0FWS3ZWQ3dEbk03VVA0eEVNeERQVVJGbFRCMFZidjRTTTdwaWpMT3dLSTNZU25jNXFwRGlDeEtBWjljeGF0ZVI0NXpwXzhYNkZnV1hNTjJ1d0tOQnI5eEdyT1dHWlY1cUhkSVps?oc=5)
+
+---
+
+### [FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">salmonella poisoning</span>
+
+<span class="news-basis">Link: “salmonella poisoning” → original (approved) indication</span>
+
+Source: [WPEC](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQdDdZWk04MHhjWFBNSVl4LS12ZFE4UGRkM1ZRZjhSQzYtLTc3VkpwZzBHYWtsMEVKUmNJWUlGVUhTNURkVzVDRDA5WEFuaU1ZcHZFa3JmbWdmTk5VUGRYNXpGS0xlTTR0WjgyM0NlUFRCbF9MMzRRM2wyaUxqekZvTjlraGQySXNEZFZyemlJeVc0WjAwMzFXVDlXYmxEMjNzQ3VVTUpqTktlRTlOaVpRYS1pZzVfVFhKMkotYzl3SmhiNkVncEcybTZoRlkzT1NvOUQ1dVdmMGFIWjRQSDFzcUlGUURMODNZSVYtSnV4c05vYzc0U241WnF2NUh6SzBSSWFyQzY2eFJ5bmdyVmVYanZhN0xaMXgxLVIzdU9yTVhMWWRNVUkyT0FVWERBUVVGLXlPbXVhWG1kdzQza01pckh3QnVvUHlDYkZYLXp5NWVxcHlLMVpkMWlKMA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

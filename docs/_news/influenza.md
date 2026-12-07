@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "influenza News"
+title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about influenza. 2 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 3 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# influenza News
+# seasonal flu (influenza) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about influenza?">
-<strong>influenza</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
+<strong>seasonal flu (influenza)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “influenza” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seasonal flu” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “influenza” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Risk of seasonal flu complications in the elderly](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
+
+2026-12-06
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
+
+---
 
 ### [Manila logs 52 new dengue cases, 41 influenza-like illnesses - Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
 
