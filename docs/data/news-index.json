@@ -1,7 +1,1044 @@
 {
-  "generated": "2026-12-07T08:21:47.930850+00:00",
-  "count": 405,
+  "generated": "2026-12-08T02:07:46.307059+00:00",
+  "count": 426,
   "news": [
+    {
+      "id": "6f0204606268",
+      "title": "Ultrasound Eases Delusions in Pilot Psychosis Study",
+      "published": "2026-12-07T20:36:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbndJMW5BdXZCdmNLQl80dGZUV1l5YXpsLUNzaXdaSnphNC1VY1B6dFVadzJsS0hyWHlibjBYRzlRVHlhaUVZWWZBQTJPTGw2UW9iZERNSzJnSjBsLVRPanRJTmFxRDlhSUltZXN1UDN4U01DX2FXeVJoemlaN2xlUThIYnBteTAwMUY4UTRLUndLSEJuVDR6ag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1afb789520f9",
+      "title": "Low-Intensity Ultrasound Shows Promise in Early Study for Schizophrenia Delusions - MedPage Today",
+      "published": "2026-12-07T20:24:13+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQ1JhQTRiTUd1M0QxRUJBSDdyNG5YTGV5YkhxZUg5aVlsMFVOb2N5dE9ZNUlNR29DTVU4cFFSN3lqMlJjaHIzME1BVDBXalZYaHNwQlNwdkVJbGxSQ0dYZ1R3d3pONUVXTGo0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f49c8fbd454",
+      "title": "Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News",
+      "published": "2026-12-07T19:05:19+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5baf59ae84a7",
+      "title": "Oruka Therapeutics (NDQ:ORKA): The World's First Annual Psoriasis Blockbuster Is Coming! - Stocks Down Under",
+      "published": "2026-12-07T18:52:28+00:00",
+      "sources": [
+        {
+          "name": "Stocks Down Under",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV25XdTVLU0FfUk9qNEpsUDhTUk85UjFzcEVvenN5cnEtWGRZU01XVkh4MWs0MDJlQlo0SzI1YmVBQklKbGdyWkhjWkRSNkdEZUQwTlRSNklQcnl2alZnblhhSjZHcnlaU2hvcllIb1VjaHF0VTlSN1VsS0txaTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58ce91fd81e6",
+      "title": "Health Canada approves psoriasis cream for kids as young as 2 years old - Global News",
+      "published": "2026-12-07T15:16:48+00:00",
+      "sources": [
+        {
+          "name": "Global News",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0537335e922",
+      "title": "San Diego teen with Psoriatic Arthritis named Youth Honoree for Jingle Bell Run",
+      "published": "2026-12-07T14:54:00+00:00",
+      "sources": [
+        {
+          "name": "cbs8.com",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a1dd748efc2",
+      "title": "New Study Explores Global Lifetime Prevalence of Schizophrenia - Psychology Today",
+      "published": "2026-12-07T14:50:47+00:00",
+      "sources": [
+        {
+          "name": "Psychology Today",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWENjSlJRYUY4cHhPTWtJTWVkX3F6NTR3Zk95Uk1WMHBXQUppNWlIQzEwQm9sYVZoZkN2WGdrWGtKYkJILVJrRDVNT2QwR1phaXBPSTdwT2hVbEwybUZCcE5uR0w3Uy1HdmlyWXlOOWRJQlNGZk1UaXEweGJjajd3azdydVFlbDJRLU1ZVmFzU25OaDhyUzVnX3FaQzdTSTRYVzVQZFFocURHSUJCdFVtVUJoTnRlN1RoVS1mLWlJU3IxSDhyd1k0VU93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6243c4eed926",
+      "title": "Takeda stock: FDA starts review of psoriasis drug - AD HOC NEWS",
+      "published": "2026-12-07T14:26:01+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd317a5390b5",
+      "title": "Most psychosis-risk studies never report transition rates by race",
+      "published": "2026-12-07T12:37:12+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdm4yZVlOZ2wzSE5YUXpHeU1CRFhaRGlNYVd3QkJjek1lejJrcUVQbGJfVkR5YUgyNWdlbVNfSmtaTGVoNUxQT3ZNNHJKeHV5WW0xTE9kaklQdUVfLUJlcFRPX0h0TU5HcmR6LXh5MDlBQjNJbTZnTTVFN0x2WGkxQUpwbGNDQnN4NzNMRXNma1RNTkd4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "050ebb47e5dc",
+      "title": "Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada",
+      "published": "2026-12-07T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire Canada",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d3903b1adb7",
+      "title": "'I was scared to go toilet' - Student, 32, reveals ketamine addiction horror that 'destroyed' bladder & caused psychosis - The Irish Sun",
+      "published": "2026-12-06T22:52:44+00:00",
+      "sources": [
+        {
+          "name": "The Irish Sun",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVJeTc4Q3N5SFVqRm1UbU44Zl9qM0FCMldpUkJwM0V0cW45bWtjbWQtQkxIR3ZlR01GZFE3c1BYa09PcFA3cXhkS0hqMnR5V2k3VTBqektBbXM5X2U0bk81MFJzYXdjcGIxWFd2WnZGbzdCNHFnZWg2VzhCWFAxMjBSNmlsQnFESWpHMk9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aaf6d01e18db",
+      "title": "TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study",
+      "published": "2026-12-06T19:19:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bb3f9717403",
+      "title": "Childhood Adversity Shows Mixed Links to Social Cognition in Psychosis Risk",
+      "published": "2026-12-06T16:17:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGpTeTBBMFIzdEthdXRwOUU1MF9MY282UUpWYUVnRGtOZFVteUZlTHNZLU1Zd19DVkVZcFV0QktTWm5vUVVzT185ak84SWRxNkpRRWlSXzMtQjVyV0ZVX1lkcW5heDA0Uk4zYWpGaW1wdjBVNV9ZYVFvWjB5Z3Vrd2hOSFN1cDdUYkhhdUNacHlhbGFrVmh2djVOWVZ2VUJUd3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9d59736a210",
+      "title": "Oral Magnesium Hydride Preserves Ovarian Function in Cisplatin-Treated Rats",
+      "published": "2026-12-06T00:06:09+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHlwR3h1RC04VFRiWVpWVWRhNWQzd1dNazdXUWs3dE5JY0JhZHNUai1qS1BtaGhFVVB6cjJKMjM3TmxYc3N2LWVJVU8zYTFfb1JQaGp5MHVWdXpmUmFCMWtTd2x6Ukc5b25Vb3dpaXVtZVdWblhrbGIyVVJJYWZ1REZZVjE5cFNxdGRIX1N0T3VSSzBYcms5aEt0dkxiV3l0bWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cisplatin",
+          "name": "Cisplatin",
+          "slug": "cisplatin",
+          "url": "/drugs/cisplatin/"
+        },
+        {
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
+        }
+      ]
+    },
+    {
+      "id": "27a92e6f5ffd",
+      "title": "FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News",
+      "published": "2026-12-04T19:34:26+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8f6867c3b01",
+      "title": "Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria",
+      "published": "2026-12-04T01:47:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pyelonephritis",
+          "keyword": "pyelonephritis",
+          "related_drugs": [
+            {
+              "slug": "formaldehyde",
+              "name": "Formaldehyde",
+              "url": "/drugs/formaldehyde/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7747ea583f6",
+      "title": "Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times",
+      "published": "2026-12-03T18:39:38+00:00",
+      "sources": [
+        {
+          "name": "Tech Times",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "509edcea6f27",
+      "title": "THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF",
+      "published": "2026-12-03T16:17:53+00:00",
+      "sources": [
+        {
+          "name": "European Lung Foundation | ELF",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd88e6a72a43",
+      "title": "Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News",
+      "published": "2026-12-03T01:05:09+00:00",
+      "sources": [
+        {
+          "name": "Porphyria News",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acute intermittent porphyria",
+          "keyword": "porphyria",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "tetrabenazine",
+              "name": "Tetrabenazine",
+              "url": "/drugs/tetrabenazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72ab62af83ce",
+      "title": "Early p53 Pathways Drive Cyclophosphamide Ovarian Damage - Scientific Frontline",
+      "published": "2026-12-02T11:24:00+00:00",
+      "sources": [
+        {
+          "name": "Scientific Frontline",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GenhyX3doZGNsdHljT2hYSGJDOC03NFFjTF9ZN1RpTWlaWDdmMDhXZkN5czBRZ3NsalBDSXZMeUxxcjNDV3hheUN2VGVDVjc4X1hJNEp5M1Bid1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cyclophosphamide",
+          "name": "Cyclophosphamide",
+          "slug": "cyclophosphamide",
+          "url": "/drugs/cyclophosphamide/"
+        }
+      ]
+    },
+    {
+      "id": "3aa21b2c582c",
+      "title": "Cyclophosphamide triggers early p53 apoptosis signals in ex vivo mouse ovaries",
+      "published": "2026-12-02T10:13:28+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUNPTmpvbXVoaDh6UXlsQ2tuTTNFaE1wTnNpVnlrUmdxRDZOX3Fick14cC1VRU1Dc1RYM0hPRW1sSVhHTnc1eERBcEY4bkplVGpSOFVJczJ3cjIxaXpsU3h6dW1kNzZxZUtwQWdyRzY0elB2UlBZdHRtSllyVVFudlphbmNZSjU4TTdTV1d4YS1VWkdEOE1POUw0bkEyRHZBQmlHMHRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cyclophosphamide",
+          "name": "Cyclophosphamide",
+          "slug": "cyclophosphamide",
+          "url": "/drugs/cyclophosphamide/"
+        }
+      ]
+    },
+    {
+      "id": "936a2ecc22cb",
+      "title": "Cyclophosphamide chemotherapy induces early p53-directed cytotoxic gene expression changes in ovarian gonadotoxicity",
+      "published": "2026-12-02T07:38:08+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SEJRWDNZbWNDLUJibldsRFRzeUUxSU56TU5DU182M25tM3BJNzExeU1yc293eTZKOUhJbW81OURpbkZXMTJBVWMxdUtWRGFvc1lwU3ZGdFg3MnpnTlFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cyclophosphamide",
+          "name": "Cyclophosphamide",
+          "slug": "cyclophosphamide",
+          "url": "/drugs/cyclophosphamide/"
+        }
+      ]
+    },
+    {
+      "id": "ffc34a65965f",
+      "title": "Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions",
+      "published": "2026-12-02T02:44:49+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4b58cb467a80",
+      "title": "Smartphone Apps Poor at Detecting Skin Cancer - Inside Precision Medicine",
+      "published": "2026-12-01T19:30:51+00:00",
+      "sources": [
+        {
+          "name": "Inside Precision Medicine",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "skin cancer",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "576425e7df64",
+      "title": "Angina Market Outlook Analyzes Industry Expansion and Emerging Market Opportunities",
+      "published": "2026-12-01T13:05:08+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTUxS2Nfc1E5REY0Z0RYUTBIZ3ZFNGxZQl9GcWIzaFdEMTNfdnNuVS1INmdBUENYaThyZW1kOFJHNVh2azU1SjI2X2pnal9HbW1qYUxneGpUb1hkalNEZnFzcGw1bUJndjF5RVZxdnFMc3N2UnBIN3ltTHYwWDR6Rk52bENtQzk2R1FpbnFwYmNGNlBvaEVOT0lCMXVfdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "angina",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "adc654c0b924",
       "title": "Population structure inflates genomic source attribution accuracy in three Salmonella serotypes",
@@ -1085,31 +2122,6 @@
           "name": "salmonellosis",
           "keyword": "salmonella",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b8f6867c3b01",
-      "title": "Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria",
-      "published": "2026-12-04T01:47:47+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pyelonephritis",
-          "keyword": "pyelonephritis",
-          "related_drugs": [
-            {
-              "slug": "formaldehyde",
-              "name": "Formaldehyde",
-              "url": "/drugs/formaldehyde/"
-            }
-          ]
         }
       ]
     },
@@ -6893,25 +7905,6 @@
       ]
     },
     {
-      "id": "576425e7df64",
-      "title": "Angina Market Outlook Analyzes Industry Expansion and Emerging Market Opportunities",
-      "published": "2026-12-01T13:05:08+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTUxS2Nfc1E5REY0Z0RYUTBIZ3ZFNGxZQl9GcWIzaFdEMTNfdnNuVS1INmdBUENYaThyZW1kOFJHNVh2azU1SjI2X2pnal9HbW1qYUxneGpUb1hkalNEZnFzcGw1bUJndjF5RVZxdnFMc3N2UnBIN3ltTHYwWDR6Rk52bENtQzk2R1FpbnFwYmNGNlBvaEVOT0lCMXVfdEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "angina",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "2beff33e43b8",
       "title": "Pharmacist shares 'don't wait' alert to anyone taking diltiazem - The Mirror",
       "published": "2026-12-01T10:51:00+00:00",
@@ -8024,63 +9017,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7747ea583f6",
-      "title": "Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times",
-      "published": "2026-12-03T18:39:38+00:00",
-      "sources": [
-        {
-          "name": "Tech Times",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "narcolepsy",
-          "keyword": "narcolepsy",
-          "related_drugs": [
-            {
-              "slug": "lisdexamfetamine",
-              "name": "Lisdexamfetamine",
-              "url": "/drugs/lisdexamfetamine/"
             }
           ]
         }
@@ -11394,25 +12330,6 @@
         {
           "name": "London Now",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer's disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ffc34a65965f",
-      "title": "Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions",
-      "published": "2026-12-02T02:44:49+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5"
         }
       ],
       "keywords": [

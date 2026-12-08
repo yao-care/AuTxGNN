@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
-<li>acute intermittent porphyria</li>
+<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
+
+---
+
+### [Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nicorandil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Nicorandil?">
-<strong>Nicorandil</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
+<strong>Nicorandil</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [San Diego teen with Psoriatic Arthritis named Youth Honoree for Jingle Bell Run](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [cbs8.com](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5)
+
+---
 
 ### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 3 articles, 2 related drugs."
+description: "Health news about skin condition (psoriasis). 7 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Oruka Therapeutics (NDQ:ORKA): The World's First Annual Psoriasis Blockbuster Is Coming! - Stocks Down Under](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV25XdTVLU0FfUk9qNEpsUDhTUk85UjFzcEVvenN5cnEtWGRZU01XVkh4MWs0MDJlQlo0SzI1YmVBQklKbGdyWkhjWkRSNkdEZUQwTlRSNklQcnl2alZnblhhSjZHcnlaU2hvcllIb1VjaHF0VTlSN1VsS0txaTg?oc=5)
+
+2026-12-07
+
+Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV25XdTVLU0FfUk9qNEpsUDhTUk85UjFzcEVvenN5cnEtWGRZU01XVkh4MWs0MDJlQlo0SzI1YmVBQklKbGdyWkhjWkRSNkdEZUQwTlRSNklQcnl2alZnblhhSjZHcnlaU2hvcllIb1VjaHF0VTlSN1VsS0txaTg?oc=5)
+
+---
+
+### [Health Canada approves psoriasis cream for kids as young as 2 years old - Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+2026-12-07
+
+Source: [Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+---
+
+### [Takeda stock: FDA starts review of psoriasis drug - AD HOC NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5)
+
+2026-12-07
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZldXktQkJWWkg1RThRRU5XdlVGTXViQ2g2aXduWF9yR1FoWHREOWJkVlNMLWxaY3NCM0J4R3ZUWkJnTVNsa1B2c3pwTk4yQ3VSWmlYd1M0LXlzcERRQ0tjbnlqdFFqRnIxRDZKR0UwY3JlWkZzTGsyZFUtYUZiVHNfMy1SdjY2eEJtalREZ213OVVoR3I4VVF4ejE2ZFNqcEpvT0JWQjdJQndCTEtSOQ?oc=5)
+
+---
+
+### [Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+2026-12-07
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+---
 
 ### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
 
