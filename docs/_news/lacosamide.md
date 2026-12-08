@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Lacosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lacosamide?">
-<strong>Lacosamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Lacosamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <li>Tourette syndrome</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>insomnia (disease)</li>
 <li>migraine with brainstem aura</li>
 <li>myofascial pain syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
 

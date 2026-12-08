@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clonidine?">
-<strong>Clonidine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Clonidine</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>manic bipolar affective disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+---
 
 ### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
@@ -171,6 +191,16 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
+
+---
+
+### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
 ---
 
@@ -351,16 +381,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVJZeFR
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZZ21ZOWFsOFdlckVueDJyODQwS01ZVldFUU44Zk1CSkg5UnlvRGU0N3NfaXBwMGZoM1ExTjd6NGdHQ21aV3ktRy1FejhmbmxhZTgyNS1qcm9iTWpmX1RWbUtwUdIBXEFVX3lxTFB2RE5mUGg2T0RjOVgxa1JnQjF0QW1hZ25xem9MclU1c1AzS25OeWxRakRVbkFPd1JqcUN2dnBNZzUxN3MteGZzb01pWGV3ajhLb3F4NXpqcDZfY0pm?oc=5)
-
----
-
-### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
 
 ---
 

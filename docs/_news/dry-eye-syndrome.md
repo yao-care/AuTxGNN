@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 10 articles, 4 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 11 articles, 4 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Review finds blood-derived eye products best supported in severe dry eye](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+---
 
 ### [Case survey launches amid dry eye food link fear - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
 

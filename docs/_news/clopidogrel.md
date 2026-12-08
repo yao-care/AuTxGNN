@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>migraine with brainstem aura</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>myositis fibrosa</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [San Diego teen with Psoriatic Arthritis named Youth Honoree for Jingle Bell Run](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5)
 
@@ -188,6 +188,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZ
 <span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
 
 Source: [NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
+
+---
+
+### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
 ---
 

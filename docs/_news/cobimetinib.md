@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
+
+---
+
+### [Study Links 73 DNA Families to Motor Neurone Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+---
 
 ### [Lula undergoes skin cancer surgery as Bolsonaro returns to house arrest - NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2c9IBvAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2cw?oc=5)
 

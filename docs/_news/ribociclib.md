@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ribociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ribociclib?">
-<strong>Ribociclib</strong> currently has <strong>32 news articles</strong>, with 4 predicted indications.
+<strong>Ribociclib</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 low platelet count</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+---
 
 ### [GLP-1 Safety in Breast Cancer Survivors: GI Events, Fracture, and Mortality - Targeted Oncology](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmtrc243TWRGdl9rQzAzODFXT3JpU0QybFNWQkY0bkhpU2JqVmg4LXZJck1lSFpEUGhaRUhSUzB3MDZmQXg1ZURmb2d5dVRSbzdkMUVjWDdlSDBQRWN1a1BLUHRhSERPYVFXcUlxUmM3bFJjQTdiMThkR0VxSDNXMUtlN1BUNEdv?oc=5)
 

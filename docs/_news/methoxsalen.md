@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methoxsalen. 8 predicted indications."
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Methoxsalen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Methoxsalen?">
-<strong>Methoxsalen</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Methoxsalen</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 <p><a href="{{ '/drugs/methoxsalen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Evaluating New Tumors in Advanced Mycosis Fungoides - Targeted Oncology](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXFmMFRXS0U5a1VQMG5hZnF2aldaMVNKTTl1VmZoX3FSY3NEZEdXRUg3X0pVSWdpMFFDRS1kLTJSaHpNX3NtTkozQnp6X3BZM1lGRkRRRE1Qc0VsWGpJTUNWMTQzX29GU1V0eXdLcEp4ZGZIUDRsSEJmOG9kWGZ1N1V2M1JiRlQ1cmJxWA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXFmMFRXS0U5a1VQMG5hZnF2aldaMVNKTTl1VmZoX3FSY3NEZEdXRUg3X0pVSWdpMFFDRS1kLTJSaHpNX3NtTkozQnp6X3BZM1lGRkRRRE1Qc0VsWGpJTUNWMTQzX29GU1V0eXdLcEp4ZGZIUDRsSEJmOG9kWGZ1N1V2M1JiRlQ1cmJxWA?oc=5)
+
+---
+
+### [Folliculotropic Mycosis Fungoides and Other CTCL Variants - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5)
+
+---
+
+### [Recognizing Mycosis Fungoides and Sézary Syndrome in CTCL - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUwweVdyWUJhUkozVXlZTEcteEc5ZE40bGw0dF9NdjFPa3NCMk5LVlRUeG12enNMZUFyZm5jU0k4dldiX3ptOE5za2xjVjY4NUpTRzRFTUNZQTVlaEtHeWxkLUhjenQzNGZtSXlIVGdLbm1XOXlnY2JFQUVfYlpaT2V0c2d6dEtzektHdXFEUUMya2xBZFR1NFA1UQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUwweVdyWUJhUkozVXlZTEcteEc5ZE40bGw0dF9NdjFPa3NCMk5LVlRUeG12enNMZUFyZm5jU0k4dldiX3ptOE5za2xjVjY4NUpTRzRFTUNZQTVlaEtHeWxkLUhjenQzNGZtSXlIVGdLbm1XOXlnY2JFQUVfYlpaT2V0c2d6dEtzektHdXFEUUMya2xBZFR1NFA1UQ?oc=5)
+
+---
 
 ### [Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
 

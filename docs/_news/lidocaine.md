@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <li>exposure keratitis</li>
 <li>atopic conjunctivitis</li>
 <li>conjunctival disorder</li>
-<li>nephrotic syndrome</li>
+<li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>non-human animal disease</li>
 <li class="indication-matched">tinea corporis<span class="indication-tag">📰 ringworm</span></li>
 <li>sporadic idiopathic steroid-resistant nephrotic syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+---
 
 ### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 

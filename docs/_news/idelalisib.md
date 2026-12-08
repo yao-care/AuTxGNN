@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Idelalisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Idelalisib?">
-<strong>Idelalisib</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Idelalisib</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>mantle cell lymphoma</li>
 <li>Hodgkins lymphoma</li>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>small intestinal Burkitt lymphoma</li>
 <li>colon adenocarcinoma</li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+---
 
 ### [Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
 

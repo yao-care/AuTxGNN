@@ -1,0 +1,118 @@
+---
+layout: default
+title: "myeloma (plasma cell myeloma) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about myeloma (plasma cell myeloma). 9 articles, 2 related drugs."
+permalink: /news/plasma-cell-myeloma/
+last_modified_at: 2026-12-08
+---
+
+# myeloma (plasma cell myeloma) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “myeloma” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+</ul>
+</div>
+
+## Related News (9)
+
+### [Myeloma Paper of the Day, December 8th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE45Y0NxU2JXbms5eGtOUkJDYVYzZ3AwSmpwLWIxVzRzdnlETkhaYUhDb2dtQlQ2ZDRBMlNZWlFCSFFEQWlTUUgzMEsyZWZtNExpMEs0VU82RUZaaDZMNlp4UFJEa3E3N182VVhHSC1B?oc=5)
+
+2026-12-08
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE45Y0NxU2JXbms5eGtOUkJDYVYzZ3AwSmpwLWIxVzRzdnlETkhaYUhDb2dtQlQ2ZDRBMlNZWlFCSFFEQWlTUUgzMEsyZWZtNExpMEs0VU82RUZaaDZMNlp4UFJEa3E3N182VVhHSC1B?oc=5)
+
+---
+
+### [Evolving Treatment Strategies in Newly Diagnosed and Relapsed/Refractory Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXEyVXBlRDJxTGhxTGNoejNWTGZLNkdhM0NOdk9hcExKSVdJSjVyTWxUUzJPUVo4VEk5QUU0U2RndksxeS1OYnhfMUdFRTl3SFZNcU14YnNXWUtPbzRfUkpiS0FYTzB2aHp1WXNQRkgxeTczTXpaTWhEaGJkR252WURrbHQyVzFKZVNOZ19IcEM4OUR5dk5JU28zTW5VT0VIQUMwa3VDSjVFSkR1bEtXdF9CM19VVElsSWpWRnkxZGVvdGRzS0FkMzhXeHF5NG9hc2c?oc=5)
+
+2026-12-08
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXEyVXBlRDJxTGhxTGNoejNWTGZLNkdhM0NOdk9hcExKSVdJSjVyTWxUUzJPUVo4VEk5QUU0U2RndksxeS1OYnhfMUdFRTl3SFZNcU14YnNXWUtPbzRfUkpiS0FYTzB2aHp1WXNQRkgxeTczTXpaTWhEaGJkR252WURrbHQyVzFKZVNOZ19IcEM4OUR5dk5JU28zTW5VT0VIQUMwa3VDSjVFSkR1bEtXdF9CM19VVElsSWpWRnkxZGVvdGRzS0FkMzhXeHF5NG9hc2c?oc=5)
+
+---
+
+### [EQ-5D-5L and SF-6Dv2 Utility Scores Differed in Chinese Multiple Myeloma Patients](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTJobVR2bzZTamNXWVJnSGJoSE04NjF6M0Y3RXBkYjdBeF85VkpRYlh0WEl2V0VDZ1Zac0hpS2NQMFluSXJrWlN1WUoyS3FfeUxFQ0xTc2FDbnE2SzBpOUVIWmlOVzhDTEVYT1luYjJrR3BnVmtvZmdxTzlKa21yQ3BTVWlGbGsxWWRxcVlIT013VFFqUlc4bHV3R1NKZ244cWdFX1k1Y19udw?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTJobVR2bzZTamNXWVJnSGJoSE04NjF6M0Y3RXBkYjdBeF85VkpRYlh0WEl2V0VDZ1Zac0hpS2NQMFluSXJrWlN1WUoyS3FfeUxFQ0xTc2FDbnE2SzBpOUVIWmlOVzhDTEVYT1luYjJrR3BnVmtvZmdxTzlKa21yQ3BTVWlGbGsxWWRxcVlIT013VFFqUlc4bHV3R1NKZ244cWdFX1k1Y19udw?oc=5)
+
+---
+
+### [AstraZeneca to Present First DURGA-2 Data for CAR-T Myeloma Treatment in Newly Diagnosed Myeloma at ASH 2026 - BioPharm International](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ2JSU2lCb1VJc1BJWXE2RXRiVzJjbTdJMnFpRlFSa2FNT2tfVG9wNVBqV0NDVkdISzN1cnhZQ1g2dWgwQ0pmcVdIYWRDSXFPZnNRREpSS2t4Q2RCeFB5Y2lDSUxlU1Y5ZG5IRUVySXE3SmRGY0pjOUc3cERPcFJfZU50UU5JZGRieFNZYXZVMFIzdkd3cFZLdzJQX20wbU1TMDd4b3VBb3R4c2VKZzlrLUxYdjhTbVF2aTZpZnlfaUtEeURaY0hjajdtVTgyb2tsZ3lCRVRNSUhYVHFnZGwzM3Rpci0tUQ?oc=5)
+
+2026-12-08
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ2JSU2lCb1VJc1BJWXE2RXRiVzJjbTdJMnFpRlFSa2FNT2tfVG9wNVBqV0NDVkdISzN1cnhZQ1g2dWgwQ0pmcVdIYWRDSXFPZnNRREpSS2t4Q2RCeFB5Y2lDSUxlU1Y5ZG5IRUVySXE3SmRGY0pjOUc3cERPcFJfZU50UU5JZGRieFNZYXZVMFIzdkd3cFZLdzJQX20wbU1TMDd4b3VBb3R4c2VKZzlrLUxYdjhTbVF2aTZpZnlfaUtEeURaY0hjajdtVTgyb2tsZ3lCRVRNSUhYVHFnZGwzM3Rpci0tUQ?oc=5)
+
+---
+
+### [Chemo, T-Cell Redirection Yield Best Responses After Talquetamab in Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
+
+2026-12-08
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGJUQm14OVBaNFF0ZEVKVlZaaHhQdW5ySGhSR3RtNDFQNkVfNGlEeFU0dUxsa2FueTExbEdUX3ZwWU0xRjF4U2NpRWVjY2lMU2JDa1kyTTBhRWtieG1Yc3pBUUZZRHRySTF4N1hoRUdJaENtd3dmZTA0MWdFRmNvM0paZkR2ZEZIYWk5SWllblV1UlRxam9OY1IwRUliZVh4VGZhc25HbndVdnIweUE?oc=5)
+
+---
+
+### [Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PRzMyUjEwRVFzRnJ5Nk01Wk1BZDNDczJvSVZnRnVHS0xINEVxS1JWY0s4QzNHM2NfM2RwQ2w1dW9WajN0WmsyXzR2T09DcUJzenZwZmsxM1NQSlVpLTVF?oc=5)
+
+2026-12-08
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PRzMyUjEwRVFzRnJ5Nk01Wk1BZDNDczJvSVZnRnVHS0xINEVxS1JWY0s4QzNHM2NfM2RwQ2w1dW9WajN0WmsyXzR2T09DcUJzenZwZmsxM1NQSlVpLTVF?oc=5)
+
+---
+
+### [Emerging Bispecific Antibody Evidence in Multiple Myeloma](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0lNSWl0ay0wOVlPSFctR1h3MVRSNlNZX1FNLVRUclZfa0xHb0VLQ21XRlNaa1I0VkxaZExpejBKMWxCX3ZieGFUckN1ejVWbk0yMVRkaVppcUNySG1ESVl5TkZsQy1Eb0lwdFNHNjhrMHhUVGhsMVJpeUlVN1I5T0ZvX1JhWlMyZGw4VWpvR2ViVjhLSEtV?oc=5)
+
+2026-12-08
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0lNSWl0ay0wOVlPSFctR1h3MVRSNlNZX1FNLVRUclZfa0xHb0VLQ21XRlNaa1I0VkxaZExpejBKMWxCX3ZieGFUckN1ejVWbk0yMVRkaVppcUNySG1ESVl5TkZsQy1Eb0lwdFNHNjhrMHhUVGhsMVJpeUlVN1I5T0ZvX1JhWlMyZGw4VWpvR2ViVjhLSEtV?oc=5)
+
+---
+
+### [Multiple myeloma survivor: TCR NK therapy changed my life - UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
+
+2026-12-07
+
+Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
+
+---
+
+### [Exploring the Significance of MajesTEC-9 Data in R/R Myeloma](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
+
+2026-12-02
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

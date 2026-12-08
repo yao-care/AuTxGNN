@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Evaluating New Tumors in Advanced Mycosis Fungoides - Targeted Oncology](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXFmMFRXS0U5a1VQMG5hZnF2aldaMVNKTTl1VmZoX3FSY3NEZEdXRUg3X0pVSWdpMFFDRS1kLTJSaHpNX3NtTkozQnp6X3BZM1lGRkRRRE1Qc0VsWGpJTUNWMTQzX29GU1V0eXdLcEp4ZGZIUDRsSEJmOG9kWGZ1N1V2M1JiRlQ1cmJxWA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXFmMFRXS0U5a1VQMG5hZnF2aldaMVNKTTl1VmZoX3FSY3NEZEdXRUg3X0pVSWdpMFFDRS1kLTJSaHpNX3NtTkozQnp6X3BZM1lGRkRRRE1Qc0VsWGpJTUNWMTQzX29GU1V0eXdLcEp4ZGZIUDRsSEJmOG9kWGZ1N1V2M1JiRlQ1cmJxWA?oc=5)
+
+---
+
+### [Folliculotropic Mycosis Fungoides and Other CTCL Variants - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHQtTDZBNmszbk00NXhYU2xyZjV3Vk5ESXEtUDc5bHAzRDY1LVdtdmxuRnVyanpJWlhyQ21MQWU1R2l4emhiVUdpQ3ZWOFdtck1zeFRQRXFwbGd1eGJfTWdSeGN5V2tRYUZRelJ1RnlmcUhGandPSFRNNkY0ODBlbFZXVVZIVGcxMG5GVnFZeUtyN3BfcXVQLUZfdw?oc=5)
+
+---
+
+### [Recognizing Mycosis Fungoides and Sézary Syndrome in CTCL - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUwweVdyWUJhUkozVXlZTEcteEc5ZE40bGw0dF9NdjFPa3NCMk5LVlRUeG12enNMZUFyZm5jU0k4dldiX3ptOE5za2xjVjY4NUpTRzRFTUNZQTVlaEtHeWxkLUhjenQzNGZtSXlIVGdLbm1XOXlnY2JFQUVfYlpaT2V0c2d6dEtzektHdXFEUUMya2xBZFR1NFA1UQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUwweVdyWUJhUkozVXlZTEcteEc5ZE40bGw0dF9NdjFPa3NCMk5LVlRUeG12enNMZUFyZm5jU0k4dldiX3ptOE5za2xjVjY4NUpTRzRFTUNZQTVlaEtHeWxkLUhjenQzNGZtSXlIVGdLbm1XOXlnY2JFQUVfYlpaT2V0c2d6dEtzektHdXFEUUMya2xBZFR1NFA1UQ?oc=5)
+
+---
 
 ### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
 

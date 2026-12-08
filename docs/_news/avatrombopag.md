@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Avatrombopag. 9 predicted indications."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Avatrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Avatrombopag?">
-<strong>Avatrombopag</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Avatrombopag</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Avatrombopag with the latest
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
+
+---
+
+### [Study Links 73 DNA Families to Motor Neurone Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+---
 
 ### [A novel small molecule drug did not appear to delay progression of amyotrophic lateral sclerosis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
 

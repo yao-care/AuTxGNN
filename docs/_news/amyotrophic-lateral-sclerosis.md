@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "amyotrophic lateral sclerosis News"
+title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about amyotrophic lateral sclerosis. 1 articles, 5 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 3 articles, 5 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# amyotrophic lateral sclerosis News
+# motor neurone disease (amyotrophic lateral sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about amyotrophic lateral sclerosis?">
-<strong>amyotrophic lateral sclerosis</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “amyotrophic lateral sclerosis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “motor neurone disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ This page brings together the latest health news about “amyotrophic lateral sc
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
+
+2026-12-08
+
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
+
+---
+
+### [Study Links 73 DNA Families to Motor Neurone Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+2026-12-07
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dNLWpLbkJsNjJybjBzZVluQ1Y5bUptUGhWeXBXaHctekE1LXdROXRDYnh3aExNWUdZWC02RzA2YS14Slo5TnZfamVlN0YwN2pGejVoSHZiR2hVS1JFTExlbXRYZXZjNjhZcGhOcXpTc1djNlIzMmpyM3lVVXJaVFhsTW9fQVZpcldsNjY4Z1VyU3ZsX2NSTGtKcw?oc=5)
+
+---
 
 ### [A novel small molecule drug did not appear to delay progression of amyotrophic lateral sclerosis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFyT01XenVDcXNSQXVyck9OQkJGTDZLbFktUXgyQjJYMllWZlRHMEZ1NThtOHc4M3h5ajcxc2xoZWJ4VDNyVVdFdUhpZThMN21UU1o4Rk9oWE4wMTRGSzRBeE1yWUQzZUJOMGJONndYRkh0TGpnU1QybUZaM1dLdE03UGFURE9xd1hxNWhnQWNxWmpldGZSbFZzczhXZ2RtVDZsV3YxVjFIZFoyMTRlZ1JuZ0luYTRVV3lYRFZpZE0wVGpxdVdxYw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Barnsley pupils explore the risks of smoking, vaping and nicotine addiction through live theatre performance - Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+---
+
+### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+---
+
+### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+---
+
+### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+---
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
@@ -93,16 +143,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVJZeFR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZZ21ZOWFsOFdlckVueDJyODQwS01ZVldFUU44Zk1CSkg5UnlvRGU0N3NfaXBwMGZoM1ExTjd6NGdHQ21aV3ktRy1FejhmbmxhZTgyNS1qcm9iTWpmX1RWbUtwUdIBXEFVX3lxTFB2RE5mUGg2T0RjOVgxa1JnQjF0QW1hZ25xem9MclU1c1AzS25OeWxRakRVbkFPd1JqcUN2dnBNZzUxN3MteGZzb01pWGV3ajhLb3F4NXpqcDZfY0pm?oc=5)
-
----
-
-### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
 
 ---
 

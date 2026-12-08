@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 1 articles, 9 related drugs."
+description: "Health news about blood cancer (leukemia). 10 articles, 9 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>10 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,79 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (1)
+## Related News (10)
+
+### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+2026-12-08
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+---
+
+### [Blocking IL-17 enhances NK-cell recovery and leukemia control in preclinical models](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRThUNGE3TllCMW9rQ0E2VUJrVkw3aWRBTXgxYjBFdFJVTWt0MTJhVlM4OHRNbURzYUNoakN5R1ZjMkhMSXNWLTlrWWFxTUx2N2VJUDA5bnZ5c0VfMFIxY3JieG9FMmVWd3Bndm9MODY0MU5iLWw4SGduakFTT3BNOEtyXzZMM3JlakRLWlpIQlJGcTliTGFDUXdNbHJxb1BEVDNia3o2Nng1Zjd5?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRThUNGE3TllCMW9rQ0E2VUJrVkw3aWRBTXgxYjBFdFJVTWt0MTJhVlM4OHRNbURzYUNoakN5R1ZjMkhMSXNWLTlrWWFxTUx2N2VJUDA5bnZ5c0VfMFIxY3JieG9FMmVWd3Bndm9MODY0MU5iLWw4SGduakFTT3BNOEtyXzZMM3JlakRLWlpIQlJGcTliTGFDUXdNbHJxb1BEVDNia3o2Nng1Zjd5?oc=5)
+
+---
+
+### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+2026-12-08
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+---
+
+### [Drug combination may overcome immune evasion in aggressive leukemia - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUpxNXJNM3dVdU51azZQSXFBR082RXpkY2V1clg2ejl5M2w1U1hBb000djZHQzdVYUZ2SU4xVldOck1KbGxXNmVZN2FvN0N5M2p1WHR3MUpsa0d2R1BFOXZnRFo1VTNVbmF1RUE5V0JGZmlVejBYZmU2VmRscDRKa0JLMzRkempIOWFNZG9lYw?oc=5)
+
+2026-12-08
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUpxNXJNM3dVdU51azZQSXFBR082RXpkY2V1clg2ejl5M2w1U1hBb000djZHQzdVYUZ2SU4xVldOck1KbGxXNmVZN2FvN0N5M2p1WHR3MUpsa0d2R1BFOXZnRFo1VTNVbmF1RUE5V0JGZmlVejBYZmU2VmRscDRKa0JLMzRkempIOWFNZG9lYw?oc=5)
+
+---
+
+### [Former football coach Mark Emmerton beats leukaemia and climbs Ben Nevis - Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
+
+2026-12-08
+
+Source: [Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
+
+---
+
+### [Van Andel Team Finds How Rare Leukemia Evades Immune System](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
+
+2026-12-08
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
+
+---
+
+### ['I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
+
+---
+
+### [Cancer Vaccine Extends Survival in Leukemia Patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0laRGxwSmRLeURhZW9QOUU4SE1YZFJMMVZLa0dMcDh5YVdZdlhXOHVOSjZQeWxxMEY0ZjdOSlJSVkozSzlCaXFsR0lmdHdEMkIwSWRtMERpRE1kTWdPWEZVWmxmQl9uQl8tckE5X21uV1hVV2JaOUZlWUtuVVFxc0RUMHd0Q2RUSFNr?oc=5)
+
+2026-12-07
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0laRGxwSmRLeURhZW9QOUU4SE1YZFJMMVZLa0dMcDh5YVdZdlhXOHVOSjZQeWxxMEY0ZjdOSlJSVkozSzlCaXFsR0lmdHdEMkIwSWRtMERpRE1kTWdPWEZVWmxmQl9uQl8tckE5X21uV1hVV2JaOUZlWUtuVVFxc0RUMHd0Q2RUSFNr?oc=5)
+
+---
+
+### [Study targets immune evasion in rare leukemia](https://news.google.com/rss/articles/CBMiakFVX3lxTE55anRCRDBQSmw4WFdERzRNS0w1Wkw5VE1HWXZjVkZJR0J0d3hYdnVpMzhnVUxpS1BBZ2lxcmlJQVVrY0ZQc282cHNiWmVMcUpBWlM3YXRmTGdnWDNvSXZCYlBhUE5nRmdVYXc?oc=5)
+
+2026-12-07
+
+Source: [MedyaPress](https://news.google.com/rss/articles/CBMiakFVX3lxTE55anRCRDBQSmw4WFdERzRNS0w1Wkw5VE1HWXZjVkZJR0J0d3hYdnVpMzhnVUxpS1BBZ2lxcmlJQVVrY0ZQc282cHNiWmVMcUpBWlM3YXRmTGdnWDNvSXZCYlBhUE5nRmdVYXc?oc=5)
+
+---
 
 ### [50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
 

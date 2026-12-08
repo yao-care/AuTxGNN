@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
 <li>benign shuddering attacks</li>
-<li>extrapyramidal and movement disease</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorders</span></li>
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Manish Zinzuvadia, MD, on Sleep Disorders and Tardive Dyskinesia in Older Adults - Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NOdFlHUmdhRTVuTVJ6NEl2anhfNHlBdXYxdlRoSl9sRHVzanFGMjlJNHVYeEl0MTlhb1gyMmo1ZHRUbFVTSlg1c0RRUFNFam00eGFOWDdrWDBocDFvZG5wbFcxbDh1TlBQSEpLTWppY1BWRkU2WGRBdGxHTElIaEVRR1JXWlpZSzZibW5uY2pRQlc3VWsyN1lvaFBDU0plb0Rkc1R4SlpBTjU1MWFEX0ZpMEtxUDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2NOdFlHUmdhRTVuTVJ6NEl2anhfNHlBdXYxdlRoSl9sRHVzanFGMjlJNHVYeEl0MTlhb1gyMmo1ZHRUbFVTSlg1c0RRUFNFam00eGFOWDdrWDBocDFvZG5wbFcxbDh1TlBQSEpLTWppY1BWRkU2WGRBdGxHTElIaEVRR1JXWlpZSzZibW5uY2pRQlc3VWsyN1lvaFBDU0plb0Rkc1R4SlpBTjU1MWFEX0ZpMEtxUDQ?oc=5)
+
+---
+
+### [When Medicines Stop Being Enough: How Advanced Therapies Are Changing The Treatment of Movement Disorders - ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
+
+2026-12-07 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
+
+---
 
 ### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
@@ -70,6 +90,16 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
+
+---
+
+### [Sleep disorder linked to tenfold Parkinson’s, dementia risk, but coffee may help - South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
 
 ---
 

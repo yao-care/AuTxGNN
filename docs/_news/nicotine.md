@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicotine. 0 predicted indications."
 permalink: /news/nicotine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nicotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Nicotine?">
-<strong>Nicotine</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Nicotine</strong> currently has <strong>12 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,67 @@ This page combines the AI-predicted indications for Nicotine with the latest hea
 <p><a href="{{ '/drugs/nicotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [Barnsley pupils explore the risks of smoking, vaping and nicotine addiction through live theatre performance - Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+---
+
+### [Pays-Bas : une campagne nationale dénonce la dépendance des adolescents à la nicotine - Génération sans tabac](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSEp0ZmxqcC1GWm9zck9nYzZnN2c2MERDUGtneTVPNndrWHBJS2xfZGFyaFRRb2x4SnFaeDJZSy1zejFET3I0c1dVVWYwRlVtdndQWDk2SG1iZGYwOWNNX3FoTE1DaEVpS3NvdkItckI1dTh1SWIxNzJlTnhNekZvRDhWWFFnV0taMWxOVW9QdzA1VWpPUktkR3FYU1d5TnNZeUFYM3JIUGlvX1pzWkpSQkc0ekdOeFlMejJvNmw5c01IX0xpMHJDd2oyNHRqcWc?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Génération sans tabac](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSEp0ZmxqcC1GWm9zck9nYzZnN2c2MERDUGtneTVPNndrWHBJS2xfZGFyaFRRb2x4SnFaeDJZSy1zejFET3I0c1dVVWYwRlVtdndQWDk2SG1iZGYwOWNNX3FoTE1DaEVpS3NvdkItckI1dTh1SWIxNzJlTnhNekZvRDhWWFFnV0taMWxOVW9QdzA1VWpPUktkR3FYU1d5TnNZeUFYM3JIUGlvX1pzWkpSQkc0ekdOeFlMejJvNmw5c01IX0xpMHJDd2oyNHRqcWc?oc=5)
+
+---
+
+### [Gardaí in Kildare issue warning about nicotine pouches - Ireland Live News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDV6a09kVkE5VDgzQ09jWjV4MzdjVEtURk04bS1UR3ZqQUNzVk85VkVJaWVLbDVIRlZERENWUXBtZC1jWDZDWTQzZzJrMDdmUHYxLXRrS0VlUHhxaHFVeWwtYjN6WklXTzBuX0V5ZGp4MEFpRFVXN0k0blRBRnM2WlFBQ3N0RjNUSVhScDhTZDg3N1hjV3IxelNMUFJuZnU4Zy1vQnU1OE0ySEg5V2p5dE1B?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDV6a09kVkE5VDgzQ09jWjV4MzdjVEtURk04bS1UR3ZqQUNzVk85VkVJaWVLbDVIRlZERENWUXBtZC1jWDZDWTQzZzJrMDdmUHYxLXRrS0VlUHhxaHFVeWwtYjN6WklXTzBuX0V5ZGp4MEFpRFVXN0k0blRBRnM2WlFBQ3N0RjNUSVhScDhTZDg3N1hjV3IxelNMUFJuZnU4Zy1vQnU1OE0ySEg5V2p5dE1B?oc=5)
+
+---
+
+### [Peshawar Bans Sale of Vapes, E-Cigarettes and Nicotine Products - Bloom Pakistan](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQXpTLXFwcWpldkV2WS1PY3J0ZlhuRklCRWhfN3BpdDZNX3VBNXNHS3V4R1FRWEg2TUp2VHFoNjRIWnFoS19QV0Z6WnNQd3pKbHZ5dkFmeVlybkctVXltdWViNkZKQm1ucWpNNHZFWmdnT1N5S19COTJ6SXViTVZxeERVYw?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Bloom Pakistan](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQXpTLXFwcWpldkV2WS1PY3J0ZlhuRklCRWhfN3BpdDZNX3VBNXNHS3V4R1FRWEg2TUp2VHFoNjRIWnFoS19QV0Z6WnNQd3pKbHZ5dkFmeVlybkctVXltdWViNkZKQm1ucWpNNHZFWmdnT1N5S19COTJ6SXViTVZxeERVYw?oc=5)
+
+---
+
+### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+---
+
+### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+---
 
 ### [Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
 

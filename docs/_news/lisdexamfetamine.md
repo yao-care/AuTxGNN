@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisdexamfetamine. 9 predicted indications."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Lisdexamfetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lisdexamfetamine?">
-<strong>Lisdexamfetamine</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Lisdexamfetamine</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 <p><a href="{{ '/drugs/lisdexamfetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
+
+### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication; “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
+
+---
+
+### [Takeda’s narcolepsy drug puts a new class of sleep treatments to the test - PRESS Insider](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUNtUFcwMjgzckxSWXpZTGZyNmotZEoteGZiZXljalNNLTRtRmFxN0E3clJlQnUyTGk4T3lKZExtY3lBTzFUMklBbDliY25kVTBPSlRzYXFTejB6TU1vZTFBcFo4d2hIS1lkUTZsamlRbWpzSEZ5b0hreERzMGUzdDBMeDBudFlXVTd6T0h2Z0xGREhlRHppdGh0MTBWdEZvSDI0ajBsd3VuczQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [PRESS Insider](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUNtUFcwMjgzckxSWXpZTGZyNmotZEoteGZiZXljalNNLTRtRmFxN0E3clJlQnUyTGk4T3lKZExtY3lBTzFUMklBbDliY25kVTBPSlRzYXFTejB6TU1vZTFBcFo4d2hIS1lkUTZsamlRbWpzSEZ5b0hreERzMGUzdDBMeDBudFlXVTd6T0h2Z0xGREhlRHppdGh0MTBWdEZvSDI0ajBsd3VuczQ?oc=5)
+
+---
+
+### [Takeda Launches First-of-Its-Kind Narcolepsy Drug](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVdsUEY4cmxhVzZoS2tXR2psWU93aS1RZzFvZFVFMHppdE9rUGphNVZ4TEpHQmt5eUJHNmFoQTltaGdJMEkzaTJDMFZPWnU0OGl6R0dXVEJSWXhZcDM1eE9hZzZQdFpqT3E5OGlmMzd5Ry1jS1pDZ0dDc0pET3ZpYjg3Sk8wcUpZdXFJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVdsUEY4cmxhVzZoS2tXR2psWU93aS1RZzFvZFVFMHppdE9rUGphNVZ4TEpHQmt5eUJHNmFoQTltaGdJMEkzaTJDMFZPWnU0OGl6R0dXVEJSWXhZcDM1eE9hZzZQdFpqT3E5OGlmMzd5Ry1jS1pDZ0dDc0pET3ZpYjg3Sk8wcUpZdXFJ?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+---
+
+### [In A Nutshell Storytelling - Frances Southwick Struggles with Narcolepsy - CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBmd21yMk1VcGtHTGoyWWxpcFQ3WlhoVWR1elJxa1FSRElEd2xieTN6UTRxYXZKNE1HcHUxekQ0cGpSRW9pRFdfVWgtYmRkb3EycVdxTXlDS0pzbW96RFc0Yzd6U3JxR0tJTjRuWmRQZHVOdWs2ODZId3EwLU5VQ1kzTVlDY3NJOW1iVHh2cFZqNWNUWFRTVTlIMHgyZTBabjVtd0VyS2JvVHEwUFdLOVF0M0FUYzdv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBmd21yMk1VcGtHTGoyWWxpcFQ3WlhoVWR1elJxa1FSRElEd2xieTN6UTRxYXZKNE1HcHUxekQ0cGpSRW9pRFdfVWgtYmRkb3EycVdxTXlDS0pzbW96RFc0Yzd6U3JxR0tJTjRuWmRQZHVOdWs2ODZId3EwLU5VQ1kzTVlDY3NJOW1iVHh2cFZqNWNUWFRTVTlIMHgyZTBabjVtd0VyS2JvVHEwUFdLOVF0M0FUYzdv?oc=5)
+
+---
 
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
@@ -80,6 +130,16 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+---
+
+### [Oveporexton Misses Primary Wakefulness Endpoint in Phase 2 Narcolepsy Type 2 Trial](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3djSGlaaHJvZmFOWUtUYW4yMHJtcDNlSXFQWkRIRk1aMk4wU3FqbDRSUUJkeHdtdTlqVTVqSVdOTVc4TWxYRWF4ckJjSk8zTFRjVzNxdlBSejBrTm1jVjFFaWtFbDB6b3NzbUN1ZmRhaHZERURsVU9Kb25CeGNMUXNzYU1IdVZ3eXVrb1dtQVp4T3NsSUZPQ1ZuM2FUc1FVLUxuOWV4VEZkS2s?oc=5)
+
+2026-12-03 <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3djSGlaaHJvZmFOWUtUYW4yMHJtcDNlSXFQWkRIRk1aMk4wU3FqbDRSUUJkeHdtdTlqVTVqSVdOTVc4TWxYRWF4ckJjSk8zTFRjVzNxdlBSejBrTm1jVjFFaWtFbDB6b3NzbUN1ZmRhaHZERURsVU9Kb25CeGNMUXNzYU1IdVZ3eXVrb1dtQVp4T3NsSUZPQ1ZuM2FUc1FVLUxuOWV4VEZkS2s?oc=5)
 
 ---
 
@@ -130,16 +190,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVJZeFR
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZZ21ZOWFsOFdlckVueDJyODQwS01ZVldFUU44Zk1CSkg5UnlvRGU0N3NfaXBwMGZoM1ExTjd6NGdHQ21aV3ktRy1FejhmbmxhZTgyNS1qcm9iTWpmX1RWbUtwUdIBXEFVX3lxTFB2RE5mUGg2T0RjOVgxa1JnQjF0QW1hZ25xem9MclU1c1AzS25OeWxRakRVbkFPd1JqcUN2dnBNZzUxN3MteGZzb01pWGV3ajhLb3F4NXpqcDZfY0pm?oc=5)
-
----
-
-### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication; “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
-
-Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's disease (Parkinson's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's disease (Parkinson's disease). 1 articles, 2 related drugs."
+description: "Health news about parkinson's disease (Parkinson's disease). 2 articles, 2 related drugs."
 permalink: /news/parkinsons-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # parkinson's disease (Parkinson's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's disease (Parkinson's disease)?">
-<strong>parkinson's disease (Parkinson's disease)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>parkinson's disease (Parkinson's disease)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “parkinson's disease”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Stephen Hung Admits to Having Parkinson's Disease, Reveals a Lifetime of Hardship in a Thousand-word Essay](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
 
 2026-12-06
 
 Source: [联合日报](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
+
+---
+
+### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+2026-12-03
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <li>pericoronitis</li>
 <li>gingival recession</li>
 <li class="indication-matched">canker sore<span class="indication-tag">📰 mouth ulcer</span></li>
-<li>ulcerative stomatitis</li>
+<li class="indication-matched">ulcerative stomatitis<span class="indication-tag">📰 mouth ulcers</span></li>
 <li>denture stomatitis</li>
 <li>chemotherapy-induced oral mucositis</li>
 <li>leukoplakia of gingiva</li>
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Mouth Ulcers Share Video For ‘The Figure’](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMHpnVS1aN2x3QnEtS1NwSHItSC1aM3ZHRVljRXNPWDBfcjZ2VkdzYklZX3F0Vmg0Rl9pVTZuS1VIdG5peFpWWHRrdDJoS0p3OEpQM3R1aldaMEVDcjhR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">mouth ulcers</span>
+
+<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
+
+Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMHpnVS1aN2x3QnEtS1NwSHItSC1aM3ZHRVljRXNPWDBfcjZ2VkdzYklZX3F0Vmg0Rl9pVTZuS1VIdG5peFpWWHRrdDJoS0p3OEpQM3R1aldaMEVDcjhR?oc=5)
+
+---
+
+### [Mouth Ulcers - The Figure - Scientists of Sound](https://news.google.com/rss/articles/CBMibEFVX3lxTE0teENYRFJTNDBCMzlHSTMtRjA2QUNNWnI0YTNuY2x2aElyNXBIXzNxS2hJd2NuejVCS1pobjd5c082OXpzYS1aYllyU3RSZDR3V0RIVG1xV3ZXNnNXWmxTOGNuemsteVVQMlZwOA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">mouth ulcers</span>
+
+<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
+
+Source: [Scientists of Sound](https://news.google.com/rss/articles/CBMibEFVX3lxTE0teENYRFJTNDBCMzlHSTMtRjA2QUNNWnI0YTNuY2x2aElyNXBIXzNxS2hJd2NuejVCS1pobjd5c082OXpzYS1aYllyU3RSZDR3V0RIVG1xV3ZXNnNXWmxTOGNuemsteVVQMlZwOA?oc=5)
+
+---
 
 ### [Mouth Ulcer Treatment Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
 
@@ -48,6 +68,16 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <span class="news-basis">Link: “mouth ulcer” → predicted indication “canker sore” (L5)</span>
 
 Source: [Fact.MR](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
+
+---
+
+### [Mouth Ulcers Release New Single/Video "The Figure" - kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">mouth ulcers</span>
+
+<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
+
+Source: [kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
 
 ---
 
