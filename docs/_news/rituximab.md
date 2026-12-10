@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
+
+---
 
 ### [Annual rituximab maintained efficacy in MS in Swedish study](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmpiakZGOGp3MWJNcF84cW93MUhQVkhuYnFiY3BGWHBlR3I0ZjFPWjREdGtpYnR2TEZESHB0bUxsSlJHNFBmT0xVclNROWNBcUZLUVhvYk5tTm5FSGJTUVRvb2RNT3RPWmpEbFcxUE9HWkI5YTQ4LTdTWHY1ZWQ4QjVUN3kya3FDZmFRODJwNXhnNnppdzhRSm11bFJTbkp1cDlzcFBWNy1LeUoxVXlvRTlYcjZQeTFMYUlJdXFWZWw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Doxorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Doxorubicin?">
-<strong>Doxorubicin</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
+<strong>Doxorubicin</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (24)
+
+### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+---
+
+### [CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
+
+---
+
+### [M. Bilal Abid: Top 5 Indolent Lymphoma Abstracts at ASH 2026](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
+
+2026-12-09 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
+
+---
+
+### [Bispecific Combos and Cytotoxic-Free Regimens Headline Lymphoma at ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
+
+2026-12-08 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
+
+---
 
 ### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
 
@@ -59,6 +99,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFT
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRThUNGE3TllCMW9rQ0E2VUJrVkw3aWRBTXgxYjBFdFJVTWt0MTJhVlM4OHRNbURzYUNoakN5R1ZjMkhMSXNWLTlrWWFxTUx2N2VJUDA5bnZ5c0VfMFIxY3JieG9FMmVWd3Bndm9MODY0MU5iLWw4SGduakFTT3BNOEtyXzZMM3JlakRLWlpIQlJGcTliTGFDUXdNbHJxb1BEVDNia3o2Nng1Zjd5?oc=5)
+
+---
+
+### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 ---
 
@@ -129,6 +179,36 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0laRGx
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [MedyaPress](https://news.google.com/rss/articles/CBMiakFVX3lxTE55anRCRDBQSmw4WFdERzRNS0w1Wkw5VE1HWXZjVkZJR0J0d3hYdnVpMzhnVUxpS1BBZ2lxcmlJQVVrY0ZQc282cHNiWmVMcUpBWlM3YXRmTGdnWDNvSXZCYlBhUE5nRmdVYXc?oc=5)
+
+---
+
+### [AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
+
+---
+
+### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “lymphoma” → original (approved) indication</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+---
+
+### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
 
 ---
 

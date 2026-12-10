@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Candesartan. 9 predicted indications."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Candesartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Candesartan?">
-<strong>Candesartan</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Candesartan</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
 
 ### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
+
+---
+
+### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Cetirizine</span> <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
 
 ---
 
@@ -100,6 +110,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
+
+---
+
+### [Alopecia Therapeutics Market to Reach US$19.29 Billion by 2035](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFV4NWNtaldsNVdoNkxQNnNRaXFNWjBVdVBaWW5oSkFlcWV2Qk9mSVllQ3Y4ZHBrS3JjX1JpdUpfdmhvM2ZQeUFrMzFDZkZQM3RMUktwVEd5UHJNWEZYRXBSWGxXMWdxZzNfZUprT3dMNUtrcnNzX2w5cExsUHY4Y0REMjNTTGowbTZxaHM5RjA4TXNTN2dFbTdPN1FibVU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFV4NWNtaldsNVdoNkxQNnNRaXFNWjBVdVBaWW5oSkFlcWV2Qk9mSVllQ3Y4ZHBrS3JjX1JpdUpfdmhvM2ZQeUFrMzFDZkZQM3RMUktwVEd5UHJNWEZYRXBSWGxXMWdxZzNfZUprT3dMNUtrcnNzX2w5cExsUHY4Y0REMjNTTGowbTZxaHM5RjA4TXNTN2dFbTdPN1FibVU?oc=5)
 
 ---
 

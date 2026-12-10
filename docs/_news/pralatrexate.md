@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
+
+### [Vivace lands $140M to push mesothelioma drug into Phase 3](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdXVzVNMmFKQmY5THhsOGowMlhaclpteUk0WE5uLWVWU2NpNXlXTXA2djZla01WbFhqbWcwTHZqMS1MYXMxQlAtdXpKSHZ4SlVwRFNySnVNMERqMzhyMXpTYlNqZFYxT05rNW5DMnNzUHZMcFM1NXZsLVAyUk9IRG1VLWZkcXdoME56RzV3ZzMy?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdXVzVNMmFKQmY5THhsOGowMlhaclpteUk0WE5uLWVWU2NpNXlXTXA2djZla01WbFhqbWcwTHZqMS1MYXMxQlAtdXpKSHZ4SlVwRFNySnVNMERqMzhyMXpTYlNqZFYxT05rNW5DMnNzUHZMcFM1NXZsLVAyUk9IRG1VLWZkcXdoME56RzV3ZzMy?oc=5)
+
+---
 
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 

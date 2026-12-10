@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Fludarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Myeloma Paper of the Day, December 8th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE45Y0NxU2JXbms5eGtOUkJDYVYzZ3AwSmpwLWIxVzRzdnlETkhaYUhDb2dtQlQ2ZDRBMlNZWlFCSFFEQWlTUUgzMEsyZWZtNExpMEs0VU82RUZaaDZMNlp4UFJEa3E3N182VVhHSC1B?oc=5)
 
@@ -121,6 +121,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0l
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
+
+---
+
+### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
 
 ---
 

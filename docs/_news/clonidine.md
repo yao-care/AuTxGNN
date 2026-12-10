@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Clonidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clonidine?">
-<strong>Clonidine</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Clonidine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+---
+
+### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+---
 
 ### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
 
@@ -161,6 +191,16 @@ Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQ
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
+
+---
+
+### [Warning for anyone taking 23 common meds as two blood pressure pills axed - full list](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkVTVUZORjVETlRJQXVjVmxELVhaRW5ZdVJXNm9LSlNpR25DeXh6OWw2Qy0tTG54cDlXb2VQS2xQd1M3N2xjQnotN3VOUnRDQ2JMUDVHWkFlM203bDhjNVBUeXpmR1lvUU8wMzFvY0NkM3h5TzhyeHdQekxEVE42Rw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkVTVUZORjVETlRJQXVjVmxELVhaRW5ZdVJXNm9LSlNpR25DeXh6OWw2Qy0tTG54cDlXb2VQS2xQd1M3N2xjQnotN3VOUnRDQ2JMUDVHWkFlM203bDhjNVBUeXpmR1lvUU8wMzFvY0NkM3h5TzhyeHdQekxEVE42Rw?oc=5)
 
 ---
 
@@ -501,26 +541,6 @@ Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1rdjlWZW9ZUUQ2V3ppbkFJUEpiVjE0VEJYX0hrWmhBand3N1BuOG5Zajh2eXFRN29kT1p5bmFfZmZUN2JXa1Z1dlZReUM1dE9DaEtPaTJWY1RSS0xZWm9iY3dCU25hWDEzZTFOTEp2X3ZkZkZKY3VhSUg1Q1I4UUhTcmJmaVk1aVhJTnlDWGhHY01uTHZfX0JvUGxtV0xxSk5heDZDaURka29UM0tfN3VDM0kzdXZRdXc?oc=5)
-
----
-
-### [Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
-
----
-
-### [Glaucoma Therapeutics Market to Reach US$9.97 Billion by 2033 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5)
 
 ---
 

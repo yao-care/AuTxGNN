@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zonisamide. 9 predicted indications."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Zonisamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
+
+---
+
+### [Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
+
+---
+
+### [TST condemns company to pay double wages the server off after removal by fibromyalgia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHJYT2dCRlk3OG40WHJHYUNienBRQ2JibEhuNXU4bnZYM0hYSDlqVWFZempiU3FTWFBfYjhZT1M2UWxpeFJwUEw1UmJ6RnNFeWJLdWRmM1hPc3RBWE1maHdOV01nODJfaXlveEhfNFN4RGkweEQ0VmlpOGd5dVUzQkMxM2dWWmxoOWZOdXJ5TzNZbHhFcTZ0LUI3Z0wwbzFneFRLckhkODRseHZ6SDFja0liUlNUNWNoTzF0Y3doVjF6WE9aTExHbXNPajc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Jurinews](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHJYT2dCRlk3OG40WHJHYUNienBRQ2JibEhuNXU4bnZYM0hYSDlqVWFZempiU3FTWFBfYjhZT1M2UWxpeFJwUEw1UmJ6RnNFeWJLdWRmM1hPc3RBWE1maHdOV01nODJfaXlveEhfNFN4RGkweEQ0VmlpOGd5dVUzQkMxM2dWWmxoOWZOdXJ5TzNZbHhFcTZ0LUI3Z0wwbzFneFRLckhkODRseHZ6SDFja0liUlNUNWNoTzF0Y3doVjF6WE9aTExHbXNPajc?oc=5)
+
+---
+
+### [How to build and measure a fibromyalgia service line - Health Data Management](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjBRcW1aYjBKWVVwWnVnTXZJQTdzdnBrendXSDBKOGpickxTdlFobzZXb3lhak13ajlhdDVQOVZXc2szbUFGVVBIVnRkN1pHbFBESm5hSDhyQ2dFbDdLZzk5VTVRNHZPV2dFcGFnNGxueTdBVmxMU3NfWklJYV9FRko4UldoUHZTQlVDNW1VX2c5RlRveEtNMnlHRmZDVnA3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Health Data Management](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjBRcW1aYjBKWVVwWnVnTXZJQTdzdnBrendXSDBKOGpickxTdlFobzZXb3lhak13ajlhdDVQOVZXc2szbUFGVVBIVnRkN1pHbFBESm5hSDhyQ2dFbDdLZzk5VTVRNHZPV2dFcGFnNGxueTdBVmxMU3NfWklJYV9FRko4UldoUHZTQlVDNW1VX2c5RlRveEtNMnlHRmZDVnA3?oc=5)
+
+---
+
+### [Tami Stackelhouse’s Fibromyalgia Coaching Institute Marks Continuing Education One-Year Anniversary - azcentral.com and The Arizona Republic](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdFBnSmxaNnpmR0VBeEY0NWN1emlsREdZdkp6Tnd1MVlac3Z0NmMwQ0EyLVhXbEUtVDNRNV9TMG1ndDQ5TUktdjc3Tk9vMHpVckZkcEVKWERFa01nQmoxeDNWdlhVb0M0QjZ1QzJENkl1OElwdGk2WVVOYWxONWx4ZGlZdm5aMzNvOXJCU1NVdVJ1bzUtQkstc2g5Uk9mNDhEM0lWa0FZZVhLTXV0NGFaNUxEQ25VU080dkVkSjVkd1N5YU8wY1YxVHR1eEFZZ3ZnTXlMTDdWUlFtWmN6UnhDYmd0Z2pwNkU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [azcentral.com and The Arizona Republic](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdFBnSmxaNnpmR0VBeEY0NWN1emlsREdZdkp6Tnd1MVlac3Z0NmMwQ0EyLVhXbEUtVDNRNV9TMG1ndDQ5TUktdjc3Tk9vMHpVckZkcEVKWERFa01nQmoxeDNWdlhVb0M0QjZ1QzJENkl1OElwdGk2WVVOYWxONWx4ZGlZdm5aMzNvOXJCU1NVdVJ1bzUtQkstc2g5Uk9mNDhEM0lWa0FZZVhLTXV0NGFaNUxEQ25VU080dkVkSjVkd1N5YU8wY1YxVHR1eEFZZ3ZnTXlMTDdWUlFtWmN6UnhDYmd0Z2pwNkU?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
 

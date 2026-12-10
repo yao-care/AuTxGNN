@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5)
+
+---
 
 ### [Review finds blood-derived eye products best supported in severe dry eye](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
 

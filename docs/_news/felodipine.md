@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felodipine. 5 predicted indications."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Felodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Felodipine?">
-<strong>Felodipine</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Felodipine</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Felodipine with the latest h
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+---
 
 ### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
@@ -96,6 +106,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTA1bUtkOVR5WnlFaDlwb1pZT3VBSER6eWYtLUdFcXFaQUIyRENkQ1lKLUZsbDNNVXh6amdMTlllbWlBMEVtYXVhcFJRbExVTjQzcW80a291UllEQXVudmllSklEOWozVTZGcGR3cUgtNXIwcXZrak9SN0Q2OWJxMFhVUklnRkRlTjlYTW9wV04wLVQxRjNvTEFNb19JdHVGU090bkJGLXczWWZOUFBv0gG0AUFVX3lxTE4zM01HTzc4MG9xTkZDVUh0VHpmamxqdW9GRFd5Ym5IQWxOdWdtYnNnZC1IR1RnTGRGSHJ2MUZlQ2JyUVZ5b2VrUjFyNDNiUGFiT0lvSnFnRmU5NHYxZXRYLU1wOTUwTTJoN2lQVk5Pbmw4Y3oxdmM2amxIckFvQm1Dczl6ZXNjSFVCUXJLRC01N0M5OVpUZTJnWjZQT0JUS1VtN0NGaDV2QkdRM3JSZUh4UW5OTg?oc=5)
+
+---
+
+### [Warning for anyone taking 23 common meds as two blood pressure pills axed - full list](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkVTVUZORjVETlRJQXVjVmxELVhaRW5ZdVJXNm9LSlNpR25DeXh6OWw2Qy0tTG54cDlXb2VQS2xQd1M3N2xjQnotN3VOUnRDQ2JMUDVHWkFlM203bDhjNVBUeXpmR1lvUU8wMzFvY0NkM3h5TzhyeHdQekxEVE42Rw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkVTVUZORjVETlRJQXVjVmxELVhaRW5ZdVJXNm9LSlNpR25DeXh6OWw2Qy0tTG54cDlXb2VQS2xQd1M3N2xjQnotN3VOUnRDQ2JMUDVHWkFlM203bDhjNVBUeXpmR1lvUU8wMzFvY0NkM3h5TzhyeHdQekxEVE42Rw?oc=5)
 
 ---
 

@@ -1,7 +1,1112 @@
 {
-  "generated": "2026-12-09T11:41:02.415908+00:00",
-  "count": 484,
+  "generated": "2026-12-10T03:11:43.126948+00:00",
+  "count": 521,
   "news": [
+    {
+      "id": "0b179efc50ab",
+      "title": "MS child who went viral after diagnosis of rare eye disease, all grown up",
+      "published": "2026-12-10T01:14:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzlDVE1jSUkxZklxbzFrUnF0WWxvbl9DSno2RTZjcF81aWtOZWlSbDdyOTJuSW40aHBiOEJkckRqTzhGMkp3cWZrV2QybGNmVWpUaDkzYU5OSTlZaXpmX3c2ck1iU2ctUERXdDZEaERBbmh2NEVwbEU0R3F0YXgwMVpWcHlIbDlaQ28weHRNOVNyRUcwZVY2a2hkLUlVS01aSXlSZm9tZndUQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "695ba3273ac8",
+      "title": "Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion",
+      "published": "2026-12-09T23:17:42+00:00",
+      "sources": [
+        {
+          "name": "AJMC",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ac8b3b1854d",
+      "title": "Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths",
+      "published": "2026-12-09T23:17:36+00:00",
+      "sources": [
+        {
+          "name": "AJMC",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35479d38f54c",
+      "title": "Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies",
+      "published": "2026-12-09T22:20:01+00:00",
+      "sources": [
+        {
+          "name": "DVM360",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d852de1f61c",
+      "title": "Idaho State Police trooper medically retiring due to rare eye condition",
+      "published": "2026-12-09T20:09:00+00:00",
+      "sources": [
+        {
+          "name": "KTVB",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaVN3MmxjVXhLbnp3Y29KY3V2VUZPdjVsSXFBTVNZSjJpekVpazJSQVhYSER2d1ZfNnZ2dXBLQVVDQ2dYc0F5X0o2eEhqUWVia1dVTHI2MlNtbkRaa2hGcmswbU1mTUozSnhvZ2FVWGxvMldUWWtuQzViSHpJWGt2a2NrOWRPaFNTQW1mcXVzMUpjLW83aVhrQXpmbURNWmxzMlMwamhCRzBENWtnM0I2cGRzbkFMUng1MjJhZkJwSEJmTVozYnhIZGQxRDQ3OUdyNTUxUWtkTFh0SW05WmYtUnVtWXF6QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de19e6a22c0a",
+      "title": "Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide",
+      "published": "2026-12-09T19:22:03+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma Guide",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6987d9c83e3",
+      "title": "ISP trooper and veteran medically retires due to rare eye condition; K-9 partner also retires - Idaho State Police (.gov)",
+      "published": "2026-12-09T17:59:19+00:00",
+      "sources": [
+        {
+          "name": "Idaho State Police (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0R0NHkyaTJaVzF6czI2TDlySzA2ekRmNGt0NGxoWEVRRmNaOVVPSDl0WU4xWGh3c0RmY1ZVY3Z6TjJKbVhRQzFTQ1NLTTI1RXVON2g0RHlGZXJnYXNqZVludUpnSW9aU2Y1eUNvODJqd0hSUFhGQTlZM1hlRGVzNXR2anJUNXFvYjIyX1hqdU5xYVRfeWVQWXhxbzBNWDFwbDdPcF9tOUpxckNWdlV0ekFQUV9uQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edfdf1a8b7b7",
+      "title": "AstraZeneca stock: ASH program puts blood cancer pipeline in focus",
+      "published": "2026-12-09T16:37:28+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fd58aed8421",
+      "title": "TST condemns company to pay double wages the server off after removal by fibromyalgia",
+      "published": "2026-12-09T16:10:00+00:00",
+      "sources": [
+        {
+          "name": "Jurinews",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHJYT2dCRlk3OG40WHJHYUNienBRQ2JibEhuNXU4bnZYM0hYSDlqVWFZempiU3FTWFBfYjhZT1M2UWxpeFJwUEw1UmJ6RnNFeWJLdWRmM1hPc3RBWE1maHdOV01nODJfaXlveEhfNFN4RGkweEQ0VmlpOGd5dVUzQkMxM2dWWmxoOWZOdXJ5TzNZbHhFcTZ0LUI3Z0wwbzFneFRLckhkODRseHZ6SDFja0liUlNUNWNoTzF0Y3doVjF6WE9aTExHbXNPajc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3108a675d1d1",
+      "title": "DWP confirms full list of eye conditions that qualify for £748 payment - Liverpool Echo",
+      "published": "2026-12-09T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Liverpool Echo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6916087ea6b",
+      "title": "Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com UK",
+      "published": "2026-12-09T12:14:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com UK",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8d9fd216c9c",
+      "title": "CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker",
+      "published": "2026-12-09T11:15:29+00:00",
+      "sources": [
+        {
+          "name": "The Medicine Maker",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "follicular lymphoma",
+          "keyword": "follicular lymphoma",
+          "related_drugs": [
+            {
+              "slug": "mechlorethamine",
+              "name": "Mechlorethamine",
+              "url": "/drugs/mechlorethamine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "312b99f45c6b",
+      "title": "Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry",
+      "published": "2026-12-09T11:03:05+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "010972ec91de",
+      "title": "UAE joins $250 million global pledge to 'finish the job' in quest to eradicate infectious eye disease - The National",
+      "published": "2026-12-09T10:54:16+00:00",
+      "sources": [
+        {
+          "name": "The National",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2pYN3lJQlVIa01WNkpCWUlUMzZUX2UzZWc5ZjZwRkpUNUdDVEV2d3RmVndsRlJtQnM3bVZMNnN0c1hlS2dHUHAtZVRQaG9iNEZ6S096R25YZjUzU0JnNWg5MVVQbzdXb2JYRVI4c29aZ3VheEs1Qm5JMHl6SnR2bUJKRm1tdS1vQlowTE5VNU84X2ZCT0JDcXZ2RW5ZM3NzWkhUVm4yeUZyTEE2RUJVempGeWJBczRvRkpzRC1zcV92SXZBSVBUMTg5N05vQ3RWSnp4bzdPWEpzQ1BIaDliWElfRzVvZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52517f88139e",
+      "title": "M. Bilal Abid: Top 5 Indolent Lymphoma Abstracts at ASH 2026",
+      "published": "2026-12-09T08:43:59+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "50ce7dcb8937",
+      "title": "From complex eye conditions to clearer sight: Dr. Jenna Andre brings specialized care to Shreveport - The Shreveport-Bossier City Advocate",
+      "published": "2026-12-09T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Shreveport-Bossier City Advocate",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdVFmN2pQV1NIS2NqckUtS1hsX3FlLWtsazZ6UGlPSlhyTEVFc1BwRUplMjJrX2FLZXpfSE03SjhjWS1tejFTT2tPRHluZ2wyQkN2WFhoUzh4aDAyNWpIMlA2M0R6empmWmJzYmhCb05MWm9JZ2xfMmZGdTFGNG1wRXNVWW1xUGNNdVFwd09WTDlOY2xBQ2oxdWQxdEdiLXB4SjRyX1B3cFJMa1JRUXdiUTRIRGxlQkVCRmJwcWNrS01YTjhkNC1xVHZYUFRmSXNzRDZIYkxka0Z2cktHbHJWZWY2ZUJvZk1uQXpwbnY4dWs4MmZiQllzNk1OeXVFelpoVUc0ZEx6YUNFOWRqSEVEVmZSUnlObzc4czYxWFhnWnlOcmVLYjVhTVJUSzBMRUVpanFrRVpRLUpBdGxod0pr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "141d9146f9e3",
+      "title": "Chronic muscle pain persists after sertraline withdrawal in small myopathy series",
+      "published": "2026-12-09T04:01:21+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHl0OHlva3gxTGx6S1RJRWw5S0ZpM1ItSDlTWEY0Rm5qTnE5Vm1RNkMtdTlCSzRjVDItZjlvdTVYM0tXRTY5eEt4WmdDb0lIWXVnNGprdDJfWDJIM29rc0I4VzdvLXZjZENlSjVlYjdIb3NqOU9SZm8wVU93RkI0cS1qNlBzYTJiM1I0N3JtSU1rYzlLTEJTU2NOS1pTc0s3S0ZTSXhqeXhHQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "sertraline",
+          "name": "Sertraline",
+          "slug": "sertraline",
+          "url": "/drugs/sertraline/"
+        }
+      ]
+    },
+    {
+      "id": "efa671a80c4a",
+      "title": "Family of four in limbo as father with diabetic eye condition loses deportation appeal",
+      "published": "2026-12-08T21:43:58+00:00",
+      "sources": [
+        {
+          "name": "https://awaaz.co.nz/",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaExkNmQyNXJva2dCb3phUV9RbGQ1QUR6RWNnTUdLV04xaVc0VWw0UXdpSWxiSWg4bkc0SW5NVzRjS2taOTMxWjQ1V3Jsa0E0OE1UbkRsYmFNclg2ZWpjWVlTWUFCd25oT1U4MGxmZVBQTWZmNEs3d3dpaWRQUWZ0R3Q5TGY5UEdrSmRhVG9pclhWTHVLTVQwNnRkSjBpZ1JTNVg1ZXpWSDJ5QVRheTA0RzRwclVwZFF4SlVyY2JqWUI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "216ca69e6d81",
+      "title": "The Residency Report: Is adalimumab the faster path off steroids? - Ophthalmology Times",
+      "published": "2026-12-08T19:44:32+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDM5cjFWUmJwTTJRM3JpM051d3NEaHc0bkpaN0lFUVR2STJEc0MtZEJIejBUblhrcUdmcnhzejg3dDlfMDBmbWJhZFQxTWVxTjlWU0E2ODU3N1FmR09NN2ZoeEFDb0hzZ251anNIQzhPYkNlQTk2WDBmall4SERDakd6SjRtamhQOGtNZllmaExtcHM1Nkg3WWxhdHZ0YTFjN21xZzFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "adalimumab",
+          "name": "Adalimumab",
+          "slug": "adalimumab",
+          "url": "/drugs/adalimumab/"
+        }
+      ]
+    },
+    {
+      "id": "228d00861d8f",
+      "title": "Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today",
+      "published": "2026-12-08T19:26:54+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2d1777489bcb",
+      "title": "Optometrists invited to take part in diabetes eye disease survey - Insight News",
+      "published": "2026-12-08T19:16:00+00:00",
+      "sources": [
+        {
+          "name": "Insight News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3429fd4dfdf6",
+      "title": "DWP confirms full list of 46 eye conditions that qualify for PIP - Birmingham Live",
+      "published": "2026-12-08T16:41:00+00:00",
+      "sources": [
+        {
+          "name": "Birmingham Live",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye conditions",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f25a37b695b",
+      "title": "How to build and measure a fibromyalgia service line - Health Data Management",
+      "published": "2026-12-08T15:02:33+00:00",
+      "sources": [
+        {
+          "name": "Health Data Management",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjBRcW1aYjBKWVVwWnVnTXZJQTdzdnBrendXSDBKOGpickxTdlFobzZXb3lhak13ajlhdDVQOVZXc2szbUFGVVBIVnRkN1pHbFBESm5hSDhyQ2dFbDdLZzk5VTVRNHZPV2dFcGFnNGxueTdBVmxMU3NfWklJYV9FRko4UldoUHZTQlVDNW1VX2c5RlRveEtNMnlHRmZDVnA3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbca8312959c",
+      "title": "Vivace lands $140M to push mesothelioma drug into Phase 3",
+      "published": "2026-12-08T14:42:48+00:00",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdXVzVNMmFKQmY5THhsOGowMlhaclpteUk0WE5uLWVWU2NpNXlXTXA2djZla01WbFhqbWcwTHZqMS1MYXMxQlAtdXpKSHZ4SlVwRFNySnVNMERqMzhyMXpTYlNqZFYxT05rNW5DMnNzUHZMcFM1NXZsLVAyUk9IRG1VLWZkcXdoME56RzV3ZzMy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38b30cd27a2",
+      "title": "Review finds blood-derived eye products best supported in severe dry eye",
+      "published": "2026-12-08T14:18:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36cfb751df62",
+      "title": "Bispecific Combos and Cytotoxic-Free Regimens Headline Lymphoma at ASH 2026",
+      "published": "2026-12-08T14:07:50+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8c9ed0c2a4ee",
+      "title": "Tami Stackelhouse’s Fibromyalgia Coaching Institute Marks Continuing Education One-Year Anniversary - azcentral.com and The Arizona Republic",
+      "published": "2026-12-08T13:47:23+00:00",
+      "sources": [
+        {
+          "name": "azcentral.com and The Arizona Republic",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdFBnSmxaNnpmR0VBeEY0NWN1emlsREdZdkp6Tnd1MVlac3Z0NmMwQ0EyLVhXbEUtVDNRNV9TMG1ndDQ5TUktdjc3Tk9vMHpVckZkcEVKWERFa01nQmoxeDNWdlhVb0M0QjZ1QzJENkl1OElwdGk2WVVOYWxONWx4ZGlZdm5aMzNvOXJCU1NVdVJ1bzUtQkstc2g5Uk9mNDhEM0lWa0FZZVhLTXV0NGFaNUxEQ25VU080dkVkSjVkd1N5YU8wY1YxVHR1eEFZZ3ZnTXlMTDdWUlFtWmN6UnhDYmd0Z2pwNkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "970f9e1ac21d",
+      "title": "AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy",
+      "published": "2026-12-08T12:01:16+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "49931c27195a",
+      "title": "Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok's 'Marquay the GOAT' at 24",
+      "published": "2026-12-08T06:38:40+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "enlarged heart",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26da96acec70",
+      "title": "FXI Inhibition Provides a Novel Avenue for Stroke Prevention",
+      "published": "2026-12-07T22:07:22+00:00",
+      "sources": [
+        {
+          "name": "HCPLive",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZeDB0Q1JoLXBPN0NoQ1RuVGV2NWJBN0lwRThpQlkzTEtCUDQ0SldKTDJYMVgtckxzSE9WZzd5ZnpKZDRPYkJMaWc5a0VIdUltZE15cVd5QUNoeU9jMkZlZUVCeEVaN1JHTEhVS3BFUEhRVnUwQi13aC1ZaWZfMEFMZlk2MDhkajRrZ2pKVVBrcFpsYzNKS1BGZmtGaDFpMFBrSW01d3dRUUVF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eca9908456bf",
+      "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive",
+      "published": "2026-12-07T14:30:20+00:00",
+      "sources": [
+        {
+          "name": "BioPharma Dive",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fcd9ebe94a19",
+      "title": "AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan",
+      "published": "2026-12-07T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Stock Titan",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c409b198b0d",
+      "title": "Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma",
+      "published": "2026-12-07T12:27:31+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "acalabrutinib",
+          "name": "Acalabrutinib",
+          "slug": "acalabrutinib",
+          "url": "/drugs/acalabrutinib/"
+        },
+        {
+          "type": "drug",
+          "keyword": "lenalidomide",
+          "name": "Lenalidomide",
+          "slug": "lenalidomide",
+          "url": "/drugs/lenalidomide/"
+        },
+        {
+          "type": "drug",
+          "keyword": "rituximab",
+          "name": "Rituximab",
+          "slug": "rituximab",
+          "url": "/drugs/rituximab/"
+        },
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "follicular lymphoma",
+          "keyword": "follicular lymphoma",
+          "related_drugs": [
+            {
+              "slug": "mechlorethamine",
+              "name": "Mechlorethamine",
+              "url": "/drugs/mechlorethamine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2850f83189d",
+      "title": "Vijay Deverakonda Talks About Using Minoxidil: Why Dermatologist Consultation Matters Before Starting It - Times Now",
+      "published": "2026-12-07T12:12:46+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VVdW5ESnhLT0cyYWZoaTJRSnlnNy1Rb2ZoTFE4RHFUWFgtMkZEdjhsV1FJaU55RFROWFoxYUlyc19EZmVpc19zbkljUVFta3FvT1J4WEVvVDNfRWFwQjg2S2p1cExvbEVPakNmVUFObDFmR3NWaUxiYVRkRF9zMmFQQldPZW96NjlTRFdXeHZvWGJON3JyaWdaMEhMaV850gGmAUFVX3lxTFAtTUZscTJvem9EOVpPblR2SWVldURaQTlJRVliNkt4c09iLUlxTDRRUWZNZDJBb09KNTBkdnUzVm9fVnFHZ04weEhrNTcyN0tUVGo4QmJkSzFjNW1sdkRNUmdteERRV0tmS0wybDExRmJraldXRHJHNHVWWkV4U04yTktCMnJtTi0zS0Rya2p3Xy1acjVxdjBzenYyMmlnVjVxLVhmbFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "dfe5fcff902d",
+      "title": "Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now",
+      "published": "2026-12-07T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5d3890ab1095",
+      "title": "Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues",
+      "published": "2026-12-06T15:00:36+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "cetirizine",
+          "name": "Cetirizine",
+          "slug": "cetirizine",
+          "url": "/drugs/cetirizine/"
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d06539d25fa8",
+      "title": "Warning for anyone taking 23 common meds as two blood pressure pills axed - full list",
+      "published": "2026-12-04T17:07:30+00:00",
+      "sources": [
+        {
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkVTVUZORjVETlRJQXVjVmxELVhaRW5ZdVJXNm9LSlNpR25DeXh6OWw2Qy0tTG54cDlXb2VQS2xQd1M3N2xjQnotN3VOUnRDQ2JMUDVHWkFlM203bDhjNVBUeXpmR1lvUU8wMzFvY0NkM3h5TzhyeHdQekxEVE42Rw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "be9596f56767",
+      "title": "Alopecia Therapeutics Market to Reach US$19.29 Billion by 2035",
+      "published": "2026-12-04T16:06:03+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFV4NWNtaldsNVdoNkxQNnNRaXFNWjBVdVBaWW5oSkFlcWV2Qk9mSVllQ3Y4ZHBrS3JjX1JpdUpfdmhvM2ZQeUFrMzFDZkZQM3RMUktwVEd5UHJNWEZYRXBSWGxXMWdxZzNfZUprT3dMNUtrcnNzX2w5cExsUHY4Y0REMjNTTGowbTZxaHM5RjA4TXNTN2dFbTdPN1FibVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2f28b0144678",
       "title": "Myeloma Paper of the Day, December 8th, Suggested by Robert Orlowski",
@@ -291,31 +1396,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c38b30cd27a2",
-      "title": "Review finds blood-derived eye products best supported in severe dry eye",
-      "published": "2026-12-08T14:18:08+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }

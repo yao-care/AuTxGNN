@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
+
+### [Vivace lands $140M to push mesothelioma drug into Phase 3](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdXVzVNMmFKQmY5THhsOGowMlhaclpteUk0WE5uLWVWU2NpNXlXTXA2djZla01WbFhqbWcwTHZqMS1MYXMxQlAtdXpKSHZ4SlVwRFNySnVNMERqMzhyMXpTYlNqZFYxT05rNW5DMnNzUHZMcFM1NXZsLVAyUk9IRG1VLWZkcXdoME56RzV3ZzMy?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdXVzVNMmFKQmY5THhsOGowMlhaclpteUk0WE5uLWVWU2NpNXlXTXA2djZla01WbFhqbWcwTHZqMS1MYXMxQlAtdXpKSHZ4SlVwRFNySnVNMERqMzhyMXpTYlNqZFYxT05rNW5DMnNzUHZMcFM1NXZsLVAyUk9IRG1VLWZkcXdoME56RzV3ZzMy?oc=5)
+
+---
 
 ### [A 34-year-old man was diagnosed with colorectal cancer because he ignored warning signs.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXFFa2txdl9NckxPaV9iUkV6REUxR3JfSFJBa01Ya0Nyd3ZtUUNueFhHdXl3SmpMM3c5WDdmbXg3Wjc0UEJlaDMya202M2FKaWQtajFQZFFuamI4RjlIYWZROUNEZ3JoYlZsMkRBLTZ2bC1lbzc1TXJ4clNaYlJtWDItUVh5UnFvQVJfSHFEampkQQ?oc=5)
 

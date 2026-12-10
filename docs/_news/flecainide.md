@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [FXI Inhibition Provides a Novel Avenue for Stroke Prevention](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZeDB0Q1JoLXBPN0NoQ1RuVGV2NWJBN0lwRThpQlkzTEtCUDQ0SldKTDJYMVgtckxzSE9WZzd5ZnpKZDRPYkJMaWc5a0VIdUltZE15cVd5QUNoeU9jMkZlZUVCeEVaN1JHTEhVS3BFUEhRVnUwQi13aC1ZaWZfMEFMZlk2MDhkajRrZ2pKVVBrcFpsYzNKS1BGZmtGaDFpMFBrSW01d3dRUUVF?oc=5)
+
+2026-12-07 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZeDB0Q1JoLXBPN0NoQ1RuVGV2NWJBN0lwRThpQlkzTEtCUDQ0SldKTDJYMVgtckxzSE9WZzd5ZnpKZDRPYkJMaWc5a0VIdUltZE15cVd5QUNoeU9jMkZlZUVCeEVaN1JHTEhVS3BFUEhRVnUwQi13aC1ZaWZfMEFMZlk2MDhkajRrZ2pKVVBrcFpsYzNKS1BGZmtGaDFpMFBrSW01d3dRUUVF?oc=5)
+
+---
 
 ### [Luther Blissett, 68, reveals stroke and brain bleed recovery: 'I was so lucky'](https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aWVVOWNiSGVaQzkzdmIxUGpJQnAyc3g2VktvQjJEOW1KUWxYTl9jd1RTVE5XM19Jd29xUS1Ecl8yZ3dYUHppRnVLNkRkNG8?oc=5)
 

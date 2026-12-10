@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 28 articles, 1 related drugs."
+description: "Health news about stroke. 29 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [FXI Inhibition Provides a Novel Avenue for Stroke Prevention](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZeDB0Q1JoLXBPN0NoQ1RuVGV2NWJBN0lwRThpQlkzTEtCUDQ0SldKTDJYMVgtckxzSE9WZzd5ZnpKZDRPYkJMaWc5a0VIdUltZE15cVd5QUNoeU9jMkZlZUVCeEVaN1JHTEhVS3BFUEhRVnUwQi13aC1ZaWZfMEFMZlk2MDhkajRrZ2pKVVBrcFpsYzNKS1BGZmtGaDFpMFBrSW01d3dRUUVF?oc=5)
+
+2026-12-07
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZeDB0Q1JoLXBPN0NoQ1RuVGV2NWJBN0lwRThpQlkzTEtCUDQ0SldKTDJYMVgtckxzSE9WZzd5ZnpKZDRPYkJMaWc5a0VIdUltZE15cVd5QUNoeU9jMkZlZUVCeEVaN1JHTEhVS3BFUEhRVnUwQi13aC1ZaWZfMEFMZlk2MDhkajRrZ2pKVVBrcFpsYzNKS1BGZmtGaDFpMFBrSW01d3dRUUVF?oc=5)
+
+---
 
 ### [Luther Blissett, 68, reveals stroke and brain bleed recovery: 'I was so lucky'](https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aWVVOWNiSGVaQzkzdmIxUGpJQnAyc3g2VktvQjJEOW1KUWxYTl9jd1RTVE5XM19Jd29xUS1Ecl8yZ3dYUHppRnVLNkRkNG8?oc=5)
 

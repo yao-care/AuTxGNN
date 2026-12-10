@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye diseases (eye disease) News"
+title: "eye conditions (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye diseases (eye disease). 5 articles, 1 related drugs."
+description: "Health news about eye conditions (eye disease). 16 articles, 1 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
-# eye diseases (eye disease) News
+# eye conditions (eye disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye diseases (eye disease)?">
-<strong>eye diseases (eye disease)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
+<strong>eye conditions (eye disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye diseases” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eye conditions” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,95 @@ This page brings together the latest health news about “eye diseases” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (16)
+
+### [MS child who went viral after diagnosis of rare eye disease, all grown up](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzlDVE1jSUkxZklxbzFrUnF0WWxvbl9DSno2RTZjcF81aWtOZWlSbDdyOTJuSW40aHBiOEJkckRqTzhGMkp3cWZrV2QybGNmVWpUaDkzYU5OSTlZaXpmX3c2ck1iU2ctUERXdDZEaERBbmh2NEVwbEU0R3F0YXgwMVpWcHlIbDlaQ28weHRNOVNyRUcwZVY2a2hkLUlVS01aSXlSZm9tZndUQQ?oc=5)
+
+2026-12-10
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzlDVE1jSUkxZklxbzFrUnF0WWxvbl9DSno2RTZjcF81aWtOZWlSbDdyOTJuSW40aHBiOEJkckRqTzhGMkp3cWZrV2QybGNmVWpUaDkzYU5OSTlZaXpmX3c2ck1iU2ctUERXdDZEaERBbmh2NEVwbEU0R3F0YXgwMVpWcHlIbDlaQ28weHRNOVNyRUcwZVY2a2hkLUlVS01aSXlSZm9tZndUQQ?oc=5)
+
+---
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+---
+
+### [Idaho State Police trooper medically retiring due to rare eye condition](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaVN3MmxjVXhLbnp3Y29KY3V2VUZPdjVsSXFBTVNZSjJpekVpazJSQVhYSER2d1ZfNnZ2dXBLQVVDQ2dYc0F5X0o2eEhqUWVia1dVTHI2MlNtbkRaa2hGcmswbU1mTUozSnhvZ2FVWGxvMldUWWtuQzViSHpJWGt2a2NrOWRPaFNTQW1mcXVzMUpjLW83aVhrQXpmbURNWmxzMlMwamhCRzBENWtnM0I2cGRzbkFMUng1MjJhZkJwSEJmTVozYnhIZGQxRDQ3OUdyNTUxUWtkTFh0SW05WmYtUnVtWXF6QQ?oc=5)
+
+2026-12-09
+
+Source: [KTVB](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaVN3MmxjVXhLbnp3Y29KY3V2VUZPdjVsSXFBTVNZSjJpekVpazJSQVhYSER2d1ZfNnZ2dXBLQVVDQ2dYc0F5X0o2eEhqUWVia1dVTHI2MlNtbkRaa2hGcmswbU1mTUozSnhvZ2FVWGxvMldUWWtuQzViSHpJWGt2a2NrOWRPaFNTQW1mcXVzMUpjLW83aVhrQXpmbURNWmxzMlMwamhCRzBENWtnM0I2cGRzbkFMUng1MjJhZkJwSEJmTVozYnhIZGQxRDQ3OUdyNTUxUWtkTFh0SW05WmYtUnVtWXF6QQ?oc=5)
+
+---
+
+### [ISP trooper and veteran medically retires due to rare eye condition; K-9 partner also retires - Idaho State Police (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0R0NHkyaTJaVzF6czI2TDlySzA2ekRmNGt0NGxoWEVRRmNaOVVPSDl0WU4xWGh3c0RmY1ZVY3Z6TjJKbVhRQzFTQ1NLTTI1RXVON2g0RHlGZXJnYXNqZVludUpnSW9aU2Y1eUNvODJqd0hSUFhGQTlZM1hlRGVzNXR2anJUNXFvYjIyX1hqdU5xYVRfeWVQWXhxbzBNWDFwbDdPcF9tOUpxckNWdlV0ekFQUV9uQQ?oc=5)
+
+2026-12-09
+
+Source: [Idaho State Police (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0R0NHkyaTJaVzF6czI2TDlySzA2ekRmNGt0NGxoWEVRRmNaOVVPSDl0WU4xWGh3c0RmY1ZVY3Z6TjJKbVhRQzFTQ1NLTTI1RXVON2g0RHlGZXJnYXNqZVludUpnSW9aU2Y1eUNvODJqd0hSUFhGQTlZM1hlRGVzNXR2anJUNXFvYjIyX1hqdU5xYVRfeWVQWXhxbzBNWDFwbDdPcF9tOUpxckNWdlV0ekFQUV9uQQ?oc=5)
+
+---
+
+### [DWP confirms full list of eye conditions that qualify for £748 payment - Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+2026-12-09
+
+Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXotal9DNzFoYzVkUm91NElnVF8zNkpQbjhaeHM2WXpDSk9FdHdMZkd3d3RLVHJaWmlWZmFZOU8zSFJ3UV93TGR2OW9HX0R1Qnp6V3RHZXRZcl9ReXEtLTFBd0w4c2QtZkFzVXpnRWJzMWc3b0RJUmcxUlVQbzhKSlozWGNPZ05oZlRLbE1Ia9IBlAFBVV95cUxOemZSdFpFT0JmZWxOWnA4cGctY3VFaHpGUnZRd2pJbnBkZ2lNSGs2MDFrWVJrNUdlSk5ueGVVYzZONWNad0k1ZmVlQ281RGhSRDVfeFhCLTIzbG93UTVyVDdVT1BTTjJlck4xUnRjYXBTV3JWVzJxcWJBaDZTcHkwNXVQZkZWUGE1NTBJMVNEYUoyTjgy?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5)
+
+2026-12-09
+
+Source: [Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5)
+
+---
+
+### [UAE joins $250 million global pledge to 'finish the job' in quest to eradicate infectious eye disease - The National](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2pYN3lJQlVIa01WNkpCWUlUMzZUX2UzZWc5ZjZwRkpUNUdDVEV2d3RmVndsRlJtQnM3bVZMNnN0c1hlS2dHUHAtZVRQaG9iNEZ6S096R25YZjUzU0JnNWg5MVVQbzdXb2JYRVI4c29aZ3VheEs1Qm5JMHl6SnR2bUJKRm1tdS1vQlowTE5VNU84X2ZCT0JDcXZ2RW5ZM3NzWkhUVm4yeUZyTEE2RUJVempGeWJBczRvRkpzRC1zcV92SXZBSVBUMTg5N05vQ3RWSnp4bzdPWEpzQ1BIaDliWElfRzVvZw?oc=5)
+
+2026-12-09
+
+Source: [The National](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2pYN3lJQlVIa01WNkpCWUlUMzZUX2UzZWc5ZjZwRkpUNUdDVEV2d3RmVndsRlJtQnM3bVZMNnN0c1hlS2dHUHAtZVRQaG9iNEZ6S096R25YZjUzU0JnNWg5MVVQbzdXb2JYRVI4c29aZ3VheEs1Qm5JMHl6SnR2bUJKRm1tdS1vQlowTE5VNU84X2ZCT0JDcXZ2RW5ZM3NzWkhUVm4yeUZyTEE2RUJVempGeWJBczRvRkpzRC1zcV92SXZBSVBUMTg5N05vQ3RWSnp4bzdPWEpzQ1BIaDliWElfRzVvZw?oc=5)
+
+---
+
+### [From complex eye conditions to clearer sight: Dr. Jenna Andre brings specialized care to Shreveport - The Shreveport-Bossier City Advocate](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdVFmN2pQV1NIS2NqckUtS1hsX3FlLWtsazZ6UGlPSlhyTEVFc1BwRUplMjJrX2FLZXpfSE03SjhjWS1tejFTT2tPRHluZ2wyQkN2WFhoUzh4aDAyNWpIMlA2M0R6empmWmJzYmhCb05MWm9JZ2xfMmZGdTFGNG1wRXNVWW1xUGNNdVFwd09WTDlOY2xBQ2oxdWQxdEdiLXB4SjRyX1B3cFJMa1JRUXdiUTRIRGxlQkVCRmJwcWNrS01YTjhkNC1xVHZYUFRmSXNzRDZIYkxka0Z2cktHbHJWZWY2ZUJvZk1uQXpwbnY4dWs4MmZiQllzNk1OeXVFelpoVUc0ZEx6YUNFOWRqSEVEVmZSUnlObzc4czYxWFhnWnlOcmVLYjVhTVJUSzBMRUVpanFrRVpRLUpBdGxod0pr?oc=5)
+
+2026-12-09
+
+Source: [The Shreveport-Bossier City Advocate](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdVFmN2pQV1NIS2NqckUtS1hsX3FlLWtsazZ6UGlPSlhyTEVFc1BwRUplMjJrX2FLZXpfSE03SjhjWS1tejFTT2tPRHluZ2wyQkN2WFhoUzh4aDAyNWpIMlA2M0R6empmWmJzYmhCb05MWm9JZ2xfMmZGdTFGNG1wRXNVWW1xUGNNdVFwd09WTDlOY2xBQ2oxdWQxdEdiLXB4SjRyX1B3cFJMa1JRUXdiUTRIRGxlQkVCRmJwcWNrS01YTjhkNC1xVHZYUFRmSXNzRDZIYkxka0Z2cktHbHJWZWY2ZUJvZk1uQXpwbnY4dWs4MmZiQllzNk1OeXVFelpoVUc0ZEx6YUNFOWRqSEVEVmZSUnlObzc4czYxWFhnWnlOcmVLYjVhTVJUSzBMRUVpanFrRVpRLUpBdGxod0pr?oc=5)
+
+---
+
+### [Family of four in limbo as father with diabetic eye condition loses deportation appeal](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaExkNmQyNXJva2dCb3phUV9RbGQ1QUR6RWNnTUdLV04xaVc0VWw0UXdpSWxiSWg4bkc0SW5NVzRjS2taOTMxWjQ1V3Jsa0E0OE1UbkRsYmFNclg2ZWpjWVlTWUFCd25oT1U4MGxmZVBQTWZmNEs3d3dpaWRQUWZ0R3Q5TGY5UEdrSmRhVG9pclhWTHVLTVQwNnRkSjBpZ1JTNVg1ZXpWSDJ5QVRheTA0RzRwclVwZFF4SlVyY2JqWUI?oc=5)
+
+2026-12-08
+
+Source: [https://awaaz.co.nz/](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaExkNmQyNXJva2dCb3phUV9RbGQ1QUR6RWNnTUdLV04xaVc0VWw0UXdpSWxiSWg4bkc0SW5NVzRjS2taOTMxWjQ1V3Jsa0E0OE1UbkRsYmFNclg2ZWpjWVlTWUFCd25oT1U4MGxmZVBQTWZmNEs3d3dpaWRQUWZ0R3Q5TGY5UEdrSmRhVG9pclhWTHVLTVQwNnRkSjBpZ1JTNVg1ZXpWSDJ5QVRheTA0RzRwclVwZFF4SlVyY2JqWUI?oc=5)
+
+---
+
+### [Optometrists invited to take part in diabetes eye disease survey - Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
+
+2026-12-08
+
+Source: [Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
+
+---
+
+### [DWP confirms full list of 46 eye conditions that qualify for PIP - Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
+
+2026-12-08
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WZkhRTGJubTF3a2xncVFYYWdsS3FQazRrQ24xWnlRS1RFMGFUZ21NbDA4SFBwa3RHVVRGak1hcU02UG1yNWpfVFpJT1NaMUI3WHlia0ExWFpXVE1zSEY0MEVibFFRWlloaVRKRGdadWl2VjVoWWZZdTBDNy1XNFBLcHNkdXRlVGE0RkVaZ3jSAZYBQVVfeXFMUEtrcmRRcnhlWHhjMWNrSXRkN2haT2VzY3haLVJEVFN3MUVURWQ3d3NSN2U3TWcxTVU1WmtPVFMyczM1SkFwUFZkZi1IYnAzTkdDeHZOaG5IXzkxNkU2UzUyWWpmUmpxckQtUzItbjJrMW81Q1FHWXJHNWlEQzJTRW1NUEs0aVdxWEZZRDNHbXBLbTN1Q19B?oc=5)
+
+---
 
 ### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
 
