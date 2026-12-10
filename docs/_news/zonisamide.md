@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Enniskillen woman sets up Fibromyalgia support group - The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5)
+
+---
 
 ### [Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
 

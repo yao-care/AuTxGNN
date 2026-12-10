@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Doxorubicin?">
-<strong>Doxorubicin</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Doxorubicin</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+---
+
+### [Phase II ROSEWOOD trial final analysis: Zanubrutinib + obinutuzumab in R/R FL - Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Obinutuzumab</span> <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
+
+---
 
 ### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "eye conditions (eye disease) News"
+title: "eye diseases (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye conditions (eye disease). 16 articles, 1 related drugs."
+description: "Health news about eye diseases (eye disease). 21 articles, 1 related drugs."
 permalink: /news/eye-disease/
 last_modified_at: 2026-12-10
 ---
 
-# eye conditions (eye disease) News
+# eye diseases (eye disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about eye conditions (eye disease)?">
-<strong>eye conditions (eye disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about eye diseases (eye disease)?">
+<strong>eye diseases (eye disease)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “eye conditions” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eye diseases” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “eye conditions” and 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Mengmou Biotech raises tens of millions of yuan for eye disease therapies](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2p5cDFqdW1JYkpmeVQ4T2d4VEFHNC1uWDdsWXNvYXNFTFIxdndoalR2eWpxN3lpa2w0WW5sa1NNdWt5V0NueEh3ZHhfc3F2ZWZWRUNWbW9yWVpFNlkzNzdlLUdGcWM1azRHYk9CRjJxemxQdzVjdlotZGhiUjU0eEV5YzVlLU9NV2VnUWtHRy1XM2RWTTMwa2M1R1c2b1hTT05WU0F0VXBXZjA?oc=5)
+
+2026-12-10
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2p5cDFqdW1JYkpmeVQ4T2d4VEFHNC1uWDdsWXNvYXNFTFIxdndoalR2eWpxN3lpa2w0WW5sa1NNdWt5V0NueEh3ZHhfc3F2ZWZWRUNWbW9yWVpFNlkzNzdlLUdGcWM1azRHYk9CRjJxemxQdzVjdlotZGhiUjU0eEV5YzVlLU9NV2VnUWtHRy1XM2RWTTMwa2M1R1c2b1hTT05WU0F0VXBXZjA?oc=5)
+
+---
+
+### [Thyroid Eye Disease Market Valued at ~USD 1,993 Million with ~1,012,000 US Prevalent Cases - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGZtUlc5ZW5EcjQwRi1aRGl3a09HaWdyRElMeDFzNWpCY0h4WGVtdDR0Q2VGQ2p2enFZOGlZZXhpNTFZU1RVX05xSHBCb0dDdk9VWV9iUlBUUEhtdXVzNW1HTi0zck5RbnR0Y255QTBhLWNxQnZZMjlGUl9FalJlQ2RPM2JpWlNWUENVUEdLYnd5dXEyTVVpX183MA?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGZtUlc5ZW5EcjQwRi1aRGl3a09HaWdyRElMeDFzNWpCY0h4WGVtdDR0Q2VGQ2p2enFZOGlZZXhpNTFZU1RVX05xSHBCb0dDdk9VWV9iUlBUUEhtdXVzNW1HTi0zck5RbnR0Y255QTBhLWNxQnZZMjlGUl9FalJlQ2RPM2JpWlNWUENVUEdLYnd5dXEyTVVpX183MA?oc=5)
+
+---
+
+### [Ocugen at Barclays ophthalmology day: platform bet targets big eye diseases](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSXFHZ0lvdktIQ184N2RsMFFKWE5STUpJUUd3RDg3VDZGbVY4ekN0MHNsQWIwUm9FekNTTGFtblhHak5SMXpQOVYwUXEtZURKNEEzc2Q5LTRMWjY3UTZiaTAzVm1Ja0tESU93NXlyTHNPdi13RjMybjgybUNodmZ0dEoxYkRSVmg4a2o5dUJzbTBJM3BEMWROUV9JQ3pjWHhzN1d5OC1jWFZWT0ZKVkRoQktzX2E1QjhtZGZYdkZ0V25HLTZneDA5QlpB?oc=5)
+
+2026-12-10
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSXFHZ0lvdktIQ184N2RsMFFKWE5STUpJUUd3RDg3VDZGbVY4ekN0MHNsQWIwUm9FekNTTGFtblhHak5SMXpQOVYwUXEtZURKNEEzc2Q5LTRMWjY3UTZiaTAzVm1Ja0tESU93NXlyTHNPdi13RjMybjgybUNodmZ0dEoxYkRSVmg4a2o5dUJzbTBJM3BEMWROUV9JQ3pjWHhzN1d5OC1jWFZWT0ZKVkRoQktzX2E1QjhtZGZYdkZ0V25HLTZneDA5QlpB?oc=5)
+
+---
+
+### [DWP lists 46 eye conditions that have led to successful PIP claims - Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+2026-12-10
+
+Source: [Derbyshire Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGVQd0tiQ21nSEdzWUxVcW1FdUdfUnQ0MkNZbkNfbU16RDRCQkQ5STdORUF1aGxVY3J3N01GQUpVOWt0OXRDUVVJbnVNQlJ1SDFNZVptY1k4T1A5RTZKR3RFOWQ4ZTI3YWE5dkJuemx5OTR6UjJWTnBZakgwQnBwNzdPdWNKZURlT0JjQV9uWjFOQQ?oc=5)
+
+---
+
+### [MS child who went viral after diagnosis of rare eye disease, all grown up](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzAycjhWMFFnTmdhdGZrMTVFaUZseFRCa0xqOGtTQ1RKQVJjS0RYcEFJcFhST2NDYzROZVRDWHVWcTFFanpRTG91TV9URTNod2NGMndIWmwydjBOZTFkZllRSmFsa19CWmM2X2E4MGdVSW83TFdDVjdnVVlna3ZURUhwMlJ4RFNHQ3BVTUx5dkVzc0NpR0VrTUtnMVBJTWQtZ095QjRhTVfSAa4BQVVfeXFMTWlFdDd1QkNZRXFuUnlRZF9yOUIxUERGNG1qRl9ZOWJiZzVVS0NTSkdYN0xQQ3h2OFNvQ0VLRVhsVFpXbzNhbkU4WjFRa0xCclV2U0l2ZTFWWXhoOFQtc3Zsa3FIbW1YYjVZdUdrbDhFU2plS0lOMU1IZEhnWHJJNzkxR0NGWVczb0VfTzd6TkxEM1lrNkN6ZEZmSXF5UVlQeDRBaG1iak5OQUVTY3Z3?oc=5)
+
+2026-12-10
+
+Source: [WREG.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzAycjhWMFFnTmdhdGZrMTVFaUZseFRCa0xqOGtTQ1RKQVJjS0RYcEFJcFhST2NDYzROZVRDWHVWcTFFanpRTG91TV9URTNod2NGMndIWmwydjBOZTFkZllRSmFsa19CWmM2X2E4MGdVSW83TFdDVjdnVVlna3ZURUhwMlJ4RFNHQ3BVTUx5dkVzc0NpR0VrTUtnMVBJTWQtZ095QjRhTVfSAa4BQVVfeXFMTWlFdDd1QkNZRXFuUnlRZF9yOUIxUERGNG1qRl9ZOWJiZzVVS0NTSkdYN0xQQ3h2OFNvQ0VLRVhsVFpXbzNhbkU4WjFRa0xCclV2U0l2ZTFWWXhoOFQtc3Zsa3FIbW1YYjVZdUdrbDhFU2plS0lOMU1IZEhnWHJJNzkxR0NGWVczb0VfTzd6TkxEM1lrNkN6ZEZmSXF5UVlQeDRBaG1iak5OQUVTY3Z3?oc=5)
+
+---
 
 ### [MS child who went viral after diagnosis of rare eye disease, all grown up](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzlDVE1jSUkxZklxbzFrUnF0WWxvbl9DSno2RTZjcF81aWtOZWlSbDdyOTJuSW40aHBiOEJkckRqTzhGMkp3cWZrV2QybGNmVWpUaDkzYU5OSTlZaXpmX3c2ck1iU2ctUERXdDZEaERBbmh2NEVwbEU0R3F0YXgwMVpWcHlIbDlaQ28weHRNOVNyRUcwZVY2a2hkLUlVS01aSXlSZm9tZndUQQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Idelalisib?">
-<strong>Idelalisib</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Idelalisib</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+---
+
+### [Phase II ROSEWOOD trial final analysis: Zanubrutinib + obinutuzumab in R/R FL - Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Obinutuzumab</span> <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
+
+---
 
 ### [CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
 

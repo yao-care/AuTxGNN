@@ -290,12 +290,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/atezolizumab/": [
@@ -847,14 +847,14 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 15
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
-      "count": 14
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 15
     },
     {
       "url": "/news/obesity-disorder/",
@@ -1210,16 +1210,16 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin News",
-      "count": 24
-    },
-    {
-      "url": "/news/leukemia/",
-      "title": "blood cancer (leukemia) News",
-      "count": 13
+      "count": 26
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
+      "count": 15
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "blood cancer (leukemia) News",
       "count": 13
     }
   ],
@@ -1321,12 +1321,12 @@
     {
       "url": "/news/eplerenone/",
       "title": "Eplerenone News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/eribulin/": [
@@ -1388,12 +1388,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/fenfluramine/": [
@@ -1504,12 +1504,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Fludrocortisone News",
-      "count": 19
+      "count": 24
     },
     {
       "url": "/news/eye-disease/",
-      "title": "eye conditions (eye disease) News",
-      "count": 16
+      "title": "eye diseases (eye disease) News",
+      "count": 21
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -1773,12 +1773,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1930,12 +1930,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -2065,12 +2065,12 @@
     {
       "url": "/news/mannitol/",
       "title": "Mannitol News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/maraviroc/": [
@@ -2198,12 +2198,12 @@
     {
       "url": "/news/methoxsalen/",
       "title": "Methoxsalen News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -2268,12 +2268,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
@@ -2498,7 +2498,7 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Obinutuzumab News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -2734,7 +2734,7 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/eczema/",
@@ -2744,7 +2744,7 @@
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/dermatitis/",
@@ -2780,12 +2780,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/plerixafor/": [
@@ -3559,12 +3559,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/glaucoma/",
@@ -3680,12 +3680,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/vinblastine/": [
@@ -3721,12 +3721,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/neuroblastoma/",
@@ -3772,12 +3772,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/trichotillomania/",

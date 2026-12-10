@@ -3,7 +3,7 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 12 articles, 4 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 13 articles, 4 related drugs."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Reframing dry eye management: A Demodex-first approach - Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+2026-12-10
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+---
 
 ### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdkdUQzhlOG1uOVdLOXhwOTlaY1lsX0V0RmotOHhxTGVDVUloVjBfbU9VT1pSSllKcHpvSGktb2s1bHcxTmV5R19KeEZvZXV3MUtVdVd2YVBFVzBGMEhNWHFRMzZjY3hDaFRRN2FGTDNRVXhGUVZ4Tm9IcWZrOXpHWXRUcXdXM0tvcjQwMk0wTkYwdXdHaTBjTDBIYU41MG9OdW1wRWZuX2tfQ2xGVmxkV3JHSEVuZnRRemJpOEVhLXNPNUtjdkg3WXkyWVhhb0tTUGJRSjYxZ1ZjQU1LOEE?oc=5)
 
