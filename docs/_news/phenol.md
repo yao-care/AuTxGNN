@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (33)
+
+### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+---
+
+### [Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
+
+---
 
 ### [Reframing dry eye management: A Demodex-first approach - Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
 
@@ -49,6 +69,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+---
+
+### [Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
 
 ---
 
@@ -69,6 +99,26 @@ Source: [Investing.com UK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxN
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+---
+
+### [Eczema on black skin: Pictures, symptoms, and treatment - Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE12UWNuY2xyWjBnQl9kR3ZuNkJQY2EtdzhXY3lEMGNSMmxSZktvQ3gtTEg0X05lU3FkcnNxY0pvaUgwaFNEaXdIWGtLY1RXSC1KaUxpc0JudXY1TzVi?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE12UWNuY2xyWjBnQl9kR3ZuNkJQY2EtdzhXY3lEMGNSMmxSZktvQ3gtTEg0X05lU3FkcnNxY0pvaUgwaFNEaXdIWGtLY1RXSC1KaUxpc0JudXY1TzVi?oc=5)
+
+---
+
+### [Kids' Eczema May Come With a Second Skin Problem](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
+
+2026-12-07 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0c5MTN5VG1TQmxPQjdvaGRZVmlPWEZoRHotSmFUV1FvV1o0bVY1eW41SDY0WFVySVNKaFU4OF90UkFrS0JYZXJ6d1FjVHZNTEtaMHRIdmg4MndORkRjT0tKdVFoUTJYdXlaS0FMZ2VOalJaSmI5R3A2S1Bpc1B4Q0RTcXNJcHBpWktIRjBYcWhzR0FO?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 10 articles, 2 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 11 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Myeloma Paper of the Day, December 8th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE45Y0NxU2JXbms5eGtOUkJDYVYzZ3AwSmpwLWIxVzRzdnlETkhaYUhDb2dtQlQ2ZDRBMlNZWlFCSFFEQWlTUUgzMEsyZWZtNExpMEs0VU82RUZaaDZMNlp4UFJEa3E3N182VVhHSC1B?oc=5)
 
@@ -109,6 +109,14 @@ Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU
 2026-12-07
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+---
+
+### [Linvoseltamab Produces Durable Responses in R/R Multiple Myeloma: Updated LINKER-MM1 Results](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
+
+2026-12-05
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Artemether. 8 predicted indications."
 permalink: /news/artemether/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Artemether News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Artemether?">
-<strong>Artemether</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Artemether</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ This page combines the AI-predicted indications for Artemether with the latest h
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>acute contagious conjunctivitis</li>
 <li>scleroderma (disease)</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>renin-angiotensin-aldosterone system-blocker-induced angioedema</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
 
 ### [Production pause may limit US supplies of acute HAE treatment - Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5)
 

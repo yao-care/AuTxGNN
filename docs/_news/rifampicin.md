@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>multiple endocrine neoplasia</li>
 <li>acne (disease)</li>
 <li>conjunctivitis (disease)</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
 
 ### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
 

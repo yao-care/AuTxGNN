@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 7 articles, 2 related drugs."
+description: "Health news about skin condition (psoriasis). 8 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [New AI model can identify skin psoriasis with 93.1% accuracy - The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
+
+2026-12-08
+
+Source: [The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
+
+---
 
 ### [Oruka Therapeutics (NDQ:ORKA): The World's First Annual Psoriasis Blockbuster Is Coming! - Stocks Down Under](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tV25XdTVLU0FfUk9qNEpsUDhTUk85UjFzcEVvenN5cnEtWGRZU01XVkh4MWs0MDJlQlo0SzI1YmVBQklKbGdyWkhjWkRSNkdEZUQwTlRSNklQcnl2alZnblhhSjZHcnlaU2hvcllIb1VjaHF0VTlSN1VsS0txaTg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 7 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 14 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [Can a Simple Notification Letter Prevent Heart Disease?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
+
+2026-12-11
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
+
+---
+
+### [Lakeville Fire Chief Michael O'Brien Undergoes Open Heart Surgery After Severe Coronary Artery Disease Is Found](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
+
+---
+
+### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
+
+2026-12-10
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
+
+---
+
+### [Stephen Baldwin says he was hospitalized and diagnosed with coronary artery disease](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
+
+2026-12-10
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
+
+---
+
+### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
+
+2026-12-10
+
+Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
+
+---
+
+### [Recognize the Symptoms and Treatment, Modern Technology Helps Treat Heart Disease](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaXplWUxBcUcyeHdBNUk1bDY2d0o2NU0xVldsMkUwT3k1SGI5UG5ndXROQW9oNmF3QkpKcWd5RFluSS1Vdw?oc=5)
+
+2026-12-10
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaXplWUxBcUcyeHdBNUk1bDY2d0o2NU0xVldsMkUwT3k1SGI5UG5ndXROQW9oNmF3QkpKcWd5RFluSS1Vdw?oc=5)
+
+---
+
+### [Why is heart disease still America's No. 1 killer? The bigger picture behind Frank Miller's death](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
+
+2026-12-08
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
+
+---
 
 ### [Colchicine in Coronary Artery Disease: From Promising Trials to Uncertain Clinical Practice](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1FUY2ZZYnNxWjl4X3YybzQ5TVZDRmtMeWJ6LUt3UXlDYWhMeU5KS0kwUTBVVmtHNFB2ejMzRFhBd0xBR0k2aUljVzB6bFhhYXBhSWhOWWduUkdfaGV1RExJcW5kRkRVZzh4bk1tenBIYV8zLVd4WVZyN3V4THZtTWZGMGlxUDB6OERmMHRVS1lzc2NCLWp5NzBabHhqMnc0WWpwYVlRenRXcmd0UHlQNGFpa21NQVBmbTVUMUd2eVhtYQ?oc=5)
 

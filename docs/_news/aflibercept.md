@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aflibercept. 1 predicted indications."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Aflibercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Aflibercept?">
-<strong>Aflibercept</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Aflibercept</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Aflibercept with the latest 
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+---
+
+### [T-cell aging linked to poorer early recovery after colorectal cancer surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDRIUl9BVDgwN3hLN3FGcHhDVVM2WUkzUUJMeHNnUWVJY2NZRjdFaWdwcGYtOHFGUVpJMFRfbzJ5dmdQY3l4ZnkxamplMEpNWDU1ZE5PeW4wX0xBZTNyN3RIQm9NcEFBU0t2VUsxM295T2NBVnBMRWozdmt2Q3M3OGFKU2kxZlEzZG1xWm9KNnNsd2FfR1V5RXJKSVRBQjlnSUpR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDRIUl9BVDgwN3hLN3FGcHhDVVM2WUkzUUJMeHNnUWVJY2NZRjdFaWdwcGYtOHFGUVpJMFRfbzJ5dmdQY3l4ZnkxamplMEpNWDU1ZE5PeW4wX0xBZTNyN3RIQm9NcEFBU0t2VUsxM295T2NBVnBMRWozdmt2Q3M3OGFKU2kxZlEzZG1xWm9KNnNsd2FfR1V5RXJKSVRBQjlnSUpR?oc=5)
+
+---
 
 ### [A 34-year-old man was diagnosed with colorectal cancer because he ignored warning signs.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXFFa2txdl9NckxPaV9iUkV6REUxR3JfSFJBa01Ya0Nyd3ZtUUNueFhHdXl3SmpMM3c5WDdmbXg3Wjc0UEJlaDMya202M2FKaWQtajFQZFFuamI4RjlIYWZROUNEZ3JoYlZsMkRBLTZ2bC1lbzc1TXJ4clNaYlJtWDItUVh5UnFvQVJfSHFEampkQQ?oc=5)
 

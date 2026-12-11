@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (HIV/AIDS) News"
+title: "hiv/aids (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV/AIDS). 4 articles, 10 related drugs."
+description: "Health news about hiv/aids (HIV/AIDS). 7 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
-# AIDS (HIV/AIDS) News
+# hiv/aids (HIV/AIDS) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (HIV/AIDS)?">
-<strong>AIDS (HIV/AIDS)</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about hiv/aids (HIV/AIDS)?">
+<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>7 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hiv/aids” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,31 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
+
+2026-12-08
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
+
+---
+
+### [AIDS - HIV Life Cycle](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+2026-12-07
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMVVHam8zWEM2R2phbGNXWGF2Nm0wN2JuM1ZtREpkcU1DZVFmY05CMG0tUnI1ckh2QWR5dTQxbS1lcmJIdFlyUWRlZEpCYVhjMmRqbjFyWFg0T3FMdVpZd3FUbUMy?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-07
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+---
 
 ### [National council corrects misconceptions about HIV and AIDS](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU5OczlYTGdTQkhUbTBfWmdwRncxcHhZMzdRRko5Y3B0b3AyeEs0UjNHOENQZWs4SkpGS29US3RZTHBNWjZvdGY3NTJwTjNFV2Yzbi1wWi1IdFlKNnZsR3JVTVJ4Z1RtNUlkU0huQzRuSVFUb3ozQlBNc0xtTUtoQ29PdndlUG9VTWNkMFE5YkI1RTA0T0d0S05uZVYybXFnZzVKcWVGNUlBU3I4cmNHVVhwdlMzUlF4MkE?oc=5)
 
