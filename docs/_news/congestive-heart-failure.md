@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 6 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 7 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5)
 
@@ -69,6 +69,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 2026-12-09
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
+
+---
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
 
 ---
 

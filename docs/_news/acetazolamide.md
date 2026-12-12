@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+---
+
+### [Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+---
 
 ### [Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok's 'Marquay the GOAT' at 24](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <span class="news-basis">Link: “enlarged heart” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjRfSlprd2dzV0VEQ1pMbXJZQUotRVRuQ2hTMzVQNXcxNm84OUVQWGNpajUwWl9jR0U4NWNpbThibGVBSi1HaWFtNXlHT3k1U21VTVZDR3N6TGdFbzFreVp1dDBZVG4yNW5vYkVjVkFwYXdNYnViS1U2Rmhjc3lTVnlnMlBWRmd5bEcyQXRYazhPSmdMSHRXWkZzQzJENlBjX3lkZnBJR3hNeFRMN2s5TEk1VXppczQ?oc=5)
+
+---
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNWXdJNUdFQWRVbTNMSWVnODQyS1dCeTBRT2d2WHktWXZYblAzRS1mZkZnUGZyRDludmQxUzJhTW96eDVJLWlQTUxFazVNRlFSZUZtbWo1bjd4RUs5MUxxaDQxTmFYeXBZZ2tjWG9MTjNBLTVHWTQtMm5JWF9vNFFGNDFmUE5xUUdmaXJFN2NsWkE3dVprcDhLVHB3cjZ1UHNGY09LTlpMZHRqbUhqWmhGUUE5Ul9xYk9QRWtWZmYyLTZwTzgwdW1nb0w4cEI5ckVwT2dheTVlQUhRSmhsS1lUT0NFdGktM0RlRndoTHBkMTdfWnhaMHV4ckhlcnYtLWRNQXhTTkQ5eFh6bDJXZWk5WjdEeEVnYmM?oc=5)
 
 ---
 

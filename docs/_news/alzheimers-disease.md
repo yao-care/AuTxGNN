@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (Alzheimer's disease) News"
+title: "Alzheimer's (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 10 articles, 1 related drugs."
+description: "Health news about Alzheimer's (Alzheimer's disease). 11 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
-# dementia (Alzheimer's disease) News
+# Alzheimer's (Alzheimer's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
+<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-11
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+---
 
 ### [This simple weekly habit is linked to up to 67% lower dementia risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 4 articles, 3 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 5 articles, 3 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+2026-12-09
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+---
 
 ### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
 

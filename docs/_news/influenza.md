@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 3 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 4 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Distinguishing between seasonal flu and dengue fever is crucial to avoid incorrect medication use.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
+
+2026-12-08
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
+
+---
 
 ### [Risk of seasonal flu complications in the elderly](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
 

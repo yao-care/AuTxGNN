@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Balsalazide. 10 predicted indications."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Balsalazide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Balsalazide?">
-<strong>Balsalazide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Balsalazide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Balsalazide with the latest 
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+---
 
 ### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
 

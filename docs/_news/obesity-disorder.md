@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 10 articles, 2 related drugs."
+description: "Health news about obesity (obesity disorder). 11 articles, 2 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+2026-12-11
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+---
 
 ### [ACS launches first national registry to collect standardized clinical data on obesity treatment](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
 

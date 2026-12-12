@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 31 articles, 1 related drugs."
+description: "Health news about stroke. 35 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (31)
+## Related News (35)
+
+### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
+
+2026-12-11
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
+
+---
+
+### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+2026-12-11
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+---
 
 ### [CervoMed Reports Initial Results from RESTORE Stroke Trial](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFkwTW9XaUZRV0g3MjN3emVKV2hVX1FmZm54b3dMN0wxdkJOSmNVUTJ5cEpMYjZ3VVFYZkROS3JmalU3TzVwM1hvYVVjZFJsMGRrbV9lQmU5WlRyejhtbHpEMUZ1c01kbVdhUDFGQjIwaktOa1lISU9yMzdHNG9TQ1Zrckp5YmJxTzJwcDVPV1luWFJYMDAyV3QxUHNaSnFiZ2xSN2NLR2lJSWNWVXUw?oc=5)
 
@@ -45,6 +61,22 @@ Source: [TipRanks](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFkwTW9X
 2026-12-10
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
+
+---
+
+### [Tragic loss: Coast teen dies after stroke and tumour - The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
+
+2026-12-10
+
+Source: [The Courier Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSzRZSnBNWGptZk9BNTI4OWJJbk9JOTJRTDJRMWM1T21pQ1pPcHQzY1ZGbnZsLXc1MkpWNGxxX2hlbFdWRC13UDZuMW9xWEpDTENQWHlkX2s3UG5oQzVjNDlZdVMxcW5SeEpXa1NoOE03Z1cyT3I3bG5Damp1cVJSWVpIZnlrcU5LSkxRVFVGYzJ5ek5wcXBaT0x6RFJFZnFCQTBBR2ttZ256d3NRMFE5Z2pRaUV6bWo2VEN1NmpzZDU2emVvUUd0aUJPOTlOSE00X0xveFkyWDJXUkJDb2tHcU43ZmtxNk1hVkd3LWNzX1psS1V3M2FMVWFKZlUyR3RZRDBxSjFReW1rWS1wX2RwRlp4cTJpX1FhdXdaM05Xa2twNmlfbFU4eA?oc=5)
+
+---
+
+### [UT Southwestern doctor works to reduce African stroke burden](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHZyUkc1TEQxRFRXNFFDRGM1Mk9tYzdnQ1lNYVhaLUFrSGlfT0xSbTZ5LXlOVFV0NXdpQlc5V0N0YUxLaGctZEpjV0ZydzBCRnJyM2ZHWlllXzRaMG9hSkdEenhXaTQzZldEQTNMd2p3cDRvV3ZWMi1rbDZNb1ZRbldXNDVBOUc4WTZCQ3VsQm1PQXZ5TmNMVzU1bHNWeDc2ZlVBeEQxbmRSejlH?oc=5)
+
+2026-12-08
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHZyUkc1TEQxRFRXNFFDRGM1Mk9tYzdnQ1lNYVhaLUFrSGlfT0xSbTZ5LXlOVFV0NXdpQlc5V0N0YUxLaGctZEpjV0ZydzBCRnJyM2ZHWlllXzRaMG9hSkdEenhXaTQzZldEQTNMd2p3cDRvV3ZWMi1rbDZNb1ZRbldXNDVBOUc4WTZCQ3VsQm1PQXZ5TmNMVzU1bHNWeDc2ZlVBeEQxbmRSejlH?oc=5)
 
 ---
 

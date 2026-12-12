@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Bride calls off wedding over groom’s epilepsy, hair patch in UP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+---
+
+### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+---
+
+### [Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
+
+---
 
 ### [NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
 

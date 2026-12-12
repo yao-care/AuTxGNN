@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 14 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 16 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
 
 ### [Can a Simple Notification Letter Prevent Heart Disease?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
 
@@ -80,6 +80,14 @@ Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaX
 
 ---
 
+### [From conventional procedures to newer techniques: How technology is changing the future of heart disease treatment](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
+
+2026-12-09
+
+Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
+
+---
+
 ### [Why is heart disease still America's No. 1 killer? The bigger picture behind Frank Miller's death](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
 
 2026-12-08
@@ -93,6 +101,14 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVl
 2026-12-08
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1FUY2ZZYnNxWjl4X3YybzQ5TVZDRmtMeWJ6LUt3UXlDYWhMeU5KS0kwUTBVVmtHNFB2ejMzRFhBd0xBR0k2aUljVzB6bFhhYXBhSWhOWWduUkdfaGV1RExJcW5kRkRVZzh4bk1tenBIYV8zLVd4WVZyN3V4THZtTWZGMGlxUDB6OERmMHRVS1lzc2NCLWp5NzBabHhqMnc0WWpwYVlRenRXcmd0UHlQNGFpa21NQVBmbTVUMUd2eVhtYQ?oc=5)
+
+---
+
+### [Heart disease can be reversed. "It isn't rocket science," says the Australian engineer who did it - Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
+
+2026-12-08
+
+Source: [Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
 
 ---
 

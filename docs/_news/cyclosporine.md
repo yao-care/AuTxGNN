@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Local philanthropist advances brain aneurysm care at Kingston hospitals - Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
+
+---
 
 ### [Nemours Surgeons Treat 11-Year-Old for Brain Aneurysm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1RXdW5qbDViWTlfWFV1M3k1bF9LSlNBMWdxOVpIODk1eXM5ZzUxVm9WdFc4anpRcVA1d0dlajBHVGtYVmJXN0tUQ0dlSmhtd2g1RHluXzN0ZV8yckZJV1J5RU1pNk16QU80bl95Y2NmTzhVRU1ENk1hUVFwMkdtaVd4d01lalYxVGVYekJrQVNhc2xIdFVOUHgtWW1pMjhh?oc=5)
 

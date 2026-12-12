@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Distinguishing between seasonal flu and dengue fever is crucial to avoid incorrect medication use.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
+
+2026-12-08 <span class="news-indication-tag">seasonal flu</span>
+
+<span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
+
+---
 
 ### [Risk of seasonal flu complications in the elderly](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
 

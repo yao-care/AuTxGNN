@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aflibercept. 1 predicted indications."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Aflibercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Aflibercept?">
-<strong>Aflibercept</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Aflibercept</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Aflibercept with the latest 
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+---
 
 ### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
 
@@ -52,6 +62,16 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDRIUl9BVDgwN3hLN3FGcHhDVVM2WUkzUUJMeHNnUWVJY2NZRjdFaWdwcGYtOHFGUVpJMFRfbzJ5dmdQY3l4ZnkxamplMEpNWDU1ZE5PeW4wX0xBZTNyN3RIQm9NcEFBU0t2VUsxM295T2NBVnBMRWozdmt2Q3M3OGFKU2kxZlEzZG1xWm9KNnNsd2FfR1V5RXJKSVRBQjlnSUpR?oc=5)
+
+---
+
+### [Bowel cancer can strike even with normal habits, Thai doctor highlights six warning signs - Pattaya Mail](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlFlNXFESWk4MUFHUzRibm5KZ043QmV6dkNta3pfMFVHYVNNME9wNENHeGFfb0dBeTBMaFdlTnlpcFdQd2JiWkxzUVNYcHpKZnQ0YVpZaG9mSXl3V3RvU3NhRk1XdkRTX0VXS0dHM2NvcjI2c0pyckRVWlFRenlrcjhmbG81Vk9kZUQybzZlVC1SNHVHUDVRSXVBbFFXTV9YTmw1WkpyekphS3laMFFJallzZ2JxUHlkQ2htblN1RzRISmVWd1MwZ2FRN3R2YUFibXFQcG53?oc=5)
+
+2026-12-06 <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Pattaya Mail](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlFlNXFESWk4MUFHUzRibm5KZ043QmV6dkNta3pfMFVHYVNNME9wNENHeGFfb0dBeTBMaFdlTnlpcFdQd2JiWkxzUVNYcHpKZnQ0YVpZaG9mSXl3V3RvU3NhRk1XdkRTX0VXS0dHM2NvcjI2c0pyckRVWlFRenlrcjhmbG81Vk9kZUQybzZlVC1SNHVHUDVRSXVBbFFXTV9YTmw1WkpyekphS3laMFFJallzZ2JxUHlkQ2htblN1RzRISmVWd1MwZ2FRN3R2YUFibXFQcG53?oc=5)
 
 ---
 
