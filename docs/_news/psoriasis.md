@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 8 articles, 2 related drugs."
+description: "Health news about skin condition (psoriasis). 9 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Chronic Plaque Psoriasis Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGJwSXF0cmxILXVra28yS01XTlJESXlzcXJnbnFlTmdxZTJDZzZWTVc4TEFERXUtdWk3dFExdEdrWjVkazFFNTk4UmZEVGdDRm5leG81cnVXWGVieVpHMkxWZ3pLZG9VUjdReU5GSElpQmN2dEhJQmROYUxMbVFJSlZKM1REMGR1bWZKbFR3Ym54VF9UZHJLUnRR?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGJwSXF0cmxILXVra28yS01XTlJESXlzcXJnbnFlTmdxZTJDZzZWTVc4TEFERXUtdWk3dFExdEdrWjVkazFFNTk4UmZEVGdDRm5leG81cnVXWGVieVpHMkxWZ3pLZG9VUjdReU5GSElpQmN2dEhJQmROYUxMbVFJSlZKM1REMGR1bWZKbFR3Ym54VF9UZHJLUnRR?oc=5)
+
+---
 
 ### [New AI model can identify skin psoriasis with 93.1% accuracy - The Brighter Side of News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnBtREFhTWhnelFKUktLTEMwdEo2YWNHbm8zWGltYTI3TXFLZ295c1JTNXBYbWtfUmdJV21ybU82b3NIWk1pVF80b0RYVjdnYnZhelpYaGNIcnpaYWc1QUJsaUhiMEVseTJlMFhvbHppN29jZVFUT3I1Y1ZFR2RtRE9ZT0xvbDBycDRRWXdLR2hKMzl0TXBBX2NMYi1nVTg?oc=5)
 

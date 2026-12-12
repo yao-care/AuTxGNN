@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ribociclib?">
-<strong>Ribociclib</strong> currently has <strong>43 news articles</strong>, with 4 predicted indications.
+<strong>Ribociclib</strong> currently has <strong>44 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Selected breast cancer patients may safely discontinue long-term HER2-targeted treatment](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0U5RmJOTWhnTE5XSXcwV1l2YTRza1pMSFhMbzZ0S3R3UFNYTWpOV2EwWjFNT1MzZ0V3VDMxNUQzZ19FbDFueHdUcU84X05mazNaNkNNT1RPc1JNYUhObFZZaktHV2gzaEtQX0FDb0NnRTJiQl9vVTBEZVZoT3gteVdyZ1AzSUwtSTZld1U1N0hLSmN4MUlEdVJqSk5sX2NWLXQ0Y2lpNTFTQ3lFU01RR1pJNi1fTExsZWFLT0JhZG1ySEVheVRCb1IydmNidzh1aFE?oc=5)
 
@@ -145,6 +145,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbkt
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+---
+
+### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
 
 ---
 

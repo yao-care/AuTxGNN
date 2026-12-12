@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
 
@@ -117,6 +117,16 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
+
+---
+
+### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
 
 ### [Bride calls off wedding over groom’s epilepsy, hair patch in UP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
 

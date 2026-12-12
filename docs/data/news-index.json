@@ -1,7 +1,1183 @@
 {
-  "generated": "2026-12-12T08:27:58.236663+00:00",
-  "count": 616,
+  "generated": "2026-12-12T09:42:42.052224+00:00",
+  "count": 651,
   "news": [
+    {
+      "id": "d5d9101f7551",
+      "title": "30-year alert of heart attack or stroke, scientists find - Cambridge News",
+      "published": "2026-12-12T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1dd7a752a1aa",
+      "title": "Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-12T03:45:52+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d8c3536f8ca",
+      "title": "US updates guidelines for preventing heart disease — ScienceAlert",
+      "published": "2026-12-12T03:27:38+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "222ecd5f0891",
+      "title": "New study challenges one-size-fits-all criteria for pulmonary hypertension",
+      "published": "2026-12-12T02:38:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "fits",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43b0b961b1b4",
+      "title": "Ultraprocessed food consumption associated with risk of heart failure, study finds",
+      "published": "2026-12-12T02:22:15+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eab344fd5509",
+      "title": "Eight-Patient Series Examines Temporary Stent Retriever Treatment After Stroke Thrombectomy",
+      "published": "2026-12-12T02:13:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDljZEpISmMwM3dIempGTnE4cklnUllHTEpqbGRUcXFycFAxUWRNdVpuVld5bUJiRlQ5RzNGMTc1UjU5VVFqYUZkS2JtT2ZTdWxuLVJmY0JuRmYyemQxdEREN3dXd0VPMUVwckFFSGNwQXo3NHJRR2pWa2RKZ3BfaFF0SHlpdklURHVjdnYzSVVORXZDMEFNSFFsNzdmZG5sZEV4WjBxVm5NOGRuWlRlMEdyZ1VESUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7aa2459591cc",
+      "title": "Stroke Review Finds Uneven Evidence for Three Mitochondrial Death Pathways",
+      "published": "2026-12-11T23:23:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78c2d1f62309",
+      "title": "Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease",
+      "published": "2026-12-11T21:20:45+00:00",
+      "sources": [
+        {
+          "name": "louisianaradionetwork.com",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chagas cardiomyopathy",
+          "keyword": "Chagas disease",
+          "related_drugs": [
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7884f64fc218",
+      "title": "A Hit and a Miss for Targeted Brain Cooling With Stroke Thrombectomy - MedPage Today",
+      "published": "2026-12-11T19:23:56+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVVKMGZ0SThHWWRHYVYwX2dWbWFiU1VXdkFtREpEQmI0cU1ZRUdNWFdqeTBIaFJ6akUxZVFBNWNBaXRvdGZfNWM4Tk1LX1N5WDRtc0pkXzcyWlFCRHp0eUN5eU1hem9waDJhN05KSmtDRDVjVmlYUS1VRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "757374f2818e",
+      "title": "MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post",
+      "published": "2026-12-11T18:37:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9ab833e8edc2",
+      "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today",
+      "published": "2026-12-11T17:21:54+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "193dc7005d5b",
+      "title": "Donation expands critical access to advanced brain aneurysm care - Quinte News",
+      "published": "2026-12-11T16:07:25+00:00",
+      "sources": [
+        {
+          "name": "Quinte News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "brain aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd4654f471e8",
+      "title": "Review Maps Possible Mitophagy–STING Links in Ischemic Stroke",
+      "published": "2026-12-11T14:40:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pJTEpuV0piaGdrZlE5UjBwb0JEUTVBSmhLTTRIMnhqbE9WckY5dFdXbzFPSW5QS1lZOENOcWRmSGdkRkUyMm9RR3BuSWRvb010a2RxN2FzdDZCeGotbWNnVDNqVGJYTjBnaWxtVmJDelN6MjNwVHVSd0ZaMkZkcFlrSnF2am8zcGV0Y1F0RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e07de6eb63b",
+      "title": "Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star",
+      "published": "2026-12-11T14:16:13+00:00",
+      "sources": [
+        {
+          "name": "The Union Star",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d6c1b12b1b3",
+      "title": "Review Finds Most Proposed Scorpion-Related Stroke Mechanisms Unproven",
+      "published": "2026-12-11T14:10:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05cac14ce23f",
+      "title": "Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease",
+      "published": "2026-12-11T13:18:36+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6aa581672dc",
+      "title": "Promoting policies to respond to chronic obstructive pulmonary disease.",
+      "published": "2026-12-11T10:47:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "89f5de718eff",
+      "title": "Study Finds 25.8% Mortality Among Women With Peripartum Cardiomyopathy in Louisiana Registry",
+      "published": "2026-12-11T02:41:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXNSR29mYWt1Z3BhVDhWS2RncXh0UDVGZU8wRlp6YU92clM2Zi1iU1VjM0o3ZDZRcGd6QmFWbmlrQWdrajJpOFBzNk9CNkV6TjhsaXdrN1l5UFJqRmQzMmtDekl0VTNfTGNYWlpCSVJjT3hDRjR0c2VJTDZudGZoWWQ0T0dkYXFNb29zYnhXdjRaTTBhZXVibGZnOW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6833ee470802",
+      "title": "Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented",
+      "published": "2026-12-11T00:55:28+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b5e65073c53",
+      "title": "Peripartum Cardiomyopathy Cohort Shows High Mortality, Late Relapse - The American Journal of Managed Care",
+      "published": "2026-12-10T22:59:27+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4eb58a03e026",
+      "title": "Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health",
+      "published": "2026-12-10T22:03:59+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "157f9f4c84ed",
+      "title": "Arterial Aneurysms Formed Within Seven Days During Severe Pancreatitis Treatment",
+      "published": "2026-12-10T20:45:27+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlpuTUlEWnZiQVhRRnNkdV83MGlYS3ROeFJRVUpQcV9TbmhXeElRemdPaVBPaE9rS0VkaXptY092SW0xMHBEV2lNZlZucjE1X280WnFna1VWTGV0N1lOYktlQ0N4V05vbkoyalBWeV82Ym1sM3QzcktfX09HMUxRa3ItaU5JbWZjZGp0MGlyblJTT3V4bUtSaFNQYWxjcUVFY0NBY1Q0MS0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4dc04023056",
+      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
+      "published": "2026-12-10T18:20:56+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad4a9e8cf767",
+      "title": "Chickenpox cases confirmed at Georgia jail",
+      "published": "2026-12-10T17:54:02+00:00",
+      "sources": [
+        {
+          "name": "WSB-TV",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "971a51cc36f6",
+      "title": "HAE survey in Colombia reveals long diagnostic delays, treatment gaps - Angioedema News",
+      "published": "2026-12-10T16:13:11+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5059dec029fd",
+      "title": "Skin alpha-synuclein rose over a year and tracked orthostatic blood pressure drops in early suspected MSA",
+      "published": "2026-12-10T14:15:26+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c695ffea564f",
+      "title": "Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B",
+      "published": "2026-12-10T10:53:01+00:00",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "amphotericin b",
+          "name": "Amphotericin B",
+          "slug": "amphotericin-b",
+          "url": "/drugs/amphotericin-b/"
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e8f09fded3f",
+      "title": "Chronic Plaque Psoriasis Market Outlook 2036: Growth Trends,",
+      "published": "2026-12-10T10:43:22+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGJwSXF0cmxILXVra28yS01XTlJESXlzcXJnbnFlTmdxZTJDZzZWTVc4TEFERXUtdWk3dFExdEdrWjVkazFFNTk4UmZEVGdDRm5leG81cnVXWGVieVpHMkxWZ3pLZG9VUjdReU5GSElpQmN2dEhJQmROYUxMbVFJSlZKM1REMGR1bWZKbFR3Ym54VF9UZHJLUnRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91ecf5c9688a",
+      "title": "Doctors warn of stroke risk after elections - Taipei Times",
+      "published": "2026-12-10T03:37:50+00:00",
+      "sources": [
+        {
+          "name": "Taipei Times",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0e1d813b27a",
+      "title": "Bibb County Jail reports confirmed chickenpox cases at Law Enforcement Center - 41NBC News",
+      "published": "2026-12-09T19:53:18+00:00",
+      "sources": [
+        {
+          "name": "41NBC News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99a0e5d8aa0e",
+      "title": "Persistent Vulvar Sore Diagnosed as Vulvar Cancer, Later Linked to Anal Cancer in Woman in Her 30s",
+      "published": "2026-12-09T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "vulvar cancer",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acff531eeae4",
+      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - Detroit Free Press",
+      "published": "2026-12-09T16:55:39+00:00",
+      "sources": [
+        {
+          "name": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkpSN0lUVlIwNzhINmE0VVlicXZraVIyUFRfR3FrRVpHRTk2X09IbnNXZ1pUd0c3YWcxbFRqakpWWktpdGVuUVR1N01aOHlVaVFkZkZ0M1Ztak5COHUxZkF0QmZOOGJWeExYOXQyRHJMTlp0QVZsYzBERFBHV1hKaVpwdmN0SXVjcmJoZU5fYkZxLXdhT0VsWHhNc2NEMjY5Q00zUi0tS0w1Yno0ZU8xT2E3QW1LQk5sX2VIS2daOWlRdUszWnk5YmpnQmVoNGdyc3E3czZHVkp5d04xeGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b6dac37b6aa",
+      "title": "Chickenpox outbreak identified at the Bibb County Jail, sheriff's office says",
+      "published": "2026-12-09T13:55:00+00:00",
+      "sources": [
+        {
+          "name": "13WMAZ",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50c1855ceda3",
+      "title": "Breakthrough Women in Science & Medicine Documentary Series features Odayme Quesada, MD and explores persistent gaps in the recognition and diagnosis of heart disease in women, including coronary microvascular dysfunction and heart failure - The Manila Times",
+      "published": "2026-12-08T13:22:56+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61de841225a",
+      "title": "Luke Perry Cause of Death: The Massive Stroke That Ended the '90210' Heartthrob's Life at 52",
+      "published": "2026-12-08T06:40:47+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4598f3add1d4",
+      "title": "'I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'",
+      "published": "2026-12-08T02:01:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3e453b135b72",
+      "title": "Chagas disease diagnosis depends on clinical scenario and region, review finds",
+      "published": "2026-12-07T21:50:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chagas cardiomyopathy",
+          "keyword": "Chagas disease",
+          "related_drugs": [
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52ac12a27dd9",
+      "title": "Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia",
+      "published": "2026-12-07T16:19:51+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic myelogenous leukemia, bcr-abl1 positive",
+          "keyword": "chronic myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1286e2842c86",
       "title": "TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight",
@@ -1760,31 +2936,6 @@
       ]
     },
     {
-      "id": "8e07de6eb63b",
-      "title": "Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star",
-      "published": "2026-12-11T14:16:12+00:00",
-      "sources": [
-        {
-          "name": "The Union Star",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "congestive heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "686dfca638e8",
       "title": "Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
       "published": "2026-12-11T11:55:57+00:00",
@@ -2054,25 +3205,6 @@
           "type": "indication",
           "name": "coronary artery disease",
           "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5059dec029fd",
-      "title": "Skin alpha-synuclein rose over a year and tracked orthostatic blood pressure drops in early suspected MSA",
-      "published": "2026-12-10T14:15:26+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
           "related_drugs": []
         }
       ]
@@ -4608,25 +5740,6 @@
         {
           "name": "Wisevoter",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4598f3add1d4",
-      "title": "'I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'",
-      "published": "2026-12-08T02:01:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5"
         }
       ],
       "keywords": [

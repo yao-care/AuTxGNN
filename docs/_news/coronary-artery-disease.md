@@ -3,7 +3,7 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 16 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 21 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
+
+2026-12-12
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
+
+---
+
+### [US updates guidelines for preventing heart disease — ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
+
+2026-12-12
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
+
+---
+
+### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
+
+2026-12-11
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
+
+---
 
 ### [Can a Simple Notification Letter Prevent Heart Disease?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
 
@@ -45,6 +69,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndw
 2026-12-10
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
+
+---
+
+### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
+
+2026-12-10
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
 
 ---
 
@@ -93,6 +125,14 @@ Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBk
 2026-12-08
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Documentary Series features Odayme Quesada, MD and explores persistent gaps in the recognition and diagnosis of heart disease in women, including coronary microvascular dysfunction and heart failure - The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5)
+
+2026-12-08
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5)
 
 ---
 

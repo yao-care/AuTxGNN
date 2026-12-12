@@ -3,7 +3,7 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 12 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 13 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about â€œintracranial aneurysmâ
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Local philanthropist advances brain aneurysm care at Kingston hospitals - Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
 
 2026-12-11
 
 Source: [Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
+
+---
+
+### [Donation expands critical access to advanced brain aneurysm care - Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
+
+2026-12-11
+
+Source: [Quinte News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4UjdNU0ptNnM4WEVpaFAzTTZnbHo5bUIwa0dXV0JpQnl5WFBGcW9SMkY4SXI0RkNRcFp1Z1p3Z19QSmNlQkc4NmRQa0g0eHM4X2h5OVYyc1hWU3ROYmVyOFNfLUdRamc2dWI1Z2VRdEF0b2psT3FPS0s1MU43eFNIRjNEZE8tWWI5N2VkMXVHQTNXNGs2d0t0SWlya0Q0R3BnX1d3?oc=5)
 
 ---
 

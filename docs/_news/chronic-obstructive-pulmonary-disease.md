@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 6 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 8 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
+
+2026-12-11
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
+
+---
+
+### [Promoting policies to respond to chronic obstructive pulmonary disease.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5)
+
+---
 
 ### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 

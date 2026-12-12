@@ -3,7 +3,7 @@ layout: default
 title: "bleeding gums (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleeding gums (chronic gingivitis). 7 articles, 1 related drugs."
+description: "Health news about bleeding gums (chronic gingivitis). 8 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about bleeding gums (chronic gingivitis)?">
-<strong>bleeding gums (chronic gingivitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>bleeding gums (chronic gingivitis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bleeding gums” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
 
@@ -61,6 +61,14 @@ Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycT
 2026-12-09
 
 Source: [Florida Today](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFpsS3ltdHdySkxLM2FIalg0ZWRjVDBLVGVzcDdITzZKMjR6ZmJqS09FNmZtYTJVeVV4c29yQlN0ZjNIb2RzUXhjeGNkOWNOVVBnaHhqcjZUWjlRV3YwM3U3dzJOQ3BoNGtuSGdiODN5ckdKTTVwMUxSLTRmOVBZUzBlTTdjN0xoYWU5b3Rwb29hSHhtenRLYXk4ZnRaSkp0bGlBbUJOeHcwOU1fY3BJVHotWnI3OGUtWXd0SnNnbUtmVjF3U2k3Nzh0Rm5lQTVNWkJLb1ozRXJRYUpFc3Q3a3lkQjB6Z2s?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - Detroit Free Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkpSN0lUVlIwNzhINmE0VVlicXZraVIyUFRfR3FrRVpHRTk2X09IbnNXZ1pUd0c3YWcxbFRqakpWWktpdGVuUVR1N01aOHlVaVFkZkZ0M1Ztak5COHUxZkF0QmZOOGJWeExYOXQyRHJMTlp0QVZsYzBERFBHV1hKaVpwdmN0SXVjcmJoZU5fYkZxLXdhT0VsWHhNc2NEMjY5Q00zUi0tS0w1Yno0ZU8xT2E3QW1LQk5sX2VIS2daOWlRdUszWnk5YmpnQmVoNGdyc3E3czZHVkp5d04xeGc?oc=5)
+
+2026-12-09
+
+Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkpSN0lUVlIwNzhINmE0VVlicXZraVIyUFRfR3FrRVpHRTk2X09IbnNXZ1pUd0c3YWcxbFRqakpWWktpdGVuUVR1N01aOHlVaVFkZkZ0M1Ztak5COHUxZkF0QmZOOGJWeExYOXQyRHJMTlp0QVZsYzBERFBHV1hKaVpwdmN0SXVjcmJoZU5fYkZxLXdhT0VsWHhNc2NEMjY5Q00zUi0tS0w1Yno0ZU8xT2E3QW1LQk5sX2VIS2daOWlRdUszWnk5YmpnQmVoNGdyc3E3czZHVkp5d04xeGc?oc=5)
 
 ---
 
