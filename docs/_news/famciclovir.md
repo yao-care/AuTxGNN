@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
+
+2026-12-12 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
+
+---
+
+### [Chickenpox exposure in Saugeen-Maitland Hall - The Gazette • Western University's Newspaper](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [The Gazette • Western University's Newspaper](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5)
+
+---
 
 ### [BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
 

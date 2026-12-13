@@ -3,9 +3,9 @@ layout: default
 title: "hypertrophic cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertrophic cardiomyopathy. 1 articles, 1 related drugs."
+description: "Health news about hypertrophic cardiomyopathy. 2 articles, 1 related drugs."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # hypertrophic cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about hypertrophic cardiomyopathy?">
-<strong>hypertrophic cardiomyopathy</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>hypertrophic cardiomyopathy</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hypertrophic cardiomyo
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Doctor Warns of Hypertrophic Cardiomyopathy, a Hidden Cause of Sudden Death - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkxLQldxU181NEZYQUlkRlVpT3ZTUUlmN2pXZkJyeV9UV1ZfdWNNdXRfVUVtdGlFMERHNHlua1ZMeVZQMWMxVHphMmkzR1dsZ3ZTRENQSUdfaVZGWXdudlJwNlBDVVVNdUpwejdDT28wLVNPQXBfWVVUSGktT0VnbFRzVUxaZ2lCNGpLV0RseFZYSkJhb1N0eWxtUjQ0aHhRUnRB?oc=5)
+
+2026-12-11
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkxLQldxU181NEZYQUlkRlVpT3ZTUUlmN2pXZkJyeV9UV1ZfdWNNdXRfVUVtdGlFMERHNHlua1ZMeVZQMWMxVHphMmkzR1dsZ3ZTRENQSUdfaVZGWXdudlJwNlBDVVVNdUpwejdDT28wLVNPQXBfWVVUSGktT0VnbFRzVUxaZ2lCNGpLV0RseFZYSkJhb1N0eWxtUjQ0aHhRUnRB?oc=5)
+
+---
 
 ### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 

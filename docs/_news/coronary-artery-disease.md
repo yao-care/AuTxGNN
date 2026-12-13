@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 21 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 24 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Skip the wine, lift weights: new heart disease prevention guidelines challenge old beliefs](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
+
+2026-12-13
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
+
+---
+
+### [Exercise Helped Cut Heart Disease Risk By 50% — But Here’s The Catch](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFBOV3I2ODhGaDVqakRFTGlwUTdlMFIzeVBkbWRnYXd0TG5zR1NHM0ZNa3ZoY1l0anBxTVozTFdkSVRGOUNYOTZqOXlJenRPQ2NNZFJ4RmZhYVBuRWhyNnZoZ2FucWI3RVpVQnFhVjJPcnMydzNnU3M3ZHpiMjlYMkdBelMwTFhqTGJ2SG5PRUF4RE5FWC1HOUlGN0RQV1p1dFB2WlBCc0tHVEVibHF5OV9UWWF3SmhOV0djSg?oc=5)
+
+2026-12-12
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFBOV3I2ODhGaDVqakRFTGlwUTdlMFIzeVBkbWRnYXd0TG5zR1NHM0ZNa3ZoY1l0anBxTVozTFdkSVRGOUNYOTZqOXlJenRPQ2NNZFJ4RmZhYVBuRWhyNnZoZ2FucWI3RVpVQnFhVjJPcnMydzNnU3M3ZHpiMjlYMkdBelMwTFhqTGJ2SG5PRUF4RE5FWC1HOUlGN0RQV1p1dFB2WlBCc0tHVEVibHF5OV9UWWF3SmhOV0djSg?oc=5)
+
+---
+
+### [How Heart Disease Risk Differs Between Men and Women: New Guidelines](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+2026-12-12
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
+
+---
 
 ### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
 
