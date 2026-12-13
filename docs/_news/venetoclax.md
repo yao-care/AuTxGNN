@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+---
 
 ### [CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
 

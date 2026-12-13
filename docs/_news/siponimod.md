@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siponimod. 7 predicted indications."
 permalink: /news/siponimod/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Siponimod News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Siponimod?">
-<strong>Siponimod</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Siponimod</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Siponimod with the latest he
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 

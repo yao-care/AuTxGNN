@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 14 articles, 9 related drugs."
+description: "Health news about blood cancer (leukemia). 15 articles, 9 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>14 news articles</strong> and 9 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>15 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
 
@@ -141,6 +141,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUj
 2026-12-07
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+---
+
+### [Teen Who Survived Leukemia Undergoes Pediatric Robotic Double Lung Transplant (Exclusive)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
+
+2026-12-06
+
+Source: [People.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
 
 ---
 

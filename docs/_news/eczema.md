@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 20 articles, 2 related drugs."
+description: "Health news about atopic dermatitis (eczema). 21 articles, 2 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
@@ -46,6 +46,14 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hw
 2026-12-11
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5)
+
+---
+
+### [ImageneBio hit with full FDA hold, raising fears for phase 2b eczema dataset - Fierce Biotech](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmQ2NkdCSDExX214bC1FUjdBUVU1d2J6OEkyVHNXTVViSG9weFBpay1RRzZFd1FrbzF2RElSbDJyQVg3VnRTYzYtR1lEbDdUb0tsNDdhUldzcGYxNEpKVHJrdzhCcnl1ZlRtQnJuTGFsMmtEbXBNQklQYzdrLTJsLVZXWDBEVW9FeWI3S1B6T1RMX0JBN3MxZDA2a05ROUN6NmRZX2ZKOA?oc=5)
+
+2026-12-10
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmQ2NkdCSDExX214bC1FUjdBUVU1d2J6OEkyVHNXTVViSG9weFBpay1RRzZFd1FrbzF2RElSbDJyQVg3VnRTYzYtR1lEbDdUb0tsNDdhUldzcGYxNEpKVHJrdzhCcnl1ZlRtQnJuTGFsMmtEbXBNQklQYzdrLTJsLVZXWDBEVW9FeWI3S1B6T1RMX0JBN3MxZDA2a05ROUN6NmRZX2ZKOA?oc=5)
 
 ---
 

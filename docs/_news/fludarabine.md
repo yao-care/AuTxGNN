@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Fludarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+---
 
 ### [Myeloma Paper of the Day, December 8th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE45Y0NxU2JXbms5eGtOUkJDYVYzZ3AwSmpwLWIxVzRzdnlETkhaYUhDb2dtQlQ2ZDRBMlNZWlFCSFFEQWlTUUgzMEsyZWZtNExpMEs0VU82RUZaaDZMNlp4UFJEa3E3N182VVhHSC1B?oc=5)
 

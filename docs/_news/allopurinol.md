@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+
+2026-12-12 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+
+---
+
+### [(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5)
+
+---
+
+### [IMNM Apr 2027 18.000 call (IMNM270416C00018000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE80dWt0TDJBbE84ODdicVgtMzVtbk41OXVjeloyLWRSRzh3TDF5dHlrQ2Q2UDhQVDhsNEJqRzdlOE54dGhFQ2xPYTJrVU9OTFJwX3ZoeVVYTEtNSHB5RGxXM2w1LUs4aWdrV0wzVm5R?oc=5)
+
+2026-12-11 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE80dWt0TDJBbE84ODdicVgtMzVtbk41OXVjeloyLWRSRzh3TDF5dHlrQ2Q2UDhQVDhsNEJqRzdlOE54dGhFQ2xPYTJrVU9OTFJwX3ZoeVVYTEtNSHB5RGxXM2w1LUs4aWdrV0wzVm5R?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE55eUZ4WmU1V3U1OEZqaXFqM0hERzRObFBaZzdfTXZnalJweTVOdlhtMGE5TmVRd0E4a3FPX3pNN3l5QTV2eWVvQzF6d2NtZkNxTTY2TW9hTnh3LVhKOVNpMXRLQlE3Q1R2NHJpYXN3?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,TSLX,FRST,LAKE,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGw1T1J5d2g1YW00WFVYcEFJX1NXYURCSG9qY0t0X1FYcHZEN3ZIVEROWVA4WXE0Z1lBOElhWFF4NFBtVzBfcU1CWjF0a0o1NlRwNVQwTmY1VkFMNHZFMEVfSmJfc1ZCc0hVSzhJaGdSQkxqZURhNm1aU0UyQ0ZIbGRSOVBrOEczaE9OS2g1Uk9fSDdjTk1vZ1dvRnZuV1VSbS1fM2FRS0dKSWpMUlViVjVKY1ozemZ5eGZPOGVYY2NtazdaVTAySkpjcmtlSy1sa2hWYTk5Y0Fzc2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGw1T1J5d2g1YW00WFVYcEFJX1NXYURCSG9qY0t0X1FYcHZEN3ZIVEROWVA4WXE0Z1lBOElhWFF4NFBtVzBfcU1CWjF0a0o1NlRwNVQwTmY1VkFMNHZFMEVfSmJfc1ZCc0hVSzhJaGdSQkxqZURhNm1aU0UyQ0ZIbGRSOVBrOEczaE9OS2g1Uk9fSDdjTk1vZ1dvRnZuV1VSbS1fM2FRS0dKSWpMUlViVjVKY1ozemZ5eGZPOGVYY2NtazdaVTAySkpjcmtlSy1sa2hWYTk5Y0Fzc2s?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFFtaUtTRlJ0ZFduaDZHNy1OV3JzSEhDUHRBWHpwcTIzRk44T2pPblNZZkdyUkEyNWp3eVJlWVNiSVpqU3QxSGdqMzl0WWZSSU9VdFRuOTVTbFNUWGlZVGxheGxvRmtaQzZhNEQ5NWFSQ1piUXVfSnFiZ1o0STFuRVQyNmY0ekVFbk5rYUdVaV9VWHN3ZjZBNXprRGVYYlZWQUROS0VyU0FibHlHSHc1U28weEdzS1BFSFJXV05yekVRZ1pPYXpuSnAyQ3ZpdUtJWEtUTFBZYzlJb00?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQWU3MXZmOFdSQzc0MGVPTk42QXVaMGJzSHhWYzlKTkpnMG1aMzhSQV9uYWtpbTdPcFZwRjI2NmlyTjhHdDNKcE1UTDJCcDlTTnpqWVJyZGo1ZVBIVk9CQUU1YWFOQzlTdlo2TVZRalZBRGdLR1ExVHFKRmE2MjNZTTdEbHVrTi1fV05fbVprX29JNzAwRVNhWU10NHNRVmFEOGNJSTdCTkRZY0hyZ1JGdTRYU1QtZmQ4eHB3T2s2SGwzd0FEYUN5eWVLV1NOWUtNVlJtSVRkV1lfMVBYTlRIVQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXdyOUZCbF9ONC0tYVFwSFVtQXhiUm9zdzhLOFUtd29ic1JtQzNJQ3FlTjJoMkpzOXl4Rk9UUU5EYU5JaVl1S1VNVk9HSFZveXNDdllhR0I4SnZsOGVwbFFMMW0zZFYzYlpsNjk5Qm03dWlNVzNCYlpaakxabFFzcXpnckZBNmUzaG56ZVlXQ1d4RmR3UDE1LWJyaHNQMzVyelg0RHZaYk9wVzJzRXVaM0puOGgtcjRxVXRDRlVZdzhlMGdnVGlsUmYwVG9lbDEyNy1WSnVJYjlPTXFUQnpSTg?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5)
+
+---
 
 ### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
 

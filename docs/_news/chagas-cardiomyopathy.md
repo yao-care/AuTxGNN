@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 3 articles, 5 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 4 articles, 5 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “Chagas disease” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
 
 2026-12-11
 
 Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
+
+---
+
+### [Scientists create breakthrough vaccine to fight canine Chagas disease](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
+
+2026-12-08
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
 
 ---
 

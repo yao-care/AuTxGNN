@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gilteritinib. 1 predicted indications."
 permalink: /news/gilteritinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Gilteritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Gilteritinib?">
-<strong>Gilteritinib</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Gilteritinib</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Gilteritinib with the latest
 <p><a href="{{ '/drugs/gilteritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
 
@@ -162,6 +162,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUj
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
+
+---
+
+### [Teen Who Survived Leukemia Undergoes Pediatric Robotic Double Lung Transplant (Exclusive)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
 
 ---
 

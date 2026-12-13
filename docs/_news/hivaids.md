@@ -3,9 +3,9 @@ layout: default
 title: "hiv/aids (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv/aids (HIV/AIDS). 8 articles, 10 related drugs."
+description: "Health news about hiv/aids (HIV/AIDS). 9 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # hiv/aids (HIV/AIDS) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about hiv/aids (HIV/AIDS)?">
-<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
+<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>9 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “hiv/aids” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+2026-12-10
+
+Source: [Levi Strauss & Co](https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5)
+
+---
 
 ### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
 

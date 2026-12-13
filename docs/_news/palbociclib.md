@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
 
 ### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
+
+---
+
+### [First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDBBQmx4MWhhcUQtekJvQ3JuVXJMMDd5N0Z0Vmx0MUs0RVN1U21TUzI3cUFmQWdkMjhXU2F5dndxeERCak4wTEJEUzVva2o3RUJfbFRtSDZPellmY0V4aTBKdV9ONlVVWE1KcEoxYkdMZlFZUnhFQzk5dm9mV2Z1TDQyUzlfaDRRUjhFVmQxTk96VXNvaWtXLWljUUpQdU44cm9xNnNPMm9DS3BHd1pwR2JvX1M4cnZFV2NIQzRRVVdKQQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Palbociclib</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “palbociclib” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDBBQmx4MWhhcUQtekJvQ3JuVXJMMDd5N0Z0Vmx0MUs0RVN1U21TUzI3cUFmQWdkMjhXU2F5dndxeERCak4wTEJEUzVva2o3RUJfbFRtSDZPellmY0V4aTBKdV9ONlVVWE1KcEoxYkdMZlFZUnhFQzk5dm9mV2Z1TDQyUzlfaDRRUjhFVmQxTk96VXNvaWtXLWljUUpQdU44cm9xNnNPMm9DS3BHd1pwR2JvX1M4cnZFV2NIQzRRVVdKQQ?oc=5)
 
 ---
 
@@ -95,6 +105,16 @@ Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFB
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 

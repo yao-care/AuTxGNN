@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,44 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
 <li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
-<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [FDA Approves POMBILITI + OPFOLDA for Adolescents With Late-Onset Pompe Disease - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0RYMUgwcXpsclVvTWxUSnJzbVlzNlZvYlotR1RKMXR6ZlkxeExQN0FmTFdGU1FNTlF3dU5qUUpxWUtJQ19tNmxfVGxQbUgzelk3UkVqb0wtVFlVSFhXWHg5Rk01SWdfSFJXQ1M5QW0yRFprTGhrZExwQmo3a2hnMS16Q2ZNYUw0NkRhbFA1SGNKeXBhRkNHRjdxalhoTUVmRFRkQ0tCUzJPSGF5M3cweWNZZUJVZUpCcWh0QQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0RYMUgwcXpsclVvTWxUSnJzbVlzNlZvYlotR1RKMXR6ZlkxeExQN0FmTFdGU1FNTlF3dU5qUUpxWUtJQ19tNmxfVGxQbUgzelk3UkVqb0wtVFlVSFhXWHg5Rk01SWdfSFJXQ1M5QW0yRFprTGhrZExwQmo3a2hnMS16Q2ZNYUw0NkRhbFA1SGNKeXBhRkNHRjdxalhoTUVmRFRkQ0tCUzJPSGF5M3cweWNZZUJVZUpCcWh0QQ?oc=5)
+
+---
+
+### [BioMarin's POMBILITI® (cipaglucosidase alfa-atga) + OPFOLDA® (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease - PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNUHdhRzhZeG5fZkxfTXlITE5BNWVRcVk5enlhamFPdVpHWVQwSEN5bDIzZ0JUUmUxM1lBUy16WlRtVllwUXBfRlJ4NmtJR2dpcTdGaHdCei1tNzNnNnhDX3d6Qnl5SE5ybFBPNE9heURhcFhZb1Vsc1NYYzZ0Z0NqdnR4NElFdEs3MHlOd1Mzbk12YThDRU1INm9yVjd2TGtQSmEzdG5jU1FoTWZTZlJBVG8zY0h0eTBEQTBPNl9iY3hXaVJjSDdWQlJvaUdFNU1OTGpMc19EYWp0OXhuV1FzTmtsX0lvMlVucGl2XzE3S0VGSU11RzlmNFJ6OWhFN1NBLTVFLXd3ek9XZlZyVjFzOV9mdlRKUnJjZTdOZFBsbUdzUjh6U29PV2xOWXF0TGtLQjhmMWJzZUEwYkNWdUlqcHUwMHRXMkwyM29sRHVQaTdic0RfLWR5UVNEUVdJbG40SlVoVzJiNXJZczBIZ29LUFhOYVk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNUHdhRzhZeG5fZkxfTXlITE5BNWVRcVk5enlhamFPdVpHWVQwSEN5bDIzZ0JUUmUxM1lBUy16WlRtVllwUXBfRlJ4NmtJR2dpcTdGaHdCei1tNzNnNnhDX3d6Qnl5SE5ybFBPNE9heURhcFhZb1Vsc1NYYzZ0Z0NqdnR4NElFdEs3MHlOd1Mzbk12YThDRU1INm9yVjd2TGtQSmEzdG5jU1FoTWZTZlJBVG8zY0h0eTBEQTBPNl9iY3hXaVJjSDdWQlJvaUdFNU1OTGpMc19EYWp0OXhuV1FzTmtsX0lvMlVucGl2XzE3S0VGSU11RzlmNFJ6OWhFN1NBLTVFLXd3ek9XZlZyVjFzOV9mdlRKUnJjZTdOZFBsbUdzUjh6U29PV2xOWXF0TGtLQjhmMWJzZUEwYkNWdUlqcHUwMHRXMkwyM29sRHVQaTdic0RfLWR5UVNEUVdJbG40SlVoVzJiNXJZczBIZ29LUFhOYVk?oc=5)
+
+---
+
+### [FDA Expands Pombiliti and Opfolda Approval to Pediatric Patients With Late-Onset Pompe Disease](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWdlMnNjdWt2TFA4M3dncUllV3JaWmxZRFlad2JkcFRGYUJKV2RQc3lGd001WGlzal9NQ3V2ZzhSenc0ODlxeWFEMWVqdFhoRTBOaGpaYlduUUoyV1hreDdjR19jbDhOWEJCRFQxVF9lR05tMTZVeVBLazJUSVE3SmsxbF9BZ0E4WV9MTnR1RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWdlMnNjdWt2TFA4M3dncUllV3JaWmxZRFlad2JkcFRGYUJKV2RQc3lGd001WGlzal9NQ3V2ZzhSenc0ODlxeWFEMWVqdFhoRTBOaGpaYlduUUoyV1hreDdjR19jbDhOWEJCRFQxVF9lR05tMTZVeVBLazJUSVE3SmsxbF9BZ0E4WV9MTnR1RQ?oc=5)
+
+---
 
 ### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
 
@@ -71,6 +101,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFc4VXN
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWExGZ2V5NVc2NU5LRUdDSm5aZ3NvdlZaRmh2N2VuWjNWSnZNaDkwSEl0dHRDSkx1TDZNSG9jWFhGYnZaSlpCMThtS2V3dnNVUkx2bmdfZDYxeUxaWFZKVXBJd2xOTHJxazVJb1dTOUJqUF8wMlF5SVVSMUdVQUlQMlNObngxUmVKdVMtMWdBN0o5OUlmQXJv?oc=5)
+
+---
+
+### [Pompe Disease Market Growth Fueled by Increased Healthcare Spending](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmZKUWFYMTJSZjRmbGhpNHVSVWZYcDBaZVlhYTlnMDhxQ25YNUpfWTVLNWpHX3piNXFWN1VfSm9qTlpTcDZUeWE2aWh0NGFLeVlQaG45ZWNDbHR0a1ZVd01LR3lxbG50R0lTeDFnZ2ZsTndDd2MyVHQzcXhWTTdleDg3aXZLZTdBZlIyazJEQ0Z4WWJOdnVIb3ln?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmZKUWFYMTJSZjRmbGhpNHVSVWZYcDBaZVlhYTlnMDhxQ25YNUpfWTVLNWpHX3piNXFWN1VfSm9qTlpTcDZUeWE2aWh0NGFLeVlQaG45ZWNDbHR0a1ZVd01LR3lxbG50R0lTeDFnZ2ZsTndDd2MyVHQzcXhWTTdleDg3aXZLZTdBZlIyazJEQ0Z4WWJOdnVIb3ln?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Simvastatin. 5 predicted indications."
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Simvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Simvastatin?">
-<strong>Simvastatin</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Simvastatin</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Simvastatin with the latest 
 <p><a href="{{ '/drugs/simvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A man with HIV infection and hearing impairment was mobilized as an assault unit shooter — why the court did not cancel the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+---
 
 ### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
 

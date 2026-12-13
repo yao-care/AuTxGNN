@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [A man with HIV infection and hearing impairment was mobilized as an assault unit shooter — why the court did not cancel the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+---
 
 ### [Mendelian Randomization Suggests Rheumatoid Arthritis May Contribute to Fatigue, Potentially via Anemia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
 

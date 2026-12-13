@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
+
+### [A man with HIV infection and hearing impairment was mobilized as an assault unit shooter — why the court did not cancel the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3FoRVIzS19ZWDRvRVpvOVE3NzVtbkhGUkgtMjZlUnZRd1FNRTAzcDdKYlNqZ3RhODZ1ZGVnV0p6ay1ON0UtMXRkSFd6LUFMUmNJWlJhalg2Nkw0T3JuRVJ0VDZTME9YMmxHZlk3a0VWV2hYLVZTdjdZQ29OemFQQUtlTmpfTWl1RHdFVklkcXhRZXQ3ZjlOSHN2ODRFN3RaVEhpTlQ5cU85UkNDX3pCZndnTWh1MFlTcmstS3U0QVpUb2lYeWk2em5jSmkwcEZfSmNnbTBJTkFXVFRnWTlEUGdoM0pwUHBkQkNrTWRJaXZPd3F3REttUGExeEhfQWs1a1E?oc=5)
+
+---
+
+### [“Revenue From Samsung Electronics Makes Up 44% of Rainbow Robotics’ Total”... HanAll Biopharma’s Treatment-Resistant Rheumatoid Arthritis Trial Succeeds [Stocktopia]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L3)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVmxmT1R2ejJBMWR1ZGNMUVZ3UHk0R2VhUG80bzhmV0tyeDZFZlFmRHo3N2xpempKb1NXTEhtajBRalFlY2hhcjNBV0dBNXQzeXptTWYteEM?oc=5)
 
 ---
 
