@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Winter and heart health: Why cold weather can raise blood pressure, increase the heart's workload and tri - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
+
+---
 
 ### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
+
+### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
 
 ---
 
@@ -74,13 +94,13 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTY
 
 ---
 
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
 
 2026-12-11 <span class="news-indication-tag">baldness</span>
 
 <span class="news-basis">Link: “baldness” → original (approved) indication</span>
 
-Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5) · [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
 
 ---
 

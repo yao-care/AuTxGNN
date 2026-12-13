@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lenalidomide?">
-<strong>Lenalidomide</strong> currently has <strong>28 news articles</strong>, with 4 predicted indications.
+<strong>Lenalidomide</strong> currently has <strong>29 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up - Local 3 News](https://news.google.com/rss/articles/CBMivgJBVV95cUxON2pFNjRuTnBtTjF5R0ZwNHk4UXM0d2NtYnBSU1dxZGppckl5SzVIX3dRSW92ZTQ5YWhTS0dzLS15ajdDR1E0LXEtM2l2OTNNMWNoS1hpS1pQbGxlSjFnYzVYRHVMQl9DQ21qNzI0UXR2eVg1THduc1FzMGNBMlhkNDIwOXRYV2NTUm54MlExWE9RUHk0cEVFbU1rMHVmdkxROGJtMUU1aXZGeGNDRm0wSXlsQ1NWVk82cUdidFg4U0ZvXzhQMF9YLTVXbWs5ZWZELUF0djlwNFdUeFdUbndoTUpIMHRacGV6MHE0a3g5Z1pmaTU3d0IwVTlmc29nRGJaR2ZhZzR4akJIVE4xVmhES19jSzRmMDQ5SlgxVTZ5UHRvUERtN2RJTXctNFJNWWRrV3ZYQjZqQlVYT0syY1E?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Daratumumab</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Local 3 News](https://news.google.com/rss/articles/CBMivgJBVV95cUxON2pFNjRuTnBtTjF5R0ZwNHk4UXM0d2NtYnBSU1dxZGppckl5SzVIX3dRSW92ZTQ5YWhTS0dzLS15ajdDR1E0LXEtM2l2OTNNMWNoS1hpS1pQbGxlSjFnYzVYRHVMQl9DQ21qNzI0UXR2eVg1THduc1FzMGNBMlhkNDIwOXRYV2NTUm54MlExWE9RUHk0cEVFbU1rMHVmdkxROGJtMUU1aXZGeGNDRm0wSXlsQ1NWVk82cUdidFg4U0ZvXzhQMF9YLTVXbWs5ZWZELUF0djlwNFdUeFdUbndoTUpIMHRacGV6MHE0a3g5Z1pmaTU3d0IwVTlmc29nRGJaR2ZhZzR4akJIVE4xVmhES19jSzRmMDQ5SlgxVTZ5UHRvUERtN2RJTXctNFJNWWRrV3ZYQjZqQlVYT0syY1E?oc=5) · [mtairynews.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
+
+---
 
 ### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
 

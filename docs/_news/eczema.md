@@ -3,7 +3,7 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 21 articles, 2 related drugs."
+description: "Health news about atopic dermatitis (eczema). 22 articles, 2 related drugs."
 permalink: /news/eczema/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 
@@ -62,6 +62,14 @@ Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm
 2026-12-09
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+---
+
+### [Kuwait’s Farwaniya Hospital earns international accreditation for eczema care - Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+2026-12-09
+
+Source: [Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 
@@ -97,6 +97,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbF
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
+
+---
+
+### [Gyeonggi Province Operates 982 Atopy and Asthma Safe Schools, the Most in the Country](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leXlRaEFxYkNvUXpaek0tR1RwZW9MNWhFOGIza2hEYjV5OVEyNjNxZkxSQ013elUzazkzRUMtd0Zua2R1SXpYa2Y4anFrMzdQRFl5YjYzeThBTUVhek5EYjBOODM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leXlRaEFxYkNvUXpaek0tR1RwZW9MNWhFOGIza2hEYjV5OVEyNjNxZkxSQ013elUzazkzRUMtd0Zua2R1SXpYa2Y4anFrMzdQRFl5YjYzeThBTUVhek5EYjBOODM?oc=5)
 
 ---
 

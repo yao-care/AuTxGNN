@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (15)
+
+### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
+
+---
+
+### [Preventing anaphylactic shock: How one family is helping to save others after tragic loss](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYyaWlxZ0JJWUQyYjRDVmhfS1pnM3dpSWxnbjZOUmptNlYtb1ZySVZTMHhHTEFGa2pfRHhIeXdxZHhoRDY4Um9BZ3J2QTZqWXZwMXVnYlZpbjJBbFNhaE14VFctV3ktYUt1aFJYdG5ZdF9VQTUxbHdWNVBvT2tEMUxpWHZvMHNtT2taRHp6a1NQVHY0amxzcktxOWs0ZDZ4OFlqOV9waW9PVWphWmF1WmFxRXpRdzZJbUNwREliSmR4YWZydkhua3ZKd1RDcXM5dGdnUDJvS3NWNGY0N3E2NmZzbHZkcmN0by02VjZNSm5veWxmb1E1dFBOWk85SXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [WFMZ.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYyaWlxZ0JJWUQyYjRDVmhfS1pnM3dpSWxnbjZOUmptNlYtb1ZySVZTMHhHTEFGa2pfRHhIeXdxZHhoRDY4Um9BZ3J2QTZqWXZwMXVnYlZpbjJBbFNhaE14VFctV3ktYUt1aFJYdG5ZdF9VQTUxbHdWNVBvT2tEMUxpWHZvMHNtT2taRHp6a1NQVHY0amxzcktxOWs0ZDZ4OFlqOV9waW9PVWphWmF1WmFxRXpRdzZJbUNwREliSmR4YWZydkhua3ZKd1RDcXM5dGdnUDJvS3NWNGY0N3E2NmZzbHZkcmN0by02VjZNSm5veWxmb1E1dFBOWk85SXc?oc=5)
+
+---
+
+### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
+
+---
+
+### [Ontario bill proposes reviewing allergy regulations at summer camps after teen died of anaphylaxis - Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
+
+---
+
+### [Alaska Airlines Sued After Crew Calls Pasta Salad Nut-Free, Boy and Woman Go Into Anaphylaxis](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
+
+---
 
 ### [Successful rapid desensitization in IgE-mediated anaphylaxis to liposomal amphotericin B](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhWdDQtOFhyZk0xQ2VyQW1nSlZpQWN5U0tvMTZSZzFEMWVZUUJFa2RCMVhySVhiV1dNVms3dW1oeWxhSlNzVTVZcU9henJTMnZFWVM1bE5Hb3hodVAxMFR4LTlaSnl3a0J4NEoybXRuVEg3eG1WNTVsZXVNV0ZCNUdtakpaZkROaVMyTXNldngzYUFlV1ZlVGNRUzBxZFNCRmE4OGdkVzNLbkNDeUttMFdYX25OWm1YajZmQ1A3SFI2S190bjljWQ?oc=5)
 
@@ -61,6 +121,16 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWRKcDhW
 <span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
+
+---
+
+### [Can GTA 6 makeup send Lucia into anaphylactic shock? Viral Fade gameplay clip shows face rashes and comical swelling](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
 
 ---
 

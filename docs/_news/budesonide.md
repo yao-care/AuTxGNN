@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Figure 1 Types of pediatric fecal incontinence. IBD: Inflammatory bowel disease. - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSWdWNzNlQzM0VEZSa0dHWmlvbVlDMlJKbE1NNmVIZTdkazRUVnllTExtSE9peXEwSXV2UFItRXJhWWN2UE5Oc1FLRWF4eXYzMWw3ODFXcnRkTklKb1JjMlpjTjFRVzhtWFE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSWdWNzNlQzM0VEZSa0dHWmlvbVlDMlJKbE1NNmVIZTdkazRUVnllTExtSE9peXEwSXV2UFItRXJhWWN2UE5Oc1FLRWF4eXYzMWw3ODFXcnRkTklKb1JjMlpjTjFRVzhtWFE?oc=5)
+
+---
 
 ### [People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 6 articles, 1 related drugs."
+description: "Health news about allergies (allergic rhinitis). 7 articles, 1 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Severe allergies don’t clock out](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
+
+2026-12-10
+
+Source: [hcamag.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
+
+---
 
 ### [Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5)
 

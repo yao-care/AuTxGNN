@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Fexofenadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Severe allergies don’t clock out](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [hcamag.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
+
+---
 
 ### [Live Chat: Top Experts Explain Food Allergies — Symptoms, Tests, Treatment and Rare Triggers - Times Now](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnhHVTFUcE1vUXBSaVk1VlZ3VHV5SjVyd2ZZOXVvQUlWUFgwNUx1czNDek8wU1dkdlNRa29BLUFWZW5xYk5HUUdwM0p4eUtyajRiZDdRdmlFTHdqa0dMbnI0cHB3TEVud042X1UtMDhKOERINHdfcEZyODNHLWl3d2dyYWw5TFBVb1B2UlkyemZwamh2WG9Uc3VfSWtkNTNIeURtZFU5Vy01aEFLdmkwVWFNRzcxRGliZ3F0RXJBaF9hQmMyY3plZlBJWkJ1TjYtMmNwVXdYQ08?oc=5)
 
