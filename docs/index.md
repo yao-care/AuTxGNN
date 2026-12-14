@@ -76,32 +76,37 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## Overview
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most PBS items in these data
 
-AuTxGNN uses graph neural networks to identify potential new therapeutic uses for existing drugs registered with the Australian Therapeutic Goods Administration (TGA).
+| Medicine | PBS items currently listed | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lv }} of {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.no_current.size > 0 %}
+### Medicines with no item on the current PBS Schedule
 
-## Data Sources
+These medicines appear in these data, but none of their PBS items is on the schedule currently in effect. This says nothing about their TGA (ARTG) registration.
 
-- **Drug Data**: [PBS Schedule](https://data.pbs.gov.au/api/api-public.html) (Pharmaceutical Benefits Scheme)
-- **Knowledge Graph**: TxGNN biomedical knowledge graph
-- **Clinical Trials**: ClinicalTrials.gov, ANZCTR (Australian New Zealand Clinical Trials Registry)
-- **Literature**: PubMed, Google Scholar
+| Medicine | PBS items in these data | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.no_current %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}{% if site.data.local_facts.no_current_more > 0 %}
+…and {{ site.data.local_facts.no_current_more }} more.
+{% endif %}{% endif %}
+### Latest corrections in the review logs
 
-## API Access
+Facts on a report page that were checked against the PBS data and corrected; each page lists its corrections in its Review Log.
 
-### FHIR R4 API
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}
+<!-- home-lists:end -->
 
-Access prediction data via FHIR R4 resources:
+## More about this site
 
-- **Base URL**: `https://autxgnn.yao.care/fhir`
-- **Capability Statement**: [/fhir/metadata](/fhir/metadata)
-
-#### Available Resources
-
-| Resource Type | Description |
-|--------------|-------------|
-| MedicationKnowledge | Drug information from the PBS Schedule |
-| ClinicalUseDefinition | Predicted drug-disease indications |
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ## Disclaimer
 
@@ -109,18 +114,6 @@ Access prediction data via FHIR R4 resources:
 
 This is not a TGA-approved tool. Always consult healthcare professionals for medical decisions.
 
-## Contact
-
-- Website: [yao.care](https://yao.care)
-- GitHub: [yao-care/AuTxGNN](https://github.com/yao-care/AuTxGNN)
-
 ---
 
 *Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }}*
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
