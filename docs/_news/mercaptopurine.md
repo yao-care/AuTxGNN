@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting - The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
+
+---
 
 ### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
 

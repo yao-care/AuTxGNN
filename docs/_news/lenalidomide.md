@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Lenalidomide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lenalidomide?">
-<strong>Lenalidomide</strong> currently has <strong>29 news articles</strong>, with 4 predicted indications.
+<strong>Lenalidomide</strong> currently has <strong>34 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (34)
+
+### [Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting - The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
+
+---
+
+### [Legend Bio gains after early-stage trial data for lymphoma therapy](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTEwTkhZb2FHa0RwZ3BrNHRBQjBtb2pONjY1ZVVvakJnMTNTd2dxTzhwSFlpcWhxQ0cwa2VvSG9LQmJ1S0gwcTV1OVQ2ei1iTUQzR25PMHp1MFVxZVdWU1BEMUs3S3ZxSThDcng1U3dVd0pRcTE5TUxhVHBEamRQT0hxeGNvMU11OVJ4TEdwdk1MTW1XMFlldkRrOUVNTTFwUkhMSkFscGZSaHFmcDIwbWpaZTktZWNJWWxpclFja0NWV3FlU29FaA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTEwTkhZb2FHa0RwZ3BrNHRBQjBtb2pONjY1ZVVvakJnMTNTd2dxTzhwSFlpcWhxQ0cwa2VvSG9LQmJ1S0gwcTV1OVQ2ei1iTUQzR25PMHp1MFVxZVdWU1BEMUs3S3ZxSThDcng1U3dVd0pRcTE5TUxhVHBEamRQT0hxeGNvMU11OVJ4TEdwdk1MTW1XMFlldkRrOUVNTTFwUkhMSkFscGZSaHFmcDIwbWpaZTktZWNJWWxpclFja0NWV3FlU29FaA?oc=5)
+
+---
+
+### [Verismo’s SynKIR-310 Shows 85.7% Response Rate, Outpatient Dosing in Lymphoma Trial - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
+
+---
+
+### [Verismo Therapeutics Presents First-in-Human Data for SynKIR™-310 in B-Cell Lymphoma at ASH 2026 Oral Session, Highlighting Promising Efficacy Signals and Favorable Safety Profile - PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS0JLZ1R2dHFzWlp2emx6bWZOYzBKN1ZTdU5XelFUcFJsTU1XR2JnTENyMDFjUUlEekFSZF9KRl9JdHdMNDVidU1najB3QUNVV0U2bnVheWxNaDNMMHV2V1lzUzFUeGxSQksxVWcyazBRcDV3S21OSkljVl9fTkJLNEtCeE5pMVdOQXlpV1h6N0NXdUxoam91VHpEdkFIOExneXNxVlo1NHpwUmZucHcxU054WVhQaGNQZ3BnS0hVSGt5dXZRdjJJN1lvLUs5U3BJT3U3bUlQOEdhdTJaMHN5RUdmR2hMMjcxcEFiNHhaZ1hDMmhOYnV2S1NfQlZDaXFGejF6ZDhyYzhKOUsyYlhDZ2p2RENPRjlyVkF0U0xQOWdYc3BvMmZTbUVzTG8yYXViaUxwME1pdm95TldadUk0dXBMWVU5WVFvMVVjWHZhWFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS0JLZ1R2dHFzWlp2emx6bWZOYzBKN1ZTdU5XelFUcFJsTU1XR2JnTENyMDFjUUlEekFSZF9KRl9JdHdMNDVidU1najB3QUNVV0U2bnVheWxNaDNMMHV2V1lzUzFUeGxSQksxVWcyazBRcDV3S21OSkljVl9fTkJLNEtCeE5pMVdOQXlpV1h6N0NXdUxoam91VHpEdkFIOExneXNxVlo1NHpwUmZucHcxU054WVhQaGNQZ3BnS0hVSGt5dXZRdjJJN1lvLUs5U3BJT3U3bUlQOEdhdTJaMHN5RUdmR2hMMjcxcEFiNHhaZ1hDMmhOYnV2S1NfQlZDaXFGejF6ZDhyYzhKOUsyYlhDZ2p2RENPRjlyVkF0U0xQOWdYc3BvMmZTbUVzTG8yYXViaUxwME1pdm95TldadUk0dXBMWVU5WVFvMVVjWHZhWFE?oc=5)
+
+---
+
+### [Legend Biotech Reports LB2501 Lymphoma Trial Results](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
+
+---
 
 ### [Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up - Local 3 News](https://news.google.com/rss/articles/CBMivgJBVV95cUxON2pFNjRuTnBtTjF5R0ZwNHk4UXM0d2NtYnBSU1dxZGppckl5SzVIX3dRSW92ZTQ5YWhTS0dzLS15ajdDR1E0LXEtM2l2OTNNMWNoS1hpS1pQbGxlSjFnYzVYRHVMQl9DQ21qNzI0UXR2eVg1THduc1FzMGNBMlhkNDIwOXRYV2NTUm54MlExWE9RUHk0cEVFbU1rMHVmdkxROGJtMUU1aXZGeGNDRm0wSXlsQ1NWVk82cUdidFg4U0ZvXzhQMF9YLTVXbWs5ZWZELUF0djlwNFdUeFdUbndoTUpIMHRacGV6MHE0a3g5Z1pmaTU3d0IwVTlmc29nRGJaR2ZhZzR4akJIVE4xVmhES19jSzRmMDQ5SlgxVTZ5UHRvUERtN2RJTXctNFJNWWRrV3ZYQjZqQlVYT0syY1E?oc=5)
 

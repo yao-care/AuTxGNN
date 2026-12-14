@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-14
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Trastuzumab Rezetecan ± Pertuzumab Improves PFS in First-Line HER2+ Advanced Breast Cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWUyUng1UXd4a1FkckJ5QjlwYnNlQldwNVlOSVBGYjBjWTZLQ3k5THl6RTdlbHhrUEd2SXFHN3V2OWN6YzNQc2Jadlg4WFJIUk4zaFk0a3FHMU45M0drRjJhZ3k2OWNhYWl0NXpoZldua2FHLVVsandhLTZ3NVBLcVJpUGtpM1BwcnRJSWp5c1Q0c2tHSmdvelF2VGN6cXctZkVaNTNXRDd0UXBxRGxxYi1yeE01Tzg?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWUyUng1UXd4a1FkckJ5QjlwYnNlQldwNVlOSVBGYjBjWTZLQ3k5THl6RTdlbHhrUEd2SXFHN3V2OWN6YzNQc2Jadlg4WFJIUk4zaFk0a3FHMU45M0drRjJhZ3k2OWNhYWl0NXpoZldua2FHLVVsandhLTZ3NVBLcVJpUGtpM1BwcnRJSWp5c1Q0c2tHSmdvelF2VGN6cXctZkVaNTNXRDd0UXBxRGxxYi1yeE01Tzg?oc=5)
+
+---
+
+### [Neoadjuvant Trastuzumab Deruxtecan Matches Chemotherapy-Based Regimen in Stage 2 HER2-Positive Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Trastuzumab</span> <span class="news-drug-tag">Trastuzumab Deruxtecan</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5)
+
+---
 
 ### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 

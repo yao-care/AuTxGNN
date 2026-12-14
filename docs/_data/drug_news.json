@@ -109,12 +109,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/amantadine/": [
@@ -503,12 +503,17 @@
     {
       "url": "/news/bendamustine/",
       "title": "Bendamustine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
       "title": "relapsing-remitting multiple sclerosis News",
       "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -604,7 +609,7 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1258,12 +1263,17 @@
     {
       "url": "/news/daunorubicin/",
       "title": "Daunorubicin News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
       "count": 10
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/deferasirox/": [
@@ -1427,7 +1437,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin News",
-      "count": 29
+      "count": 34
+    },
+    {
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
+      "count": 20
     },
     {
       "url": "/news/leukemia/",
@@ -1435,9 +1450,9 @@
       "count": 15
     },
     {
-      "url": "/news/lymphoma/",
-      "title": "lymphoma News",
-      "count": 15
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     },
     {
       "url": "/news/ewing-sarcoma/",
@@ -1625,7 +1640,7 @@
     {
       "url": "/news/everolimus/",
       "title": "Everolimus News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/exemestane/": [
@@ -1876,7 +1891,7 @@
     {
       "url": "/news/formaldehyde/",
       "title": "Formaldehyde News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/influenza/",
@@ -2119,24 +2134,24 @@
     {
       "url": "/news/icatibant/",
       "title": "Icatibant News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib News",
-      "count": 17
+      "count": 22
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2147,6 +2162,11 @@
       "url": "/news/follicular-lymphoma/",
       "title": "follicular lymphoma News",
       "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -2286,12 +2306,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/pancreatitis/",
@@ -2315,12 +2335,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide News",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -2542,12 +2562,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "myeloid leukemia News",
       "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/mesalazine/": [
@@ -2593,24 +2618,29 @@
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
       "count": 15
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/methoxsalen/": [
     {
       "url": "/news/methoxsalen/",
       "title": "Methoxsalen News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -3139,7 +3169,7 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Pertuzumab News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/human-herpesvirus-8-related-tumor/",
@@ -3652,7 +3682,7 @@
     {
       "url": "/news/rituximab/",
       "title": "Rituximab News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3820,6 +3850,18 @@
       "url": "/news/sertraline/",
       "title": "Sertraline News",
       "count": 1
+    }
+  ],
+  "/drugs/siltuximab/": [
+    {
+      "url": "/news/siltuximab/",
+      "title": "Siltuximab News",
+      "count": 7
+    },
+    {
+      "url": "/news/autosomal-dominant-familial-periodic-fever/",
+      "title": "TRAPS (autosomal dominant familial periodic fever) News",
+      "count": 7
     }
   ],
   "/drugs/simvastatin/": [
@@ -4135,7 +4177,7 @@
     {
       "url": "/news/trastuzumab/",
       "title": "Trastuzumab News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/human-herpesvirus-8-related-tumor/",
@@ -4197,6 +4239,18 @@
       "url": "/news/infectious-otitis-media/",
       "title": "ear infection (infectious otitis media) News",
       "count": 2
+    }
+  ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine News",
+      "count": 8
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
+      "count": 8
     }
   ],
   "/drugs/upadacitinib/": [
@@ -4268,12 +4322,17 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/follicular-lymphoma/",
       "title": "follicular lymphoma News",
       "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 1
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -4302,7 +4361,7 @@
     {
       "url": "/news/vinblastine/",
       "title": "Vinblastine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/neuroblastoma/",
@@ -4355,12 +4414,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 28
+      "count": 33
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/neuroblastoma/",

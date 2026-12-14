@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Roach: Clarifying whether natural formaldehyde in the body is toxic](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVZvLUY0WXNBeF96cFlFSm1yb0k4NHlzSHd3aTNsZjNMeDEwYjU4bnFneVVicmk1Q0wwdkVLel9xVDRQVmpMbnlTM3MtNHRzMW5kRjZxcUNkdTZKWS13OVNvM25QRGQ1anVMTHNFb25LV3h6NTB2UFVXRnpTd2tmRWNzUm1LeEJUUm13TE56RTdodzdUMnpxcE1QSlBUcmF5RjR1cEY1X2FqdE1wWWRHY0ttY2ZzU1k?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Formaldehyde</span>
+
+<span class="news-basis">Link: “formaldehyde” → the news mentions this drug</span>
+
+Source: [Robesonian](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVZvLUY0WXNBeF96cFlFSm1yb0k4NHlzSHd3aTNsZjNMeDEwYjU4bnFneVVicmk1Q0wwdkVLel9xVDRQVmpMbnlTM3MtNHRzMW5kRjZxcUNkdTZKWS13OVNvM25QRGQ1anVMTHNFb25LV3h6NTB2UFVXRnpTd2tmRWNzUm1LeEJUUm13TE56RTdodzdUMnpxcE1QSlBUcmF5RjR1cEY1X2FqdE1wWWRHY0ttY2ZzU1k?oc=5)
+
+---
 
 ### [Distinguishing between seasonal flu and dengue fever is crucial to avoid incorrect medication use.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
 

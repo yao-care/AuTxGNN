@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 11 articles, 3 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 13 articles, 3 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
 
-### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+### [Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+
+2026-12-13
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5)
 
 2026-12-12
 
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMXBDNnlzemdQNzR6cWRLVmh6Y2JvWjBQck1WNDBLdlQ2aklYY0swaGlJZ3AwQ1M4c2dGUkJEWFRuLVdyd2xvazlqVHlzUDdVLW9oNVNkYTdTV1ZUb3YzWFVGV2ZIMlhWSmU4bk96d3dpUGFjWGVCdVpCWUNwNktmSmNnNFF1eHlSVG5OTVpXd3NfVHdDUVVWaVB4bUlhN1ZNUWRTREt4TFBRQkFrMjhnZVpUcGQ1OFFnWE9qa0haaWtEbXlPeHYzZXI4UTVhNDJsaGV4cEUxRnlEU2FsaGN5Yw?oc=5)
 
 ---
 
@@ -71,6 +79,14 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV9
 2026-12-10
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5)
+
+---
+
+### [IMNM Dec 2026 23.000 put (IMNM261218P00023000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5)
+
+2026-12-08
+
+Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5)
 
 ---
 

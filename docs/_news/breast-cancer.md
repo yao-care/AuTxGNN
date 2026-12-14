@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 1 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # breast cancer News
@@ -31,6 +31,70 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Trastuzumab Rezetecan ± Pertuzumab Improves PFS in First-Line HER2+ Advanced Breast Cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWUyUng1UXd4a1FkckJ5QjlwYnNlQldwNVlOSVBGYjBjWTZLQ3k5THl6RTdlbHhrUEd2SXFHN3V2OWN6YzNQc2Jadlg4WFJIUk4zaFk0a3FHMU45M0drRjJhZ3k2OWNhYWl0NXpoZldua2FHLVVsandhLTZ3NVBLcVJpUGtpM1BwcnRJSWp5c1Q0c2tHSmdvelF2VGN6cXctZkVaNTNXRDd0UXBxRGxxYi1yeE01Tzg?oc=5)
+
+2026-12-14
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWUyUng1UXd4a1FkckJ5QjlwYnNlQldwNVlOSVBGYjBjWTZLQ3k5THl6RTdlbHhrUEd2SXFHN3V2OWN6YzNQc2Jadlg4WFJIUk4zaFk0a3FHMU45M0drRjJhZ3k2OWNhYWl0NXpoZldua2FHLVVsandhLTZ3NVBLcVJpUGtpM1BwcnRJSWp5c1Q0c2tHSmdvelF2VGN6cXctZkVaNTNXRDd0UXBxRGxxYi1yeE01Tzg?oc=5)
+
+---
+
+### [3 Breast Cancer Results From SABCS 2026 Patients Should Know - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2xQb2lXMjdCQzJrR0lxd0x0cWhXa3NsajFFMmNCdXcwVHpqSG1oZnpydklmYTdBZkxpU1pqRXlXeUlQbUd5UGZZcGxFbFU2ak9UcE9WQWllakMxUEVEVWV1UjlKNExPSC1JU0ZyVFY5NEJYbmhpY0xtTnpTV2ZvNmtjclNoTXRKR3Q4dy04X2tYWllQNHc?oc=5)
+
+2026-12-14
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2xQb2lXMjdCQzJrR0lxd0x0cWhXa3NsajFFMmNCdXcwVHpqSG1oZnpydklmYTdBZkxpU1pqRXlXeUlQbUd5UGZZcGxFbFU2ak9UcE9WQWllakMxUEVEVWV1UjlKNExPSC1JU0ZyVFY5NEJYbmhpY0xtTnpTV2ZvNmtjclNoTXRKR3Q4dy04X2tYWllQNHc?oc=5)
+
+---
+
+### [Rodrigo Sánchez-Bayona: New Score Aims to Predict Brain Progression in HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW5HZzNVeE1KX2d1UDBfZE9kUkRpNDlqaHNKek1sZkRxRjNOaGlLc3k4N0t4WFB5V0NtaGJDODJsRWV1SmtWcXFxUDNTRnk2RGZnSEdxelRsVU9lTEMxb3lPQm9oS21LUmVPekZuaUJTXzlQRkpOZG1Pai0tQXBna2QxQnpiLXhh?oc=5)
+
+2026-12-14
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW5HZzNVeE1KX2d1UDBfZE9kUkRpNDlqaHNKek1sZkRxRjNOaGlLc3k4N0t4WFB5V0NtaGJDODJsRWV1SmtWcXFxUDNTRnk2RGZnSEdxelRsVU9lTEMxb3lPQm9oS21LUmVPekZuaUJTXzlQRkpOZG1Pai0tQXBna2QxQnpiLXhh?oc=5)
+
+---
+
+### [Some Women Treated for Early HER2 Breast Cancer May Not Need Surgery - Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
+
+2026-12-14
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5)
+
+---
+
+### [Oxytocin receptor linked to lower HER2 levels in breast cancer cells](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGhJMlNNZVVtelRLaTdKb2kwWm9LSlg4VlJ2cGJaUmtLUlc5TTR5UHlWdm9udjU2d19vUHpyemlBM1paYkNOb092WEFkN0JRV0FyYTNUZnNiMVFIcUZZUFJ4ZG14RGFPOWN1SU4zYmN1UE5LQk9Nd09VR3JmV1FUVWhuMjRIVTFpRkRjdllBM2NlODFwWTdvSg?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGhJMlNNZVVtelRLaTdKb2kwWm9LSlg4VlJ2cGJaUmtLUlc5TTR5UHlWdm9udjU2d19vUHpyemlBM1paYkNOb092WEFkN0JRV0FyYTNUZnNiMVFIcUZZUFJ4ZG14RGFPOWN1SU4zYmN1UE5LQk9Nd09VR3JmV1FUVWhuMjRIVTFpRkRjdllBM2NlODFwWTdvSg?oc=5)
+
+---
+
+### [Mothaffar Rimawi: Reflecting on the STOP HER2 Trial Results in Metastatic HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJZcE1ZMWUwQVh3ZC1FSlhOck1FRE1kSUVMT1d3eGNGd2lrM3ZVbGVaWDFIcE1yU21fOTRHWGNOV3hiOG52Q3BucnU1S1BZS1IzQS1xQlVFMHVEYXp2U0lxa2JWMHgtZjA5RW5xdlBmTFE?oc=5)
+
+2026-12-13
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJZcE1ZMWUwQVh3ZC1FSlhOck1FRE1kSUVMT1d3eGNGd2lrM3ZVbGVaWDFIcE1yU21fOTRHWGNOV3hiOG52Q3BucnU1S1BZS1IzQS1xQlVFMHVEYXp2U0lxa2JWMHgtZjA5RW5xdlBmTFE?oc=5)
+
+---
+
+### [Neoadjuvant Trastuzumab Deruxtecan Matches Chemotherapy-Based Regimen in Stage 2 HER2-Positive Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5)
+
+2026-12-13
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5)
+
+---
+
+### [Enhertu showed brain-tumor responses in 39.3% of patients with HER2-low breast cancer—but the 28-patient trial cannot replace surgery or radiation - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5)
+
+2026-12-13
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5)
+
+---
 
 ### [ES2B-C001 Induces Anti-HER2 Antibodies With Functional Activity in Phase I Breast Cancer Study](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
 
@@ -192,6 +256,14 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX
 
 ---
 
+### [Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
+
+2026-12-10
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
+
+---
+
 ### [Pembrolizumab Plus Chemotherapy Improves PFS But Not OS in HR-Positive Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5)
 
 2026-12-10
@@ -210,9 +282,9 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1
 
 ### [Genentech SABCS 2026 Data Reinforce the Role of WILSERDLY (Giredestrant) As a Potential New Standard of Care in Early-Stage ER-positive Breast Cancer](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFyakVzU0FmeFJ0YXA5WDZxeHJnYkJvejFLOVZRZEdFRXhjYUhOaU5vTktKMGN4NW8wRDNVSmw2MXRNUWV4Mm9EaVJsdVN5SXN0Tnd6MlFKUl9tZzJrZ09MMkhoWE9JUjJDRVpTWEZUR0FncGh1UkFDNXFUTXBwcm14YmxWN2hGTllrUTg1QlRyN1JYczBMcGVsd2NHMFpsaVJnVlBGNVN6alpWQThRNVFWVU9fSDA4V0pqd3NoSFRQUHpoSF9XRGwxWjBKVENYNmFZZF9IYkV5dHUtUEtnNnh4ak5VTS12b1huWFJtNmw4R1FPbkxaLUYtNmlUUm1BZ3BHZ1RYekZGN1Z1U0VseXZsaHJUZw?oc=5)
 
-2026-12-08
+2026-12-09
 
-Source: [BioSpace](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFyakVzU0FmeFJ0YXA5WDZxeHJnYkJvejFLOVZRZEdFRXhjYUhOaU5vTktKMGN4NW8wRDNVSmw2MXRNUWV4Mm9EaVJsdVN5SXN0Tnd6MlFKUl9tZzJrZ09MMkhoWE9JUjJDRVpTWEZUR0FncGh1UkFDNXFUTXBwcm14YmxWN2hGTllrUTg1QlRyN1JYczBMcGVsd2NHMFpsaVJnVlBGNVN6alpWQThRNVFWVU9fSDA4V0pqd3NoSFRQUHpoSF9XRGwxWjBKVENYNmFZZF9IYkV5dHUtUEtnNnh4ak5VTS12b1huWFJtNmw4R1FPbkxaLUYtNmlUUm1BZ3BHZ1RYekZGN1Z1U0VseXZsaHJUZw?oc=5) · [巴士的報](https://news.google.com/rss/articles/CBMipgJBVV95cUxNM3hhQUNvdmNfeE83aDZsVHF6d0dUT2JjUWM1aHMydFZyRHlVM2ZtcDNEX1Q5cDQzZ2JIX2tZUjNSbE5DdkxBX3lfYnU1RmpLM0w3MGZpVWl2bEJ5ZHNtemJ6cDdQazE4WlBQSDRWQ3Z3d1dtWXltQkR2NVgwVkdVUGF0azdZcFhYSDdFNUsxUDk4aXI1TTFFcDZFVldZM190d19famY2Y2hQTGJtMlhkYkRsN2I3WkRlbUQtcEF6YnpYYWEyaDN2MW9hbFdvYzRieGxpbUE4M0lGRkZuYlhEMlV3U3NmQ2dndEVPSWxmRHRYdVloNngxTHRYczZ4Z21ZZmU5Yk0tZXFaZThOTWhjWHNISEIxQVIwZTZlQVpmU25ULTA1M2c?oc=5)
+Source: [BioSpace](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFyakVzU0FmeFJ0YXA5WDZxeHJnYkJvejFLOVZRZEdFRXhjYUhOaU5vTktKMGN4NW8wRDNVSmw2MXRNUWV4Mm9EaVJsdVN5SXN0Tnd6MlFKUl9tZzJrZ09MMkhoWE9JUjJDRVpTWEZUR0FncGh1UkFDNXFUTXBwcm14YmxWN2hGTllrUTg1QlRyN1JYczBMcGVsd2NHMFpsaVJnVlBGNVN6alpWQThRNVFWVU9fSDA4V0pqd3NoSFRQUHpoSF9XRGwxWjBKVENYNmFZZF9IYkV5dHUtUEtnNnh4ak5VTS12b1huWFJtNmw4R1FPbkxaLUYtNmlUUm1BZ3BHZ1RYekZGN1Z1U0VseXZsaHJUZw?oc=5)
 
 ---
 
@@ -357,78 +429,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc18wWmdmb
 2026-12-02
 
 Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5)
-
----
-
-### [Why breast cancer is a national and regional priority - The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5)
-
-2026-12-02
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5)
-
----
-
-### [Conference MDAngle: SABCS 2026 HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzRtTHpzdWRUMXgxcEpPcmlwa3hndDRWVHhBV0NlRlFFYXo0SmhJSTN3a01TNlZjcmRRanRSTmdMSVVpOXpHb1JqM0hpcFU4YnNLV2h0eDJORm1UXzdCT0hyWTZuOG9NZ3AtOTBpRWFDY3kyMVpjRnFrSGptX2tCNTR3UDQwNmVPeVNRMjUzaE9abWh3Tm9WT0FVck5wN0Y2dE12MlBB?oc=5)
-
-2026-12-01
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzRtTHpzdWRUMXgxcEpPcmlwa3hndDRWVHhBV0NlRlFFYXo0SmhJSTN3a01TNlZjcmRRanRSTmdMSVVpOXpHb1JqM0hpcFU4YnNLV2h0eDJORm1UXzdCT0hyWTZuOG9NZ3AtOTBpRWFDY3kyMVpjRnFrSGptX2tCNTR3UDQwNmVPeVNRMjUzaE9abWh3Tm9WT0FVck5wN0Y2dE12MlBB?oc=5)
-
----
-
-### [Beyond HER2 Blockade: How Estrogen Receptor Crosstalk Drives Resistance and Redefines HR+/HER2+ Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
-2026-12-01
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
----
-
-### [Flatiron Health Announces Research at the 2026 San Antonio Breast Cancer Symposium Examining Biomarker Testing, Treatment Decisions and Patient Outcomes](https://news.google.com/rss/articles/CBMigwJBVV95cUxORkRWdGJYQjNJUUNLZFZRUElZSjFrb0MybTBySHpndkNFc3lRZ3drUW92VGJUWXNiMjVWRUNtOEl0MktKSlcxMnE0ZHR4bGdqazRqcDNUdGZEeXBFT0l4Y3Z5eGxRU3JUWDBUbnJmNWZJTV8zYWVBZVNwZDFyc1FxYklwb2IxdDRoaE1pajExamI1UjJvU3NDcTRvQTBXTHRDN1N6eGZfRmdGclNEcE5zT2JnUzhjTlpHcThYN0RiQ3FpQ2JxUktWNFN4dmJUNzBWNEx4SWwyQjdqd0dGVXcxWG1TcGVubnhsUU1iaWVoU05YRDhaZnBKc1d2eE9OenFpU2pF?oc=5)
-
-2026-12-01
-
-Source: [01net](https://news.google.com/rss/articles/CBMigwJBVV95cUxORkRWdGJYQjNJUUNLZFZRUElZSjFrb0MybTBySHpndkNFc3lRZ3drUW92VGJUWXNiMjVWRUNtOEl0MktKSlcxMnE0ZHR4bGdqazRqcDNUdGZEeXBFT0l4Y3Z5eGxRU3JUWDBUbnJmNWZJTV8zYWVBZVNwZDFyc1FxYklwb2IxdDRoaE1pajExamI1UjJvU3NDcTRvQTBXTHRDN1N6eGZfRmdGclNEcE5zT2JnUzhjTlpHcThYN0RiQ3FpQ2JxUktWNFN4dmJUNzBWNEx4SWwyQjdqd0dGVXcxWG1TcGVubnhsUU1iaWVoU05YRDhaZnBKc1d2eE9OenFpU2pF?oc=5)
-
----
-
-### [Celcuity CEO Brian Sullivan says Revtorpyk's breast cancer hazard ratio was the lowest ever reported, and now the launch must pay for two $100,000-patient trials - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XekE2YU56S2JucUt5dERPdEVJMXh2NzhKSjQ5d21Vcy1YaElFbkFhZXo5U1VTRWhWbkpTNUVVSHY0TUNPR2tVMVJhcjZIWUxzOXdIc1VfTHg2R3M?oc=5)
-
-2026-12-01
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XekE2YU56S2JucUt5dERPdEVJMXh2NzhKSjQ5d21Vcy1YaElFbkFhZXo5U1VTRWhWbkpTNUVVSHY0TUNPR2tVMVJhcjZIWUxzOXdIc1VfTHg2R3M?oc=5)
-
----
-
-### [Jazz to Present New Zanidatamab Data in HER2-Positive Breast Cancer at SABCS 2026](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
-
-2026-12-01
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
-
----
-
-### [New Hormone Therapy May Help Keep Breast Cancer From Coming Back - Black Doctor](https://news.google.com/rss/articles/CBMifkFVX3lxTE10OWRwemZSLUphZmh4Q3YwX3puZWY1YzBLNV9Vd25zanpVcTY1SWxvRVRaN25leVVoNjlDbDREdkF3WGM3djJibV9WQnJlT2xLTjRTWEYzalRfRndUQng2SlItZDVESFpObTlMdGdDQXZrbTNHTHRfb2lYNnJmUQ?oc=5)
-
-2026-12-01
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMifkFVX3lxTE10OWRwemZSLUphZmh4Q3YwX3puZWY1YzBLNV9Vd25zanpVcTY1SWxvRVRaN25leVVoNjlDbDREdkF3WGM3djJibV9WQnJlT2xLTjRTWEYzalRfRndUQng2SlItZDVESFpObTlMdGdDQXZrbTNHTHRfb2lYNnJmUQ?oc=5)
-
----
-
-### [Low-Risk Patients With Breast Cancer May Avoid Whole-Breast Irradiation | Breast Cancers Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4xcWVNVFVTaFI2Qlp5RW84Y2ozeU5ra0pvX0RpWjdiQ1hsaUJsZWtINEI3aG5UZWF2SGsxSlZvZGVpdy12WWYtbjFlSDN2VVlvNTNmTjFMeE5KUTNDeGRiV19jVFpZMjJ6NVIxN2ExMHJKcGZ3LU1mNjI4UEI2R1NyVmpJQ2ZERFk0R0FCR2FNTGlUeERjaEV4ZVVqSGd5by1lNTRONUNJUDBGM1h5b0ZvRkQzQQ?oc=5)
-
-2026-12-01
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4xcWVNVFVTaFI2Qlp5RW84Y2ozeU5ra0pvX0RpWjdiQ1hsaUJsZWtINEI3aG5UZWF2SGsxSlZvZGVpdy12WWYtbjFlSDN2VVlvNTNmTjFMeE5KUTNDeGRiV19jVFpZMjJ6NVIxN2ExMHJKcGZ3LU1mNjI4UEI2R1NyVmpJQ2ZERFk0R0FCR2FNTGlUeERjaEV4ZVVqSGd5by1lNTRONUNJUDBGM1h5b0ZvRkQzQQ?oc=5)
-
----
-
-### [ESMO 2026 Redefines Early Breast Cancer Care: New Standards for HER2-Positive, Triple-Negative and HR-Positive Disease](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRS1ET3FRZlZNdnRSQjViQ3dHT2lfLUhpUC1BbDZmbVhGeElmbGdHZHVfQ0ZjNm1mSzVkOXBKQ0FxazhYdFJTNG9WR3pVS09kckp5N192M2E2REZ0QmxGZVlVV2NVc0pmREotaEg2OHZHU3EydWc?oc=5)
-
-2026-11-27
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRS1ET3FRZlZNdnRSQjViQ3dHT2lfLUhpUC1BbDZmbVhGeElmbGdHZHVfQ0ZjNm1mSzVkOXBKQ0FxazhYdFJTNG9WR3pVS09kckp5N192M2E2REZ0QmxGZVlVV2NVc0pmREotaEg2OHZHU3EydWc?oc=5)
 
 ---
 

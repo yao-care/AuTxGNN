@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Vinblastine Sulfate Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjBmazlGM3pDNzBWV3dZN3kwNHNMNWhaYWJuTzhJNU4yc1dkVFZEempMaVI5cVduVm1YbEhfaWZsMXM4dXlSMjRIQy1IOWNaT2N0b3JXb2FLZFpKQktxS3JvODYxUHc?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Vinblastine</span>
+
+<span class="news-basis">Link: “vinblastine” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjBmazlGM3pDNzBWV3dZN3kwNHNMNWhaYWJuTzhJNU4yc1dkVFZEempMaVI5cVduVm1YbEhfaWZsMXM4dXlSMjRIQy1IOWNaT2N0b3JXb2FLZFpKQktxS3JvODYxUHc?oc=5)
+
+---
 
 ### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
 

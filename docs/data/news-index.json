@@ -1,7 +1,1443 @@
 {
-  "generated": "2026-12-13T21:46:10.924869+00:00",
-  "count": 760,
+  "generated": "2026-12-14T14:17:03.437684+00:00",
+  "count": 798,
   "news": [
+    {
+      "id": "3f22d78ec910",
+      "title": "Trastuzumab Rezetecan ± Pertuzumab Improves PFS in First-Line HER2+ Advanced Breast Cancer",
+      "published": "2026-12-14T14:09:49+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWUyUng1UXd4a1FkckJ5QjlwYnNlQldwNVlOSVBGYjBjWTZLQ3k5THl6RTdlbHhrUEd2SXFHN3V2OWN6YzNQc2Jadlg4WFJIUk4zaFk0a3FHMU45M0drRjJhZ3k2OWNhYWl0NXpoZldua2FHLVVsandhLTZ3NVBLcVJpUGtpM1BwcnRJSWp5c1Q0c2tHSmdvelF2VGN6cXctZkVaNTNXRDd0UXBxRGxxYi1yeE01Tzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pertuzumab",
+          "name": "Pertuzumab",
+          "slug": "pertuzumab",
+          "url": "/drugs/pertuzumab/"
+        },
+        {
+          "type": "drug",
+          "keyword": "trastuzumab",
+          "name": "Trastuzumab",
+          "slug": "trastuzumab",
+          "url": "/drugs/trastuzumab/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e696d73382b9",
+      "title": "3 Breast Cancer Results From SABCS 2026 Patients Should Know - Cure Today",
+      "published": "2026-12-14T14:08:32+00:00",
+      "sources": [
+        {
+          "name": "Cure Today",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2xQb2lXMjdCQzJrR0lxd0x0cWhXa3NsajFFMmNCdXcwVHpqSG1oZnpydklmYTdBZkxpU1pqRXlXeUlQbUd5UGZZcGxFbFU2ak9UcE9WQWllakMxUEVEVWV1UjlKNExPSC1JU0ZyVFY5NEJYbmhpY0xtTnpTV2ZvNmtjclNoTXRKR3Q4dy04X2tYWllQNHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9b8b05be061b",
+      "title": "IsDB Institute and LSEG Launch New Report on Overcoming Debt Traps through Islamic Finance - وكالة الأنباء السعودية",
+      "published": "2026-12-14T13:55:25+00:00",
+      "sources": [
+        {
+          "name": "وكالة الأنباء السعودية",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ac62515b028",
+      "title": "Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting - The Manila Times",
+      "published": "2026-12-14T13:48:43+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin lymphoma",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9c98a8082dc",
+      "title": "Nicosia sets traps for roaming pack of stray dogs, catches one - Cyprus Mail",
+      "published": "2026-12-14T13:46:51+00:00",
+      "sources": [
+        {
+          "name": "Cyprus Mail",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEx4dlRLVWtvTnZucmg4Z0tESzdpbUNNNEEtMzEwOVAzNFhJbWNVbEtnNzRsVGZQRE8zdC1mYmhGZWcyazVrNWZRTy15NWpWY3h5Qi1NZUY3dllBYnlFampUTGF2Q3pTZHNxcDd6TGQyMUJJYkMyblFsaDlaQWQ1V0FUYThuMzFDVkN1dFB6NnhlSHpuUmJyN3NPOHo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f54ef74f3e74",
+      "title": "Rodrigo Sánchez-Bayona: New Score Aims to Predict Brain Progression in HER2-Positive Breast Cancer",
+      "published": "2026-12-14T13:40:15+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW5HZzNVeE1KX2d1UDBfZE9kUkRpNDlqaHNKek1sZkRxRjNOaGlLc3k4N0t4WFB5V0NtaGJDODJsRWV1SmtWcXFxUDNTRnk2RGZnSEdxelRsVU9lTEMxb3lPQm9oS21LUmVPekZuaUJTXzlQRkpOZG1Pai0tQXBna2QxQnpiLXhh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3738b3972989",
+      "title": "Coal Mine Blast Traps Dozens, Exposes Human Cost of Infrastructure Boom",
+      "published": "2026-12-14T12:38:12+00:00",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b59cdbf1429",
+      "title": "India Deploys Air Force And Emergency Teams As Mine Blast Traps 40 Workers - Arise News",
+      "published": "2026-12-14T12:09:12+00:00",
+      "sources": [
+        {
+          "name": "Arise News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2dGxDSEtYdWFPM3B0MHFvd1ViZ0haRnBVRnlWOHIxV3dwMFlCMklORTNRTFAxSVlCLUdGVER4ZndmQjVWQXdKZm9weXJlSkgtejVBTmlpR0dtWTNsTXBsTE5ka2lQUmw1V0QzY1FMUU5jUTBYUUNzeFpJOEdqMmgweDVDN3Y0Q1lJSDhCMXRfZ2tWaENMZTlqUnE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c42255f7a9a",
+      "title": "Legend Bio gains after early-stage trial data for lymphoma therapy",
+      "published": "2026-12-14T12:00:20+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTEwTkhZb2FHa0RwZ3BrNHRBQjBtb2pONjY1ZVVvakJnMTNTd2dxTzhwSFlpcWhxQ0cwa2VvSG9LQmJ1S0gwcTV1OVQ2ei1iTUQzR25PMHp1MFVxZVdWU1BEMUs3S3ZxSThDcng1U3dVd0pRcTE5TUxhVHBEamRQT0hxeGNvMU11OVJ4TEdwdk1MTW1XMFlldkRrOUVNTTFwUkhMSkFscGZSaHFmcDIwbWpaZTktZWNJWWxpclFja0NWV3FlU29FaA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "812a519ddf0a",
+      "title": "Some Women Treated for Early HER2 Breast Cancer May Not Need Surgery - Cancer Health",
+      "published": "2026-12-14T10:19:40+00:00",
+      "sources": [
+        {
+          "name": "Cancer Health",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J3bTA4TkdpeFZhVUtJYzNTeHZFcDR0UURBdnJVX2dtX2RWZE9KcVhJVzBQNTRTV01kVEZPeFd2MDFhZ3Zkd05HT3ZXX3BuYkF0blBDRnlPWVhDRzRubFRDLUJYa1p0Zl9lNFM5YWNpaWFGZm9OZ1l2YkdwYmFXR2F1ckxEajFpcC0tdllIMXpOM0NGT2hR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "736d6d836796",
+      "title": "Oxytocin receptor linked to lower HER2 levels in breast cancer cells",
+      "published": "2026-12-14T10:19:26+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGhJMlNNZVVtelRLaTdKb2kwWm9LSlg4VlJ2cGJaUmtLUlc5TTR5UHlWdm9udjU2d19vUHpyemlBM1paYkNOb092WEFkN0JRV0FyYTNUZnNiMVFIcUZZUFJ4ZG14RGFPOWN1SU4zYmN1UE5LQk9Nd09VR3JmV1FUVWhuMjRIVTFpRkRjdllBM2NlODFwWTdvSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9578624443b1",
+      "title": "Hebei company ships enameled cast iron pots to Russia and beyond - China Daily",
+      "published": "2026-12-14T09:31:08+00:00",
+      "sources": [
+        {
+          "name": "China Daily",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UMkRTcUVPY21sQVY2NXg2cWNmNlpBcXFzM2hVSzllRW82UldFdlp2LXQzazdhR0Z1MkFpT3lzd0RmVmtJMVQyRGc5d1h6dVJ6b2NUTjdWenRwdWVXcC1IbW9wYW0ySWducUg0aHZVUmQ3dnliU20zcWc0Umh3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "113b99ebf288",
+      "title": "Heavy Smoke Traps Residents in Türkiye's Istanbul Building Fire - Caspian Post",
+      "published": "2026-12-14T09:25:43+00:00",
+      "sources": [
+        {
+          "name": "Caspian Post",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkJUQmE4UjkxQ2hpVS1DV0p2LUw3d2wwSjUza3hGX1RtQjZzemxKQmRUd01ySldfc0xLcHpoR284NGxaVDhQbV9WYmlnVlF3LWV0Q2ZBTW5YZGg4ZmRlRFRvVGRIdU5BTmlIeTZncmxzUmxGZEw4YVd5T0pMY0M4RUlfcHhUbERlc256SVJoYWVzWk5hT0wxWC1TVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b090f6e3ecf",
+      "title": "In Pots, W2 Helped Bermudagrass Keep Sodium in Roots",
+      "published": "2026-12-14T08:28:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjZfbTM0b2hDTFVYN3hwOW5nU1lUNUtNZVhkVmFxbnhyWjU3bGlsdzJ1NDY4Q2haQUsxbnhGYU1vS2FMbVVlVHpRODRaMFQzUDREWjZ5eEtrQ1ByX2E2blB3Z2s1NDN6NUl2dHREeEtuNHFYbjMzTTcwdGVGYVNBUHJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5be548d83678",
+      "title": "Deadly mine collapse traps workers in eastern India | DW News - Modern Ghana",
+      "published": "2026-12-14T08:10:00+00:00",
+      "sources": [
+        {
+          "name": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jRVpheHg5c2VnaHJPZ1FQeFJiZVFXTnRKd21tTXZ4ajRxRU9zc1BOWWxQTUFzcjFzSGMyc2V4UHVJdVlJRFFad2pXbUpEY2FvY1lCZ3B3RDY2ZjdxMnfSAVxBVV95cUxON28xbU5yQkZxcmRMRzlrMmxmMlB0ZWNuN0hwWVA3MzAxZ3dicEd2LVM2cjdEeUptNHNpUkd0d2RWVVBCZGpWTWZKWkw4N0tqcWRNYVhXTkxzdEdQZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe7267126d11",
+      "title": "India Coal Mine Explosion Kills Two, Traps Dozens",
+      "published": "2026-12-14T08:00:45+00:00",
+      "sources": [
+        {
+          "name": "Tasnim",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFVocjRCR0QxNmdqSTU2WEt0TEF5SC1uU2xVQ3JCMlZrSW1aTmJDUGNRbTMyZzhyYzRyYlFXZW5zeG9HYjNDdWExdnFOYVB6RjFRMjBNcVR2dURkTWJSMHhCQTNmUjNCLTIwNFlhM3hZaWs0RXc0b19JRE9pMGNvRGxpTlBBRG9uTlltcXp4d2xXTkVOYnJRSUhMaUI4dmd4SXVKN1o0NDHSAagBQVVfeXFMTUxVaHI0QkdEMTZnakk1NlhLdExBeUgtblNsVUNyQjJWa0ltWk5iQ1BjUW0zMmc4cmM0cmJRV2Vuc3hvR2IzQ3VhMXZxTmFQekYxUTIwTXFUdnVEZE1iUjB4QkEzZlIzQi0yMDRZYTN4WWlrNEV3NG9fSURPaTBjb0RsaU5QQURvbk5ZbXF6eHdsV05FTmJyUUlITGlCOHZneEl1SjdaNDQx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bc372f5690b",
+      "title": "Verismo’s SynKIR-310 Shows 85.7% Response Rate, Outpatient Dosing in Lymphoma Trial - The Clinical Trial Vanguard",
+      "published": "2026-12-14T07:47:50+00:00",
+      "sources": [
+        {
+          "name": "The Clinical Trial Vanguard",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c337b61b16fe",
+      "title": "Undercover New York: Could POTS Spring an Ohio Murderer? - The South Shore Press",
+      "published": "2026-12-14T02:05:42+00:00",
+      "sources": [
+        {
+          "name": "The South Shore Press",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzJHRGk5TDFVOFp5QVNWXzJrVE82SUkzbThXcDZxcXNlWUg5dEQxZkRVekpIRk4ydkFucWFYREl3NXJTdjg1OGRPU0pjRWZWV3d6dXBKNzZSMzNVY0IxUHc0Njk4Y3FWWE9RZ1BEZUFhbW9nSTJBeFFDamR6aFVhSnBHb2tvR0J0dHUwZG5MdHlUdEkxWWVrYTlrRU5ob1JpeWgxRFJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d28cdeef6c54",
+      "title": "Verismo Therapeutics Presents First-in-Human Data for SynKIR™-310 in B-Cell Lymphoma at ASH 2026 Oral Session, Highlighting Promising Efficacy Signals and Favorable Safety Profile - PR Newswire",
+      "published": "2026-12-14T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS0JLZ1R2dHFzWlp2emx6bWZOYzBKN1ZTdU5XelFUcFJsTU1XR2JnTENyMDFjUUlEekFSZF9KRl9JdHdMNDVidU1najB3QUNVV0U2bnVheWxNaDNMMHV2V1lzUzFUeGxSQksxVWcyazBRcDV3S21OSkljVl9fTkJLNEtCeE5pMVdOQXlpV1h6N0NXdUxoam91VHpEdkFIOExneXNxVlo1NHpwUmZucHcxU054WVhQaGNQZ3BnS0hVSGt5dXZRdjJJN1lvLUs5U3BJT3U3bUlQOEdhdTJaMHN5RUdmR2hMMjcxcEFiNHhaZ1hDMmhOYnV2S1NfQlZDaXFGejF6ZDhyYzhKOUsyYlhDZ2p2RENPRjlyVkF0U0xQOWdYc3BvMmZTbUVzTG8yYXViaUxwME1pdm95TldadUk0dXBMWVU5WVFvMVVjWHZhWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "afca765e9f9d",
+      "title": "The memory, meaning, and heritage simmering in Grandmas’ Pots - The Sun Nigeria",
+      "published": "2026-12-13T20:01:23+00:00",
+      "sources": [
+        {
+          "name": "The Sun Nigeria",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSy1xRzJwQVF0VU5MTG1SNDNnTGt4UkhUalBDdjhzSnVUN1FMb253YWR1RU81emRtYldTVXdnLTUwZ014emZTRngyYVdJQjBDbTBoVkJMbkVSSUlRcV9tQ01GbEduSFlQQ1hnS0xZcDNNSnFlWHNERWxZZnlTSHh4cVYyVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d2178cfcd13",
+      "title": "Blue Jackets' Matthew Knies: Pots goal in loss - CBS Sports",
+      "published": "2026-12-13T19:01:45+00:00",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFlnTXVuWGM0Z0VOazZ0SlBFN0ItSEphRWNLNGQwZVpkTVFBdUVtQjM2YjctVk12ODhTLW9JcFRaQnNUSHU5QndlakZDNEo2ZHREcklXcm5hTHViMnJjVkZfalNSYjU2Y2FFa0pnQjUyNHV2ZVJuX1FfRVFpQXR1NV9YX2U2ZXp2VzIwUm5od1JtOHpRTUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2307c387c6d",
+      "title": "Vinblastine Sulfate Market Size, Share & Forecast 2036",
+      "published": "2026-12-13T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Fact.MR",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjBmazlGM3pDNzBWV3dZN3kwNHNMNWhaYWJuTzhJNU4yc1dkVFZEempMaVI5cVduVm1YbEhfaWZsMXM4dXlSMjRIQy1IOWNaT2N0b3JXb2FLZFpKQktxS3JvODYxUHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vinblastine",
+          "name": "Vinblastine",
+          "slug": "vinblastine",
+          "url": "/drugs/vinblastine/"
+        }
+      ]
+    },
+    {
+      "id": "b4be01cff0b5",
+      "title": "Zoledronic Acid Market Size, Share & Forecast 2036",
+      "published": "2026-12-13T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Fact.MR",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pTC13elJyblNDQXJTZ0pkNXNzV3pidk4tUUxwRzNKdmc4cjg2dDhhSmJnUktXcGVPVkVBS0ZTeHJnUVUxcGNJU0tveFN5dW5iRGR4LVZTS21SOWpzSlNIRzF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "zoledronic acid",
+          "name": "Zoledronic Acid",
+          "slug": "zoledronic-acid",
+          "url": "/drugs/zoledronic-acid/"
+        }
+      ]
+    },
+    {
+      "id": "a5969667671c",
+      "title": "Mothaffar Rimawi: Reflecting on the STOP HER2 Trial Results in Metastatic HER2-Positive Breast Cancer",
+      "published": "2026-12-13T17:32:53+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN1k3eVJZcE1ZMWUwQVh3ZC1FSlhOck1FRE1kSUVMT1d3eGNGd2lrM3ZVbGVaWDFIcE1yU21fOTRHWGNOV3hiOG52Q3BucnU1S1BZS1IzQS1xQlVFMHVEYXp2U0lxa2JWMHgtZjA5RW5xdlBmTFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "97ad442bab2c",
+      "title": "Yorkshire Coast Restaurant Owners Forced To Wash Their Own Pots As Youth Employment Drops - This is the Coast",
+      "published": "2026-12-13T17:29:00+00:00",
+      "sources": [
+        {
+          "name": "This is the Coast",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY29qU3VmUUc1dGE2MXdNd2JwOU5USlQ1eFpmc2s4QXA3LWs5bEZiMWVieGNiVnJlaTlWYnN0UUc0NnREU3NtVG45b1BWUEZwakNpRFAtODNZUVZ1cHVxY2M5dVg4WTR2QW9ZUUhBbTRXTVUteER6OGRITmpHY2dnVTcxcTFmX2JyNG1oNkFTMVJrOXRsN202cmoyaEpLdVNQd2QzYklORTNVZkZ2bm5HUXdaWXFsa3JoMWJVR3hNalk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "479378a9fafd",
+      "title": "Neoadjuvant Trastuzumab Deruxtecan Matches Chemotherapy-Based Regimen in Stage 2 HER2-Positive Breast Cancer - Pharmacy Times",
+      "published": "2026-12-13T16:23:48+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQenVSSlNsNmVNTTZvSE1mUEp1VDkxS2NlY21SckZqSGpsdFdwNVo5VHRIblYxZ3M5dEpCTGZkdGxNVUFEVUlhNnpBeWE3M2w4dVJxaFhpdU1MUXZVeTZHNTBwQWtrd0hIYkVlSzNmbDM3eG1KMUt2TnBoM1RuNVJBU0Fza2d4Rm1jdWRMQjBHbzZLUjRBNlRzX2lVd21sY2VfekxZZGczdnhRdVJwcTFIQ2Q4Z0hQUldwSkFkYXNScU55SER3Y29SSG8wR2h5cWdLdHFiM3BGaXhQSDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "trastuzumab",
+          "name": "Trastuzumab",
+          "slug": "trastuzumab",
+          "url": "/drugs/trastuzumab/"
+        },
+        {
+          "type": "drug",
+          "keyword": "trastuzumab deruxtecan",
+          "name": "Trastuzumab Deruxtecan",
+          "slug": "trastuzumab-deruxtecan",
+          "url": "/drugs/trastuzumab-deruxtecan/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "49372840a27b",
+      "title": "Legend Biotech Reports LB2501 Lymphoma Trial Results",
+      "published": "2026-12-13T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "StockTitan",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6f934eeb6893",
+      "title": "Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK",
+      "published": "2026-12-13T13:45:26+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "icatibant",
+              "name": "Icatibant",
+              "url": "/drugs/icatibant/"
+            },
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0ef8c046a24",
+      "title": "3 Pots of Kalyady Slot Review",
+      "published": "2026-12-13T13:33:10+00:00",
+      "sources": [
+        {
+          "name": "iGamingToday.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mVkdhSUU5dmNNY3JpQi03RTkwRW9nN0U0blJxLW5VRHdsVXdmSDU2MFkxVGg1NS1QUXRiNDQ1N1NiZzhSMHpEOUtqUHRXc0JCckNOS013Q080THRsVmxIZk9yWDBBSHJOcVJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2be663d4ea39",
+      "title": "Ibasenice Antique Wooden Display Stand | Vintage Style Shelf For Tea Pots, Collectibles, Home & Office Decor",
+      "published": "2026-12-13T13:03:47+00:00",
+      "sources": [
+        {
+          "name": "umlconnector.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFduQXZyT1F2ZllmOWNWUjBPT1pJTnFuRWlub0JUdGNuYzBncHZ0eVVPS2p2Z2F6QVVrQkZCT0hQdHdRMTFNbnNXZzlsUXR1WDBla21YMGUzRzlkZF9wcXAwdzktYkpmYTRSNUxrR1FCMzI1VVpwZzJIM3lyd3NobDRlanJmblg0SXowbWwxWV9zYnNpYWp0MTB4dVM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "285f54064fe4",
+      "title": "Enhertu showed brain-tumor responses in 39.3% of patients with HER2-low breast cancer—but the 28-patient trial cannot replace surgery or radiation - Medical Daily",
+      "published": "2026-12-13T12:31:52+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5df25cfd02ce",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-12T23:41:24+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMXBDNnlzemdQNzR6cWRLVmh6Y2JvWjBQck1WNDBLdlQ2aklYY0swaGlJZ3AwQ1M4c2dGUkJEWFRuLVdyd2xvazlqVHlzUDdVLW9oNVNkYTdTV1ZUb3YzWFVGV2ZIMlhWSmU4bk96d3dpUGFjWGVCdVpCWUNwNktmSmNnNFF1eHlSVG5OTVpXd3NfVHdDUVVWaVB4bUlhN1ZNUWRTREt4TFBRQkFrMjhnZVpUcGQ1OFFnWE9qa0haaWtEbXlPeHYzZXI4UTVhNDJsaGV4cEUxRnlEU2FsaGN5Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "icatibant",
+              "name": "Icatibant",
+              "url": "/drugs/icatibant/"
+            },
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41c26099264e",
+      "title": "Rituximab Linked to Sustained Suppression of Relapses in Relapsing-Remitting MS",
+      "published": "2026-12-11T22:55:31+00:00",
+      "sources": [
+        {
+          "name": "HealthDay",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDdDaUZjQ1M5VVRuRVdDMlNQQmhlRlN4UkNRRzZXZ3I2WHBCaGdKMFFncmJ3WG0yM1JPd0xKcHNpV2tQSGRfcWJPamg3bllFdmdTWEgwLWprczd1N1hQZ1ZLbWJwSHpaeXllVjZBRC1vb3llajBMbjNfOU85SjA3UGVuT2VXTHFfLVJURmxnM3UzVEU2VEszUlF4dWVmU1BkcXBKMkV3TjdHZnZ1V2xsdzZNbXZtR1dvcjYxa2NCVVN6djZHc2xGWHFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "rituximab",
+          "name": "Rituximab",
+          "slug": "rituximab",
+          "url": "/drugs/rituximab/"
+        }
+      ]
+    },
+    {
+      "id": "e05d665ad054",
+      "title": "Roach: Clarifying whether natural formaldehyde in the body is toxic",
+      "published": "2026-12-11T19:03:00+00:00",
+      "sources": [
+        {
+          "name": "Robesonian",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVZvLUY0WXNBeF96cFlFSm1yb0k4NHlzSHd3aTNsZjNMeDEwYjU4bnFneVVicmk1Q0wwdkVLel9xVDRQVmpMbnlTM3MtNHRzMW5kRjZxcUNkdTZKWS13OVNvM25QRGQ1anVMTHNFb25LV3h6NTB2UFVXRnpTd2tmRWNzUm1LeEJUUm13TE56RTdodzdUMnpxcE1QSlBUcmF5RjR1cEY1X2FqdE1wWWRHY0ttY2ZzU1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "formaldehyde",
+          "name": "Formaldehyde",
+          "slug": "formaldehyde",
+          "url": "/drugs/formaldehyde/"
+        }
+      ]
+    },
+    {
+      "id": "02e36e75bb9e",
+      "title": "IMNM Apr 2027 18.000 call (IMNM270416C00018000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-11T15:56:49+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80dWt0TDJBbE84ODdicVgtMzVtbk41OXVjeloyLWRSRzh3TDF5dHlrQ2Q2UDhQVDhsNEJqRzdlOE54dGhFQ2xPYTJrVU9OTFJwX3ZoeVVYTEtNSHB5RGxXM2w1LUs4aWdrV0wzVm5R?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eUZ4WmU1V3U1OEZqaXFqM0hERzRObFBaZzdfTXZnalJweTVOdlhtMGE5TmVRd0E4a3FPX3pNN3l5QTV2eWVvQzF6d2NtZkNxTTY2TW9hTnh3LVhKOVNpMXRLQlE3Q1R2NHJpYXN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "icatibant",
+              "name": "Icatibant",
+              "url": "/drugs/icatibant/"
+            },
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e09fcc5541c",
+      "title": "Maxwell R. Lloyd, MD, on AKT Inhibitor Resistance in HR-Positive, HER2-Negative Metastatic Breast Cancer - The ASCO Post",
+      "published": "2026-12-11T17:50:35+00:00",
+      "sources": [
+        {
+          "name": "The ASCO Post",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3a5b1afb8920",
+      "title": "(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
+      "published": "2026-12-11T16:14:02+00:00",
+      "sources": [
+        {
+          "name": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "icatibant",
+              "name": "Icatibant",
+              "url": "/drugs/icatibant/"
+            },
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7041e3ca888a",
+      "title": "Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T14:01:03+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monoclonal gammopathy",
+          "keyword": "monoclonal gammopathy",
+          "related_drugs": [
+            {
+              "slug": "amoxicillin",
+              "name": "Amoxicillin",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "Azithromycin",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "cefuroxime",
+              "name": "Cefuroxime",
+              "url": "/drugs/cefuroxime/"
+            },
+            {
+              "slug": "ciprofloxacin",
+              "name": "Ciprofloxacin",
+              "url": "/drugs/ciprofloxacin/"
+            },
+            {
+              "slug": "norfloxacin",
+              "name": "Norfloxacin",
+              "url": "/drugs/norfloxacin/"
+            },
+            {
+              "slug": "ofloxacin",
+              "name": "Ofloxacin",
+              "url": "/drugs/ofloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5577f1e9c08",
+      "title": "Bosentan reduces precapillary PH detection in systemic sclerosis, study finds - Hospital Healthcare Europe",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Hospital Healthcare Europe",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzBsbXpaaDRWT3U0NGhkd3hEYkxuMjlrdEgzZnd2MHN3WHgyRlJXZEVSQk1iYXptdXkyTHduejlNdkktejh0T252QTRRT0xFaFhSNl90TzlGQkZrWDUtNllEdEJNWHM5X0RQRXJhcHFvR3VGSFlQaVYtdTJISzNxdHNsSzZNVnNyX1Fja1Nub3dhem40bXBySnNIbkozU2VxVnJJdnJDTkVITWZFX1JuZXg1TjNjQklYb2o5Q1pNbDdMR2JPNHNmcGc2YV9YZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "bosentan",
+          "name": "Bosentan",
+          "slug": "bosentan",
+          "url": "/drugs/bosentan/"
+        }
+      ]
+    },
+    {
+      "id": "55088beadde5",
+      "title": "FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer",
+      "published": "2026-12-10T15:47:23+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d18f01a83ecd",
+      "title": "ImageneBio hit with full FDA hold, raising fears for phase 2b eczema dataset - Fierce Biotech",
+      "published": "2026-12-10T08:40:25+00:00",
+      "sources": [
+        {
+          "name": "Fierce Biotech",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmQ2NkdCSDExX214bC1FUjdBUVU1d2J6OEkyVHNXTVViSG9weFBpay1RRzZFd1FrbzF2RElSbDJyQVg3VnRTYzYtR1lEbDdUb0tsNDdhUldzcGYxNEpKVHJrdzhCcnl1ZlRtQnJuTGFsMmtEbXBNQklQYzdrLTJsLVZXWDBEVW9FeWI3S1B6T1RMX0JBN3MxZDA2a05ROUN6NmRZX2ZKOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a296aeb25ce9",
+      "title": "Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Breast Cancer.org",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "da93c87c7ed6",
+      "title": "Gedatolisib Triplet Shows Longer PFS vs Giredestrant Plus Everolimus in Indirect Comparison - Pharmacy Times",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1dVajhaSU9TNUkwRGJyRk95Q3h0TlFsaFM3WFlyMjNIeVI2MlBoRjFhWTBWdWRtRlJjSW5zMDU0aGxPVl93Z0pxVFFBQjdsemxuaE15SzFocERrZlRVNnRqa1haM3NyMFdXTXo0aXM5TUEzS1RKYUdTbFVCY3ZuRjZMcXpVWVk2bjNweTVRU1Q5VzEzTUFpdHRnM1N1Z2MyMlV3VmhYSFpqRm5RdndDUVZLWHlfaXQwbFgzMjV6MXRLdWN0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "everolimus",
+          "name": "Everolimus",
+          "slug": "everolimus",
+          "url": "/drugs/everolimus/"
+        }
+      ]
+    },
+    {
+      "id": "947ad3e4ab9b",
+      "title": "LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Levi Strauss & Co",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ff81e4a30bc3",
+      "title": "Pembrolizumab Plus Chemotherapy Improves PFS But Not OS in HR-Positive Breast Cancer - Pharmacy Times",
+      "published": "2026-12-10T06:19:56+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "684d38fa044c",
+      "title": "Sacituzumab Govitecan Shows Numerical OS Trend in ASCENT-07, But Benefit Not Significant - Pharmacy Times",
+      "published": "2026-12-10T04:07:49+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZU9KZFhQdnNXZlF5ZXc3NE5nZlpnX29hSEg3NFFURlMxd19Kc0c1empzUFlDYjM5WHlRWFZ0UTN3UUJaRFVlUndjeGxuaHY4M0lRNDloOUE1b1FIeUUwc29kSmJUU1BOazhoNl9fV0RGTy1OUGhFZ3BmWEo5U3RES19DQlJ0VmhJTXFac2VoQUgyVkdUdlVSVDRwNlBUdVhKRF9XNTV2M3lqaDd2NWFvaFkxYTVZcS1OWWkySkhHUFZpMlRuV2tpYTBNaGJTMS1CQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "sacituzumab govitecan",
+          "name": "Sacituzumab Govitecan",
+          "slug": "sacituzumab-govitecan",
+          "url": "/drugs/sacituzumab-govitecan/"
+        }
+      ]
+    },
+    {
+      "id": "755ca7f9f6f0",
+      "title": "Phelan-McDermid Syndrome: What Parents Should Know About Regression",
+      "published": "2026-12-09T22:56:01+00:00",
+      "sources": [
+        {
+          "name": "www.autism360.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2eb5e468231",
+      "title": "MV Chandrakanth: Exploring the Role of Pembrolizumab in Advanced HR+/HER2- Breast Cancer",
+      "published": "2026-12-09T18:28:42+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1UcDgyMkI0amhsN2ZDcmZrbldhY0VNYkx1ZjVXT0l5OTM5R2prQ3lQeXNGNWtFRGFhNThaY0pkT0JIaTdSdzlEc1h1b1EtOVFkX2poRDlvOERNVHpRN2V3RnhhYlBHNlg1WFViUUQ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8191ffb42a05",
+      "title": "Adjuvant Pembrolizumab Alone Does Not Significantly Improve Invasive Disease-Free Survival in Residual TNBC - Pharmacy Times",
+      "published": "2026-12-09T16:49:31+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnV0c0MyNGFEaGh2N0NvSWFUeWduTk11aWF2UFVBbWVCZldabVNtQk9QSG9wN3NzMFE3akJJMlhfeXNCVk0zT1VCeWNydkNtdmw2NEhST3c2TjU1c2R0N2lxTlFydmN5aHItaUh3dDJPRWdGVUFLZy1VYjdXdGhJRmc0OTBaSUx5MzRLSGtSU1RUNnhxNFlldGJ3a0VsUGJta29XeXhQa0x0SWhNZTZYY1NKM242bFJ1cmluSllLZDFLeGdJeWFuM2FuZ1kwZlVrMmZvVGVmbWpLQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        }
+      ]
+    },
+    {
+      "id": "6868f63c3018",
+      "title": "Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine",
+      "published": "2026-12-09T09:32:26+00:00",
+      "sources": [
+        {
+          "name": "U.S. Medicine",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monoclonal gammopathy",
+          "keyword": "MGUS",
+          "related_drugs": [
+            {
+              "slug": "amoxicillin",
+              "name": "Amoxicillin",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "Azithromycin",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "cefuroxime",
+              "name": "Cefuroxime",
+              "url": "/drugs/cefuroxime/"
+            },
+            {
+              "slug": "ciprofloxacin",
+              "name": "Ciprofloxacin",
+              "url": "/drugs/ciprofloxacin/"
+            },
+            {
+              "slug": "norfloxacin",
+              "name": "Norfloxacin",
+              "url": "/drugs/norfloxacin/"
+            },
+            {
+              "slug": "ofloxacin",
+              "name": "Ofloxacin",
+              "url": "/drugs/ofloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b844b4ff361",
+      "title": "Extended Interval Dosing With Rituximab Noninferior for Relapsing-Remitting MS - Clinical Pain Advisor",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Clinical Pain Advisor",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSEphWWJCbW1nU204M2NUYllpbTc3OGFRUmhXOTYtSWRSQVpGY2VHalUydEFvbU9VSlVXakJqZU9EZjh5R1F6a29OdTk1dGlVVmFRckN5SjF6RGVSd3JwQkFreHA2aGhMbWlmMFdmSXU3V0NFeEhZb0tLZXNnSVphQjZDRmotSTF2VGZBaXZ1ZUNTdDA5OE5Vc0NGSXM4blpXaVBnYmYwRnJKeldzYXJERlRjcGljeGFNUW16Yg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "rituximab",
+          "name": "Rituximab",
+          "slug": "rituximab",
+          "url": "/drugs/rituximab/"
+        }
+      ]
+    },
+    {
+      "id": "1e3d35889993",
+      "title": "Genentech SABCS 2026 Data Reinforce the Role of WILSERDLY (Giredestrant) As a Potential New Standard of Care in Early-Stage ER-positive Breast Cancer",
+      "published": "2026-12-09T03:27:40+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFyakVzU0FmeFJ0YXA5WDZxeHJnYkJvejFLOVZRZEdFRXhjYUhOaU5vTktKMGN4NW8wRDNVSmw2MXRNUWV4Mm9EaVJsdVN5SXN0Tnd6MlFKUl9tZzJrZ09MMkhoWE9JUjJDRVpTWEZUR0FncGh1UkFDNXFUTXBwcm14YmxWN2hGTllrUTg1QlRyN1JYczBMcGVsd2NHMFpsaVJnVlBGNVN6alpWQThRNVFWVU9fSDA4V0pqd3NoSFRQUHpoSF9XRGwxWjBKVENYNmFZZF9IYkV5dHUtUEtnNnh4ak5VTS12b1huWFJtNmw4R1FPbkxaLUYtNmlUUm1BZ3BHZ1RYekZGN1Z1U0VseXZsaHJUZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a17f2cebb834",
+      "title": "IMNM Dec 2026 23.000 put (IMNM261218P00023000) interactive stock chart - Yahoo Finance Australia",
+      "published": "2026-12-08T19:47:22+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "icatibant",
+              "name": "Icatibant",
+              "url": "/drugs/icatibant/"
+            },
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f49c8fbd454",
+      "title": "Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News",
+      "published": "2026-12-07T19:05:19+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8720d112d1fd",
       "title": "Anthony Albanese meets the CEO of Anthropic in Florida and warns of AI anxiety",
@@ -3480,41 +4916,6 @@
       ]
     },
     {
-      "id": "3e46fce1b37c",
-      "title": "Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "published": "2026-12-12T22:39:47+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4c8bddf30a2c",
       "title": "ES2B-C001 Induces Anti-HER2 Antibodies With Functional Activity in Phase I Breast Cancer Study",
       "published": "2026-12-12T21:17:33+00:00",
@@ -4087,64 +5488,6 @@
       ]
     },
     {
-      "id": "02e36e75bb9e",
-      "title": "IMNM Apr 2027 18.000 call (IMNM270416C00018000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-11T15:56:49+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80dWt0TDJBbE84ODdicVgtMzVtbk41OXVjeloyLWRSRzh3TDF5dHlrQ2Q2UDhQVDhsNEJqRzdlOE54dGhFQ2xPYTJrVU9OTFJwX3ZoeVVYTEtNSHB5RGxXM2w1LUs4aWdrV0wzVm5R?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eUZ4WmU1V3U1OEZqaXFqM0hERzRObFBaZzdfTXZnalJweTVOdlhtMGE5TmVRd0E4a3FPX3pNN3l5QTV2eWVvQzF6d2NtZkNxTTY2TW9hTnh3LVhKOVNpMXRLQlE3Q1R2NHJpYXN3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e09fcc5541c",
-      "title": "Maxwell R. Lloyd, MD, on AKT Inhibitor Resistance in HR-Positive, HER2-Negative Metastatic Breast Cancer - The ASCO Post",
-      "published": "2026-12-11T17:50:35+00:00",
-      "sources": [
-        {
-          "name": "The ASCO Post",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "0b1d42cd629a",
       "title": "Four Bulldogs earn GAPPS All-State honors - The Covington News",
       "published": "2026-12-11T16:53:34+00:00",
@@ -4164,91 +5507,6 @@
               "slug": "capecitabine",
               "name": "Capecitabine",
               "url": "/drugs/capecitabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3a5b1afb8920",
-      "title": "(IMNM) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
-      "published": "2026-12-11T16:14:02+00:00",
-      "sources": [
-        {
-          "name": "Stock Traders Daily",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZWJELW52OW1WQTlvVXdPeDRUc1MyVUczZWtaOXFBWWZ1d1V5N2RpTUNudG9HM0NBQVM5U0RMbmY3OXI2ZlF6QWJVT1BnODRlZTFiOGk4WWhDSEVHXzZwRHJpS3BjUFljY0p2OG1SQ0tmX3Q0dVRXcEZtcm41dFhfdm5UMmNOQVU1b2laX3J5aW1VdzFoR0NXRTJ6bEZYRlp6NVh0LXNtMXVYSWNfMHhTMFVtUEVRZDlnNXFUeG1WN0prNUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7041e3ca888a",
-      "title": "Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts",
-      "published": "2026-12-11T13:52:30+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "monoclonal gammopathy",
-          "keyword": "monoclonal gammopathy",
-          "related_drugs": [
-            {
-              "slug": "amoxicillin",
-              "name": "Amoxicillin",
-              "url": "/drugs/amoxicillin/"
-            },
-            {
-              "slug": "azithromycin",
-              "name": "Azithromycin",
-              "url": "/drugs/azithromycin/"
-            },
-            {
-              "slug": "cefuroxime",
-              "name": "Cefuroxime",
-              "url": "/drugs/cefuroxime/"
-            },
-            {
-              "slug": "ciprofloxacin",
-              "name": "Ciprofloxacin",
-              "url": "/drugs/ciprofloxacin/"
-            },
-            {
-              "slug": "norfloxacin",
-              "name": "Norfloxacin",
-              "url": "/drugs/norfloxacin/"
-            },
-            {
-              "slug": "ofloxacin",
-              "name": "Ofloxacin",
-              "url": "/drugs/ofloxacin/"
             }
           ]
         }
@@ -4310,25 +5568,6 @@
           "name": "Everolimus",
           "slug": "everolimus",
           "url": "/drugs/everolimus/"
-        }
-      ]
-    },
-    {
-      "id": "55088beadde5",
-      "title": "FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer",
-      "published": "2026-12-10T15:47:23+00:00",
-      "sources": [
-        {
-          "name": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
         }
       ]
     },
@@ -4473,44 +5712,6 @@
       ]
     },
     {
-      "id": "d18f01a83ecd",
-      "title": "ImageneBio hit with full FDA hold, raising fears for phase 2b eczema dataset - Fierce Biotech",
-      "published": "2026-12-10T08:40:25+00:00",
-      "sources": [
-        {
-          "name": "Fierce Biotech",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmQ2NkdCSDExX214bC1FUjdBUVU1d2J6OEkyVHNXTVViSG9weFBpay1RRzZFd1FrbzF2RElSbDJyQVg3VnRTYzYtR1lEbDdUb0tsNDdhUldzcGYxNEpKVHJrdzhCcnl1ZlRtQnJuTGFsMmtEbXBNQklQYzdrLTJsLVZXWDBEVW9FeWI3S1B6T1RMX0JBN3MxZDA2a05ROUN6NmRZX2ZKOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "947ad3e4ab9b",
-      "title": "LS&Co. Honored for Four Decades of Leadership in the Fight Against HIV/AIDS - Levi Strauss & Co",
-      "published": "2026-12-10T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Levi Strauss & Co",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZFZUbVg2dmpoYUFHX0pCeGRCbjNpQmd1bUFRQmlGVy1oSF9WNmlKV3p6dFJ4dHVwTkNKXzlhcW0telp6cXN4d09ISWVYeVFHWGJNTnZPXzFJM2FtWExONFl0N3RQQ3hXdmVDdVpfOFNPYmhD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "hiv/aids",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "9ed01ca38535",
       "title": "Pompe Disease Market Growth Fueled by Increased Healthcare Spending",
       "published": "2026-12-10T07:32:36+00:00",
@@ -4532,52 +5733,6 @@
               "url": "/drugs/acetazolamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ff81e4a30bc3",
-      "title": "Pembrolizumab Plus Chemotherapy Improves PFS But Not OS in HR-Positive Breast Cancer - Pharmacy Times",
-      "published": "2026-12-10T06:19:56+00:00",
-      "sources": [
-        {
-          "name": "Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "684d38fa044c",
-      "title": "Sacituzumab Govitecan Shows Numerical OS Trend in ASCENT-07, But Benefit Not Significant - Pharmacy Times",
-      "published": "2026-12-10T04:07:49+00:00",
-      "sources": [
-        {
-          "name": "Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZU9KZFhQdnNXZlF5ZXc3NE5nZlpnX29hSEg3NFFURlMxd19Kc0c1empzUFlDYjM5WHlRWFZ0UTN3UUJaRFVlUndjeGxuaHY4M0lRNDloOUE1b1FIeUUwc29kSmJUU1BOazhoNl9fV0RGTy1OUGhFZ3BmWEo5U3RES19DQlJ0VmhJTXFac2VoQUgyVkdUdlVSVDRwNlBUdVhKRF9XNTV2M3lqaDd2NWFvaFkxYTVZcS1OWWkySkhHUFZpMlRuV2tpYTBNaGJTMS1CQ3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "sacituzumab govitecan",
-          "name": "Sacituzumab Govitecan",
-          "slug": "sacituzumab-govitecan",
-          "url": "/drugs/sacituzumab-govitecan/"
         }
       ]
     },
@@ -4724,155 +5879,6 @@
       ]
     },
     {
-      "id": "755ca7f9f6f0",
-      "title": "Phelan-McDermid Syndrome: What Parents Should Know About Regression",
-      "published": "2026-12-09T22:56:01+00:00",
-      "sources": [
-        {
-          "name": "www.autism360.com",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a2eb5e468231",
-      "title": "MV Chandrakanth: Exploring the Role of Pembrolizumab in Advanced HR+/HER2- Breast Cancer",
-      "published": "2026-12-09T18:28:42+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1UcDgyMkI0amhsN2ZDcmZrbldhY0VNYkx1ZjVXT0l5OTM5R2prQ3lQeXNGNWtFRGFhNThaY0pkT0JIaTdSdzlEc1h1b1EtOVFkX2poRDlvOERNVHpRN2V3RnhhYlBHNlg1WFViUUQ0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "8191ffb42a05",
-      "title": "Adjuvant Pembrolizumab Alone Does Not Significantly Improve Invasive Disease-Free Survival in Residual TNBC - Pharmacy Times",
-      "published": "2026-12-09T16:49:31+00:00",
-      "sources": [
-        {
-          "name": "Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnV0c0MyNGFEaGh2N0NvSWFUeWduTk11aWF2UFVBbWVCZldabVNtQk9QSG9wN3NzMFE3akJJMlhfeXNCVk0zT1VCeWNydkNtdmw2NEhST3c2TjU1c2R0N2lxTlFydmN5aHItaUh3dDJPRWdGVUFLZy1VYjdXdGhJRmc0OTBaSUx5MzRLSGtSU1RUNnhxNFlldGJ3a0VsUGJta29XeXhQa0x0SWhNZTZYY1NKM242bFJ1cmluSllLZDFLeGdJeWFuM2FuZ1kwZlVrMmZvVGVmbWpLQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        }
-      ]
-    },
-    {
-      "id": "6868f63c3018",
-      "title": "Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine",
-      "published": "2026-12-09T09:32:26+00:00",
-      "sources": [
-        {
-          "name": "U.S. Medicine",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "monoclonal gammopathy",
-          "keyword": "MGUS",
-          "related_drugs": [
-            {
-              "slug": "amoxicillin",
-              "name": "Amoxicillin",
-              "url": "/drugs/amoxicillin/"
-            },
-            {
-              "slug": "azithromycin",
-              "name": "Azithromycin",
-              "url": "/drugs/azithromycin/"
-            },
-            {
-              "slug": "cefuroxime",
-              "name": "Cefuroxime",
-              "url": "/drugs/cefuroxime/"
-            },
-            {
-              "slug": "ciprofloxacin",
-              "name": "Ciprofloxacin",
-              "url": "/drugs/ciprofloxacin/"
-            },
-            {
-              "slug": "norfloxacin",
-              "name": "Norfloxacin",
-              "url": "/drugs/norfloxacin/"
-            },
-            {
-              "slug": "ofloxacin",
-              "name": "Ofloxacin",
-              "url": "/drugs/ofloxacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1e3d35889993",
-      "title": "Genentech SABCS 2026 Data Reinforce the Role of WILSERDLY (Giredestrant) As a Potential New Standard of Care in Early-Stage ER-positive Breast Cancer",
-      "published": "2026-12-08T17:40:16+00:00",
-      "sources": [
-        {
-          "name": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVXFyakVzU0FmeFJ0YXA5WDZxeHJnYkJvejFLOVZRZEdFRXhjYUhOaU5vTktKMGN4NW8wRDNVSmw2MXRNUWV4Mm9EaVJsdVN5SXN0Tnd6MlFKUl9tZzJrZ09MMkhoWE9JUjJDRVpTWEZUR0FncGh1UkFDNXFUTXBwcm14YmxWN2hGTllrUTg1QlRyN1JYczBMcGVsd2NHMFpsaVJnVlBGNVN6alpWQThRNVFWVU9fSDA4V0pqd3NoSFRQUHpoSF9XRGwxWjBKVENYNmFZZF9IYkV5dHUtUEtnNnh4ak5VTS12b1huWFJtNmw4R1FPbkxaLUYtNmlUUm1BZ3BHZ1RYekZGN1Z1U0VseXZsaHJUZw?oc=5"
-        },
-        {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM3hhQUNvdmNfeE83aDZsVHF6d0dUT2JjUWM1aHMydFZyRHlVM2ZtcDNEX1Q5cDQzZ2JIX2tZUjNSbE5DdkxBX3lfYnU1RmpLM0w3MGZpVWl2bEJ5ZHNtemJ6cDdQazE4WlBQSDRWQ3Z3d1dtWXltQkR2NVgwVkdVUGF0azdZcFhYSDdFNUsxUDk4aXI1TTFFcDZFVldZM190d19famY2Y2hQTGJtMlhkYkRsN2I3WkRlbUQtcEF6YnpYYWEyaDN2MW9hbFdvYzRieGxpbUE4M0lGRkZuYlhEMlV3U3NmQ2dndEVPSWxmRHRYdVloNngxTHRYczZ4Z21ZZmU5Yk0tZXFaZThOTWhjWHNISEIxQVIwZTZlQVpmU25ULTA1M2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "93d4f9e29e5a",
       "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - The Manila Times",
       "published": "2026-12-08T17:32:05+00:00",
@@ -4921,92 +5927,6 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f49c8fbd454",
-      "title": "Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News",
-      "published": "2026-12-07T19:05:19+00:00",
-      "sources": [
-        {
-          "name": "Pulmonary Hypertension News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
