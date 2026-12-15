@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [School-Age ADHD Reward-Delay Difference Shrinks After Bias Adjustment](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOS
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
+
+---
+
+### [TikTok’s “Tube Girl” Sabrina Bahsoon Reveals Ovarian Tumors Behind Her Psychosis Misdiagnosis](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5)
 
 ---
 

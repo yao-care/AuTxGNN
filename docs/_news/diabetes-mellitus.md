@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 15 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 17 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+2026-12-14
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
+
+---
+
+### [GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity - Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+2026-12-14
+
+Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
 
 ### [Eye specialists warn screen fatigue could mask diabetes, thyroid and blood pressure problems](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTTUzbng4OXp6UE9xQWJSVVJWN21pTXpaWHFYR1E2VktvMHo1OTI5SWRsLWVDQ200OHdNaXl0R1pDM3FhNThtZk42Tm1KT1ljR3pLNUxKaFFweVFGdVpVc3J6WjU?oc=5)
 

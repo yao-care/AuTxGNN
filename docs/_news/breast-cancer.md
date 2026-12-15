@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 1 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # breast cancer News
@@ -101,6 +101,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNll
 2026-12-12
 
 Source: [Onco'Zine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
+
+---
+
+### [Alfredo Sebastián Golemba on the Evolving Role of ADCs in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
+
+2026-12-12
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
 
 ---
 
@@ -245,6 +253,14 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbkt
 2026-12-11
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
+
+---
+
+### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
+
+2026-12-11
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd
 2026-12-03
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVW1hVmNOWVdmMnNDNWFyZ0c5Y0lORTY5WDFqbTdNRy1jSGdrbVU4N1VEZ05laFBkOUxOV2VDMmtYdU1wQi1MVGV4d3NfWEpPR3NLT1NxaGFsNThSWml3UjBJR2k1UDFaQWdMNjBXQzJWdmg2TEE?oc=5)
-
----
-
-### [What Happens Next After Imagion Biosystems (ASX:IBX) Opens Recruitment for Its HER2+ Breast Cancer Imaging Trial?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc18wWmdmbWpXaldlR0kwQUxTQ2tseXJmbElHQmYzaTRJZjJHTVhCWEdnb3llRUxKUi1GUzlNMzV4V0p2TnVFMzdBZkx4YzBSZy1PWDRtOF9kWElLdEpuaHBUSmpuRDdWdUV5bXpoSEJHcHg5UUVJX0hJRDA3anNRZlZuUTVBdTZyRzVlamctX2pYRWcwdThVZE5Hb1VOV3pDZDIzRDYxYjBCa011UHdJVm5jZF9rWHlPaXBYT2JOUXhjVl9lOHF4eEdya0lWVHdmdTVRRDNxaTZhVkVTeTVQQg?oc=5)
-
-2026-12-03
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc18wWmdmbWpXaldlR0kwQUxTQ2tseXJmbElHQmYzaTRJZjJHTVhCWEdnb3llRUxKUi1GUzlNMzV4V0p2TnVFMzdBZkx4YzBSZy1PWDRtOF9kWElLdEpuaHBUSmpuRDdWdUV5bXpoSEJHcHg5UUVJX0hJRDA3anNRZlZuUTVBdTZyRzVlamctX2pYRWcwdThVZE5Hb1VOV3pDZDIzRDYxYjBCa011UHdJVm5jZF9rWHlPaXBYT2JOUXhjVl9lOHF4eEdya0lWVHdmdTVRRDNxaTZhVkVTeTVQQg?oc=5)
-
----
-
-### [First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5)
-
-2026-12-02
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5)
 
 ---
 

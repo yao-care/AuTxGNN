@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selegiline. 4 predicted indications."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Selegiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Selegiline?">
-<strong>Selegiline</strong> currently has <strong>25 news articles</strong>, with 4 predicted indications.
+<strong>Selegiline</strong> currently has <strong>26 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Selegiline with the latest h
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [TikTok’s “Tube Girl” Sabrina Bahsoon Reveals Ovarian Tumors Behind Her Psychosis Misdiagnosis](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5)
+
+---
 
 ### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 

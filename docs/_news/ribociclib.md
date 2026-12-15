@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ribociclib News
@@ -125,6 +125,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNll
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Onco'Zine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
+
+---
+
+### [Alfredo Sebastián Golemba on the Evolving Role of ADCs in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
+
+2026-12-12 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
 
 ---
 
@@ -305,6 +315,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbkt
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
+
+---
+
+### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPd
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUIwc2lzQzRGa2JVT1phcHpNd1VfQ0Q1ZUxDOUVLcmpYUmlhS2x2MThBSUwzRTF5N3BqOHVIOHhJcGk2M2Z1SEgxY28tVkVXODNWTnRyS0p1S01xbXI5UDlLY1pTTWotWVJRQ0pQTUZmckx6RVlTU3ZBaEdPcXRfLS14YVU3dw?oc=5)
-
----
-
-### [Role of animal hosts in the transmission of severe fever with thrombocytopenia syndrome](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWVJ3bGlSUE91WHkxSGFYYzIwakh4cm1DdUtkUWl0U2pEbGdISy1GbDR0Tk1aU3dSNVZyUVF6U3pOR2dCYUJCdWNsM3ZNTW5FUjRrempmenB0Mzd3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">thrombocytopenia</span>
-
-<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWVJ3bGlSUE91WHkxSGFYYzIwakh4cm1DdUtkUWl0U2pEbGdISy1GbDR0Tk1aU3dSNVZyUVF6U3pOR2dCYUJCdWNsM3ZNTW5FUjRrempmenB0Mzd3?oc=5)
-
----
-
-### [Imagion Biosystems (ASX:IBX) Opens HER2 Breast Cancer Trial Recruitment in the United States](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
 
 ---
 

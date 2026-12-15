@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 10 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 12 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
 
 ### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 
@@ -61,6 +61,22 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHN
 2026-12-11
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5)
+
+---
+
+### [Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUGVscnp2SWFPdnJmUWJEZk9tckJYMnB1QjFiMVppZDBIODhPU0JtbkZkYUlrRFJhanY5d2NqU1lMdGg3N0w4R2MwdjM1X0NKa0xXUXg0WmpfempaNUpVR2Z3clFnRUVDY3VLaW1QRU9qbDhyQWhXdEt4bTcwUjVEY1llSzVfcVRLOHVpQWJ0Q3ZuNzhQaWN4cUQ5WlBqZmF5ZkJOVW1kM2ZPeTZ4UkVGckVaZ0x3Wjc3UTRXQXRnN2VMLWNGLUZmT3NyNEdHcVlNb3BHZ2oyaHNDdHJQd3JwNGdXS3I3RlJhMXVIQy1INnBraUtRMkFZSVdmTmpYRFdRWVBvS05mSmtYMnNNZ1pNbkduRnF5M1pRT3lfc1JRUm1Ob01BVjd6QURXdkNzcVZmNnVscWhLVFAyWEVINE9RTU02VV9BSTUzRzZYNDVtRGRiT21mZnRFdVp0ajQzVzJoNGcxUVhGVXU5Nk5tTzRTU3B6MA?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUGVscnp2SWFPdnJmUWJEZk9tckJYMnB1QjFiMVppZDBIODhPU0JtbkZkYUlrRFJhanY5d2NqU1lMdGg3N0w4R2MwdjM1X0NKa0xXUXg0WmpfempaNUpVR2Z3clFnRUVDY3VLaW1QRU9qbDhyQWhXdEt4bTcwUjVEY1llSzVfcVRLOHVpQWJ0Q3ZuNzhQaWN4cUQ5WlBqZmF5ZkJOVW1kM2ZPeTZ4UkVGckVaZ0x3Wjc3UTRXQXRnN2VMLWNGLUZmT3NyNEdHcVlNb3BHZ2oyaHNDdHJQd3JwNGdXS3I3RlJhMXVIQy1INnBraUtRMkFZSVdmTmpYRFdRWVBvS05mSmtYMnNNZ1pNbkduRnF5M1pRT3lfc1JRUm1Ob01BVjd6QURXdkNzcVZmNnVscWhLVFAyWEVINE9RTU02VV9BSTUzRzZYNDVtRGRiT21mZnRFdVp0ajQzVzJoNGcxUVhGVXU5Nk5tTzRTU3B6MA?oc=5)
+
+---
+
+### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+2026-12-08
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [K-Wellness Medical Warning: Fried Foods Can Raise Triglycerides and Pancreatitis Risk, Use an Air Fryer Instead](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
+
+---
+
+### [Pancreatitis explained: Causes, symptoms and treatment - Daily Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQk1hbDRwcVBEYlU0UlpJdjJFYllkdXljeTRFdG1wOHVZc3pacEhyLXRJVGFYaG5rY1pxdGlyQkVrSXF2UEpMQXdKQmR0eUhlb0E3MzlSMElFNXNIWHZXOGlDaXFuQ184a2JSU0xuak5LaHFkZk94Mkk0dS0tS1YxTDlreTBjSWUwNXhJaUtKNmFOTDhYN28wMHlYOTJHbWlVZ3RjbzJ3OHFfZkZrWXp5cnE0Y1ZaQ1o1dnFz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Daily Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQk1hbDRwcVBEYlU0UlpJdjJFYllkdXljeTRFdG1wOHVZc3pacEhyLXRJVGFYaG5rY1pxdGlyQkVrSXF2UEpMQXdKQmR0eUhlb0E3MzlSMElFNXNIWHZXOGlDaXFuQ184a2JSU0xuak5LaHFkZk94Mkk0dS0tS1YxTDlreTBjSWUwNXhJaUtKNmFOTDhYN28wMHlYOTJHbWlVZ3RjbzJ3OHFfZkZrWXp5cnE0Y1ZaQ1o1dnFz?oc=5)
+
+---
 
 ### [Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
 

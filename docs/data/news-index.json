@@ -1,7 +1,1519 @@
 {
-  "generated": "2026-12-14T14:17:03.437684+00:00",
-  "count": 798,
+  "generated": "2026-12-15T02:41:13.350139+00:00",
+  "count": 846,
   "news": [
+    {
+      "id": "3da283f800c5",
+      "title": "Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health",
+      "published": "2026-12-14T23:36:56+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b282a7a1af83",
+      "title": "Osteoarthritis Cartilage Shows Distinct Degeneration Patterns Across Its Zones",
+      "published": "2026-12-14T22:59:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDZwSkdBay1tOVRocmk0a1RidF9STzNQWmg3UVVRSkl6bUQ3OXdzVWJXYTRQcGtmbHprY1JGbTNxb2ZtUC1jS3gzTXd6ZlZUdFFtRHBtMjRZZndSangwXzg3ZmpISmstOV9WRUpXOXhLSVAxVzQtYjlRelpUbUpnVmN6Ni1Xc0gxRDdiZl9sQWIzT2tFSjR1eHM0bGI4MHF6SDhMZ3BR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fba97e599fdc",
+      "title": "Are Orthotics for Foot Osteoarthritis Just a Placebo? - MedPage Today",
+      "published": "2026-12-14T22:02:10+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvZWYyNGZaQTc3Wkx4UGZjTDdtb19WbTNXNFpBVTEySXdVY0F4azNrNTBpcGh2OVR0U0hZM2FSb2ZhNVYzamo3cEx5bmVVUHRYaWNiMWFwOE5TV3JacmdpYnlGZXo2cERJdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e626ec38794f",
+      "title": "Arch-contouring foot orthoses do not provide pain relief for midfoot osteoarthritis, study finds - Medical Xpress",
+      "published": "2026-12-14T22:00:05+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS01bFVwUVl5aE96MW9iY2dCV2JSa2V1ZkotN25CbGxfR1lWd0ZueUZQUXFGWGVVMkc1WEwwd1I1c1gxeHZyZHY2dVNoMDJwVjBOVVR1V0ZjeUFjVDJqbS1fQ0RvejVoRERPRFVHOVJtX1NMS2haTG4xN0lHd21yeW9kaVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5a065fb6201",
+      "title": "Egypt becomes first country in Middle East and Africa to offer pioneering, non-invasive treatment for knee osteoarthritis - Egyptian Gazette",
+      "published": "2026-12-14T20:57:18+00:00",
+      "sources": [
+        {
+          "name": "Egyptian Gazette",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ViQkNuWU9YVmRmVnFYSjBGbHloVFZKalgxUko4aVFMZlY2TUJaUXkwWWlDRGV1LUpsdUlrQVZtVko5V1lfZGZQOE1IMDBoaHFEQVJlQ0dacmFIWW4xcjZzV1M5VnYwLVEtcVo1STI2RS1Pdmg4eWhJaTlhWmZaS05HY3cxbE9aUWhTc0xvdzU2ZFlOVGhHY09rMm9MeGxWVDg4S21jV3lSaFF6WkQyUmFuVk5raEFmTUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "949ed9b8bd53",
+      "title": "In One Test, Nine Chatbots’ Knee Arthritis Recommendations Were Mostly Accurate",
+      "published": "2026-12-14T20:09:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjJicUlEaEVqekdvUVlpUmI2MEk0SjRNQW9MSDF3clhfT0FmaTZkS2NxSWdNamxQVUdnQnZLdmJRcnh6YnQ2S2VqMzJqZzE4WFlhSXp5ekpXQm94SnNOUnhMMDloYThDMUdUQjJGeTZ2N3ZvVkY0U0hjeFVkTm5uNTNVWnAxLV9oNV90c2NyVmtCazVqRjJRT3BRR3VUQlRRZEZzbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34a3365a2413",
+      "title": "Large Australian Trial Finds Diacerein Fails to Ease Knee Osteoarthritis Symptoms",
+      "published": "2026-12-14T20:05:16+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUxKdVNWMmJtNHNSVno1aGZSMXhuUzYxbzAtNTdnWDVLT01VWFlmQW1haW13VjlZcldmblRVQ09pemtHekR6WDgtNmtHblJMNVlFLU1waWxnbW51Nl83d3pxSElHVkRZUHE2cVdlNGllNGFWMGZ3Q3BUWHFlS2JVX2RrOHliVy1nRXZ0TjY1RmVnVFk3U19GN3AtZ2JveVhROTc0UkhsaVA0eWRx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba17b7d05d3c",
+      "title": "High-Nicotine E-cigarette Use Skyrockets - Respiratory Therapy",
+      "published": "2026-12-14T18:35:25+00:00",
+      "sources": [
+        {
+          "name": "Respiratory Therapy",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzRTU0RIRXpoRVg1dXM1VFRkbTE1VmZjNVpBT0djY2xCSy1qR0xLazI0QlpSX0QwTDNGNE9LMlcwZE1peldSSEJweUduUk1XdmF2NnNsZnNwbmVfaTUyNXR2QTFLeTN0ekJRcVgzTmZHLTJ2SkhtTlFtV0hIRmhKSXVhOEpwVndzd1ctZ3MySkVpNzRXMTBiRl9pMzFUZXpMcVByRndobi1aTkgzOVNpSkw1bTI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "3d2a139e338b",
+      "title": "Obesity Paradox in Patients Undergoing Percutaneous Coronary Intervention: A Single-Centre Service Evaluation",
+      "published": "2026-12-14T18:07:28+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0hqSUlIc2k0alNHV1Fud1JvRVZpaFBUZE1iQ1lMT2NQbmp6Y25YM1M0T3hzOVNEQm5UeDg1Ml8tVzlrZGtyZy1iTVpFdnRfdll2X01NN0FNUHhXOTNqb3RxSDdzZjlRYWVXN1NvbTEzWWk1a2xCSERkcm5UbVRROGc5czU2cHpvT2RzVGJBYnJGZ05sajE2dDBRdkpnTDFEQjRKVlpTNkJ6dUtwZHl3c0xXRmRpMHdVMm1zbVJyZzB1Vl96dmZkQldlWXBmeEFzMkhoanVLX2ZMaHBFRG02ZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5be9593b4800",
+      "title": "Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry",
+      "published": "2026-12-14T17:54:27+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae71de4e9e08",
+      "title": "Study Backs Adding Ivosidenib for Newly Diagnosed IDH1-Mutant AML - MedPage Today",
+      "published": "2026-12-14T17:49:57+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qSmdLS3ZUajFGUXk3TW1mWFN5bFVlT2FjSXlnV0ZfVmlpVWRnRWgtRG9aUGl4ZUJRS0lvNFhxMjhxTDRSWWxwNFRsNnluZW0xODYzbUplSXNWNXhaNG5QUXQ1SzhNeGtwLXI3dHZVOXVWdVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ivosidenib",
+          "name": "Ivosidenib",
+          "slug": "ivosidenib",
+          "url": "/drugs/ivosidenib/"
+        }
+      ]
+    },
+    {
+      "id": "34566cdb0441",
+      "title": "K-Wellness Medical Warning: Fried Foods Can Raise Triglycerides and Pancreatitis Risk, Use an Air Fryer Instead",
+      "published": "2026-12-14T17:30:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd04573e3478",
+      "title": "REVEALED: Biggest risk factor for people with asthma - The West Australian",
+      "published": "2026-12-14T17:23:00+00:00",
+      "sources": [
+        {
+          "name": "The West Australian",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXV0aGk0ZXVFY2VKUkdPc3pBS1hjTGd2OWIycThTSXRCRExocWp3MGxmR3B1X3lKT1NjNFljZFd4djh2a2diMWZtVUxGRWxrcUNTNXp0dFpxZFYxcEFQeHpvNEVqS0VNRzg3T1l5U2tabGk4XzRHblA4N0NqczdHQi1KeE1ZY255M0FiQXhURXVubTRSb0tkd3dTQlliQUtFNkdVT1RsZnE0YzhhOGJxaWVrYVNUNm9ITXlxWkJpTEVfeFNzQnZ0SUNZY1VGTXhtV3JsdlRla1FzR3pXMHdVM0ZuVGRFYlYtSENPcg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8c7bd0341701",
+      "title": "Early, Late Time-Restricted Eating Similar in Youth With Obesity - Pharmacy Times",
+      "published": "2026-12-14T17:06:28+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGJuLV9GNXE2bTltYUNrY1RoQzFla1ZUck8ySl8wREh0Z1JxSHh4WHI4SFkta0l2a0Q1OG1MR0VHXzFYOXoweUtYOXFiREZVZEpxNDhicHVFNXkxdkF0cld6R21qX1dYZEt3djMzRy1YUnppUmpkS2xHTmlBRWFwX0pxRGhfM2FIcV9RaHdSWXkyNFJTOUxoWXgxUUt3SDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1934ffd375a9",
+      "title": "AstraZeneca Close To $10.5B Buy Of Rare Obesity Drugmaker Rhythm Pharmaceuticals - Forbes Middle East",
+      "published": "2026-12-14T16:56:33+00:00",
+      "sources": [
+        {
+          "name": "Forbes Middle East",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmtsb1VsRTYxb2ZObnNfM2JfcjVHUDF0ajNoZFRwUnYtaVZzbU1RdU1GOWJTbnFhLU1YbXRDUFR4LWI4eGU3ZnlmQmxCUUU5VWlkeUNodTJBcThVdkJVR0VtbVZtQ2hjMFVmenBDN1dJcEhJbWtJNmV5d2RNUUJtVVRTeEtrSXlLZGFRMGU5VTFJYTdQNlRjMHM2QVdSS3NuZmJfV3J6dkVhRWJScGpRakFhSW5fVGF2cmQwRDVqTXFrdU93U0t4cm1Saw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef6d8c6134a3",
+      "title": "Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says",
+      "published": "2026-12-14T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a83ab13b01b8",
+      "title": "The AstraZeneca-Rhythm rumor points to a more selective obesity strategy",
+      "published": "2026-12-14T16:09:07+00:00",
+      "sources": [
+        {
+          "name": "BioXconomy",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2dzdEZBaEMzVjRaZHFicy1RWUhDWDNMdG56azV4YzY1eXR0SXZTS0tkQVM3RERqbmNlSzBwOGVsTmpjV1Bxb1hYa3NEdzlsWVVCVG5XdVhTUnNpS0t0cTR5bVRReC1jOGtHbHNEVzdoOV93V2ppQVJSdHVsbzNIV093elNpcWdCa0I4X2drVm9LYW8ycm5YX2g1aWRvWWRsemJ2MkdPOVlvemxmOENZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf1c3cd8564a",
+      "title": "Why exercise can sometimes be less effective for people with obesity",
+      "published": "2026-12-14T15:51:06+00:00",
+      "sources": [
+        {
+          "name": "WHYY",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1JjM3ZOYTgwV3RvUG5JTjhoS1gyMm1SQWFxZ0V2QnUzcXUxREVhM09KRzVzTFNsaHJwQXBDWnZydG1YUzkxVERKaWNHdXhlZFBTRlI4akF6OTloSmNvVXJPSUFjR0xtRjhrdlY2SERiWDZlY21BcVlNLXE0a1NHVEx6RWFNUk9vbDhjRW4xTlBLOVVwQ0MtMU9UVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db7a6f0a5fed",
+      "title": "GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity - Medical Economics",
+      "published": "2026-12-14T15:03:31+00:00",
+      "sources": [
+        {
+          "name": "Medical Economics",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f41c0cbf7f4f",
+      "title": "AstraZeneca Nears $10.5bn Rhythm Deal in Push Beyond Conventional Obesity Drugs - Distilled Post",
+      "published": "2026-12-14T13:10:40+00:00",
+      "sources": [
+        {
+          "name": "Distilled Post",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFZRZlc2X2pYa3E4M2Q4YzhzM25OLUxxUEk2c05EaTR1ZDZYQXMyMERhcFlrQjJiOFlmTWNhbmN5UW5HUU4waEFnd1h4THItc1NYSl9kM1JjQTVVTnlPQjI5c21sYnl2bnZJRnp0WldIc0EwLUNqdHBGSEVlUFZKcWxla0d1Z0tNVElNWHYxZjFzSjJMZ2NWUEtKT3BTWG0wYXhJa01wckV2eGItQlJQZGZ2cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ec9e43c67f4",
+      "title": "AstraZeneca closes in on multibillion-dollar obesity deal",
+      "published": "2026-12-14T11:11:16+00:00",
+      "sources": [
+        {
+          "name": "MedWatch",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jM290UVMwcjctN0JWSjVxWDVVR2hFQjk3SVBVX1ZrVjdmcU82b0w3U1h6bW1RY2c5UFdWb0F3a3VDaGlTbGFnZWFYS19wbWVlWXduTDhLYXpzenQtOWZ1RmwxbkFLcEpucU14NEtVaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53356079e47b",
+      "title": "Weekly Recap: Palatin targets 2027 obesity studies and presents peptide findings",
+      "published": "2026-12-14T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3NEN3h4aXRYdTZSUThzdzlBUGNya0lHd2dqUDZHb2pCbnotT0pvLUVERmM3b3NhZWJpME4xLTdUM0VEbzZaQ2dHaHd6Q2kyUGptdUpoenhqakFaYzhIblJ6V1l5aVRGOTUyY0NNTkVfSGk5aldYMzMzdjlTaUJiY0F1cnQyWm5HTEp1clNhNzZSOGpZaDAyRGQxX0lfRmhpMWZpMzVkZXRORU9qRE1haUpybzRZelhRc29lR1ZBOUp5U3dzN3Y0Wk5vQzVQcndKTEhWV3FGZEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5eb09e90340",
+      "title": "Sachets de nicotine : en Amérique latine, l'industrie du tabac installe un nouveau marché de l'addiction - Génération sans tabac",
+      "published": "2026-12-14T06:12:28+00:00",
+      "sources": [
+        {
+          "name": "Génération sans tabac",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTkxQU9kejQ3UUdScWlLeDBrYjdRT1lCMjIxQkQ1MFpOYW05NThLMlhjS2g3VzVmRUpCRFo4akNvMEYtcmxhM0lsb3liSzJTNnNydFpVMXVfel9URW9SVXR5N3BJVDN1MWRjWDhZUGxwaVJBeFE0M2Zua1phWWF6eTFHUEdSOWtiVzBkaldEU3RhcDlfUXRLRFgzd0tYZkhLUk5LLUR6SEc5dWx2dEZVak5xRVF3VkFRQkJjMDV1Z2lZQXBvNGpHQmJQYmdROHEtQ205bS0yVjZ1TzNrbkZKY0ozTHQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "ab241fa62174",
+      "title": "Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard",
+      "published": "2026-12-14T05:25:37+00:00",
+      "sources": [
+        {
+          "name": "The Standard",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16468fcb32b3",
+      "title": "Pancreatitis explained: Causes, symptoms and treatment - Daily Monitor",
+      "published": "2026-12-14T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Monitor",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQk1hbDRwcVBEYlU0UlpJdjJFYllkdXljeTRFdG1wOHVZc3pacEhyLXRJVGFYaG5rY1pxdGlyQkVrSXF2UEpMQXdKQmR0eUhlb0E3MzlSMElFNXNIWHZXOGlDaXFuQ184a2JSU0xuak5LaHFkZk94Mkk0dS0tS1YxTDlreTBjSWUwNXhJaUtKNmFOTDhYN28wMHlYOTJHbWlVZ3RjbzJ3OHFfZkZrWXp5cnE0Y1ZaQ1o1dnFz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c5367eb19fa",
+      "title": "Using Obesity Drugs Without Being Obese: Safety Concerns and Side Effects - SBS 뉴스",
+      "published": "2026-12-13T22:47:16+00:00",
+      "sources": [
+        {
+          "name": "SBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md3duZFFjVGF5dUtBQlQyWVFPX3Jqb0lZSjJrT1lMT2k1Z1E3SFBZRi1pUXFYQ0hGbThqWDJ1RzkyMXFGQzRFSS1MM3lFTzZWVlZQdkJ2S3JsV2x2UFJsRGRYM3lkZE9IUWV1MVhR0gFmQVVfeXFMUE5Sekp5c0hxUHFlVV84YkhhdTVUOWpCbXJ5R2xfN3dqb3RDVWxMbzF0aFlWZTM2bmtvd1lNa09mSlVwXzVQTG1GM0JsTm9NRkg2SS05UGlMTFNUTnE1dkwzNXg4ZVZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11d6eac9265b",
+      "title": "Alfredo Sebastián Golemba on the Evolving Role of ADCs in Triple-Negative Breast Cancer",
+      "published": "2026-12-12T18:54:49+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9bd17961fec6",
+      "title": "Smoking Management in an Internal Medicine Ward: A Clinical Audit of Admissions With Nicotine Replacement Therapy",
+      "published": "2026-12-12T14:37:55+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3VVWkRGSzE1Q21fVXkzVFAxVVR3Njg1U3Z3Z2xzdmtYS0kzZjFVYTVTdFNRSldhU25qeDEwWjhSNm9BRlBGRndBazcxdWhHVjlwd3o2X01FSERacnRUbFpnU0xNcWk3aVlWdmZSLWt3aTJnSVNsRjhLRTJJeUl0clFwZXV4c2kxU2QzeDBEU2RvbGMybDYyZkNMYmNuUlBGY2VMT25ERng0R0g5UGxUb3RKS2praU55Z3pRMVU1UktaT1U4ZXBIZTZwNHNvaVNhOTZTY1ZrVEQybGFJSVFSblRKU1Zxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "2dc2fa952e70",
+      "title": "Otitis externa ear drop suspension back in stock - Vet Times",
+      "published": "2026-12-12T09:43:47+00:00",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "otitis externa",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9259e389fc4",
+      "title": "Bangladesh to run second Vitamin A Plus round on Dec 30",
+      "published": "2026-12-12T09:02:00+00:00",
+      "sources": [
+        {
+          "name": "bdnews24.com",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Mjk0NXlvbG5OUGZqa3ZueGpUampMaE1yOGV6MFYzOElxd28yUGdoTTlKU1FYSVRyVm5RSk5GWWZ5U2g4em1uRDYyREI4Qjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "aa95d9e62471",
+      "title": "Most young adult nicotine users want to quit in 2027 - Truth Initiative",
+      "published": "2026-12-11T20:38:14+00:00",
+      "sources": [
+        {
+          "name": "Truth Initiative",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmZndW8tYTlLZ1dNSDhQZXJBU2FyaGxMVVlYM2JWeFZTMVFzR1JGMjVLekEtVGVNWnJjM0pvQUdwOWM0aHBaWjBVTDBudkdBb2xITV9qT2NFVF9vcVVTYlFqaUhjYmRweUxrZVpSOENlTlZpWnN6aHVhc3VtX0ZDN2pYcHNKLU9vNS1sRzQ1OGFBYzhUamRiLTNETDdqSUUxTE1BRVRXTzNoaU1Mb2dDNVU1cmdjUU9T?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "d5c433f109c4",
+      "title": "TikTok’s “Tube Girl” Sabrina Bahsoon Reveals Ovarian Tumors Behind Her Psychosis Misdiagnosis",
+      "published": "2026-12-11T18:11:38+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ab833e8edc2",
+      "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today",
+      "published": "2026-12-11T17:21:54+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a6da0c570806",
+      "title": "Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China",
+      "published": "2026-12-11T16:30:36+00:00",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16145657b8ad",
+      "title": "TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer",
+      "published": "2026-12-11T10:02:53+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "984845656a7e",
+      "title": "WHO Expert Soroti Tobacco Harm Reduction, Nicotine Not the Main Cause of Disease Due to Smoking",
+      "published": "2026-12-11T06:30:51+00:00",
+      "sources": [
+        {
+          "name": "VOI.ID",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mYWhQNTRXMHktd2h3Z2RueWtFSHJjU3BFMmVaNXdxU3lVQ1kxVE4waHpad3p0QTNUcjBYOUE0c2pucnh3SWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "fc39c633029d",
+      "title": "Patterns of Tobacco Use and Factors Associated With Nicotine Dependence Among Healthcare Personnel at a Tertiary Care Institute in Patna, Bihar, India: A Cross-Sectional Study",
+      "published": "2026-12-11T06:22:39+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTnlqdlpuOFp3RXB2Yl9fVVNUYnpnWWozcm9SbjRXOUJCSlUzQkQ2a1hIeFhEWG1SdVN4bU1MaUlqMG1aNC1hMFhKNlZCYTNKblc1VTBEYk9CbmR0clUtbVpFYlpsQWJZRTE1bWo3czhRQkJ3ZGFPd3hQdXA4akpYcHNfOEl4ZG55TElHY2MwNGRicWtCdG04UXR3WDl5dl8xMHdNbk13WkJiMnNDUnVtbXN0TlF1cE5yS1BKbHlacXA0WFU2QkI1d0w2a05hcDRoWlZMeUx0QWZ6Q0huT2hLZVdZSTdfTjJ4MUZkMU0xZnQ0TGRKUDB4b1BRRXdJaS1aTGhXZWNWWTdnaHNwLVh2NDVhYVdSUzE1S3RvSl9MLTNEV0VLb2JrUVYwUUd5ZzVyUmJsWG1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine dependence",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6794d777872",
+      "title": "From bleeding gums to jaw pain – dental lasers can help!",
+      "published": "2026-12-11T04:45:57+00:00",
+      "sources": [
+        {
+          "name": "expatliving.sg",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6294dcb47291",
+      "title": "Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021",
+      "published": "2026-12-10T20:22:01+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUGVscnp2SWFPdnJmUWJEZk9tckJYMnB1QjFiMVppZDBIODhPU0JtbkZkYUlrRFJhanY5d2NqU1lMdGg3N0w4R2MwdjM1X0NKa0xXUXg0WmpfempaNUpVR2Z3clFnRUVDY3VLaW1QRU9qbDhyQWhXdEt4bTcwUjVEY1llSzVfcVRLOHVpQWJ0Q3ZuNzhQaWN4cUQ5WlBqZmF5ZkJOVW1kM2ZPeTZ4UkVGckVaZ0x3Wjc3UTRXQXRnN2VMLWNGLUZmT3NyNEdHcVlNb3BHZ2oyaHNDdHJQd3JwNGdXS3I3RlJhMXVIQy1INnBraUtRMkFZSVdmTmpYRFdRWVBvS05mSmtYMnNNZ1pNbkduRnF5M1pRT3lfc1JRUm1Ob01BVjd6QURXdkNzcVZmNnVscWhLVFAyWEVINE9RTU02VV9BSTUzRzZYNDVtRGRiT21mZnRFdVp0ajQzVzJoNGcxUVhGVXU5Nk5tTzRTU3B6MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dd1cd2ec90a8",
+      "title": "Regeneron Advances Early Test of New Glaucoma Drug",
+      "published": "2026-12-10T16:31:22+00:00",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9cdcc06a3a1",
+      "title": "Spain's Flavor Ban Also Targets Nicotine-Free Vapes",
+      "published": "2026-12-10T15:00:16+00:00",
+      "sources": [
+        {
+          "name": "Vaping360",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS1BJSWFtWEIyRVpMRW1yOGlrVEtibGhMcmRlbDJ0QzBoYlFCS0g3UzRUZXI5NS10VWNSRTZoR3NsNVB3QlFpZVZWQW9LQzZyVFZNQ2dSWUMwa0VtNUhlR0JaU1VJRS1NdEtDQ0hxSXdrdlVGZ2RNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "236b86754195",
+      "title": "Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times",
+      "published": "2026-12-10T08:41:25+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91d77cd7fef1",
+      "title": "Health dept launches Vitamin A drive for 4.67 lakh children - The Times of India",
+      "published": "2026-12-10T04:29:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2pKYlYzeTlaaFFiNU9MNTQ5UGpYOTU3UllXSVNWMmZWcXhha0hXdEhkdFRKNm9OTmdFSjgycGZqZG0zVTFkWUlVN3I3aDhnWXlDS3NMbFZ1eG0tdTRDUHZzRk9ucjVkY2xmYjdybDdrN1h4NXlkMHFaTFJ0RVN2R253a2pvSTEyWnRDYjB2czA2eW9kekZILUgwTnFoUGEtQ1JJWGJRR0RRd1BCVkItYUxUWkpyMURHN0szV2VTRDlmWV84MEhmX21lcTRla2fSAdQBQVVfeXFMTmZjOXBzcHo0THdJZnFhTVUxWlItT3NaT01xV1pGMUpqVXowY2l4dERNcnRZQWRFRDBnWmJUTzhSNHZxeGFra1hKWFhPcnNyMnY5Tl9fdVJCUDZJenhmRWlQTTlodGxjR1NfWHBJSHFWMF92NnVYNGlFQk9tQ0N5eGNTVHpLbWVaQk9tdEYtb29IX1pVY1o5QXVhNmd0Y2k3MXRHVmlVNDlmNTNfaXdFd2JOZHQyQnp4WThCc3B2Q1lmVDVwdzNXWGNRc1UxMzdraFE3Skg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "dc713a0b1dfe",
+      "title": "ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times",
+      "published": "2026-12-09T14:29:53+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "open-angle glaucoma",
+          "keyword": "open-angle glaucoma",
+          "related_drugs": [
+            {
+              "slug": "chlorthalidone",
+              "name": "Chlorthalidone",
+              "url": "/drugs/chlorthalidone/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "phenoxybenzamine",
+              "name": "Phenoxybenzamine",
+              "url": "/drugs/phenoxybenzamine/"
+            },
+            {
+              "slug": "thiamine",
+              "name": "Thiamine",
+              "url": "/drugs/thiamine/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbb897aa97c4",
+      "title": "Delanie Crump: Youth nicotine addiction hitting eastern Kentucky hard - The Daily Independent",
+      "published": "2026-12-09T14:27:00+00:00",
+      "sources": [
+        {
+          "name": "The Daily Independent",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUtCQjllOEoteDIxc2p1QWlwbDl0LVhjbEZ3bkhLYVAwZWY5a0x2cEJJY0Z3dXBVTldlYUc5YmJEQzIxSUt2QVRxZlV0R1ZZcVBSRER0cFlfRHZWcnc0c05lUDBpSUYyeGI0aEpzUWRvdzRvbzdTaUk5S1JoblNqYkM1b1drTDFtZlBoYkN4Nkd1XzIzQ2swODdIOGJUcHl6c3ZVRTFiVlh1UTFtN21NTEVDT0Q2T2hRQUhWamZjV3RiNG1sSWtvc25VbXlzQ0dndmFKYXRwZUpubVBwVnJzQXc2V01QRHRfMHlMVWk0a0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b716ffe141fa",
+      "title": "Orlistat Market Expansion Fueled by Shifts in Industry Demand",
+      "published": "2026-12-09T11:53:14+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFdmTWEtWlE5VS14dWZwRGdONXhFNW81eEk2WlNPWVc3NzVwUVhvYXBvVU5ZM0UtOVhCN2JiUW5zVGp3S3N4eFJFdDhwTkZFZ1FDczJHX2x1b3llVnFxX0dFaVl1Y0dtS2llMENZQTFQczRKUFMtczJBM01LbDNSNklGUmtncWdwX0ZpdjJTeVpldXp5cUdLQ0RxYmhmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "orlistat",
+          "name": "Orlistat",
+          "slug": "orlistat",
+          "url": "/drugs/orlistat/"
+        }
+      ]
+    },
+    {
+      "id": "95df6ea228a1",
+      "title": "Selena Gomez stands by her decision to speak openly about nicotine addiction and vaping",
+      "published": "2026-12-09T11:21:13+00:00",
+      "sources": [
+        {
+          "name": "hungamaexpress.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzB2QmhlSkxvQkR2dzJjNEJUamJsd1J0VFc4aWRuTUphS216Nm9DZFFXRXI3Q1JScUdkVXpMbmt0cFdKNnNQZkNmNkFfZjFEX1NSUG5DbGFUVGlGTUlmaEJoTUFzdzNaVno5ZkZVc3FRWUp4bDFHd0dLTlUwWHNBNW9ZVXpoTlAyZ2xTbGo2YXJTdjg1Q1RjVTI2UlpjUk9lU09aODllZ1lhMmRHbkVwTEdyeWFON2llX09fOHJ1ak5EaU9xLW40aQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68f90bd2891a",
+      "title": "Working Toward a Vaccine to Stop Nicotine Addiction",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26c90207c100",
+      "title": "Vapes, VELO and Nicotine Products banned - The Opinion",
+      "published": "2026-12-09T06:46:13+00:00",
+      "sources": [
+        {
+          "name": "The Opinion",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVBybWZDS3kwRGNhZDFNS3FJcHZsTEhtbXhVZjVuc2Q1T19Id2JKTVY2YUdKU0xHaTU0Q0dHcUdBSF9NdThzNmFhY3NXT1RrVmlxQWJpbE85VmdXZ1ZLakhyOXg3T3lEUGxsbXZDbk1qR1N6YmI0WVdqT25nUldualR0Z2dPNTRUV1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "bddeec9a18ff",
+      "title": "ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure",
+      "published": "2026-12-08T13:56:06+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f0360faabcc",
+      "title": "[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review",
+      "published": "2026-12-08T07:22:17+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "3f22d78ec910",
       "title": "Trastuzumab Rezetecan ± Pertuzumab Improves PFS in First-Line HER2+ Advanced Breast Cancer",
@@ -4462,25 +5974,6 @@
       ]
     },
     {
-      "id": "9ab833e8edc2",
-      "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today",
-      "published": "2026-12-11T17:21:54+00:00",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "193dc7005d5b",
       "title": "Donation expands critical access to advanced brain aneurysm care - Quinte News",
       "published": "2026-12-11T16:07:25+00:00",
@@ -7206,31 +8699,6 @@
               "slug": "theophylline",
               "name": "Theophylline",
               "url": "/drugs/theophylline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f6794d777872",
-      "title": "From bleeding gums to jaw pain – dental lasers can help!",
-      "published": "2026-12-11T04:45:57+00:00",
-      "sources": [
-        {
-          "name": "expatliving.sg",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic gingivitis",
-          "keyword": "bleeding gums",
-          "related_drugs": [
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
             }
           ]
         }
@@ -21549,38 +23017,6 @@
               "slug": "lisdexamfetamine",
               "name": "Lisdexamfetamine",
               "url": "/drugs/lisdexamfetamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "68f90bd2891a",
-      "title": "Working Toward a Vaccine to Stop Nicotine Addiction",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        },
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
             }
           ]
         }

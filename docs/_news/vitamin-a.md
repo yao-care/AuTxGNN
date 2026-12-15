@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin A. 10 predicted indications."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-15
 ---
 
 # Vitamin A News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin A?">
-<strong>Vitamin A</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Vitamin A</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vitamin A with the latest he
 
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Bangladesh to run second Vitamin A Plus round on Dec 30](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Mjk0NXlvbG5OUGZqa3ZueGpUampMaE1yOGV6MFYzOElxd28yUGdoTTlKU1FYSVRyVm5RSk5GWWZ5U2g4em1uRDYyREI4Qjg?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [bdnews24.com](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Mjk0NXlvbG5OUGZqa3ZueGpUampMaE1yOGV6MFYzOElxd28yUGdoTTlKU1FYSVRyVm5RSk5GWWZ5U2g4em1uRDYyREI4Qjg?oc=5)
+
+---
+
+### [Health dept launches Vitamin A drive for 4.67 lakh children - The Times of India](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2pKYlYzeTlaaFFiNU9MNTQ5UGpYOTU3UllXSVNWMmZWcXhha0hXdEhkdFRKNm9OTmdFSjgycGZqZG0zVTFkWUlVN3I3aDhnWXlDS3NMbFZ1eG0tdTRDUHZzRk9ucjVkY2xmYjdybDdrN1h4NXlkMHFaTFJ0RVN2R253a2pvSTEyWnRDYjB2czA2eW9kekZILUgwTnFoUGEtQ1JJWGJRR0RRd1BCVkItYUxUWkpyMURHN0szV2VTRDlmWV84MEhmX21lcTRla2fSAdQBQVVfeXFMTmZjOXBzcHo0THdJZnFhTVUxWlItT3NaT01xV1pGMUpqVXowY2l4dERNcnRZQWRFRDBnWmJUTzhSNHZxeGFra1hKWFhPcnNyMnY5Tl9fdVJCUDZJenhmRWlQTTlodGxjR1NfWHBJSHFWMF92NnVYNGlFQk9tQ0N5eGNTVHpLbWVaQk9tdEYtb29IX1pVY1o5QXVhNmd0Y2k3MXRHVmlVNDlmNTNfaXdFd2JOZHQyQnp4WThCc3B2Q1lmVDVwdzNXWGNRc1UxMzdraFE3Skg?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2pKYlYzeTlaaFFiNU9MNTQ5UGpYOTU3UllXSVNWMmZWcXhha0hXdEhkdFRKNm9OTmdFSjgycGZqZG0zVTFkWUlVN3I3aDhnWXlDS3NMbFZ1eG0tdTRDUHZzRk9ucjVkY2xmYjdybDdrN1h4NXlkMHFaTFJ0RVN2R253a2pvSTEyWnRDYjB2czA2eW9kekZILUgwTnFoUGEtQ1JJWGJRR0RRd1BCVkItYUxUWkpyMURHN0szV2VTRDlmWV84MEhmX21lcTRla2fSAdQBQVVfeXFMTmZjOXBzcHo0THdJZnFhTVUxWlItT3NaT01xV1pGMUpqVXowY2l4dERNcnRZQWRFRDBnWmJUTzhSNHZxeGFra1hKWFhPcnNyMnY5Tl9fdVJCUDZJenhmRWlQTTlodGxjR1NfWHBJSHFWMF92NnVYNGlFQk9tQ0N5eGNTVHpLbWVaQk9tdEYtb29IX1pVY1o5QXVhNmd0Y2k3MXRHVmlVNDlmNTNfaXdFd2JOZHQyQnp4WThCc3B2Q1lmVDVwdzNXWGNRc1UxMzdraFE3Skg?oc=5)
+
+---
 
 ### [Can Tho launches the second phase of the high-dose vitamin A supplementation campaign in 2026.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF8tQV85ZUJSZmx1SEgzS2s2XzVNZlVZNk9RLUs0VXgzMUVZd1kyTEM4V2Y4TXEwUHBtNHRyUXNwTjdqMlhwSjdRZXhLWlNfRnNnb3Vac2I2eUt0RklwMG9KLVIyTmtlc3RKNVlrVHI0cnlNWGlhTkNRdnZnRWM0TDdRSXowN0I3b0g1RFN2RmlqVGN4?oc=5)
 
