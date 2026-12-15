@@ -3,7 +3,7 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 12 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 16 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
+
+### [COPD Survey Finds Patients Prioritize Cardiovascular Risk and Night Symptoms](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0tlVXdDWHJvTW1aVzNHcTJuQ3lZeFF0aHM4V0x2cFFIdFB4MjlEVUlrZk5GYnRETEtTRUJBemhPT3ZtMGxHZG01ZVV3cmRCeUEzZnJrVHk0UnlDZ3ZiaHkweTVYclphNUtiV2hZbHpiZ2d5VUw5RUItMVdrdVRlTXVwSjh6OHp0UDdVcDN3ZVhTemVzYUp2a3o4YlJqci1uMmd3?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0tlVXdDWHJvTW1aVzNHcTJuQ3lZeFF0aHM4V0x2cFFIdFB4MjlEVUlrZk5GYnRETEtTRUJBemhPT3ZtMGxHZG01ZVV3cmRCeUEzZnJrVHk0UnlDZ3ZiaHkweTVYclphNUtiV2hZbHpiZ2d5VUw5RUItMVdrdVRlTXVwSjh6OHp0UDdVcDN3ZVhTemVzYUp2a3o4YlJqci1uMmd3?oc=5)
+
+---
+
+### [COPD Review Finds Small Weight Gains, Uncertain Walking Benefit](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0N5blFHemZQak1rMXlvcXRFT2lDRzRTaF9sUU1Ca3dOWXk0X09idm9FdTRxd3VNTXRiRFhPbE9sNndpcnZ3V0hQZDdaZGFIMW04Sl9YNlNUV3U5UzJYS1FRQTdKSzFkZENhaWxVZEd1dlJDVEJTR01yRm04UXA1Y1ZuWERtRUZWT3M0dGxmbi0?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0N5blFHemZQak1rMXlvcXRFT2lDRzRTaF9sUU1Ca3dOWXk0X09idm9FdTRxd3VNTXRiRFhPbE9sNndpcnZ3V0hQZDdaZGFIMW04Sl9YNlNUV3U5UzJYS1FRQTdKSzFkZENhaWxVZEd1dlJDVEJTR01yRm04UXA1Y1ZuWERtRUZWT3M0dGxmbi0?oc=5)
+
+---
+
+### [Is Your COPD Treatment Working? How to Tell - Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5)
+
+2026-12-15
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5)
+
+---
 
 ### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
 

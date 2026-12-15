@@ -3,9 +3,9 @@ layout: default
 title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 5 articles, 1 related drugs."
+description: "Health news about fits (epilepsy). 6 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # fits (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>fits (epilepsy)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 
 2026-12-12
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
+
+### [Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
+
+2026-12-11
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
 
 ---
 

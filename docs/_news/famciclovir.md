@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+---
+
+### [Chickenpox cases ‘high’ across Island as school issues warning to parents - Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+---
 
 ### [Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
 

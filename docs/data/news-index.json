@@ -1,7 +1,1208 @@
 {
-  "generated": "2026-12-15T02:41:13.350139+00:00",
-  "count": 846,
+  "generated": "2026-12-15T14:02:33.194292+00:00",
+  "count": 876,
   "news": [
+    {
+      "id": "1ad95832ce03",
+      "title": "Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية",
+      "published": "2026-12-15T12:19:28+00:00",
+      "sources": [
+        {
+          "name": "وكالة فيديو الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b63c2e7a218",
+      "title": "Asthma-COPD Overlap Driven by Race and Residence",
+      "published": "2026-12-15T12:13:17+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5db2718104cc",
+      "title": "How to tell if you have Covid, the flu or a common cold according to experts - NW Mail",
+      "published": "2026-12-15T09:29:48+00:00",
+      "sources": [
+        {
+          "name": "NW Mail",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERWhWVTQ4Q01tQklHNEJzVkM1ak5wSzVaVFltWmRMUnhZVWtodW9SOVZISDJyTmJ5Sk9salRFenpRajZwRWxmT1U4UkE2QW82RU9fVGw1bGp4eXlWa3dvOGl0UWhtZ3dwemhFOXdRbHdKNWhPM3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d6d18406a8e",
+      "title": "Is the Mystery Virus Going Around Just a Common Cold? Here Is What Doctors Say",
+      "published": "2026-12-15T09:26:52+00:00",
+      "sources": [
+        {
+          "name": "NCHStats",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTTF3dTUwdGN5SnNHcUdCRkR0VndsVzZNVllYT3pNZEthOVRGd0ZTdDJrcEQyUm5sS2U4d21HZ2VuSVlTSEVOd0xpZFRvR0RGQ0RRSmpLUFVzTnRlTWVwQUw1VHc2aVZCa04xS0Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c74544ea258d",
+      "title": "COPD Survey Finds Patients Prioritize Cardiovascular Risk and Night Symptoms",
+      "published": "2026-12-15T08:33:52+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0tlVXdDWHJvTW1aVzNHcTJuQ3lZeFF0aHM4V0x2cFFIdFB4MjlEVUlrZk5GYnRETEtTRUJBemhPT3ZtMGxHZG01ZVV3cmRCeUEzZnJrVHk0UnlDZ3ZiaHkweTVYclphNUtiV2hZbHpiZ2d5VUw5RUItMVdrdVRlTXVwSjh6OHp0UDdVcDN3ZVhTemVzYUp2a3o4YlJqci1uMmd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "33382c1ec67e",
+      "title": "Ascentage Pharma reports 100% remission in pediatric leukemia study",
+      "published": "2026-12-15T08:15:04+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3e470d1d561",
+      "title": "A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate",
+      "published": "2026-12-15T07:53:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "bupropion",
+          "name": "Bupropion",
+          "slug": "bupropion",
+          "url": "/drugs/bupropion/"
+        },
+        {
+          "type": "drug",
+          "keyword": "topiramate",
+          "name": "Topiramate",
+          "slug": "topiramate",
+          "url": "/drugs/topiramate/"
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97795ed22c4d",
+      "title": "COPD Review Finds Small Weight Gains, Uncertain Walking Benefit",
+      "published": "2026-12-15T07:53:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0N5blFHemZQak1rMXlvcXRFT2lDRzRTaF9sUU1Ca3dOWXk0X09idm9FdTRxd3VNTXRiRFhPbE9sNndpcnZ3V0hQZDdaZGFIMW04Sl9YNlNUV3U5UzJYS1FRQTdKSzFkZENhaWxVZEd1dlJDVEJTR01yRm04UXA1Y1ZuWERtRUZWT3M0dGxmbi0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c1ae9fa7a171",
+      "title": "Chronic Gout Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
+      "published": "2026-12-15T07:49:02+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8881a81097d9",
+      "title": "mNUTRIC Score Linked to Feeding Failure and Infection After Massive Cerebral Infarction",
+      "published": "2026-12-15T07:23:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWVRVlJRbUFLRTFnYzB1Nnd5bTUzYUNDSWNoanVfTzR5aEx6QURxelp0S3dIa3FjRmNHMFhuZnJsdVNXX3lqYkF0Z1hldHUzOXZ2RDN0VEZ3ajhDTmpaSWpNQW5HT09hZXJzUHJJbXNUYlNwR3JDbHpaZXVxUWE4VEYyX2tyNG05cFc4ck0tbVZrWjhqM1FLZXg3YXBjUGxZYjExLWJJMFM1TDZQNTBuWWhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "be60d3473f42",
+      "title": "Chickenpox cases ‘high’ across Island as school issues warning to parents - Jersey Evening Post",
+      "published": "2026-12-15T06:55:00+00:00",
+      "sources": [
+        {
+          "name": "Jersey Evening Post",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a66f208a0fac",
+      "title": "Lebrikizumab Shows Higher Ocular Event Reporting in Atopic Dermatitis Reports",
+      "published": "2026-12-15T06:18:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "849852f2e548",
+      "title": "The Cerebral Infarction Treatment Market is projected to grow at a 6.9% CAGR through 2030",
+      "published": "2026-12-15T05:16:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWtBc3VkRUhncTVUcDRRSW9lbFNzUDNQMG9Gbmt6azEzVkE1VHBGTWMtRWNWWEh0ZnQyaWpMa0R6ZlNFVUhZXzlTMHJDRjNKZ1lGUVJUQkRueUZHVFBId2FKSl9iYzk3MXR2WlZ0aUg2QmZ0T3JQeGRLT3ZVRGdqSWNyTGkyaUw2aEQ0MnY0OUV1dHpia1hleV9XdDNuQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dee698b4feb1",
+      "title": "Is Your COPD Treatment Working? How to Tell - Everyday Health",
+      "published": "2026-12-15T00:46:25+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d35cb81a5006",
+      "title": "Oral Azacitidine-Cedazuridine Matches Subcutaneous Azacitidine Exposure in MDS",
+      "published": "2026-12-14T20:36:06+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlAxeHFPYW5fcE9Ib3lVZWZGaTB3S1RXcjljVllsMUFQdm9XQzk5Y0FiSURmRzJNbTFRZm9kT0FqMTJqUUc3YVdhOEV4QVF0NW90WFVtLUxHVXFkOW5iTzhQdlRZbHJzSnVsemVxbzUzNlF5NUVkTnpQQ001VEtEN1VvTVU4Nk5oRUR3WUhQTGVITGQ3OUtwRGNRZXROVjk2dnJIX1Z0UVQ2cGU3UWx0NkstNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "azacitidine",
+          "name": "Azacitidine",
+          "slug": "azacitidine",
+          "url": "/drugs/azacitidine/"
+        }
+      ]
+    },
+    {
+      "id": "e7af9476b8d7",
+      "title": "Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia",
+      "published": "2026-12-14T20:26:25+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic myelogenous leukemia, bcr-abl1 positive",
+          "keyword": "chronic myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed5e5a913298",
+      "title": "Blood Pressure Medication May Miss Hidden Heart Risk",
+      "published": "2026-12-14T14:23:54+00:00",
+      "sources": [
+        {
+          "name": "StudyFinds",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "224a0ad95058",
+      "title": "Study: most finasteride-linked cerebral venous thrombosis cases in Japan occurred in men under 50 - Новости GxP",
+      "published": "2026-12-14T14:05:49+00:00",
+      "sources": [
+        {
+          "name": "Новости GxP",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcG4xX2RNaGJqZ0kyQnI4cFRFd3ZHMGtnc08tUC1XaEZZeC1uSnF5VlNUOUY2eVRjT0l5OUNnby1fRmhtTGRiYXpZNGJ5d0RURnRDY2VqYTVRLTFRQ2tPajNHSTQ1YXRVOVlXUTh1eW1kaTA1WllwSVpwMDZIUWVfcEZ1NmlWQVkxd1NuTmxWY2UydzUzMTE4M0dVLTd3cW9zWkpZN0piNzNvT2FucmJQcDFSU0xnUmJub2Zfb1pGNWxOS3hSRUlj0gHHAUFVX3lxTE1wbjFfZE1oYmpnSTJCcjhwVEV3dkcwa2dzTy1QLVdoRll4LW5KcXlWU1Q5RjZ5VGNPSXk5Q2dvLV9GaG1MZGJhelk0Ynl3RFRGdENjZWphNVEtMVFDa09qM0dJNDVhdFU5WVdROHV5bWRpMDVaWXBJWnAwNkhRZV9wRnU2aVZBWTF3U25ObFZjZTJ3NTMxMTgzR1UtN3dxb3NaSlk3SmI3M29PYW5yYlBwMVJTTGdSYm5vZl9vWkY1bE5LeFJFSWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "finasteride",
+          "name": "Finasteride",
+          "slug": "finasteride",
+          "url": "/drugs/finasteride/"
+        }
+      ]
+    },
+    {
+      "id": "3994a685d4b1",
+      "title": "Masahito de Hitachi, uncle of Japan’s emperor, enters with a cerebral infarction",
+      "published": "2026-12-14T13:59:21+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5d4f09504ab7",
+      "title": "Prince Hitachi hospitalized with cerebral infarction - The Japan Times",
+      "published": "2026-12-14T12:11:00+00:00",
+      "sources": [
+        {
+          "name": "The Japan Times",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "240d672f3fe3",
+      "title": "Mum's plea to parents after three doctors failed to spot daughter's blood cancer",
+      "published": "2026-12-14T10:14:40+00:00",
+      "sources": [
+        {
+          "name": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ff7ccafc30c1",
+      "title": "Japan's Prince Hitachi Hospitalized with Cerebral Infarction",
+      "published": "2026-12-14T08:59:09+00:00",
+      "sources": [
+        {
+          "name": "Nippon.com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuekdnNUNnMmNBSjkza0c3VE1QeTB6dnNXX1RXckt6NFZfMHBSTGRIUWE5YmNrenJiNnhFTmJUODVYUzhpMXUtQmtaS0l1bmUwRGdEMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "43663f4ef97b",
+      "title": "Age Explained Much of the Cerebral Infarction Gap Across Diabetes Clusters",
+      "published": "2026-12-14T08:09:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4ccb13baff84",
+      "title": "Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer",
+      "published": "2026-12-13T17:06:29+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colorectal cancer",
+          "keyword": "colon cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1ec70a022db6",
+      "title": "Chickenpox exposure in Saugeen-Maitland Hall - The Gazette • Western University's Newspaper",
+      "published": "2026-12-12T19:09:00+00:00",
+      "sources": [
+        {
+          "name": "The Gazette • Western University's Newspaper",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b0639301738",
+      "title": "72-year-old female with heart failure and fluid buildup, Rome GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-12T05:20:37+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211c2b9a8f1c",
+      "title": "Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly",
+      "published": "2026-12-11T20:00:07+00:00",
+      "sources": [
+        {
+          "name": "Physicians Weekly",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb3c1b6a541",
+      "title": "Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health",
+      "published": "2026-12-11T18:43:14+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e122db1d425d",
+      "title": "Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care",
+      "published": "2026-12-11T15:10:41+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "fits",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcb5ad32d774",
+      "title": "Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her \"bruised\" eye: \"I had conjunctivitis\" - jiji press",
+      "published": "2026-12-11T14:41:44+00:00",
+      "sources": [
+        {
+          "name": "jiji press",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "conjunctivitis",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e07de6eb63b",
+      "title": "Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star",
+      "published": "2026-12-11T14:16:13+00:00",
+      "sources": [
+        {
+          "name": "The Union Star",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae25f01f7106",
+      "title": "Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T12:56:20+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "686dfca638e8",
+      "title": "Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
+      "published": "2026-12-11T11:55:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67af5b1f0533",
+      "title": "Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis",
+      "published": "2026-12-11T08:05:01+00:00",
+      "sources": [
+        {
+          "name": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f9f988b3601",
+      "title": "Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today",
+      "published": "2026-12-11T00:38:54+00:00",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4dc04023056",
+      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
+      "published": "2026-12-10T18:20:56+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad4a9e8cf767",
+      "title": "Chickenpox cases confirmed at Georgia jail",
+      "published": "2026-12-10T17:54:02+00:00",
+      "sources": [
+        {
+          "name": "WSB-TV",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91ecf5c9688a",
+      "title": "Doctors warn of stroke risk after elections - Taipei Times",
+      "published": "2026-12-10T03:37:50+00:00",
+      "sources": [
+        {
+          "name": "Taipei Times",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a654ba4a5c4b",
+      "title": "Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress",
+      "published": "2026-12-09T18:00:01+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9e8f1cdd96bb",
+      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - The Des Moines Register",
+      "published": "2026-12-09T17:05:56+00:00",
+      "sources": [
+        {
+          "name": "The Des Moines Register",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b83e6b8cd115",
+      "title": "CIndU Treatment Selection: Omalizumab, Dupilumab, and BTK Inhibitor Options - Dermatology Times",
+      "published": "2026-12-09T13:07:13+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU5Ob215ampVWmNobjBpd0hjRnk2MWtwRlU4cGV6UjhtUFowOE5sRU5UU3lQdmtoU0NpZHBLN1FkM0RzQ1lhR2ZtQkxxLXY5LThFcmFDUXNfRURiS1pXZ09vX1hSMXRiVkhkRmI4dE5NWS1hQWdlLTlqZ19sWkNKSElrOGVLWS1sai1pMG10TW1ZZXh5NkRnTTlkbzhQeEtXZEF2dVNGLXZ1ZG1IRXFN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dupilumab",
+          "name": "Dupilumab",
+          "slug": "dupilumab",
+          "url": "/drugs/dupilumab/"
+        },
+        {
+          "type": "drug",
+          "keyword": "omalizumab",
+          "name": "Omalizumab",
+          "slug": "omalizumab",
+          "url": "/drugs/omalizumab/"
+        }
+      ]
+    },
+    {
+      "id": "aba88df97a29",
+      "title": "Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state",
+      "published": "2026-12-08T18:50:00+00:00",
+      "sources": [
+        {
+          "name": "EcoPortal.net",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3da283f800c5",
       "title": "Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health",
@@ -5107,25 +6308,6 @@
       ]
     },
     {
-      "id": "a654ba4a5c4b",
-      "title": "Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress",
-      "published": "2026-12-09T18:00:01+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f38a90f247ba",
       "title": "Kuwait’s Farwaniya Hospital earns international accreditation for eczema care - Times Kuwait",
       "published": "2026-12-09T17:52:59+00:00",
@@ -5618,31 +6800,6 @@
       ]
     },
     {
-      "id": "1ec70a022db6",
-      "title": "Chickenpox exposure in Saugeen-Maitland Hall - The Gazette • Western University's Newspaper",
-      "published": "2026-12-12T19:09:00+00:00",
-      "sources": [
-        {
-          "name": "The Gazette • Western University's Newspaper",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "be2256be64df",
       "title": "Exercise Helped Cut Heart Disease Risk By 50% — But Here’s The Catch",
       "published": "2026-12-12T17:53:01+00:00",
@@ -6049,56 +7206,6 @@
       ]
     },
     {
-      "id": "e4dc04023056",
-      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
-      "published": "2026-12-10T18:20:56+00:00",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad4a9e8cf767",
-      "title": "Chickenpox cases confirmed at Georgia jail",
-      "published": "2026-12-10T17:54:02+00:00",
-      "sources": [
-        {
-          "name": "WSB-TV",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6e8f09fded3f",
       "title": "Chronic Plaque Psoriasis Market Outlook 2036: Growth Trends,",
       "published": "2026-12-10T10:43:22+00:00",
@@ -6143,31 +7250,6 @@
               "slug": "acetazolamide",
               "name": "Acetazolamide",
               "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91ecf5c9688a",
-      "title": "Doctors warn of stroke risk after elections - Taipei Times",
-      "published": "2026-12-10T03:37:50+00:00",
-      "sources": [
-        {
-          "name": "Taipei Times",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTWZESGhWSW9DOHhnamZGeEtFVzdrTnhZU1hPR0w4bFlJcEtXMldLbTVJenl5X2RiczNsWFhmb2hrSVRlcmM5UzlhVzRSZFVhOHIzZlJ3b2xlUWl1bzQ0MVNkU1dBRnYySnpoY1VQR2VKd1p6OXVXRmln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
             }
           ]
         }
@@ -6220,33 +7302,6 @@
               "url": "/drugs/famciclovir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b83e6b8cd115",
-      "title": "CIndU Treatment Selection: Omalizumab, Dupilumab, and BTK Inhibitor Options - Dermatology Times",
-      "published": "2026-12-09T13:07:13+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU5Ob215ampVWmNobjBpd0hjRnk2MWtwRlU4cGV6UjhtUFowOE5sRU5UU3lQdmtoU0NpZHBLN1FkM0RzQ1lhR2ZtQkxxLXY5LThFcmFDUXNfRURiS1pXZ09vX1hSMXRiVkhkRmI4dE5NWS1hQWdlLTlqZ19sWkNKSElrOGVLWS1sai1pMG10TW1ZZXh5NkRnTTlkbzhQeEtXZEF2dVNGLXZ1ZG1IRXFN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "dupilumab",
-          "name": "Dupilumab",
-          "slug": "dupilumab",
-          "url": "/drugs/dupilumab/"
-        },
-        {
-          "type": "drug",
-          "keyword": "omalizumab",
-          "name": "Omalizumab",
-          "slug": "omalizumab",
-          "url": "/drugs/omalizumab/"
         }
       ]
     },
@@ -7608,31 +8663,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e07de6eb63b",
-      "title": "Wilt Chamberlain Cause of Death: Congestive Heart Failure at 63 - The Union Star",
-      "published": "2026-12-11T14:16:13+00:00",
-      "sources": [
-        {
-          "name": "The Union Star",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS1yLWZ3YnBsNDRXUHB2RDJoNDNtaDVnck9TSzhWU2thSm5pbEpGZGItdmQxNEo3OENpQlJQcHVCRU1maUZBanczSDdpeVRRUlNPVWZnUmRUcnhtYmQySUJnTkwxUmlqeHlIbVlxOHg0aGlqeEg5elhMazV5VVFfMERHN1NXQlpadDhUM013Z3B3NFNGNlBr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "congestive heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -9555,91 +10585,6 @@
       ]
     },
     {
-      "id": "fcb5ad32d774",
-      "title": "Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her \"bruised\" eye: \"I had conjunctivitis\" - jiji press",
-      "published": "2026-12-11T14:42:01+00:00",
-      "sources": [
-        {
-          "name": "jiji press",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "conjunctivitis",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "686dfca638e8",
-      "title": "Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
-      "published": "2026-12-11T11:55:57+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "congestive heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a0f64b364784",
       "title": "Can a Simple Notification Letter Prevent Heart Disease?",
       "published": "2026-12-11T08:29:05+00:00",
@@ -9655,52 +10600,6 @@
           "name": "coronary artery disease",
           "keyword": "heart disease",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "67af5b1f0533",
-      "title": "Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis",
-      "published": "2026-12-11T08:21:41+00:00",
-      "sources": [
-        {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
         }
       ]
     },
@@ -9724,52 +10623,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4f9f988b3601",
-      "title": "Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today",
-      "published": "2026-12-11T00:38:54+00:00",
-      "sources": [
-        {
-          "name": "DocWireNews",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
             }
           ]
         }
@@ -10067,31 +10920,6 @@
               "slug": "natalizumab",
               "name": "Natalizumab",
               "url": "/drugs/natalizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aba88df97a29",
-      "title": "Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state",
-      "published": "2026-12-08T18:50:00+00:00",
-      "sources": [
-        {
-          "name": "EcoPortal.net",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "warts",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
             }
           ]
         }

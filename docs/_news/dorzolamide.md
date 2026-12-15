@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [72-year-old female with heart failure and fluid buildup, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
+
+---
 
 ### [Ultraprocessed food consumption associated with risk of heart failure, study finds](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRVjdXX0p4Y3lYbUlLZVJrdmVqUmNZZmpRc2x4UXlfX091aUhtU1hUd0gwWUVocGpoOFNadHZ2cXVMdTBRT25lZ1J4YUNYNmZTaVJ5WEdvMy1W?oc=5)
 
@@ -58,6 +68,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYkJRV
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+---
+
+### [Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">fits</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
 
 ---
 

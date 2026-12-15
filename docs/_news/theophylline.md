@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>28 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (32)
+
+### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication; “COPD” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
+
+### [COPD Survey Finds Patients Prioritize Cardiovascular Risk and Night Symptoms](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0tlVXdDWHJvTW1aVzNHcTJuQ3lZeFF0aHM4V0x2cFFIdFB4MjlEVUlrZk5GYnRETEtTRUJBemhPT3ZtMGxHZG01ZVV3cmRCeUEzZnJrVHk0UnlDZ3ZiaHkweTVYclphNUtiV2hZbHpiZ2d5VUw5RUItMVdrdVRlTXVwSjh6OHp0UDdVcDN3ZVhTemVzYUp2a3o4YlJqci1uMmd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0tlVXdDWHJvTW1aVzNHcTJuQ3lZeFF0aHM4V0x2cFFIdFB4MjlEVUlrZk5GYnRETEtTRUJBemhPT3ZtMGxHZG01ZVV3cmRCeUEzZnJrVHk0UnlDZ3ZiaHkweTVYclphNUtiV2hZbHpiZ2d5VUw5RUItMVdrdVRlTXVwSjh6OHp0UDdVcDN3ZVhTemVzYUp2a3o4YlJqci1uMmd3?oc=5)
+
+---
+
+### [COPD Review Finds Small Weight Gains, Uncertain Walking Benefit](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0N5blFHemZQak1rMXlvcXRFT2lDRzRTaF9sUU1Ca3dOWXk0X09idm9FdTRxd3VNTXRiRFhPbE9sNndpcnZ3V0hQZDdaZGFIMW04Sl9YNlNUV3U5UzJYS1FRQTdKSzFkZENhaWxVZEd1dlJDVEJTR01yRm04UXA1Y1ZuWERtRUZWT3M0dGxmbi0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0N5blFHemZQak1rMXlvcXRFT2lDRzRTaF9sUU1Ca3dOWXk0X09idm9FdTRxd3VNTXRiRFhPbE9sNndpcnZ3V0hQZDdaZGFIMW04Sl9YNlNUV3U5UzJYS1FRQTdKSzFkZENhaWxVZEd1dlJDVEJTR01yRm04UXA1Y1ZuWERtRUZWT3M0dGxmbi0?oc=5)
+
+---
+
+### [Is Your COPD Treatment Working? How to Tell - Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5)
+
+---
 
 ### [REVEALED: Biggest risk factor for people with asthma - The West Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXV0aGk0ZXVFY2VKUkdPc3pBS1hjTGd2OWIycThTSXRCRExocWp3MGxmR3B1X3lKT1NjNFljZFd4djh2a2diMWZtVUxGRWxrcUNTNXp0dFpxZFYxcEFQeHpvNEVqS0VNRzg3T1l5U2tabGk4XzRHblA4N0NqczdHQi1KeE1ZY255M0FiQXhURXVubTRSb0tkd3dTQlliQUtFNkdVT1RsZnE0YzhhOGJxaWVrYVNUNm9ITXlxWkJpTEVfeFNzQnZ0SUNZY1VGTXhtV3JsdlRla1FzR3pXMHdVM0ZuVGRFYlYtSENPcg?oc=5)
 

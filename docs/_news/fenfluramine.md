@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Fenfluramine?">
-<strong>Fenfluramine</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
+<strong>Fenfluramine</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Fenfluramine with the latest
 <p><a href="{{ '/drugs/fenfluramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Obesity Paradox in Patients Undergoing Percutaneous Coronary Intervention: A Single-Centre Service Evaluation](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0hqSUlIc2k0alNHV1Fud1JvRVZpaFBUZE1iQ1lMT2NQbmp6Y25YM1M0T3hzOVNEQm5UeDg1Ml8tVzlrZGtyZy1iTVpFdnRfdll2X01NN0FNUHhXOTNqb3RxSDdzZjlRYWVXN1NvbTEzWWk1a2xCSERkcm5UbVRROGc5czU2cHpvT2RzVGJBYnJGZ05sajE2dDBRdkpnTDFEQjRKVlpTNkJ6dUtwZHl3c0xXRmRpMHdVMm1zbVJyZzB1Vl96dmZkQldlWXBmeEFzMkhoanVLX2ZMaHBFRG02ZA?oc=5)
 
@@ -135,6 +135,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3NEN
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md3duZFFjVGF5dUtBQlQyWVFPX3Jqb0lZSjJrT1lMT2k1Z1E3SFBZRi1pUXFYQ0hGbThqWDJ1RzkyMXFGQzRFSS1MM3lFTzZWVlZQdkJ2S3JsV2x2UFJsRGRYM3lkZE9IUWV1MVhR0gFmQVVfeXFMUE5Sekp5c0hxUHFlVV84YkhhdTVUOWpCbXJ5R2xfN3dqb3RDVWxMbzF0aFlWZTM2bmtvd1lNa09mSlVwXzVQTG1GM0JsTm9NRkg2SS05UGlMTFNUTnE1dkwzNXg4ZVZ3?oc=5)
+
+---
+
+### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
 
 ---
 

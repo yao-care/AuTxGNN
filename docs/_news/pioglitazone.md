@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
 
@@ -60,6 +60,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0Zk
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [Age Explained Much of the Cerebral Infarction Gap Across Diabetes Clusters](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cerebral infarction</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
 
 ---
 

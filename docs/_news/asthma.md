@@ -3,7 +3,7 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 2 articles, 2 related drugs."
+description: "Health news about asthma. 3 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
+
+---
 
 ### [REVEALED: Biggest risk factor for people with asthma - The West Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXV0aGk0ZXVFY2VKUkdPc3pBS1hjTGd2OWIycThTSXRCRExocWp3MGxmR3B1X3lKT1NjNFljZFd4djh2a2diMWZtVUxGRWxrcUNTNXp0dFpxZFYxcEFQeHpvNEVqS0VNRzg3T1l5U2tabGk4XzRHblA4N0NqczdHQi1KeE1ZY255M0FiQXhURXVubTRSb0tkd3dTQlliQUtFNkdVT1RsZnE0YzhhOGJxaWVrYVNUNm9ITXlxWkJpTEVfeFNzQnZ0SUNZY1VGTXhtV3JsdlRla1FzR3pXMHdVM0ZuVGRFYlYtSENPcg?oc=5)
 

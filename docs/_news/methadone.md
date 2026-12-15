@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methadone. 7 predicted indications."
 permalink: /news/methadone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Methadone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,33 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <li>headache disorder</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [How to tell if you have Covid, the flu or a common cold according to experts - NW Mail](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERWhWVTQ4Q01tQklHNEJzVkM1ak5wSzVaVFltWmRMUnhZVWtodW9SOVZISDJyTmJ5Sk9salRFenpRajZwRWxmT1U4UkE2QW82RU9fVGw1bGp4eXlWa3dvOGl0UWhtZ3dwemhFOXdRbHdKNWhPM3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [NW Mail](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERWhWVTQ4Q01tQklHNEJzVkM1ak5wSzVaVFltWmRMUnhZVWtodW9SOVZISDJyTmJ5Sk9salRFenpRajZwRWxmT1U4UkE2QW82RU9fVGw1bGp4eXlWa3dvOGl0UWhtZ3dwemhFOXdRbHdKNWhPM3c?oc=5)
+
+---
+
+### [Is the Mystery Virus Going Around Just a Common Cold? Here Is What Doctors Say](https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTTF3dTUwdGN5SnNHcUdCRkR0VndsVzZNVllYT3pNZEthOVRGd0ZTdDJrcEQyUm5sS2U4d21HZ2VuSVlTSEVOd0xpZFRvR0RGQ0RRSmpLUFVzTnRlTWVwQUw1VHc2aVZCa04xS0Zn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [NCHStats](https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTTF3dTUwdGN5SnNHcUdCRkR0VndsVzZNVllYT3pNZEthOVRGd0ZTdDJrcEQyUm5sS2U4d21HZ2VuSVlTSEVOd0xpZFRvR0RGQ0RRSmpLUFVzTnRlTWVwQUw1VHc2aVZCa04xS0Zn?oc=5)
+
+---
 
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 

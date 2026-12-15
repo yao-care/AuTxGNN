@@ -3,9 +3,9 @@ layout: default
 title: "bleeding gums (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleeding gums (chronic gingivitis). 9 articles, 1 related drugs."
+description: "Health news about bleeding gums (chronic gingivitis). 10 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # bleeding gums (chronic gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about bleeding gums (chronic gingivitis)?">
-<strong>bleeding gums (chronic gingivitis)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>bleeding gums (chronic gingivitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bleeding gums” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
 
@@ -53,6 +53,14 @@ Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0
 2026-12-10
 
 Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - The Des Moines Register](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5)
+
+2026-12-09
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5)
 
 ---
 
