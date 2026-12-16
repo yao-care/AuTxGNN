@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Ascentage Pharma reports 100% remission in pediatric leukemia study](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5)
 
@@ -88,6 +88,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQ
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
+
+---
+
+### [Brief Discontinuation of Methotrexate Beneficial After Recombinant Zoster Vaccine in RA - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGZ5UDhYX2pTRmIwdVczSzlwd012S1lqTXV3alNjblR5SEVZOWVRaEZXTjl6OHY3UGFrTXYzcTZOUGlwYWwzNENEZG8xblNXX2ZWYnVZMkdfcjFiVnNRTFc1VHVZV1JwY19LT0FRNEIyU3drMWRkVHBkQlNSRkxtdEF1aU1FQnNTMnlMbmJxQ05wdmQ5cTZYbFh6SUtqOEVUdEJRdTBjRWFOdjhoVWVUNUQwZW5Hdkl3Z19mbTR0ZFp4S0FVUlVmaWl4WjNUclE?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Methotrexate</span>
+
+<span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGZ5UDhYX2pTRmIwdVczSzlwd012S1lqTXV3alNjblR5SEVZOWVRaEZXTjl6OHY3UGFrTXYzcTZOUGlwYWwzNENEZG8xblNXX2ZWYnVZMkdfcjFiVnNRTFc1VHVZV1JwY19LT0FRNEIyU3drMWRkVHBkQlNSRkxtdEF1aU1FQnNTMnlMbmJxQ05wdmQ5cTZYbFh6SUtqOEVUdEJRdTBjRWFOdjhoVWVUNUQwZW5Hdkl3Z19mbTR0ZFp4S0FVUlVmaWl4WjNUclE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Blood Pressure Medication May Miss Hidden Heart Risk](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5)
 
@@ -56,6 +56,16 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOU
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

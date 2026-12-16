@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propantheline. 1 predicted indications."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Propantheline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Propantheline?">
-<strong>Propantheline</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Propantheline</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Propantheline with the lates
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Biologics Market: Progress in Biologic](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+---
 
 ### [Anxiety Independently Linked to Irritable Bowel Syndrome in Jordanian Clinic Study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnVTdkRZb1ZZYUc4ME13SlV2QXBpYmE4bEs1RmxmbVI3UFpUQVZwbFlDNE5tR05oVjl4eEJXVWcyc0JFM3hJcUZ3T183TjJLbzlobnVodkZQS0JFNmExeXI3NkF4RXRjOGlXOVI4OEg4LVdvWHVyanNFbnFMNzFHM2FfRGtWaXpsUjJ5SWxfMGtIQ0J1cnNMR2h4UmFWOV9CQk9ucFh2UEptSFE?oc=5)
 

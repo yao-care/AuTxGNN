@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Biologics Market: Progress in Biologic](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+---
 
 ### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
 

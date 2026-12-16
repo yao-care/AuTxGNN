@@ -3,7 +3,7 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 30 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 32 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (30)
+## Related News (32)
 
 ### [How to Lower Risk of Heart Disease in Women - Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB
 2026-12-14
 
 Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
+
+---
+
+### [Transcatheter heart valve replacement saves 73-year-old man with severe heart disease.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
 
 ---
 
@@ -125,6 +133,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVA
 2026-12-11
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
+
+---
+
+### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+2026-12-11
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 18 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 21 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [WorkTech project RELIEF: early detection of foot ulcers reduces burden of care for people with diabetes - Medical Delta](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaE1HX080Z1JhOGg5d1JWaFV3enNjT05ZSjYzTDc1dG5meXdoZ2ZpMVhWWTJLWUNXYVctSFp5RGF1SmRJUjBlY09JUkRtQ0dEWEtWNmwyZ1BCQ2VxcE1SSURpelpiRXlRcVlUSWxhN01zVEJQV2h1TmtQZFduSHBobXZ5MDVsakRYdnJuTHhzZTZMd3dMQ3VkSE1rVm0yLS1ndVpMdTRkNE5fb05jWjVORjJ1c0c2ZXczemxjSUtIZUlZMDk0NE1iX01NaTVsRV9hSTJaYQ?oc=5)
+
+2026-12-15
+
+Source: [Medical Delta](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaE1HX080Z1JhOGg5d1JWaFV3enNjT05ZSjYzTDc1dG5meXdoZ2ZpMVhWWTJLWUNXYVctSFp5RGF1SmRJUjBlY09JUkRtQ0dEWEtWNmwyZ1BCQ2VxcE1SSURpelpiRXlRcVlUSWxhN01zVEJQV2h1TmtQZFduSHBobXZ5MDVsakRYdnJuTHhzZTZMd3dMQ3VkSE1rVm0yLS1ndVpMdTRkNE5fb05jWjVORjJ1c0c2ZXczemxjSUtIZUlZMDk0NE1iX01NaTVsRV9hSTJaYQ?oc=5)
+
+---
+
+### [COLEC12 linked to shared vascular and neural diabetes risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
+
+---
 
 ### [Smoking Raises Type 2 Diabetes Risk and Damages the Pancreas More Than Alcohol, Internist Says](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0ZkN3VzdFZiVVBoWXVjYS1qUi1QUUc0c3Zad3lXSXZnOTlhRzBiYmo0WGdHSmpJUkcwSlctZ0lfeXFIX0stRWkwWmFfQ1FKakVMZnExZXROOG9HeUpzaEtSV0tBQmliOWZpS19TSXRMaTBxalFpVFgzRWhyb1lEQS0yZm5UaF9Xd1E?oc=5)
 
@@ -46,6 +62,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0Zk
 2026-12-14
 
 Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [Association Between Hypovitaminosis D and Poor Glycemic Control in Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnREQybE96Xy1FTHBDZVE4MWpmVmc0SmFvbEpaNlVvQ0ZrUWJONG5fWFg1SENtVnJCcHhJbjNQQ25lc0R0dnFpby1ORDlES2JWX0VRT3FHaC01cE9RS3pnLUs3cmQwME1BNEpHdlhCZjJXSGU3WmlpN19JSzg3Q3hRd1ZDQ2F1Tm8xVGlZOVdrTkFaSmM0dlI3VHhlb1dBRGxiT0tfR1lNRUhERmVmQllId01qRE9KS0R4UW9JVkhYdnZwN3JaWW0tc2xFMC1vUXdfcnlrVi1sRld0LW91V1hFTjZrcUVBXzk5WGZRUGpERC11S1dzYXdNZVpYSy1F?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnREQybE96Xy1FTHBDZVE4MWpmVmc0SmFvbEpaNlVvQ0ZrUWJONG5fWFg1SENtVnJCcHhJbjNQQ25lc0R0dnFpby1ORDlES2JWX0VRT3FHaC01cE9RS3pnLUs3cmQwME1BNEpHdlhCZjJXSGU3WmlpN19JSzg3Q3hRd1ZDQ2F1Tm8xVGlZOVdrTkFaSmM0dlI3VHhlb1dBRGxiT0tfR1lNRUhERmVmQllId01qRE9KS0R4UW9JVkhYdnZwN3JaWW0tc2xFMC1vUXdfcnlrVi1sRld0LW91V1hFTjZrcUVBXzk5WGZRUGpERC11S1dzYXdNZVpYSy1F?oc=5)
 
 ---
 

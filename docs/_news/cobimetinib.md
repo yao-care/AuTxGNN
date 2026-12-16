@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cobimetinib. 9 predicted indications."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Cobimetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Here’s How PCPs Can Spot Acral Melanoma](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
+
+---
 
 ### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
 

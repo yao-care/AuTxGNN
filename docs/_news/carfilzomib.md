@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Here’s How PCPs Can Spot Acral Melanoma](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
+
+---
 
 ### [Lula undergoes skin cancer surgery as Bolsonaro returns to house arrest - NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2c9IBvAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2cw?oc=5)
 

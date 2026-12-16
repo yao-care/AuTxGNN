@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 2 articles, 5 related drugs."
+description: "Health news about thrush (candidiasis). 3 articles, 5 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
 
 ### [A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU5JaG1IVmNxbUh6cXp5bVJfMjhTUGNIVlBaUFZCQjN6eF9ibnlvY2M1TTFlVlc1U0M3SmowR0RGRXBVVndQNzZWUUhYUUtUV2p2RXFVd1ROMWMxNXhITllmdG9NZEhfLVBKc0hGOGxDMjZXSG1ndlFfQlFBU2pFNEM2aVpVU0RqWXZDR1ZrOENpLVBt?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 6 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 8 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Biologics Market: Progress in Biologic](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+---
 
 ### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "warts (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 1 articles, 1 related drugs."
+description: "Health news about warts (common wart). 9 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # warts (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>warts (common wart)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (1)
+## Related News (9)
+
+### ["Accept Him for His Warts or Lose Him!": Defending Dan Campbell's 4th-Down Aggression!](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+2026-12-16
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+---
+
+### [Potato industry developing new wart-resistant varieties to safeguard against disease](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWkVfUE92WGZiQ1h6MkNjWUVsZDRiaFVBN3FtMks0TDN0LUNDZ3FPUHV2cDNzYWtsM1d2UXJuU3lkUEczV2djd1FncTFuS2c3M0tZdlpueWRnZw?oc=5)
+
+2026-12-16
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWkVfUE92WGZiQ1h6MkNjWUVsZDRiaFVBN3FtMks0TDN0LUNDZ3FPUHV2cDNzYWtsM1d2UXJuU3lkUEczV2djd1FncTFuS2c3M0tZdlpueWRnZw?oc=5)
+
+---
+
+### [Dutch fields see growing ban in wake of wart disease - Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+2026-12-16
+
+Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+---
+
+### [Convert 100 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+2026-12-16
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+---
+
+### [Ravens' 'warts' came to light in Jesse Minter's first year - Yahoo Sports](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUVXWW50MUlhRlVQTjRoUkxTMXUzM0VFeFRwQ2ZCbnV1QUZUSkxqUkhxZGFKbHVSck1NZ19hVmt3T0JGZElfa2ZPVEMtSDFQVVZRSTl6X1VSV2pMX3RaRl94RDhROFAyZU0zRnEyTjlNeEhMSFdxajRfLUR5Z1k5QVZCaHhhWkVDdkdfVjVfNlRXMl9TWHYzZ1RpSm1PRXBYOFE?oc=5)
+
+2026-12-15
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUVXWW50MUlhRlVQTjRoUkxTMXUzM0VFeFRwQ2ZCbnV1QUZUSkxqUkhxZGFKbHVSck1NZ19hVmt3T0JGZElfa2ZPVEMtSDFQVVZRSTl6X1VSV2pMX3RaRl94RDhROFAyZU0zRnEyTjlNeEhMSFdxajRfLUR5Z1k5QVZCaHhhWkVDdkdfVjVfNlRXMl9TWHYzZ1RpSm1PRXBYOFE?oc=5)
+
+---
+
+### [Why Touching a Toad Cannot Actually Give You Warts, According to Doctors - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSlR4elRfblBkMmxrMmRRY0c3UUR6M0pNVzVWeTVFUGtNNWdjQjVnTGpCMmpzbFBVVXVJakdGYU5mR3U4M2RVSkVvaUdmYjZkYTZkc21kSnczaE1zMk5wYm1oSW1tMno0RW5mNGNBU3djcTBTVUJ0Vi1qNHZhS093QU5GdjViTUVjNEtTemRNMjFWcGJvcXpCaVExTGFveEpqdkMxTlFKQm9CRGlKekFhQXFHNVZscFRKdzJwRlo0M1lMa0NtZTlETkZFQl9nOUk?oc=5)
+
+2026-12-15
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSlR4elRfblBkMmxrMmRRY0c3UUR6M0pNVzVWeTVFUGtNNWdjQjVnTGpCMmpzbFBVVXVJakdGYU5mR3U4M2RVSkVvaUdmYjZkYTZkc21kSnczaE1zMk5wYm1oSW1tMno0RW5mNGNBU3djcTBTVUJ0Vi1qNHZhS093QU5GdjViTUVjNEtTemRNMjFWcGJvcXpCaVExTGFveEpqdkMxTlFKQm9CRGlKekFhQXFHNVZscFRKdzJwRlo0M1lMa0NtZTlETkZFQl9nOUk?oc=5)
+
+---
+
+### [Why It’s Important to Stay Vigilant When Dealing With Potato Wart - Growing Produce](https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRSNTlWWTRKLUhUVTlWYWJmbEkwSE5FdDdyZ3g3YjV3YTNpMVJHcHluZWNLQkZzRllQaFZxWjRMU2pmRTBac3dITndKY1Npdll6N3h5dFJQYXFpYWNMTmdpZUtTTzhJWl91X2xUV1FqcTdnM2Yyc2x1RkFVYm4wYjlMbjcxTjUyYko2TjFGUW53em5YMTg4SFNuNHBlc3lhcGhSakpsUFVKZXFINjJobFhjQ1M0QmM?oc=5)
+
+2026-12-14
+
+Source: [Growing Produce](https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRSNTlWWTRKLUhUVTlWYWJmbEkwSE5FdDdyZ3g3YjV3YTNpMVJHcHluZWNLQkZzRllQaFZxWjRMU2pmRTBac3dITndKY1Npdll6N3h5dFJQYXFpYWNMTmdpZUtTTzhJWl91X2xUV1FqcTdnM2Yyc2x1RkFVYm4wYjlMbjcxTjUyYko2TjFGUW53em5YMTg4SFNuNHBlc3lhcGhSakpsUFVKZXFINjJobFhjQ1M0QmM?oc=5)
+
+---
+
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
+
+2026-12-11
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
+
+---
 
 ### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
 
