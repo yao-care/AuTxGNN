@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 16 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 20 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Fighting for breath: Australia’s first major long-term COPD study launches in South Australia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMW42c3FqUzBacDk0ZWx2M1ltV0dWb0xFNmRoeXdDNzdrQkpTRHhNUWZEYWtab0NjZGh2SFZ3dEpQa09fXzBpTEpYZ1lvTFlFWWJsUXdhTlBTRGRkUlZnZlV6VlRPMEQ2eU40eFhPSWljc3N3ZjhDZ0JzLUljbEJoLVdpTGJtamxidVVnUVd0SDlxSkpISEdJN29zYjRST1pCb2FDMTBmbE1SaGQ4TENUVV9ZZC1PRW9pRHlhbFNlcTh5MnVpOEVVWFRuYTZkYnlVMkVISEVacVhacm5ZV3c?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMW42c3FqUzBacDk0ZWx2M1ltV0dWb0xFNmRoeXdDNzdrQkpTRHhNUWZEYWtab0NjZGh2SFZ3dEpQa09fXzBpTEpYZ1lvTFlFWWJsUXdhTlBTRGRkUlZnZlV6VlRPMEQ2eU40eFhPSWljc3N3ZjhDZ0JzLUljbEJoLVdpTGJtamxidVVnUVd0SDlxSkpISEdJN29zYjRST1pCb2FDMTBmbE1SaGQ4TENUVV9ZZC1PRW9pRHlhbFNlcTh5MnVpOEVVWFRuYTZkYnlVMkVISEVacVhacm5ZV3c?oc=5)
+
+---
+
+### [Australia Launches Long-term COPD Study - Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+2026-12-15
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+---
+
+### [Blood KRT8 and TIMP3 Levels Were Higher in COPD Patients With Bullae](https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBfRzNTbV96dEdNMHhtNlFsMTJHUFZNT3VOMkRadDJuSGV4eE9HR293MGZhMDFXUzEta3ZqMTd3QWZQX0ZhRTcyOUk4THJYSFlNdm1KcTFuU0hpZUZsZlRzU196YTNJVG9mZVFzbTEtWDUxYVpPdjZ6b3NMYU9wYmxzakJiY0R6X1lzSWdhbU5LVnlnMkFqcQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBfRzNTbV96dEdNMHhtNlFsMTJHUFZNT3VOMkRadDJuSGV4eE9HR293MGZhMDFXUzEta3ZqMTd3QWZQX0ZhRTcyOUk4THJYSFlNdm1KcTFuU0hpZUZsZlRzU196YTNJVG9mZVFzbTEtWDUxYVpPdjZ6b3NMYU9wYmxzakJiY0R6X1lzSWdhbU5LVnlnMkFqcQ?oc=5)
+
+---
+
+### [Chronic obstructive pulmonary disease: A burden on the healthcare system and society.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhTb2NVb0haaDFtOVRFVGR5aWp4NWhFNnBCV3I4aHVkWU1jdXpCTzZHX2hucHpBQTRpclZva25VZ2JjSzlVNk12bkZTcVEyV3hOczFWczE1Qlk4QVZJaTdPWGJMZDFVMlFBcTlJb1ItVVQwQ2ZqazRXWGctNnRWYzc3VFVXOS0tbGFEdnVSUng3RzZjc1Y4OA?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhTb2NVb0haaDFtOVRFVGR5aWp4NWhFNnBCV3I4aHVkWU1jdXpCTzZHX2hucHpBQTRpclZva25VZ2JjSzlVNk12bkZTcVEyV3hOczFWczE1Qlk4QVZJaTdPWGJMZDFVMlFBcTlJb1ItVVQwQ2ZqazRXWGctNnRWYzc3VFVXOS0tbGFEdnVSUng3RzZjc1Y4OA?oc=5)
+
+---
 
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 

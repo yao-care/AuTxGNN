@@ -3,9 +3,9 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 23 articles, 7 related drugs."
+description: "Health news about blood pressure (hypertension). 24 articles, 7 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>23 news articles</strong> and 7 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>24 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Blood Pressure Medication May Miss Hidden Heart Risk](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5)
 
@@ -59,6 +59,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cU
 2026-12-12
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
+
+---
+
+### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
+
+2026-12-11
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
 
 ---
 

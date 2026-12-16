@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 25 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 30 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (25)
+## Related News (30)
+
+### [How to Lower Risk of Heart Disease in Women - Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
+
+2026-12-16
+
+Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
+
+---
+
+### [A simple five-minute ultrasound could reveal hidden heart disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+2026-12-15
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+---
+
+### [The Great American Heart Disease Paradox: What Are We Missing? - The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
+
+2026-12-14
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
+
+---
 
 ### [Skip the wine, lift weights: new heart disease prevention guidelines challenge old beliefs](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
 
@@ -56,6 +80,14 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3
 
 ---
 
+### [Natural Food Dyes Linked to Higher Risk of Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5)
+
+2026-12-12
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5)
+
+---
+
 ### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
 
 2026-12-12
@@ -69,6 +101,14 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 2026-12-12
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
+
+---
+
+### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
+
+2026-12-11
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
 
 ---
 

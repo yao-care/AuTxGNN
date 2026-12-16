@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Minoxidil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Blood Pressure Medication May Miss Hidden Heart Risk](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5)
 
@@ -81,6 +81,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRm
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+---
+
+### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
 
 ---
 

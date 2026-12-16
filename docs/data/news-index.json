@@ -1,7 +1,146 @@
 {
-  "generated": "2026-12-15T14:02:33.194292+00:00",
-  "count": 876,
+  "generated": "2026-12-16T08:41:05.384094+00:00",
+  "count": 888,
   "news": [
+    {
+      "id": "661fc990b752",
+      "title": "Fighting for breath: Australia’s first major long-term COPD study launches in South Australia",
+      "published": "2026-12-16T07:46:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMW42c3FqUzBacDk0ZWx2M1ltV0dWb0xFNmRoeXdDNzdrQkpTRHhNUWZEYWtab0NjZGh2SFZ3dEpQa09fXzBpTEpYZ1lvTFlFWWJsUXdhTlBTRGRkUlZnZlV6VlRPMEQ2eU40eFhPSWljc3N3ZjhDZ0JzLUljbEJoLVdpTGJtamxidVVnUVd0SDlxSkpISEdJN29zYjRST1pCb2FDMTBmbE1SaGQ4TENUVV9ZZC1PRW9pRHlhbFNlcTh5MnVpOEVVWFRuYTZkYnlVMkVISEVacVhacm5ZV3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c7cc2a9f10e7",
+      "title": "How to Lower Risk of Heart Disease in Women - Mass General Brigham",
+      "published": "2026-12-16T06:02:51+00:00",
+      "sources": [
+        {
+          "name": "Mass General Brigham",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "35212969cfe3",
+      "title": "Australia Launches Long-term COPD Study - Respiratory Therapy",
+      "published": "2026-12-15T22:51:44+00:00",
+      "sources": [
+        {
+          "name": "Respiratory Therapy",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d925df594246",
+      "title": "Blood KRT8 and TIMP3 Levels Were Higher in COPD Patients With Bullae",
+      "published": "2026-12-15T18:22:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBfRzNTbV96dEdNMHhtNlFsMTJHUFZNT3VOMkRadDJuSGV4eE9HR293MGZhMDFXUzEta3ZqMTd3QWZQX0ZhRTcyOUk4THJYSFlNdm1KcTFuU0hpZUZsZlRzU196YTNJVG9mZVFzbTEtWDUxYVpPdjZ6b3NMYU9wYmxzakJiY0R6X1lzSWdhbU5LVnlnMkFqcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e2ad4505e86e",
+      "title": "Chronic obstructive pulmonary disease: A burden on the healthcare system and society.",
+      "published": "2026-12-15T14:39:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhTb2NVb0haaDFtOVRFVGR5aWp4NWhFNnBCV3I4aHVkWU1jdXpCTzZHX2hucHpBQTRpclZva25VZ2JjSzlVNk12bkZTcVEyV3hOczFWczE1Qlk4QVZJaTdPWGJMZDFVMlFBcTlJb1ItVVQwQ2ZqazRXWGctNnRWYzc3VFVXOS0tbGFEdnVSUng3RzZjc1Y4OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0f3c7ca70e86",
+      "title": "Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE",
+      "published": "2026-12-15T14:32:28+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bd7c5fbbbc3",
+      "title": "Ascentage Pharma reports 100% remission in pediatric leukemia study",
+      "published": "2026-12-15T13:03:00+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "1ad95832ce03",
       "title": "Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية",
@@ -24,6 +163,25 @@
               "url": "/drugs/famciclovir/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "a42b873e15c2",
+      "title": "A simple five-minute ultrasound could reveal hidden heart disease - Science Daily",
+      "published": "2026-12-15T12:19:17+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
         }
       ]
     },
@@ -53,66 +211,6 @@
       ]
     },
     {
-      "id": "5db2718104cc",
-      "title": "How to tell if you have Covid, the flu or a common cold according to experts - NW Mail",
-      "published": "2026-12-15T09:29:48+00:00",
-      "sources": [
-        {
-          "name": "NW Mail",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERWhWVTQ4Q01tQklHNEJzVkM1ak5wSzVaVFltWmRMUnhZVWtodW9SOVZISDJyTmJ5Sk9salRFenpRajZwRWxmT1U4UkE2QW82RU9fVGw1bGp4eXlWa3dvOGl0UWhtZ3dwemhFOXdRbHdKNWhPM3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "common cold",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7d6d18406a8e",
-      "title": "Is the Mystery Virus Going Around Just a Common Cold? Here Is What Doctors Say",
-      "published": "2026-12-15T09:26:52+00:00",
-      "sources": [
-        {
-          "name": "NCHStats",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTTF3dTUwdGN5SnNHcUdCRkR0VndsVzZNVllYT3pNZEthOVRGd0ZTdDJrcEQyUm5sS2U4d21HZ2VuSVlTSEVOd0xpZFRvR0RGQ0RRSmpLUFVzTnRlTWVwQUw1VHc2aVZCa04xS0Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "common cold",
-          "related_drugs": [
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c74544ea258d",
       "title": "COPD Survey Finds Patients Prioritize Cardiovascular Risk and Night Symptoms",
       "published": "2026-12-15T08:33:52+00:00",
@@ -127,25 +225,6 @@
           "type": "indication",
           "name": "chronic obstructive pulmonary disease",
           "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "33382c1ec67e",
-      "title": "Ascentage Pharma reports 100% remission in pediatric leukemia study",
-      "published": "2026-12-15T08:15:04+00:00",
-      "sources": [
-        {
-          "name": "grafa.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
           "related_drugs": []
         }
       ]
@@ -264,25 +343,6 @@
       ]
     },
     {
-      "id": "8881a81097d9",
-      "title": "mNUTRIC Score Linked to Feeding Failure and Infection After Massive Cerebral Infarction",
-      "published": "2026-12-15T07:23:51+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWVRVlJRbUFLRTFnYzB1Nnd5bTUzYUNDSWNoanVfTzR5aEx6QURxelp0S3dIa3FjRmNHMFhuZnJsdVNXX3lqYkF0Z1hldHUzOXZ2RDN0VEZ3ajhDTmpaSWpNQW5HT09hZXJzUHJJbXNUYlNwR3JDbHpaZXVxUWE4VEYyX2tyNG05cFc4ck0tbVZrWjhqM1FLZXg3YXBjUGxZYjExLWJJMFM1TDZQNTBuWWhR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "be60d3473f42",
       "title": "Chickenpox cases ‘high’ across Island as school issues warning to parents - Jersey Evening Post",
       "published": "2026-12-15T06:55:00+00:00",
@@ -350,44 +410,6 @@
               "url": "/drugs/ustekinumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "849852f2e548",
-      "title": "The Cerebral Infarction Treatment Market is projected to grow at a 6.9% CAGR through 2030",
-      "published": "2026-12-15T05:16:57+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWtBc3VkRUhncTVUcDRRSW9lbFNzUDNQMG9Gbmt6azEzVkE1VHBGTWMtRWNWWEh0ZnQyaWpMa0R6ZlNFVUhZXzlTMHJDRjNKZ1lGUVJUQkRueUZHVFBId2FKSl9iYzk3MXR2WlZ0aUg2QmZ0T3JQeGRLT3ZVRGdqSWNyTGkyaUw2aEQ0MnY0OUV1dHpia1hleV9XdDNuQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "dee698b4feb1",
-      "title": "Is Your COPD Treatment Working? How to Tell - Everyday Health",
-      "published": "2026-12-15T00:46:25+00:00",
-      "sources": [
-        {
-          "name": "Everyday Health",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
         }
       ]
     },
@@ -495,78 +517,20 @@
       ]
     },
     {
-      "id": "ed5e5a913298",
-      "title": "Blood Pressure Medication May Miss Hidden Heart Risk",
-      "published": "2026-12-14T14:23:54+00:00",
+      "id": "d3af7d60b45d",
+      "title": "The Great American Heart Disease Paradox: What Are We Missing? - The People's Pharmacy",
+      "published": "2026-12-14T18:24:58+00:00",
       "sources": [
         {
-          "name": "StudyFinds",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5"
+          "name": "The People's Pharmacy",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "224a0ad95058",
-      "title": "Study: most finasteride-linked cerebral venous thrombosis cases in Japan occurred in men under 50 - Новости GxP",
-      "published": "2026-12-14T14:05:49+00:00",
-      "sources": [
-        {
-          "name": "Новости GxP",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcG4xX2RNaGJqZ0kyQnI4cFRFd3ZHMGtnc08tUC1XaEZZeC1uSnF5VlNUOUY2eVRjT0l5OUNnby1fRmhtTGRiYXpZNGJ5d0RURnRDY2VqYTVRLTFRQ2tPajNHSTQ1YXRVOVlXUTh1eW1kaTA1WllwSVpwMDZIUWVfcEZ1NmlWQVkxd1NuTmxWY2UydzUzMTE4M0dVLTd3cW9zWkpZN0piNzNvT2FucmJQcDFSU0xnUmJub2Zfb1pGNWxOS3hSRUlj0gHHAUFVX3lxTE1wbjFfZE1oYmpnSTJCcjhwVEV3dkcwa2dzTy1QLVdoRll4LW5KcXlWU1Q5RjZ5VGNPSXk5Q2dvLV9GaG1MZGJhelk0Ynl3RFRGdENjZWphNVEtMVFDa09qM0dJNDVhdFU5WVdROHV5bWRpMDVaWXBJWnAwNkhRZV9wRnU2aVZBWTF3U25ObFZjZTJ3NTMxMTgzR1UtN3dxb3NaSlk3SmI3M29PYW5yYlBwMVJTTGdSYm5vZl9vWkY1bE5LeFJFSWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "finasteride",
-          "name": "Finasteride",
-          "slug": "finasteride",
-          "url": "/drugs/finasteride/"
-        }
-      ]
-    },
-    {
-      "id": "3994a685d4b1",
-      "title": "Masahito de Hitachi, uncle of Japan’s emperor, enters with a cerebral infarction",
-      "published": "2026-12-14T13:59:21+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5d4f09504ab7",
-      "title": "Prince Hitachi hospitalized with cerebral infarction - The Japan Times",
-      "published": "2026-12-14T12:11:00+00:00",
-      "sources": [
-        {
-          "name": "The Japan Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
           "related_drugs": []
         }
       ]
@@ -586,50 +550,6 @@
           "type": "indication",
           "name": "leukemia",
           "keyword": "blood cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ff7ccafc30c1",
-      "title": "Japan's Prince Hitachi Hospitalized with Cerebral Infarction",
-      "published": "2026-12-14T08:59:09+00:00",
-      "sources": [
-        {
-          "name": "Nippon.com",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuekdnNUNnMmNBSjkza0c3VE1QeTB6dnNXX1RXckt6NFZfMHBSTGRIUWE5YmNrenJiNnhFTmJUODVYUzhpMXUtQmtaS0l1bmUwRGdEMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "43663f4ef97b",
-      "title": "Age Explained Much of the Cerebral Infarction Gap Across Diabetes Clusters",
-      "published": "2026-12-14T08:09:01+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "cerebral infarction",
-          "keyword": "cerebral infarction",
           "related_drugs": []
         }
       ]
@@ -675,6 +595,52 @@
               "url": "/drugs/famciclovir/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "6fc4c196e162",
+      "title": "Natural Food Dyes Linked to Higher Risk of Heart Disease, Study Finds",
+      "published": "2026-12-12T11:50:17+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4b7878d9f478",
+      "title": "After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel",
+      "published": "2026-12-12T09:18:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "clopidogrel",
+          "name": "Clopidogrel",
+          "slug": "clopidogrel",
+          "url": "/drugs/clopidogrel/"
+        },
+        {
+          "type": "drug",
+          "keyword": "rivaroxaban",
+          "name": "Rivaroxaban",
+          "slug": "rivaroxaban",
+          "url": "/drugs/rivaroxaban/"
         }
       ]
     },
@@ -729,79 +695,27 @@
       ]
     },
     {
-      "id": "2fb3c1b6a541",
-      "title": "Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health",
-      "published": "2026-12-11T18:43:14+00:00",
+      "id": "e7a9d1a752da",
+      "title": "MAHA-beloved food additives associated with higher heart disease and blood pressure risk",
+      "published": "2026-12-11T19:30:23+00:00",
       "sources": [
         {
-          "name": "Yahoo Health",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5"
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
+          "name": "hypertension",
+          "keyword": "blood pressure",
           "related_drugs": []
         },
         {
           "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e122db1d425d",
-      "title": "Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care",
-      "published": "2026-12-11T15:10:41+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "epilepsy",
-          "keyword": "fits",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
           "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
         }
       ]
     },
@@ -891,52 +805,21 @@
       ]
     },
     {
-      "id": "ae25f01f7106",
-      "title": "Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts",
-      "published": "2026-12-11T12:56:20+00:00",
+      "id": "a0f64b364784",
+      "title": "Can a Simple Notification Letter Prevent Heart Disease?",
+      "published": "2026-12-11T08:29:05+00:00",
       "sources": [
         {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5"
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "686dfca638e8",
-      "title": "Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
-      "published": "2026-12-11T11:55:57+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "congestive heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
         }
       ]
     },
@@ -981,6 +864,434 @@
               "slug": "ustekinumab",
               "name": "Ustekinumab",
               "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a654ba4a5c4b",
+      "title": "Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress",
+      "published": "2026-12-09T18:00:01+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9e8f1cdd96bb",
+      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - The Des Moines Register",
+      "published": "2026-12-09T17:05:56+00:00",
+      "sources": [
+        {
+          "name": "The Des Moines Register",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic gingivitis",
+          "keyword": "bleeding gums",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5db2718104cc",
+      "title": "How to tell if you have Covid, the flu or a common cold according to experts - NW Mail",
+      "published": "2026-12-15T09:29:48+00:00",
+      "sources": [
+        {
+          "name": "NW Mail",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERWhWVTQ4Q01tQklHNEJzVkM1ak5wSzVaVFltWmRMUnhZVWtodW9SOVZISDJyTmJ5Sk9salRFenpRajZwRWxmT1U4UkE2QW82RU9fVGw1bGp4eXlWa3dvOGl0UWhtZ3dwemhFOXdRbHdKNWhPM3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d6d18406a8e",
+      "title": "Is the Mystery Virus Going Around Just a Common Cold? Here Is What Doctors Say",
+      "published": "2026-12-15T09:26:52+00:00",
+      "sources": [
+        {
+          "name": "NCHStats",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTTF3dTUwdGN5SnNHcUdCRkR0VndsVzZNVllYT3pNZEthOVRGd0ZTdDJrcEQyUm5sS2U4d21HZ2VuSVlTSEVOd0xpZFRvR0RGQ0RRSmpLUFVzTnRlTWVwQUw1VHc2aVZCa04xS0Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33382c1ec67e",
+      "title": "Ascentage Pharma reports 100% remission in pediatric leukemia study",
+      "published": "2026-12-15T08:15:04+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8881a81097d9",
+      "title": "mNUTRIC Score Linked to Feeding Failure and Infection After Massive Cerebral Infarction",
+      "published": "2026-12-15T07:23:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWVRVlJRbUFLRTFnYzB1Nnd5bTUzYUNDSWNoanVfTzR5aEx6QURxelp0S3dIa3FjRmNHMFhuZnJsdVNXX3lqYkF0Z1hldHUzOXZ2RDN0VEZ3ajhDTmpaSWpNQW5HT09hZXJzUHJJbXNUYlNwR3JDbHpaZXVxUWE4VEYyX2tyNG05cFc4ck0tbVZrWjhqM1FLZXg3YXBjUGxZYjExLWJJMFM1TDZQNTBuWWhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "849852f2e548",
+      "title": "The Cerebral Infarction Treatment Market is projected to grow at a 6.9% CAGR through 2030",
+      "published": "2026-12-15T05:16:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWtBc3VkRUhncTVUcDRRSW9lbFNzUDNQMG9Gbmt6azEzVkE1VHBGTWMtRWNWWEh0ZnQyaWpMa0R6ZlNFVUhZXzlTMHJDRjNKZ1lGUVJUQkRueUZHVFBId2FKSl9iYzk3MXR2WlZ0aUg2QmZ0T3JQeGRLT3ZVRGdqSWNyTGkyaUw2aEQ0MnY0OUV1dHpia1hleV9XdDNuQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dee698b4feb1",
+      "title": "Is Your COPD Treatment Working? How to Tell - Everyday Health",
+      "published": "2026-12-15T00:46:25+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ed5e5a913298",
+      "title": "Blood Pressure Medication May Miss Hidden Heart Risk",
+      "published": "2026-12-14T14:23:54+00:00",
+      "sources": [
+        {
+          "name": "StudyFinds",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "224a0ad95058",
+      "title": "Study: most finasteride-linked cerebral venous thrombosis cases in Japan occurred in men under 50 - Новости GxP",
+      "published": "2026-12-14T14:05:49+00:00",
+      "sources": [
+        {
+          "name": "Новости GxP",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcG4xX2RNaGJqZ0kyQnI4cFRFd3ZHMGtnc08tUC1XaEZZeC1uSnF5VlNUOUY2eVRjT0l5OUNnby1fRmhtTGRiYXpZNGJ5d0RURnRDY2VqYTVRLTFRQ2tPajNHSTQ1YXRVOVlXUTh1eW1kaTA1WllwSVpwMDZIUWVfcEZ1NmlWQVkxd1NuTmxWY2UydzUzMTE4M0dVLTd3cW9zWkpZN0piNzNvT2FucmJQcDFSU0xnUmJub2Zfb1pGNWxOS3hSRUlj0gHHAUFVX3lxTE1wbjFfZE1oYmpnSTJCcjhwVEV3dkcwa2dzTy1QLVdoRll4LW5KcXlWU1Q5RjZ5VGNPSXk5Q2dvLV9GaG1MZGJhelk0Ynl3RFRGdENjZWphNVEtMVFDa09qM0dJNDVhdFU5WVdROHV5bWRpMDVaWXBJWnAwNkhRZV9wRnU2aVZBWTF3U25ObFZjZTJ3NTMxMTgzR1UtN3dxb3NaSlk3SmI3M29PYW5yYlBwMVJTTGdSYm5vZl9vWkY1bE5LeFJFSWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "finasteride",
+          "name": "Finasteride",
+          "slug": "finasteride",
+          "url": "/drugs/finasteride/"
+        }
+      ]
+    },
+    {
+      "id": "3994a685d4b1",
+      "title": "Masahito de Hitachi, uncle of Japan’s emperor, enters with a cerebral infarction",
+      "published": "2026-12-14T13:59:21+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5d4f09504ab7",
+      "title": "Prince Hitachi hospitalized with cerebral infarction - The Japan Times",
+      "published": "2026-12-14T12:11:00+00:00",
+      "sources": [
+        {
+          "name": "The Japan Times",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ff7ccafc30c1",
+      "title": "Japan's Prince Hitachi Hospitalized with Cerebral Infarction",
+      "published": "2026-12-14T08:59:09+00:00",
+      "sources": [
+        {
+          "name": "Nippon.com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuekdnNUNnMmNBSjkza0c3VE1QeTB6dnNXX1RXckt6NFZfMHBSTGRIUWE5YmNrenJiNnhFTmJUODVYUzhpMXUtQmtaS0l1bmUwRGdEMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "43663f4ef97b",
+      "title": "Age Explained Much of the Cerebral Infarction Gap Across Diabetes Clusters",
+      "published": "2026-12-14T08:09:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "cerebral infarction",
+          "keyword": "cerebral infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fb3c1b6a541",
+      "title": "Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health",
+      "published": "2026-12-11T18:43:14+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e122db1d425d",
+      "title": "Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care",
+      "published": "2026-12-11T15:10:41+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "fits",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae25f01f7106",
+      "title": "Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T12:56:20+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "686dfca638e8",
+      "title": "Congestive Heart Failure Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
+      "published": "2026-12-11T11:55:57+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa20zajhUSDZJdGVwS3FOb1cxWUoteTRwR0pKTWh5OTFwR0xyU0hoMGxhdlhFd3ozT1U4d011UXRqelBXQXJrS0hZTjY2WUt5d3laWWZVc1pvczlnTWQ2Z1IxNXhPQUhCYkd6N1ZHMjJCcXozRThENWJ6NmNLMWFFRlJKNmFVUVM5a3hrc3VfcldrcGU2Yy1TZkx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -1102,50 +1413,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a654ba4a5c4b",
-      "title": "Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress",
-      "published": "2026-12-09T18:00:01+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9e8f1cdd96bb",
-      "title": "Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - The Des Moines Register",
-      "published": "2026-12-09T17:05:56+00:00",
-      "sources": [
-        {
-          "name": "The Des Moines Register",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic gingivitis",
-          "keyword": "bleeding gums",
-          "related_drugs": [
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
             }
           ]
         }
@@ -10580,25 +10847,6 @@
           "type": "indication",
           "name": "epilepsy",
           "keyword": "epilepsy",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a0f64b364784",
-      "title": "Can a Simple Notification Letter Prevent Heart Disease?",
-      "published": "2026-12-11T08:29:05+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
           "related_drugs": []
         }
       ]

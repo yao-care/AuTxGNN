@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Clonidine News
@@ -231,6 +231,16 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+---
+
+### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTA1bUtkOVR5WnlFaDlwb1pZT3VBSER6eWYtLUdFcXFaQUIyRENkQ1lKLUZsbDNNVXh6amdMTlllbWlBMEVtYXVhcFJRbExVTjQzcW80a291UllEQXVudmllSklEOWozVTZGcGR3cUgtNXIwcXZrak9SN0Q2OWJxMFhVUklnRkRlTjlYTW9wV04wLVQxRjNvTEFNb19JdHVGU090bkJGLXczWWZOUFBv0gG0AUFVX3lxTE4zM01HTzc4MG9xTkZDVUh0VHpmamxqdW9GRFd5Ym5IQWxOdWdtYnNnZC1IR1RnTGRGSHJ2MUZlQ2JyUVZ5b2VrUjFyNDNiUGFiT0lvSnFnRmU5NHYxZXRYLU1wOTUwTTJoN2lQVk5Pbmw4Y3oxdmM2amxIckFvQm1Dczl6ZXNjSFVCUXJLRC01N0M5OVpUZTJnWjZQT0JUS1VtN0NGaDV2QkdRM3JSZUh4UW5OTg?oc=5)
-
----
-
-### [Free obesity drugs return for 43,500 patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1pnNHJzSGVnaWhOcm9zcTN3MjlyMXZnNGFkWDN5d0ZOdzAtZ1p3blNNaUNodWMzTE5kSEYwcjZCUlF1bTc1ekZqMTl1bnM3TTNrMlQ1alo3VGRGNmU3QW1NUi1UMlhnNnV6S2lWcEp1OFR0ZUduTUZ6dHRBczJDZ0ZlQWYwQmRDQ2FrQVZGRWNBWlQ5ZGZYSE5sRkVlUXpWd3RxYmZKMjM3R0NU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1pnNHJzSGVnaWhOcm9zcTN3MjlyMXZnNGFkWDN5d0ZOdzAtZ1p3blNNaUNodWMzTE5kSEYwcjZCUlF1bTc1ekZqMTl1bnM3TTNrMlQ1alo3VGRGNmU3QW1NUi1UMlhnNnV6S2lWcEp1OFR0ZUduTUZ6dHRBczJDZ0ZlQWYwQmRDQ2FrQVZGRWNBWlQ5ZGZYSE5sRkVlUXpWd3RxYmZKMjM3R0NU?oc=5)
 
 ---
 

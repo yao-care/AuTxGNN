@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [Fighting for breath: Australia’s first major long-term COPD study launches in South Australia](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMW42c3FqUzBacDk0ZWx2M1ltV0dWb0xFNmRoeXdDNzdrQkpTRHhNUWZEYWtab0NjZGh2SFZ3dEpQa09fXzBpTEpYZ1lvTFlFWWJsUXdhTlBTRGRkUlZnZlV6VlRPMEQ2eU40eFhPSWljc3N3ZjhDZ0JzLUljbEJoLVdpTGJtamxidVVnUVd0SDlxSkpISEdJN29zYjRST1pCb2FDMTBmbE1SaGQ4TENUVV9ZZC1PRW9pRHlhbFNlcTh5MnVpOEVVWFRuYTZkYnlVMkVISEVacVhacm5ZV3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMW42c3FqUzBacDk0ZWx2M1ltV0dWb0xFNmRoeXdDNzdrQkpTRHhNUWZEYWtab0NjZGh2SFZ3dEpQa09fXzBpTEpYZ1lvTFlFWWJsUXdhTlBTRGRkUlZnZlV6VlRPMEQ2eU40eFhPSWljc3N3ZjhDZ0JzLUljbEJoLVdpTGJtamxidVVnUVd0SDlxSkpISEdJN29zYjRST1pCb2FDMTBmbE1SaGQ4TENUVV9ZZC1PRW9pRHlhbFNlcTh5MnVpOEVVWFRuYTZkYnlVMkVISEVacVhacm5ZV3c?oc=5)
+
+---
+
+### [Australia Launches Long-term COPD Study - Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWRya240b284UWtxZmF4bU15ZkVaVDRHSlZLeGFianVTbWFhV0t1eTJuM3FPT0V5R2h6bDl4MFFsUFhHVDAzVm9uRWZqNUg4bWQ2MUYxMTZ5clFHSzRYZERNRHN6ckZzM3lOSWdDMWY5NEVSMzVQWWl4Y3k1bDktdXhFazhDd21ITXJuaFRnTXdrVzg2YVF2RXNWdmJSR0dwNHVLX1FYS1hOQWFvSHZTaUhuVVR3MExOZlQxWDlKTS1Rdw?oc=5)
+
+---
+
+### [Blood KRT8 and TIMP3 Levels Were Higher in COPD Patients With Bullae](https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBfRzNTbV96dEdNMHhtNlFsMTJHUFZNT3VOMkRadDJuSGV4eE9HR293MGZhMDFXUzEta3ZqMTd3QWZQX0ZhRTcyOUk4THJYSFlNdm1KcTFuU0hpZUZsZlRzU196YTNJVG9mZVFzbTEtWDUxYVpPdjZ6b3NMYU9wYmxzakJiY0R6X1lzSWdhbU5LVnlnMkFqcQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBfRzNTbV96dEdNMHhtNlFsMTJHUFZNT3VOMkRadDJuSGV4eE9HR293MGZhMDFXUzEta3ZqMTd3QWZQX0ZhRTcyOUk4THJYSFlNdm1KcTFuU0hpZUZsZlRzU196YTNJVG9mZVFzbTEtWDUxYVpPdjZ6b3NMYU9wYmxzakJiY0R6X1lzSWdhbU5LVnlnMkFqcQ?oc=5)
+
+---
+
+### [Chronic obstructive pulmonary disease: A burden on the healthcare system and society.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhTb2NVb0haaDFtOVRFVGR5aWp4NWhFNnBCV3I4aHVkWU1jdXpCTzZHX2hucHpBQTRpclZva25VZ2JjSzlVNk12bkZTcVEyV3hOczFWczE1Qlk4QVZJaTdPWGJMZDFVMlFBcTlJb1ItVVQwQ2ZqazRXWGctNnRWYzc3VFVXOS0tbGFEdnVSUng3RzZjc1Y4OA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
+
+<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhTb2NVb0haaDFtOVRFVGR5aWp4NWhFNnBCV3I4aHVkWU1jdXpCTzZHX2hucHpBQTRpclZva25VZ2JjSzlVNk12bkZTcVEyV3hOczFWczE1Qlk4QVZJaTdPWGJMZDFVMlFBcTlJb1ItVVQwQ2ZqazRXWGctNnRWYzc3VFVXOS0tbGFEdnVSUng3RzZjc1Y4OA?oc=5)
+
+---
 
 ### [Asthma-COPD Overlap Driven by Race and Residence](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUxLODg2clBrSlk0WmVJNWVjSW1tZS1pT3I3dnA4YXYtaXl0dDlDQks0ZW45eURoWk43UnoxTmw4YUE5VlVOSTdXbXh1UjlGQUkxdmZLRnFSOTdySnI0N1h5RXNBcGJZSFdqdjlSQmNPeEUwN2hNeng5ZXBKVzNjRnBLU1JqSzgzaE9tU3JJbjUxNC04MllhY1l5aw?oc=5)
 
