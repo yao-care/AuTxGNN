@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>17 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>18 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [www.the-independent.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+---
 
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 

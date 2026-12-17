@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clonidine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [www.the-independent.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+---
 
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYm
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
-
----
-
-### [FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
 
 ---
 

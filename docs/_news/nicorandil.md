@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nicorandil News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 
 ## Related News (50)
 
+### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+---
+
+### [Veradermics Advances Daily Hair Loss Pill in Clinical Trials](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5)
+
+---
+
 ### [How to Lower Risk of Heart Disease in Women - Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart disease</span>
@@ -50,6 +70,16 @@ Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95
 
 ---
 
+### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+---
+
 ### [A simple five-minute ultrasound could reveal hidden heart disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">heart disease</span>
@@ -57,6 +87,16 @@ Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+---
+
+### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
 
 ---
 
@@ -330,6 +370,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVT
 
 ---
 
+### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
+
+---
+
 ### [Lakeville Fire Chief Michael O'Brien Undergoes Open Heart Surgery After Severe Coronary Artery Disease Is Found](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
 
 2026-12-10 <span class="news-indication-tag">coronary artery disease</span>
@@ -367,6 +417,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
+
+---
+
+### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
 
 ---
 
@@ -477,66 +537,6 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVl
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxPdERRMW5vNVpWQURfZFpHZ3hzSzFZWGNOMmpoZ2R0WlN3anpIZXBZOVpEcXVSbG52clJNcXI0cEd5djRfRE4xcHpwVXhfOUNWeHhMZVpZOE1xTVNSVEoyUWw4aHFPSHliaUp2dXgtOFc2TGtvTEM0V2UyZmNWeU9TZ1Z1d0VrYXZDSFY4YTMwZ3FOd3AyTFNUakZORHl4T0FBRlJPVGQ2M0dsbjdJeW8xay1mRXRORTJZbmFod2xnU2h5MmRoMl85Y3dSU1J3WUlET1QyZDQ4ZGtpeG9xcWYwRmJPcHhMdklySTRlanpOdGdwMHB3UHBRbUhoY09pOE1aLVpFeGxLYzZXRE9YbTRuLWFuNzBYYVdNNjdBa1JLLWMzbklEU0hvQ0xBNkR0WElFaWxVcXZYYnhsVmxKeFA1RXV0T29pTVd0SzVMaDFpN2tBMkxhbGpaQzVDcWZNY0x1TzJQZnFsd0Y2UVJmb252OXY4S0FLeHBkXzladVhWRFIyNXdGSGFTOWZmNVNXTmh0RFUwbUp3Y3NyUTRjbTh5b3JKT3dabmV6d2xBNkx6eHRrbndROGwxRdIBvgNBVV95cUxNUzA5UndUbGJtTXBxZDhLMzBIVThwNDVRU2ZOaWZQdnljZ1R0ODJwVkdQUFNLSGNUVGpTUVN3eU1kZEdQR3hqZ25sSEtncW5KUng5U0ZRVHJYR2oyNDVOdEt5M1RDbDN3SDNlUEdOM0ZSVlNxN1JPMDZJdzZ2MkxOOVBYZ0NBVFQwSkNmeWdwZGVzbVlCVEQ5N0JpZXBzcENxNDhPanlFbnFpM29xenBDMVM0TlF0TG4xTl9YTUlORHVvck1fbXBJcjdnVDNLeEptMk9Yb1lkRHJncHNCZHdWMTJxbVFmTjhReDItSEJ3MHI2Umszb24tci10MkpsZVo3d2N5S2ptNV9ObzhXVGc4T2JxMUZKNFFkb3JnUENxYU9RcXkwUW9RaUtORURTMnFhV3JvelRMWC1HN0dzckxOR3BZUEh3cDBfU0dhRS0tSW5xZXd6d0NBVkhjeXhBTTQ3dEF6dHh0ajNRYzVnSm5wZkZWM1BYdTRORVRkN3dZY1VzdGxsMFp3LTVRaWhmSC1DM2F6LXRXQ3pjOUtFeC1yMkN0S0ZmbWZ3WFUzZFRzX3FEdldZeFNfT0syeVhvUQ?oc=5)
-
----
-
-### [Colchicine in Coronary Artery Disease: From Promising Trials to Uncertain Clinical Practice](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1FUY2ZZYnNxWjl4X3YybzQ5TVZDRmtMeWJ6LUt3UXlDYWhMeU5KS0kwUTBVVmtHNFB2ejMzRFhBd0xBR0k2aUljVzB6bFhhYXBhSWhOWWduUkdfaGV1RExJcW5kRkRVZzh4bk1tenBIYV8zLVd4WVZyN3V4THZtTWZGMGlxUDB6OERmMHRVS1lzc2NCLWp5NzBabHhqMnc0WWpwYVlRenRXcmd0UHlQNGFpa21NQVBmbTVUMUd2eVhtYQ?oc=5)
-
-2026-12-08 <span class="news-drug-tag">Colchicine</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1FUY2ZZYnNxWjl4X3YybzQ5TVZDRmtMeWJ6LUt3UXlDYWhMeU5KS0kwUTBVVmtHNFB2ejMzRFhBd0xBR0k2aUljVzB6bFhhYXBhSWhOWWduUkdfaGV1RExJcW5kRkRVZzh4bk1tenBIYV8zLVd4WVZyN3V4THZtTWZGMGlxUDB6OERmMHRVS1lzc2NCLWp5NzBabHhqMnc0WWpwYVlRenRXcmd0UHlQNGFpa21NQVBmbTVUMUd2eVhtYQ?oc=5)
-
----
-
-### [Heart disease can be reversed. "It isn't rocket science," says the Australian engineer who did it - Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
-
----
-
-### [San Diego teen with Psoriatic Arthritis named Youth Honoree for Jingle Bell Run](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [cbs8.com](https://news.google.com/rss/articles/CBMihwJBVV95cUxNTHE0U1Z6bm1oT3F0b1d1eV96aGRkWDJhSjI5akNQRzBFQ25WNk9TSTBLcHpWdlM4OGpnSHVEQktOTF8tV1FzdWd5RTQ0ZGlEcGxTUzhpZ1dJdXRBOUY2MEhwRUhPb0VycG9saWhySmkxZ0VKOUdNOGtkY09XSHlkMXRKWjZRTlUxMzRTOFU1UHp2X3hGYmdVMkFid1pPMmE4a095QVBvLW15dkRvN1FDV1NoTnFlQmNqUGh2YTBIS0JlczZhWGdoeUlLc082WFJoSjEzcFE1dzZsOExTUm5OTUdJc3JsdXZoUTFVTjNZX1Y4WS1neGUtcXNiSUwwM3pvM0lZTHpMUQ?oc=5)
-
----
-
-### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">bleeding gums</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
----
-
-### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
-2026-12-06 <span class="news-drug-tag">Cetirizine</span> <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
----
-
-### [Rheumatoid and Other Inflammatory Arthritis Associated With a Modestly Higher Risk of Infection-Related Revision After Total Knee Replacement: A Registry Study of 464,041 Procedures - Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbkJVNGQ5eW5TdWdhZDhpeHNhaF9LZmI0WEN6aU9vdkotQTZzbm52YzF0eGV0RFZLZ0xIdXhraVhsNjVlQlFhcXNPY1lhbThJVHl5b3UxenhQMjIxUXQ1Wl8yTU43dWZub0FoZV96LWlHUnF2ZnBvQ1dRb3p0TzJxMVFsbm0tZ2dvSWx3V29Pc0hGS2RueTEtMk15LVBES2VIV2RPQVE4SDFCVkduVWxvb2tnejFoM1YtYlhuNmRFQXJ5ZGd4V2ZOeWRScHNYMjdtaTF4enNJUmdBaGo1LVY0a3dZbEt1dDlOV2lILUVmU1FjcXZfZGUxVGNsSE1haVhzay04UWFNY0t3UEZCZHNhRFJRTXlvdzlSaElfYmtlNEFlWWF0NUotVUVnVUJoMm9rT182OA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbkJVNGQ5eW5TdWdhZDhpeHNhaF9LZmI0WEN6aU9vdkotQTZzbm52YzF0eGV0RFZLZ0xIdXhraVhsNjVlQlFhcXNPY1lhbThJVHl5b3UxenhQMjIxUXQ1Wl8yTU43dWZub0FoZV96LWlHUnF2ZnBvQ1dRb3p0TzJxMVFsbm0tZ2dvSWx3V29Pc0hGS2RueTEtMk15LVBES2VIV2RPQVE4SDFCVkduVWxvb2tnejFoM1YtYlhuNmRFQXJ5ZGd4V2ZOeWRScHNYMjdtaTF4enNJUmdBaGo1LVY0a3dZbEt1dDlOV2lILUVmU1FjcXZfZGUxVGNsSE1haVhzay04UWFNY0t3UEZCZHNhRFJRTXlvdzlSaElfYmtlNEFlWWF0NUotVUVnVUJoMm9rT182OA?oc=5)
 
 ---
 

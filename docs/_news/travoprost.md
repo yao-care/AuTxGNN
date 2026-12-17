@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [www.the-independent.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+---
 
 ### [Sexual Health Issues Serve as Early Indicators for Systemic Vascular Disease - Azat TV](https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdE5RcnJCd2VwRm1vaG1GalFZSlBCQXlJUmowLWV0cHVlWGlBcFNPWXdFcW9YUkVRWXowNzRfaDlRYlNyR3NRcVo2REV5X2VnMlFkNU92d0g1VUdEQmRndGVGMG1UdGhWQ2pXWk5R?oc=5)
 

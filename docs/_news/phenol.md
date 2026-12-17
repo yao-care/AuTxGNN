@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [Dry Eyes Linked to 33% Higher Chronic Kidney Disease Risk, Blood and Urine Tests Recommended](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxObkk1cGxtNS1iT3FieUpTaHQ0N0E1cFJWd0RKRUNYZnNYSU9USUc1Tk1zZTdkMDdBbi1iRVFSbzRCRkphcVdrNU02Qml0d1FCdmV5dVJoYWMxbkRfWG9PTThmZmpnY0RWNnluSDJlVXVxbXd4QXRCUmlmTGxsUkRKek96RnVfSnlTLUE?oc=5)
+
+---
 
 ### [Lebrikizumab Shows Higher Ocular Event Reporting in Atopic Dermatitis Reports](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
+
+---
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
 ---
 

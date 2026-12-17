@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (33)
+
+### [Celltrion Launches Eye Disease Biosimilar in Brazil, Expanding Its Latin American Presence - Korea IT Times](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Korea IT Times](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5)
+
+---
+
+### [Celltrion expands into eye diseases in Brazil with Eydenzelt launch - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5)
+
+---
+
+### [Celltrion launches eye disease biosimilar Eydenzelt in Brazil](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5)
+
+---
+
+### [New genetic eye disease discovered - Minute Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE9aeUN1UG1HTC1seFFTdnd0dmNoWFdQeDlRS1FSb3dkTXdHRXJKYW9iOEIxazVZcHg2X0h5d1ZoazdMX0Q5UVhwUkZrWmpNeEFwN0tiRFA1TkY1TTN3aU1lbFlBVm1qdVQwSU1kRGRLTUhsNXFvU1dDcGhR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Minute Mirror](https://news.google.com/rss/articles/CBMiekFVX3lxTE9aeUN1UG1HTC1seFFTdnd0dmNoWFdQeDlRS1FSb3dkTXdHRXJKYW9iOEIxazVZcHg2X0h5d1ZoazdMX0Q5UVhwUkZrWmpNeEFwN0tiRFA1TkY1TTN3aU1lbFlBVm1qdVQwSU1kRGRLTUhsNXFvU1dDcGhR?oc=5)
+
+---
+
+### [Kodiak's Keyzelody Meets Goals in Phase III Eye Disease Study](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1lQbUdRSVFfS3hLdF9MM19jMTR4Y2Z2VjVvVGJVbE5YV0thSEV3QWRfSlRRaF9ONjZOTjZSWU52Z2xXVHNaeDhtNVhMN1JKTnZiaW5lcVphRnhBbjNpazBIczNaT0UwY1g5MjhpQW52TTBOaURnUzB2amkweVFlQkpTRjQzUm9wcmh2T19KVWRFaE9Zby02TDVQYlM0TXV3Nk8zNjlMVVYxNnpoWldlUTdzcDVoZVZj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1lQbUdRSVFfS3hLdF9MM19jMTR4Y2Z2VjVvVGJVbE5YV0thSEV3QWRfSlRRaF9ONjZOTjZSWU52Z2xXVHNaeDhtNVhMN1JKTnZiaW5lcVphRnhBbjNpazBIczNaT0UwY1g5MjhpQW52TTBOaURnUzB2amkweVFlQkpTRjQzUm9wcmh2T19KVWRFaE9Zby02TDVQYlM0TXV3Nk8zNjlMVVYxNnpoWldlUTdzcDVoZVZj?oc=5)
+
+---
+
+### [US Records Show Distinct Seasonal Patterns Across Seven Eye Conditions](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye conditions</span>
+
+<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2JaWUc1TndpU3hZT2lNRGQ4ZG0wWTFJblctQTRTNzNaN2VBM25oR2g2SG9BWS02MEd5bTVBczhCWmFsU3lid1oxRUlaVzBncDUyZUdqUlliOW9VSGl0WmgyNU9yUXFWSHRPWEMwU0pQV1ZWSUhGWnE3cVJJLVVqRGtxZERwd2I0UU91VnlweGhQc0hRWnZESG5ITQ?oc=5)
+
+---
+
+### [SARM1 Review Finds Promise, but Protection Varies Across Eye Diseases](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmVOeFpwYWxlWjYwVHhwUENJZVh0QlZvMTcyeTZUaHRkc0tnR0I1d3VkYWJ5b3ZWVEdQRzBkR2NBRXBuSHZPOHNoMjdkY0ZMei1ZNzVsWjhRclN2alZpRnJGM0c1aTJPSklTQlpwTl9udUdZb2VSTHg0cGZQaVVaZjVsdFNDaUtNU2NSUjZ1NHJId3hBTUlybg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">eye diseases</span>
+
+<span class="news-basis">Link: “eye diseases” → predicted indication “eye disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmVOeFpwYWxlWjYwVHhwUENJZVh0QlZvMTcyeTZUaHRkc0tnR0I1d3VkYWJ5b3ZWVEdQRzBkR2NBRXBuSHZPOHNoMjdkY0ZMei1ZNzVsWjhRclN2alZpRnJGM0c1aTJPSklTQlpwTl9udUdZb2VSTHg0cGZQaVVaZjVsdFNDaUtNU2NSUjZ1NHJId3hBTUlybg?oc=5)
+
+---
+
+### [Video: Empowered Health – Eye condition can reveal overall health - Vancouver Sun](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGNnamdSR1ZPdEpqTHhRZzBLOFJ3TUFRQ3U2ZXplcTJoTUdxdXVqa2lKeGlsckdpejI4VW5aQ3o2V3lpdUo1eFltZEdtcTd1MG91TjhkcUR2MXVRM2hDYnVOZEhqdU1lNVRfdFJtUWlQdlRaMjJDZm9pTDI1YXRVbmg4Z0hSeEpxUFA2YUg0UHQ1em91Ylh4OU5MS29sRFR0T2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
+
+Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGNnamdSR1ZPdEpqTHhRZzBLOFJ3TUFRQ3U2ZXplcTJoTUdxdXVqa2lKeGlsckdpejI4VW5aQ3o2V3lpdUo1eFltZEdtcTd1MG91TjhkcUR2MXVRM2hDYnVOZEhqdU1lNVRfdFJtUWlQdlRaMjJDZm9pTDI1YXRVbmg4Z0hSeEpxUFA2YUg0UHQ1em91Ylh4OU5MS29sRFR0T2c?oc=5)
+
+---
 
 ### [Thyroid Eye Disease Treatment Market Size, Share & Growth Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWtXOF95VWVYRlRyTEc5WUpCbFFOR0RUYS1HcmwxR01YWW9hTk1lbDBfNXloM20wS0QtTURxSEpJUVc3MXRRaXRvbHpxXzhIeGdIemhVWUQ3c0xKeTVZaHhKempJeDlSQVM4SmE5UUs4YVRRM0ZCZFNXbFVOaGJyMkkzQQ?oc=5)
 
