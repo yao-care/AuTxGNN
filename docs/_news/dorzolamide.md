@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>34 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
 
@@ -58,6 +58,16 @@ Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5)
+
+---
+
+### [Richard's Recovery From Respiratory Failure and Traumatic Brain Injury - Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
+
+2026-12-15 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
 
 ---
 

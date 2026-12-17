@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Resorcinol. 6 predicted indications."
 permalink: /news/resorcinol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Resorcinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Resorcinol?">
-<strong>Resorcinol</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Resorcinol</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Resorcinol with the latest h
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
 
 ### [Lebrikizumab Shows Higher Ocular Event Reporting in Atopic Dermatitis Reports](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
 

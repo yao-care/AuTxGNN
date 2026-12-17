@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ofatumumab?">
-<strong>Ofatumumab</strong> currently has <strong>27 news articles</strong>, with 4 predicted indications.
+<strong>Ofatumumab</strong> currently has <strong>28 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
 
@@ -65,6 +65,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHp
 <span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
+
+---
+
+### [Ofatumumab Linked to Three Years of Disease Control in Polish MS Cohort](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZrS0QwNWJHNUFDa1pfUlVUR3VvMzRZYktfQ2FocXg1ZnJxbUNodGJ5MEpucmFvdUxQWDdDcVBEUDJLWW0tZXFmRTl4bkRvdmd5cDdiWEZqcXQzSGNURVFrVl9sR2dMWHg0RnVORHp4M09Wa3FIby1SemlXeFBIdXdKaUdXN1ZQODJrQ3AxSWVYX1djUkJyN2hSdXY?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Ofatumumab</span>
+
+<span class="news-basis">Link: “ofatumumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZrS0QwNWJHNUFDa1pfUlVUR3VvMzRZYktfQ2FocXg1ZnJxbUNodGJ5MEpucmFvdUxQWDdDcVBEUDJLWW0tZXFmRTl4bkRvdmd5cDdiWEZqcXQzSGNURVFrVl9sR2dMWHg0RnVORHp4M09Wa3FIby1SemlXeFBIdXdKaUdXN1ZQODJrQ3AxSWVYX1djUkJyN2hSdXY?oc=5)
 
 ---
 

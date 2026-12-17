@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cholecalciferol. 4 predicted indications."
 permalink: /news/cholecalciferol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Cholecalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Cholecalciferol?">
-<strong>Cholecalciferol</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Cholecalciferol</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Cholecalciferol with the lat
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
+
+---
 
 ### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 

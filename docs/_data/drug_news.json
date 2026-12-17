@@ -102,12 +102,17 @@
     {
       "url": "/news/alectinib/",
       "title": "Alectinib News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/junctional-epidermolysis-bullosa/",
       "title": "butterfly skin (junctional epidermolysis bullosa) News",
       "count": 3
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "NSCLC (lung cancer) News",
+      "count": 1
     }
   ],
   "/drugs/allopurinol/": [
@@ -252,12 +257,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Apomorphine News",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/parkinsons-disease/",
@@ -269,12 +274,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
@@ -354,12 +359,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     }
   ],
   "/drugs/atezolizumab/": [
@@ -373,7 +378,12 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Atomoxetine News",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -479,12 +489,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -523,16 +533,16 @@
     {
       "url": "/news/bendamustine/",
       "title": "Bendamustine News",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 4
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
-      "count": 2
-    },
-    {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
       "count": 2
     },
     {
@@ -557,24 +567,29 @@
     {
       "url": "/news/benzatropine/",
       "title": "Benzatropine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/benzylpenicillin/": [
     {
       "url": "/news/benzylpenicillin/",
       "title": "Benzylpenicillin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/ulcerative-stomatitis/",
       "title": "mouth ulcers (ulcerative stomatitis) News",
       "count": 3
+    },
+    {
+      "url": "/news/gingival-recession/",
+      "title": "receding gums (gingival recession) News",
+      "count": 1
     },
     {
       "url": "/news/canker-sore/",
@@ -593,12 +608,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
@@ -682,12 +697,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Bromocriptine News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/budesonide/": [
@@ -733,12 +748,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/busulfan/": [
@@ -832,12 +847,12 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -854,7 +869,7 @@
     {
       "url": "/news/candesartan/",
       "title": "Candesartan News",
-      "count": 29
+      "count": 34
     },
     {
       "url": "/news/alopecia/",
@@ -864,7 +879,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -919,12 +934,17 @@
     {
       "url": "/news/ceritinib/",
       "title": "Ceritinib News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/junctional-epidermolysis-bullosa/",
       "title": "butterfly skin (junctional epidermolysis bullosa) News",
       "count": 3
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "NSCLC (lung cancer) News",
+      "count": 1
     }
   ],
   "/drugs/cetirizine/": [
@@ -950,12 +970,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol News",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -989,12 +1009,12 @@
     {
       "url": "/news/cholecalciferol/",
       "title": "Cholecalciferol News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -1013,6 +1033,13 @@
     {
       "url": "/news/cisplatin/",
       "title": "Cisplatin News",
+      "count": 1
+    }
+  ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Cladribine News",
       "count": 1
     }
   ],
@@ -1042,12 +1069,24 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/anxiety/",
       "title": "nervousness (anxiety) News",
       "count": 2
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Clonazepam News",
+      "count": 3
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     }
   ],
   "/drugs/clonidine/": [
@@ -1059,17 +1098,17 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 23
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
       "count": 22
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
     },
     {
       "url": "/news/glaucoma/",
@@ -1133,17 +1172,17 @@
     {
       "url": "/news/clozapine/",
       "title": "Clozapine News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/trichotillomania/",
@@ -1233,12 +1272,17 @@
     {
       "url": "/news/crizotinib/",
       "title": "Crizotinib News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/junctional-epidermolysis-bullosa/",
       "title": "butterfly skin (junctional epidermolysis bullosa) News",
       "count": 3
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "NSCLC (lung cancer) News",
+      "count": 1
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -1387,12 +1431,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -1423,12 +1467,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/trichotillomania/",
@@ -1491,7 +1535,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/alopecia/",
@@ -1506,7 +1550,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
@@ -1668,12 +1712,12 @@
     {
       "url": "/news/eplerenone/",
       "title": "Eplerenone News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     }
   ],
   "/drugs/eribulin/": [
@@ -1754,12 +1798,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     }
   ],
   "/drugs/fenfluramine/": [
@@ -1974,12 +2018,12 @@
     {
       "url": "/news/formaldehyde/",
       "title": "Formaldehyde News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/influenza/",
       "title": "seasonal flu (influenza) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/plasmodium-falciparum-malaria/",
@@ -1996,17 +2040,17 @@
     {
       "url": "/news/fosaprepitant/",
       "title": "Fosaprepitant News",
-      "count": 10
+      "count": 14
+    },
+    {
+      "url": "/news/retinitis/",
+      "title": "retinitis News",
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 4
-    },
-    {
-      "url": "/news/retinitis/",
-      "title": "retinitis News",
-      "count": 3
     },
     {
       "url": "/news/echinococcus-granulosus-infectious-disease/",
@@ -2067,12 +2111,17 @@
     {
       "url": "/news/gefitinib/",
       "title": "Gefitinib News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/junctional-epidermolysis-bullosa/",
       "title": "butterfly skin (junctional epidermolysis bullosa) News",
       "count": 3
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "NSCLC (lung cancer) News",
+      "count": 1
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -2181,7 +2230,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine News",
-      "count": 5
+      "count": 8
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -2271,12 +2325,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/inclisiran/": [
@@ -2527,12 +2581,12 @@
     {
       "url": "/news/lisdexamfetamine/",
       "title": "Lisdexamfetamine News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/narcolepsy/",
@@ -2578,12 +2632,17 @@
     {
       "url": "/news/lorlatinib/",
       "title": "Lorlatinib News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/junctional-epidermolysis-bullosa/",
       "title": "butterfly skin (junctional epidermolysis bullosa) News",
       "count": 3
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "NSCLC (lung cancer) News",
+      "count": 1
     }
   ],
   "/drugs/lumacaftor/": [
@@ -2609,12 +2668,12 @@
     {
       "url": "/news/mannitol/",
       "title": "Mannitol News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     }
   ],
   "/drugs/maraviroc/": [
@@ -2643,7 +2702,7 @@
     {
       "url": "/news/mechlorethamine/",
       "title": "Mechlorethamine News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -2652,8 +2711,8 @@
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
-      "count": 2
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 4
     }
   ],
   "/drugs/melphalan/": [
@@ -2667,12 +2726,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine News",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2745,7 +2804,7 @@
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/leukemia/",
@@ -2832,17 +2891,22 @@
     {
       "url": "/news/minoxidil/",
       "title": "Minoxidil News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 21
+    },
+    {
+      "url": "/news/pulmonary-arterial-hypertension/",
+      "title": "pulmonary arterial hypertension News",
+      "count": 1
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -2900,7 +2964,12 @@
     {
       "url": "/news/morphine/",
       "title": "Morphine News",
-      "count": 7
+      "count": 10
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2939,12 +3008,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 9
+      "count": 19
     },
     {
       "url": "/news/psoriasis/",
       "title": "skin condition (psoriasis) News",
-      "count": 9
+      "count": 18
     }
   ],
   "/drugs/nebivolol/": [
@@ -3033,12 +3102,12 @@
     {
       "url": "/news/nitroglycerin/",
       "title": "Nitroglycerin News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     }
   ],
   "/drugs/norfloxacin/": [
@@ -3067,7 +3136,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -3103,7 +3172,7 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/leukemia/",
@@ -3142,7 +3211,7 @@
     {
       "url": "/news/olmesartan/",
       "title": "Olmesartan News",
-      "count": 30
+      "count": 35
     },
     {
       "url": "/news/alopecia/",
@@ -3152,7 +3221,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3213,16 +3282,33 @@
       "count": 2
     }
   ],
+  "/drugs/oxcarbazepine/": [
+    {
+      "url": "/news/oxcarbazepine/",
+      "title": "Oxcarbazepine News",
+      "count": 3
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
+    }
+  ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
       "count": 8
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -3258,12 +3344,12 @@
     {
       "url": "/news/paliperidone/",
       "title": "Paliperidone News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/palonosetron/": [
@@ -3354,12 +3440,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/eczema/",
       "title": "atopic dermatitis (eczema) News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -3436,12 +3522,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/plerixafor/": [
@@ -3472,46 +3558,46 @@
     {
       "url": "/news/pralatrexate/",
       "title": "Pralatrexate News",
-      "count": 6
+      "count": 8
+    },
+    {
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 4
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
       "count": 4
-    },
-    {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
-      "count": 2
     }
   ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3628,6 +3714,13 @@
       "count": 1
     }
   ],
+  "/drugs/pyridostigmine/": [
+    {
+      "url": "/news/pyridostigmine/",
+      "title": "Pyridostigmine News",
+      "count": 1
+    }
+  ],
   "/drugs/quetiapine/": [
     {
       "url": "/news/quetiapine/",
@@ -3721,12 +3814,12 @@
     {
       "url": "/news/resorcinol/",
       "title": "Resorcinol News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/eczema/",
       "title": "atopic dermatitis (eczema) News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/dermatitis/",
@@ -3879,7 +3972,7 @@
     {
       "url": "/news/rituximab/",
       "title": "Rituximab News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3937,17 +4030,22 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "restless legs (restless legs syndrome) News",
+      "count": 3
     },
     {
       "url": "/news/parkinsons-disease/",
@@ -3959,12 +4057,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
@@ -4027,29 +4125,41 @@
     {
       "url": "/news/selegiline/",
       "title": "Selegiline News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib News",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 2
+    }
+  ],
+  "/drugs/selumetinib/": [
+    {
+      "url": "/news/selumetinib/",
+      "title": "Selumetinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/rhabdoid-tumor/",
+      "title": "rhabdoid tumor News",
+      "count": 1
     }
   ],
   "/drugs/sertraline/": [
@@ -4092,12 +4202,12 @@
     {
       "url": "/news/siponimod/",
       "title": "Siponimod News",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4237,12 +4347,12 @@
     {
       "url": "/news/teriparatide/",
       "title": "Teriparatide News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/testosterone/": [
@@ -4399,6 +4509,13 @@
       "count": 1
     }
   ],
+  "/drugs/tramadol/": [
+    {
+      "url": "/news/tramadol/",
+      "title": "Tramadol News",
+      "count": 1
+    }
+  ],
   "/drugs/tranylcypromine/": [
     {
       "url": "/news/tranylcypromine/",
@@ -4427,12 +4544,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/glaucoma/",
@@ -4459,12 +4576,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/myelitis/",
@@ -4476,12 +4593,17 @@
     {
       "url": "/news/trimethoprim/",
       "title": "Trimethoprim News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/infectious-otitis-media/",
       "title": "ear infection (infectious otitis media) News",
       "count": 2
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "kidney infection (urinary tract infection) News",
+      "count": 1
     }
   ],
   "/drugs/tyrosine/": [
@@ -4536,7 +4658,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Varenicline News",
-      "count": 30
+      "count": 35
     },
     {
       "url": "/news/alopecia/",
@@ -4546,7 +4668,7 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4602,12 +4724,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/vinblastine/": [
@@ -4760,12 +4882,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "Zuclopenthixol News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 26
+      "count": 34
     }
   ]
 }

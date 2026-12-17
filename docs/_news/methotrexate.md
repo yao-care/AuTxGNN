@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Methotrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+---
 
 ### [Ascentage Pharma reports 100% remission in pediatric leukemia study](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5)
 

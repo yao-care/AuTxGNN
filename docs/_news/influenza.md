@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 4 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 5 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [A 6-year-old child is in critical condition with severe lung damage due to influenza A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
+
+---
 
 ### [Distinguishing between seasonal flu and dengue fever is crucial to avoid incorrect medication use.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VUE3SUdOb2o5aGItZWRENDhVTl9aV0tNeVVxemVOcEtOLWJ0SWFZSGlZYmtVNXhKN2U5SUlnc2R2bGVZLVFOLUZsczYzeWpNTzVMVFBWQ0h4MHBIWUdTMVFYOFdxZW4tOU44dlVud3h3Z3pndXpjQk9ZeGRBX3NFNlplbFBBMXBIRVBnTEZGSTY1?oc=5)
 

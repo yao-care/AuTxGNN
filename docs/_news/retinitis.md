@@ -3,9 +3,9 @@ layout: default
 title: "retinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about retinitis. 3 articles, 1 related drugs."
+description: "Health news about retinitis. 7 articles, 1 related drugs."
 permalink: /news/retinitis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # retinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about retinitis?">
-<strong>retinitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>retinitis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “retinitis” and lists
 </ul>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Retinitis Pigmentosa Treatment Market Projected to Reach](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9LRUEwRDdMWnJxemEtUlc5YmdqakQ1TkswTmQ3Mm0wY3FfcEZPcDFNd2I0U0FvWE8tUWFMX2tiYV9oWWszSTZPMHFkNTc5MnBFcy01QmVveWhzQXBtT2NaSW5lT3VJSUdvVkJuNHk4VExkOFR0WGVzMkxvY1dINFlLWUpvRDlXTXpMQnh6dW5kNHNCcU9r?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9LRUEwRDdMWnJxemEtUlc5YmdqakQ1TkswTmQ3Mm0wY3FfcEZPcDFNd2I0U0FvWE8tUWFMX2tiYV9oWWszSTZPMHFkNTc5MnBFcy01QmVveWhzQXBtT2NaSW5lT3VJSUdvVkJuNHk4VExkOFR0WGVzMkxvY1dINFlLWUpvRDlXTXpMQnh6dW5kNHNCcU9r?oc=5)
+
+---
+
+### [Thinner retina predicts faster vision loss in retinitis pigmentosa | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
+
+2026-12-15
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
+
+---
+
+### [In Retinitis Pigmentosa, Thinner Baseline Retinas Experience More Rapid Acuity Loss - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmp1STVaMVYzTFFBdnc2SnJnMEdQcWM4T1pqeDVON2lMUFZzc20tdGZtR3h5STNRZ09PLUoydkIxNFE3cmc1dDZNYkgyb0lpUzR0Vkd2ak1GRndrbGVSSERrWjd6UmJ4ZDY2SFZHcmg2b1QyZTFSUTh4a2QzVU1kcjQ5NFdubVdtN21aUUkwY3dJRjI3NnlRR1FOUE4zSlBlb1E?oc=5)
+
+2026-12-15
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmp1STVaMVYzTFFBdnc2SnJnMEdQcWM4T1pqeDVON2lMUFZzc20tdGZtR3h5STNRZ09PLUoydkIxNFE3cmc1dDZNYkgyb0lpUzR0Vkd2ak1GRndrbGVSSERrWjd6UmJ4ZDY2SFZHcmg2b1QyZTFSUTh4a2QzVU1kcjQ5NFdubVdtN21aUUkwY3dJRjI3NnlRR1FOUE4zSlBlb1E?oc=5)
+
+---
+
+### [Retinitis pigmentosa](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
+
+2026-12-14
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
+
+---
+
+### [Nanoscope Therapeutics Announces Publication of the Largest Longitudinal Natural History Study of Retinitis Pigmentosa - Business Wire](https://news.google.com/rss/articles/CBMihgJBVV95cUxQdVRMQllPb2QzWUQxQ0cxMjdFZWkyM2JlenpyZjVHR043VExXY3VHM0l2STVpaHF4b1AxRUZOa3FhVGRQM2YxbHVyRjJEN2JBVncxaVgtMkRlN2JlLXlRYjZFeUJWZFI5MWgwYUVZbmdzZlhjMWpOSlBTR2VfcUZEU2VMb2tnU29keXQ3anJkeDVSNkRzWnNiUDRPaS1SbmNOWVZSWll5dkxJTVpzcjFtaGFmQnpnYXlUbmU1ZHZwYnlWRHVxT3ZadHI4dFZoMDBmZnF4OENFdGk5S0g2UmpsdzNldGxncUNtcC11d29CODlFbjBDbTZjOUp2Nkw1Zzl5bllLajBn?oc=5)
+
+2026-12-10
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMihgJBVV95cUxQdVRMQllPb2QzWUQxQ0cxMjdFZWkyM2JlenpyZjVHR043VExXY3VHM0l2STVpaHF4b1AxRUZOa3FhVGRQM2YxbHVyRjJEN2JBVncxaVgtMkRlN2JlLXlRYjZFeUJWZFI5MWgwYUVZbmdzZlhjMWpOSlBTR2VfcUZEU2VMb2tnU29keXQ3anJkeDVSNkRzWnNiUDRPaS1SbmNOWVZSWll5dkxJTVpzcjFtaGFmQnpnYXlUbmU1ZHZwYnlWRHVxT3ZadHI4dFZoMDBmZnF4OENFdGk5S0g2UmpsdzNldGxncUNtcC11d29CODlFbjBDbTZjOUp2Nkw1Zzl5bllLajBn?oc=5)
+
+---
 
 ### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
 
@@ -45,14 +85,6 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHl
 2026-12-03
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQaEcwODAwV0FNYWlwUDhLM1BEOXUzM3BELU9PbXRLREFnWFhXVUpqRTJNLUYzTUpBZ2tfZFRvTUZMV1Z6QUgtRFlmZl82R2hzdk1KRzU2RUE4SF9WaUhnTFZsbTNVWXFqVVdUYk1EbkJmcVZHSGxkUy1BSktWaG1WdFBDSXd6ZWMySHVBRldoT3llZjlhMEdKU1Z0QmhaN2N4NjY2SFVIUjRJMlFEX3cyZ3VWTlBqTnlndXZhbXpENzJVTGFQOHVEVHBHRGRNNFgtMzNVdUlQMmZaVVp2R3VwUmI4MGxYWkxHd053a2pWSmxFdlhEdFNLaEQ2QjBrdkJQNVBkbHdQM1JqX2Y1?oc=5)
-
----
-
-### [retinitis pigmentosa](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
-
-2026-12-01
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
 
 ---
 

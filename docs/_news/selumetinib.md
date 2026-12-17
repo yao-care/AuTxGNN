@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/selumetinib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Selumetinib News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Selumetinib. 10 predicted indications."
+permalink: /news/selumetinib/
+last_modified_at: 2026-12-17
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/selumetinib/">
-<meta http-equiv="refresh" content="0; url=/drugs/selumetinib/">
-<script>location="/drugs/selumetinib/"</script>
-<a href="/drugs/selumetinib/">/drugs/selumetinib/</a>
-</html>
+
+# Selumetinib News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Selumetinib?">
+<strong>Selumetinib</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Selumetinib with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>familial generalized lentiginosis</li>
+<li>gastrocutaneous syndrome</li>
+<li class="indication-matched">rhabdoid tumor<span class="indication-tag">📰 rhabdoid tumor</span></li>
+<li>congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome</li>
+<li>acromelanosis</li>
+<li>Moynahan syndrome</li>
+<li>leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome</li>
+<li>osteopathia striata-pigmentary dermopathy-white forelock syndrome</li>
+<li>peripheral nerve schwannoma</li>
+<li>trigeminal schwannoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/selumetinib/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (1)
+
+### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rhabdoid tumor</span>
+
+<span class="news-basis">Link: “rhabdoid tumor” → predicted indication “rhabdoid tumor” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

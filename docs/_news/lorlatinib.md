@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorlatinib. 9 predicted indications."
 permalink: /news/lorlatinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # Lorlatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lorlatinib?">
-<strong>Lorlatinib</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Lorlatinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lorlatinib with the latest h
 <p><a href="{{ '/drugs/lorlatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Zidesamtinib Is Added to NCCN Guidelines for Pretreated ROS1-Positive NSCLC - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
+
+2026-12-16 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
+
+---
 
 ### [A Mom Says Her 4-Year-Old, Born With Butterfly Skin and Told Many Kids Don’t Survive Past 1, Asked Only for a Community Parade for His Make-A-Wish](https://news.google.com/rss/articles/CBMib0FVX3lxTE01Z2FLTmJ6UjBMVWZ5ekR1S3k2a0pQZ1hIUFotaWljTmJ0RmZWZktDMjlwQnAyOHY5d3o0SEd0NHF6ZzlXMTRTd1lwLW1jUzZidV9Ua3BwbnVNemU1RFJXOVlSNmd3WHJCQWEzM1A1Yw?oc=5)
 
