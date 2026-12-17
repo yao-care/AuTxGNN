@@ -1,7 +1,1024 @@
 {
-  "generated": "2026-12-17T13:15:35.195687+00:00",
-  "count": 1002,
+  "generated": "2026-12-17T22:12:43.055592+00:00",
+  "count": 1031,
   "news": [
+    {
+      "id": "c6e839710ea4",
+      "title": "Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease",
+      "published": "2026-12-17T21:50:35+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8c2d33d421a7",
+      "title": "What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4",
+      "published": "2026-12-17T20:56:50+00:00",
+      "sources": [
+        {
+          "name": "ClickOnDetroit | WDIV Local 4",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ab7b01003274",
+      "title": "Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital",
+      "published": "2026-12-17T15:45:18+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "67c4b41972e7",
+      "title": "‘Chemotherapy not for common cold’: Alld HC quashes Badaun man’s detention - The Times of India",
+      "published": "2026-12-17T15:42:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0pBMUtuLUNnUkZVWS1pdjA1Q0RFUjBsQklkbnp2amVuMDR5RmNVdDlSNTJWR3loR0ZTQm5KNE9aUDRTOUJxc2drdFBoU3VnT29LaE5ZMVlSNUVaTE9iRTJINDRTbTlFSE9TU2tLVGJWOGhFWHFObTZYcHRrd2VINGMybzVCck5tMGFCem8xRW1tVnZiOEd1Vmt0WWJDblJNbGtxaXdHZFg1b0tmNGtKOVRvM2pIaU4ySVRvZm9QekwxRzUxcWxBdnRWdTAwTUozQWgzbEhLaFdGTXZrS3ZsX9IB5gFBVV95cUxPOEtLdjV0TTd6eThOYjB5aTdvVFpjRDNmTHFnZ0Y4R3RjcVZQdzZHR3FFTGFPQ05CNnc5T0h5RV9Wb1ZveVhBT2VNOVAwc09JY01USHJJTFl0c2RTaFhKYy16U1dHVGlqMFE4cUltVUJLS3piWFZ4UHpTUXdGYklVbG1vWEYybGdsaW44STRDMGFIWTNnbjJuNHg1TEZXZGJiOVpDWUVzYWYwWldYT21OdndjSTBGeURqcU1POHpzZE9qRklUWlZVLXFzWDlNOUxDT3MtZ2hmYnBZbTBKenJyWkJ4bEdGQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed3f16797354",
+      "title": "South Dakota Department of Health Issues Avian Influenza Alert Following Poultry Detections in Clark and Faulk Counties - Northeast Radio SD",
+      "published": "2026-12-17T14:37:24+00:00",
+      "sources": [
+        {
+          "name": "Northeast Radio SD",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWV1Zy1iZ3l6RWRJNnF4NFpyN2UxTTlBS0JyWC1rc0hleEcwQi1EUUlxYjJWZVRyczFxcDRCWmlwV1gxeU41bGcyR2RDUzViWk9TeXRvV21ULWkyX2NSNDNiQkttdktaZEl5NEFPMGVXajNKSVRXOElaRURLN2lubGYxaG9WaE1SOUNJelRPcWRzT0NCQWRlMUdEN2ZndjIwamg0Slh1eUo0MjV1RHN6dVlLT1ViUmdOYklKemRrcUFsVTVmTzRxRXFfa0VGZnotSnpZTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "influenza",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b02a015ed032",
+      "title": "'Chemotherapy Isn't Administered For Common Cold': Allahabad High Court Says NSA Should Be Invoked Only... - Live Law",
+      "published": "2026-12-17T13:26:44+00:00",
+      "sources": [
+        {
+          "name": "Live Law",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8228bf9235f1",
+      "title": "65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T13:06:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa88367eb83b",
+      "title": "Medtronic expands coronary and peripheral calcium management portfolio with investment in Spectrumedics",
+      "published": "2026-12-17T11:47:32+00:00",
+      "sources": [
+        {
+          "name": "Medtronic",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGlMU29pZGI3T1N0OXRIZ0hQaFJqM0h3blozZk1LbDR2bUY0MS04MDFrZml1MS05b1JmVV9HUTc2d2lXUTFWOElwajIxcTNFTlhFUzl1dk94bHRMY3p6b3JSaVBKU3pRaHUyNGpESlJGUXBJUU9MdndLQXlRTHQyT2N1eDV3S0tXT2JoMG1heHlpbHhhNzZoUkJvdFF1SWdualFOZ3JlU2ZPVGJOZkszbThZb3VkMlE3aTlvXzlTUFVGWUtZRkJyZlN6OWtrOG1SZ3FQWXd5UV8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "calcium",
+          "name": "Calcium",
+          "slug": "calcium",
+          "url": "/drugs/calcium/"
+        }
+      ]
+    },
+    {
+      "id": "7ae3b4f1b450",
+      "title": "Among U.S. Adults 35+, COPD–VTE Co-Recorded Death Rates Rose Overall, 1999–2024",
+      "published": "2026-12-17T11:42:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dffc28bee179",
+      "title": "Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer",
+      "published": "2026-12-17T10:16:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "colorectal cancer",
+          "keyword": "colon cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "57b80a0926df",
+      "title": "New AU findings point to artery health as key to heart disease risk - The Augusta Chronicle",
+      "published": "2026-12-17T09:01:00+00:00",
+      "sources": [
+        {
+          "name": "The Augusta Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTBtczdCWUo4aWtpWEhySTZ1SHluQTdFdTJkaTJUNDVRMFU4ajVkWG9Hd004b1ZTejV6RlczMmhDQTJYSlpvR0d5b0dnYlk2MjVyTmFTc0N3Z2RQUk1ZVnYyUmliMExKUVhlTzJacDBfSTlWY2N1dXI3cTJVclNiTmJjeHFWTVBXbXpwS1FkZHd1VzhVZ2JVdE85b0tTUjJYTU9JU3M3V2VGTTBER3c5SGx3ODRpeXJtWmtOa0ZVLTRqM0hvclI3RDRCcFU3RTExcGR5c0ZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "528932137434",
+      "title": "Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First",
+      "published": "2026-12-17T01:33:55+00:00",
+      "sources": [
+        {
+          "name": "The South First",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "16f987fcdb0b",
+      "title": "Should Patients with Diabetes and Coronary Artery Disease Take Dual Antiplatelet Therapy? - NEJM Clinician",
+      "published": "2026-12-16T20:20:55+00:00",
+      "sources": [
+        {
+          "name": "NEJM Clinician",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "coronary artery disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d5613126fda6",
+      "title": "MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression",
+      "published": "2026-12-16T16:16:23+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "980aa7c8efa6",
+      "title": "On the Path to Sainthood: A Young Spanish Woman Who Died of Leukemia Offers Her Illness for Priests and Vocations - ZENIT",
+      "published": "2026-12-16T14:36:14+00:00",
+      "sources": [
+        {
+          "name": "ZENIT - English",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0ef5d751d959",
+      "title": "Ascentage reports 84.6% remission in leukemia study",
+      "published": "2026-12-16T14:13:00+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5648cd8b7148",
+      "title": "Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study",
+      "published": "2026-12-16T13:54:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic otitis media",
+          "keyword": "chronic otitis media",
+          "related_drugs": [
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            },
+            {
+              "slug": "ceftriaxone",
+              "name": "Ceftriaxone",
+              "url": "/drugs/ceftriaxone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107d5015b38e",
+      "title": "Common winter food combinations that often trigger allergies and discomfort silently - The Times of India",
+      "published": "2026-12-16T13:01:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9297ce037fbf",
+      "title": "Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis",
+      "published": "2026-12-16T11:14:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmdHNkktQnhMVGRoR0lwR0YzMld6LWtaeXROVTVONDV0cnk2MHM1SlBLVUdfS09JWncxck56aEtPamxsVXFINk9WdmV1RXM0MVJTaU1MVjBiSV9kQjQ3emR0dHpTRl9XRGt0YjlKQW9tYldMeXRRQ3loRHVpZ2tGWURfYmFnbGNYTGNVR2stMXJaX3R3cGliMHgwU1h4bERyaXc4ZWlxeENadF81Y21xZGRFMUFKaXY0dVdWaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cystinosis",
+          "keyword": "cystinosis",
+          "related_drugs": [
+            {
+              "slug": "lactose",
+              "name": "Lactose",
+              "url": "/drugs/lactose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edfc4b795002",
+      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
+      "published": "2026-12-16T10:49:52+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "colon adenocarcinoma",
+          "keyword": "colon adenocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fab8315e4f55",
+      "title": "Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report",
+      "published": "2026-12-16T04:47:15+00:00",
+      "sources": [
+        {
+          "name": "Oklahoma Farm Report",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8759c95b838",
+      "title": "Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID",
+      "published": "2026-12-15T22:14:28+00:00",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77856f3a49ed",
+      "title": "Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician",
+      "published": "2026-12-15T19:37:38+00:00",
+      "sources": [
+        {
+          "name": "NEJM Clinician",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b77a55fe521",
+      "title": "MagnetisMM-32: Elranatamab Monotherapy Reduces Progression or Death Risk by 59% in Anti-CD38-Exposed Myeloma",
+      "published": "2026-12-15T19:28:18+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a42b873e15c2",
+      "title": "A simple five-minute ultrasound could reveal hidden heart disease - Science Daily",
+      "published": "2026-12-15T12:19:17+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3e470d1d561",
+      "title": "A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate",
+      "published": "2026-12-15T07:53:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "bupropion",
+          "name": "Bupropion",
+          "slug": "bupropion",
+          "url": "/drugs/bupropion/"
+        },
+        {
+          "type": "drug",
+          "keyword": "topiramate",
+          "name": "Topiramate",
+          "slug": "topiramate",
+          "url": "/drugs/topiramate/"
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3af7d60b45d",
+      "title": "The Great American Heart Disease Paradox: What Are We Missing? - The People's Pharmacy",
+      "published": "2026-12-14T18:24:58+00:00",
+      "sources": [
+        {
+          "name": "The People's Pharmacy",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1c326399df05",
+      "title": "FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema",
+      "published": "2026-12-14T14:34:05+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ed5e5a913298",
+      "title": "Blood Pressure Medication May Miss Hidden Heart Risk",
+      "published": "2026-12-14T14:23:54+00:00",
+      "sources": [
+        {
+          "name": "StudyFinds",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d99bb9cb5df4",
+      "title": "CMV vaccine drives 440-fold CAR T cell expansion in four lymphoma patients, City of Hope reports",
+      "published": "2026-12-14T14:03:24+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTNjM3BQV01rbE5hZXV4SHRLdzJNUkNqYWwyU3lzRnJwaDlBclBvUm1XeEtsOTJWNXFtc3dKRUFhLTVSVm9OLUw2NG5leS1YZXk4WGhQZ0FVVnBvN3kweXEyZDUtRjJ3WjZlUnJYR2dFUWw1N0NxeTJrTEE2MGtwUlpIMjRZdzJoZ1JGRDF6VHhzWnRfX2h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "facbf0e881b4",
+      "title": "Review Informs Integrated Cardiorenal Risk Tool for Type 2 Diabetes",
+      "published": "2026-12-14T11:24:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEhhS0h3X2xFY2ZGTkUwd2tqNm03S2x0NE1UeEhrTDhLZHByajlmbXIzQjhJTmMtRWZEOEVsR0hDaHBfYTJia0VlVEtDcXIyWFFtMzVrUXA5Y3hUdERYbjRJZWlnQVZEUHJjREluZ3E4MG4tV1lKMzZjb1k1OXBmN1NOamhXTVNJQ2poaE1EQnItc29YZERv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e1b3eef185aa",
+      "title": "City of Hope Vaccine Stimulates Renewed CAR T Cell Expansion in Patients With Aggressive Lymphoma, Early Study Finds",
+      "published": "2026-12-14T04:43:02+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6fc4c196e162",
+      "title": "Natural Food Dyes Linked to Higher Risk of Heart Disease, Study Finds",
+      "published": "2026-12-12T11:50:17+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4b7878d9f478",
+      "title": "After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel",
+      "published": "2026-12-12T09:18:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "clopidogrel",
+          "name": "Clopidogrel",
+          "slug": "clopidogrel",
+          "url": "/drugs/clopidogrel/"
+        },
+        {
+          "type": "drug",
+          "keyword": "rivaroxaban",
+          "name": "Rivaroxaban",
+          "slug": "rivaroxaban",
+          "url": "/drugs/rivaroxaban/"
+        }
+      ]
+    },
+    {
+      "id": "a33c8b785873",
+      "title": "A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm",
+      "published": "2026-12-12T02:23:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cystic neoplasm",
+          "keyword": "cystic neoplasm",
+          "related_drugs": [
+            {
+              "slug": "bevacizumab",
+              "name": "Bevacizumab",
+              "url": "/drugs/bevacizumab/"
+            },
+            {
+              "slug": "cetuximab",
+              "name": "Cetuximab",
+              "url": "/drugs/cetuximab/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "Niraparib",
+              "url": "/drugs/niraparib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211c2b9a8f1c",
+      "title": "Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly",
+      "published": "2026-12-11T20:00:07+00:00",
+      "sources": [
+        {
+          "name": "Physicians Weekly",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcb5ad32d774",
+      "title": "Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her \"bruised\" eye: \"I had conjunctivitis\" - jiji press",
+      "published": "2026-12-11T14:41:44+00:00",
+      "sources": [
+        {
+          "name": "jiji press",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "conjunctivitis",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67af5b1f0533",
+      "title": "Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis",
+      "published": "2026-12-11T08:05:01+00:00",
+      "sources": [
+        {
+          "name": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f9f988b3601",
+      "title": "Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today",
+      "published": "2026-12-11T00:38:54+00:00",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "171de39e7b6d",
       "title": "Retinitis Pigmentosa Treatment Market Projected to Reach",
@@ -4328,25 +5345,6 @@
       ]
     },
     {
-      "id": "a42b873e15c2",
-      "title": "A simple five-minute ultrasound could reveal hidden heart disease - Science Daily",
-      "published": "2026-12-15T12:19:17+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "4b63c2e7a218",
       "title": "Asthma-COPD Overlap Driven by Race and Residence",
       "published": "2026-12-15T12:13:17+00:00",
@@ -4387,55 +5385,6 @@
           "name": "chronic obstructive pulmonary disease",
           "keyword": "COPD",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f3e470d1d561",
-      "title": "A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate",
-      "published": "2026-12-15T07:53:51+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "bupropion",
-          "name": "Bupropion",
-          "slug": "bupropion",
-          "url": "/drugs/bupropion/"
-        },
-        {
-          "type": "drug",
-          "keyword": "topiramate",
-          "name": "Topiramate",
-          "slug": "topiramate",
-          "url": "/drugs/topiramate/"
-        },
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
         }
       ]
     },
@@ -4678,25 +5627,6 @@
       ]
     },
     {
-      "id": "d3af7d60b45d",
-      "title": "The Great American Heart Disease Paradox: What Are We Missing? - The People's Pharmacy",
-      "published": "2026-12-14T18:24:58+00:00",
-      "sources": [
-        {
-          "name": "The People's Pharmacy",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "240d672f3fe3",
       "title": "Mum's plea to parents after three doctors failed to spot daughter's blood cancer",
       "published": "2026-12-14T10:14:40+00:00",
@@ -4760,52 +5690,6 @@
       ]
     },
     {
-      "id": "6fc4c196e162",
-      "title": "Natural Food Dyes Linked to Higher Risk of Heart Disease, Study Finds",
-      "published": "2026-12-12T11:50:17+00:00",
-      "sources": [
-        {
-          "name": "SSBCrack",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4b7878d9f478",
-      "title": "After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel",
-      "published": "2026-12-12T09:18:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "clopidogrel",
-          "name": "Clopidogrel",
-          "slug": "clopidogrel",
-          "url": "/drugs/clopidogrel/"
-        },
-        {
-          "type": "drug",
-          "keyword": "rivaroxaban",
-          "name": "Rivaroxaban",
-          "slug": "rivaroxaban",
-          "url": "/drugs/rivaroxaban/"
-        }
-      ]
-    },
-    {
       "id": "2b0639301738",
       "title": "72-year-old female with heart failure and fluid buildup, Rome GA - NewsBreak: Local News & Alerts",
       "published": "2026-12-12T05:20:37+00:00",
@@ -4825,31 +5709,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "211c2b9a8f1c",
-      "title": "Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly",
-      "published": "2026-12-11T20:00:07+00:00",
-      "sources": [
-        {
-          "name": "Physicians Weekly",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesity",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -4877,66 +5736,6 @@
           "name": "coronary artery disease",
           "keyword": "heart disease",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "fcb5ad32d774",
-      "title": "Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her \"bruised\" eye: \"I had conjunctivitis\" - jiji press",
-      "published": "2026-12-11T14:41:44+00:00",
-      "sources": [
-        {
-          "name": "jiji press",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "conjunctivitis",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
         }
       ]
     },
@@ -4981,52 +5780,6 @@
           "name": "coronary artery disease",
           "keyword": "heart disease",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "67af5b1f0533",
-      "title": "Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis",
-      "published": "2026-12-11T08:05:01+00:00",
-      "sources": [
-        {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
         }
       ]
     },
@@ -5206,25 +5959,6 @@
           "type": "indication",
           "name": "chronic obstructive pulmonary disease",
           "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ed5e5a913298",
-      "title": "Blood Pressure Medication May Miss Hidden Heart Risk",
-      "published": "2026-12-14T14:23:54+00:00",
-      "sources": [
-        {
-          "name": "StudyFinds",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
           "related_drugs": []
         }
       ]
@@ -5453,52 +6187,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4f9f988b3601",
-      "title": "Refractory Adult Atopic Dermatitis: Diagnostic Workup Guidelines | Derm Immuno Today",
-      "published": "2026-12-11T00:38:54+00:00",
-      "sources": [
-        {
-          "name": "DocWireNews",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnZ3MWJ6MC1BdmZnWG1GRlliYnk1WV9fWmFualFoM2N5WS13Q000bFE4b3pvQkpuNmJpNVJjWkgtRTBlSmdaZ2s0SDVrdlhuUjN1b29WR3d5OXVBa2xzMzhGbWphRWF1X013Z25ibDN4WjBjNkZUYUc0X0dwYnoweWwzWjUwRlQybTJIRy1EZFJGOW1fODROdzJsV3g2SXB5QklNZ1B5b3oyVEZqaFZBbVV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
             }
           ]
         }

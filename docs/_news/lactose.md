@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactose. 10 predicted indications."
 permalink: /news/lactose/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lactose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Lactose?">
-<strong>Lactose</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Lactose</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lactose with the latest heal
 <li>esophageal varices without bleeding</li>
 <li class="indication-matched">varicose disease<span class="indication-tag">📰 varicose veins</span></li>
 <li>Steel syndrome</li>
-<li>cystinosis</li>
+<li class="indication-matched">cystinosis<span class="indication-tag">📰 cystinosis</span></li>
 <li>growth hormone insensitivity syndrome with immune dysregulation 2, autosomal dominant</li>
 <li>mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies</li>
 <li>Immunoerythromyeloid hypoplasia</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lactose with the latest heal
 <p><a href="{{ '/drugs/lactose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmdHNkktQnhMVGRoR0lwR0YzMld6LWtaeXROVTVONDV0cnk2MHM1SlBLVUdfS09JWncxck56aEtPamxsVXFINk9WdmV1RXM0MVJTaU1MVjBiSV9kQjQ3emR0dHpTRl9XRGt0YjlKQW9tYldMeXRRQ3loRHVpZ2tGWURfYmFnbGNYTGNVR2stMXJaX3R3cGliMHgwU1h4bERyaXc4ZWlxeENadF81Y21xZGRFMUFKaXY0dVdWaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cystinosis</span>
+
+<span class="news-basis">Link: “cystinosis” → predicted indication “cystinosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmdHNkktQnhMVGRoR0lwR0YzMld6LWtaeXROVTVONDV0cnk2MHM1SlBLVUdfS09JWncxck56aEtPamxsVXFINk9WdmV1RXM0MVJTaU1MVjBiSV9kQjQ3emR0dHpTRl9XRGt0YjlKQW9tYldMeXRRQ3loRHVpZ2tGWURfYmFnbGNYTGNVR2stMXJaX3R3cGliMHgwU1h4bERyaXc4ZWlxeENadF81Y21xZGRFMUFKaXY0dVdWaw?oc=5)
+
+---
 
 ### [‘Advanced minimally invasive treatment options for varicose veins available in Mangaluru’ - The Hindu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWFJUVzdQMkJMNWhhU3BPNlV0Mk8wV0ZYek1LajlyZ011c1NIZ0NVZUFXQWhuVFp2YVozTFBXNGt6OGRadXBjaE9HN2pPMV9uMG82bGNZUGdmMUxITVVQeHNNMnBGZG1UaEJyMGQ5Qk96VlhLRFdmcnBXbGR1RXlxTHFJZnhGZHdiWGpPWFptTWR1ZDdPVmY0dEtzOEdGaXBwbjA1NkpGVmRRa3E1Y1Jpajl4bG8ydTJPcWVuUmJNRjRJbWc5R1JQN3pSdGpBTmJIbTNXTldSTFVTSFZQMDMtS1hTRS0yM2V3N2fSAfABQVVfeXFMTnNfc1NLR3FfV3ViVmxSRzMxV2ZMaHBjLXNaQzEzRkxwUDh2SUNqdUFSWXdHMld6cWlCWWhwdW9hRWJwS1NKTDQwbnZMYWhHSXUteGFzMzBnNU9KZ1ZCeW5HZTRSeU1XRGFSeGdweUFsWlRrdUh4ZGRadUxILW9BQmY0ekhGeVVwY3gwV1ZrcDdnNGlDSDVsUHVtZXFvd3dpQTVuN004TDk5Tk1hN0drU2F3bjJHTkl2QnBRcHdEbklkQUJQaG5PLXh1VzRFdEloTzhWeDhjMjlRalhxV3hEYlF0YkhZdDBUTTEySlNwYnJR?oc=5)
 

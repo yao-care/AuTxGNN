@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Resorcinol?">
-<strong>Resorcinol</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
+<strong>Resorcinol</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Resorcinol with the latest h
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
@@ -57,6 +57,16 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
+
+---
+
+### [FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
 
 ---
 

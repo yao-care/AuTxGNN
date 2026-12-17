@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 6 articles, 2 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 7 articles, 2 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
 
 ### [Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
 

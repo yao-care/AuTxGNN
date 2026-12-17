@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Doxorubicin?">
-<strong>Doxorubicin</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
+<strong>Doxorubicin</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
 
 ### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
 
@@ -69,6 +69,26 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV9
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
+### [On the Path to Sainthood: A Young Spanish Woman Who Died of Leukemia Offers Her Illness for Priests and Vocations - ZENIT](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [ZENIT - English](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+---
+
+### [Ascentage reports 84.6% remission in leukemia study](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
 
 ---
 
@@ -162,6 +182,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB
 
 ---
 
+### [CMV vaccine drives 440-fold CAR T cell expansion in four lymphoma patients, City of Hope reports](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTNjM3BQV01rbE5hZXV4SHRLdzJNUkNqYWwyU3lzRnJwaDlBclBvUm1XeEtsOTJWNXFtc3dKRUFhLTVSVm9OLUw2NG5leS1YZXk4WGhQZ0FVVnBvN3kweXEyZDUtRjJ3WjZlUnJYR2dFUWw1N0NxeTJrTEE2MGtwUlpIMjRZdzJoZ1JGRDF6VHhzWnRfX2h3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTNjM3BQV01rbE5hZXV4SHRLdzJNUkNqYWwyU3lzRnJwaDlBclBvUm1XeEtsOTJWNXFtc3dKRUFhLTVSVm9OLUw2NG5leS1YZXk4WGhQZ0FVVnBvN3kweXEyZDUtRjJ3WjZlUnJYR2dFUWw1N0NxeTJrTEE2MGtwUlpIMjRZdzJoZ1JGRDF6VHhzWnRfX2h3?oc=5)
+
+---
+
 ### [Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting - The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
@@ -199,6 +229,16 @@ Source: [LADbible](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
+
+---
+
+### [City of Hope Vaccine Stimulates Renewed CAR T Cell Expansion in Patients With Aggressive Lymphoma, Early Study Finds](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5)
 
 ---
 
@@ -499,26 +539,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSz
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
----
-
-### [Conference MDAngle: ASH 2026 Diffuse Large B-Cell Lymphoma](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2NXYkdWbEkxQ3A2VVRmVFQxQ0FVTEZKYklRLWI1cXFDRWRNNTZVVkp2Q1BUZ1loRnkxcUxHbkYwT2pkY05RWjFkR1cwUkFyMWVBV2VpZkh4MXQ0ZmlsZmNJSVNpd29ZVV96WmFhT3p4YnlTV3pVYjNMT0cxWWlBU2c2cHNOSUdJ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2NXYkdWbEkxQ3A2VVRmVFQxQ0FVTEZKYklRLWI1cXFDRWRNNTZVVkp2Q1BUZ1loRnkxcUxHbkYwT2pkY05RWjFkR1cwUkFyMWVBV2VpZkh4MXQ0ZmlsZmNJSVNpd29ZVV96WmFhT3p4YnlTV3pVYjNMT0cxWWlBU2c2cHNOSUdJ?oc=5)
-
----
-
-### [50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
 
 ---
 

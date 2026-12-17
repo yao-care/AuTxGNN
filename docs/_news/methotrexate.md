@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
 
 ### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
 
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <span class="news-basis">Link: “methotrexate” → the news mentions this drug</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
+
+---
+
+### [On the Path to Sainthood: A Young Spanish Woman Who Died of Leukemia Offers Her Illness for Priests and Vocations - ZENIT](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [ZENIT - English](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+---
+
+### [Ascentage reports 84.6% remission in leukemia study](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
 
 ---
 

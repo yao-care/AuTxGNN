@@ -74,6 +74,16 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ
 
 ---
 
+### [Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
+
+---
+
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -531,16 +541,6 @@ Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFB
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

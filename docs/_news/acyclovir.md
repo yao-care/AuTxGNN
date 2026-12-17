@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### ["Accept Him for His Warts or Lose Him!": Defending Dan Campbell's 4th-Down Aggression!](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUx
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [CoinCodex](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 ---
 

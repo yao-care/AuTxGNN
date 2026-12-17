@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
@@ -79,6 +79,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOU
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+---
+
+### [FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
 
 ---
 

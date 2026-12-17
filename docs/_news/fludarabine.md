@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Fludarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [MagnetisMM-32: Elranatamab Monotherapy Reduces Progression or Death Risk by 59% in Anti-CD38-Exposed Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5TQ1JrVkk2YzNiNUJ0QXdrekRBOUpIWkpYcU9kQW5FQXBVNjhaaUxuUWU5UHJxQW0xOG9BdEl2TGZNNmVBV1dTRWV2YTdudUZWd1BoYXJ3Vy00azhyT2NSS1pqS1FLY0RiQWx6UnFZU0FV?oc=5)
+
+---
 
 ### [Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up - Local 3 News](https://news.google.com/rss/articles/CBMivgJBVV95cUxON2pFNjRuTnBtTjF5R0ZwNHk4UXM0d2NtYnBSU1dxZGppckl5SzVIX3dRSW92ZTQ5YWhTS0dzLS15ajdDR1E0LXEtM2l2OTNNMWNoS1hpS1pQbGxlSjFnYzVYRHVMQl9DQ21qNzI0UXR2eVg1THduc1FzMGNBMlhkNDIwOXRYV2NTUm54MlExWE9RUHk0cEVFbU1rMHVmdkxROGJtMUU1aXZGeGNDRm0wSXlsQ1NWVk82cUdidFg4U0ZvXzhQMF9YLTVXbWs5ZWZELUF0djlwNFdUeFdUbndoTUpIMHRacGV6MHE0a3g5Z1pmaTU3d0IwVTlmc29nRGJaR2ZhZzR4akJIVE4xVmhES19jSzRmMDQ5SlgxVTZ5UHRvUERtN2RJTXctNFJNWWRrV3ZYQjZqQlVYT0syY1E?oc=5)
 

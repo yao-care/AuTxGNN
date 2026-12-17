@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 32 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 36 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [New AU findings point to artery health as key to heart disease risk - The Augusta Chronicle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTBtczdCWUo4aWtpWEhySTZ1SHluQTdFdTJkaTJUNDVRMFU4ajVkWG9Hd004b1ZTejV6RlczMmhDQTJYSlpvR0d5b0dnYlk2MjVyTmFTc0N3Z2RQUk1ZVnYyUmliMExKUVhlTzJacDBfSTlWY2N1dXI3cTJVclNiTmJjeHFWTVBXbXpwS1FkZHd1VzhVZ2JVdE85b0tTUjJYTU9JU3M3V2VGTTBER3c5SGx3ODRpeXJtWmtOa0ZVLTRqM0hvclI3RDRCcFU3RTExcGR5c0ZR?oc=5)
+
+2026-12-17
+
+Source: [The Augusta Chronicle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTBtczdCWUo4aWtpWEhySTZ1SHluQTdFdTJkaTJUNDVRMFU4ajVkWG9Hd004b1ZTejV6RlczMmhDQTJYSlpvR0d5b0dnYlk2MjVyTmFTc0N3Z2RQUk1ZVnYyUmliMExKUVhlTzJacDBfSTlWY2N1dXI3cTJVclNiTmJjeHFWTVBXbXpwS1FkZHd1VzhVZ2JVdE85b0tTUjJYTU9JU3M3V2VGTTBER3c5SGx3ODRpeXJtWmtOa0ZVLTRqM0hvclI3RDRCcFU3RTExcGR5c0ZR?oc=5)
+
+---
+
+### [Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
+
+2026-12-17
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
+
+---
+
+### [Should Patients with Diabetes and Coronary Artery Disease Take Dual Antiplatelet Therapy? - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
+
+2026-12-16
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
+
+---
+
+### [MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
+
+---
 
 ### [How to Lower Risk of Heart Disease in Women - Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUpId3k3ZGxYam1tX1h2LUNMeWZjTW5qMllZYkE4ZEVaOG94NkVSRnk0V3Z3c09jQXJTTlFKVTFlUkp1SzcwWXFvZDdZRlFEa3JuWmVLWmVyemlqUmM4TXB6ZFhhT3JXUnBablBTcVFFQ0h2bW9qaWRYQlBJcGJDejBMaVVRcC0tTzFheXJmWUlITEJYbDZuVQ?oc=5)
 

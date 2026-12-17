@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aflibercept. 1 predicted indications."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Aflibercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Aflibercept?">
-<strong>Aflibercept</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Aflibercept</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Aflibercept with the latest 
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
 
 ### [Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
 

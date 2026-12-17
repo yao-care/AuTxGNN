@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
+
+---
+
+### [South Dakota Department of Health Issues Avian Influenza Alert Following Poultry Detections in Clark and Faulk Counties - Northeast Radio SD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWV1Zy1iZ3l6RWRJNnF4NFpyN2UxTTlBS0JyWC1rc0hleEcwQi1EUUlxYjJWZVRyczFxcDRCWmlwV1gxeU41bGcyR2RDUzViWk9TeXRvV21ULWkyX2NSNDNiQkttdktaZEl5NEFPMGVXajNKSVRXOElaRURLN2lubGYxaG9WaE1SOUNJelRPcWRzT0NCQWRlMUdEN2ZndjIwamg0Slh1eUo0MjV1RHN6dVlLT1ViUmdOYklKemRrcUFsVTVmTzRxRXFfa0VGZnotSnpZTw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Northeast Radio SD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWV1Zy1iZ3l6RWRJNnF4NFpyN2UxTTlBS0JyWC1rc0hleEcwQi1EUUlxYjJWZVRyczFxcDRCWmlwV1gxeU41bGcyR2RDUzViWk9TeXRvV21ULWkyX2NSNDNiQkttdktaZEl5NEFPMGVXajNKSVRXOElaRURLN2lubGYxaG9WaE1SOUNJelRPcWRzT0NCQWRlMUdEN2ZndjIwamg0Slh1eUo0MjV1RHN6dVlLT1ViUmdOYklKemRrcUFsVTVmTzRxRXFfa0VGZnotSnpZTw?oc=5)
+
+---
 
 ### [A 6-year-old child is in critical condition with severe lung damage due to influenza A.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
 

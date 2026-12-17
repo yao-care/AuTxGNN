@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Fexofenadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Common winter food combinations that often trigger allergies and discomfort silently - The Times of India](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5)
+
+---
 
 ### [Severe allergies don’t clock out](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
 
