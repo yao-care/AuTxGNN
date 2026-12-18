@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bendamustine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Bendamustine?">
-<strong>Bendamustine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Bendamustine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+---
 
 ### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
+
+---
+
+### [Justin Ferdinandus: PET-Based Biomarkers for Predicting Treatment Response in Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
 
 ---
 

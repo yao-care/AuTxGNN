@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,9 +28,9 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 myeloma</span></li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 Graves' disease</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
-<li>indolent plasma cell myeloma</li>
+<li class="indication-matched">indolent plasma cell myeloma<span class="indication-tag">📰 smoldering multiple myeloma</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li>myelodysplastic syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
 
 ### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
+
+### [Biohaven advances Phase 3 trial for BHV-1300 in Graves' disease](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Graves' disease</span>
+
+<span class="news-basis">Link: “Graves' disease” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
 
 ---
 
@@ -141,6 +151,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xc3ZRY3pHYW
 <span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZPNXlHZmN2aG4tYkNwWUgwaE5ibE90X013Ym5USUVpNnVVUE91Q2JTU09zZTdCTEhiNEhlZG5OcGlLS2JaVW5JYTdDWHVjUzdmRm10WVB2T29Od1lGZ1BrSTlXcFoyYl93Ymx5N2JZcmYxc0loZThKRnFyMll3SnVKUEZEQlh2b1FF?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">smoldering multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2); “smoldering multiple myeloma” → predicted indication “indolent plasma cell myeloma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
 
 ---
 

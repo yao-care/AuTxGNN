@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+---
+
+### [Justin Ferdinandus: PET-Based Biomarkers for Predicting Treatment Response in Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+---
 
 ### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
 

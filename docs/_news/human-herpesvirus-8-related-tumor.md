@@ -3,9 +3,9 @@ layout: default
 title: "Kaposi sarcoma (human herpesvirus 8-related tumor) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 3 articles, 3 related drugs."
+description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 4 articles, 3 related drugs."
 permalink: /news/human-herpesvirus-8-related-tumor/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-18
 ---
 
 # Kaposi sarcoma (human herpesvirus 8-related tumor) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Kaposi sarcoma (human herpesvirus 8-related tumor)?">
-<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “Kaposi sarcoma” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+---
 
 ### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 

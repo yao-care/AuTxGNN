@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+---
+
+### [VB80 Fell Within Physician Tolerance in 65% of Lymphoma Cases](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+---
+
 ### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
 
 2026-12-18 <span class="news-drug-tag">Carfilzomib</span> <span class="news-indication-tag">multiple myeloma</span>
@@ -75,6 +95,16 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVV1V2
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHduU2owdGloS3VGX2RsZ0QxT3NISFVrUFdidU1PZ3ZMeksxVHFWWldsWHpIUVdlTHg2NGQwajRsS3pra0J0WXE5R0V0RzZYdDdNR3V0QmdBSk52REtMY0ZSOWE3dFJmZFpPRVNRZ0lHZGRYcjRYN3VUTS0ya1p0X3A0bFQtMXZXODY4NzVRb0h6ZlNqUWNTM3NaT3B3d0phYWlMOTNxM0pIYUhwYUlRaUFUYw?oc=5)
+
+---
+
+### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 
 ---
 
@@ -128,6 +158,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xc3ZRY3pHYW
 
 ---
 
+### [Justin Ferdinandus: PET-Based Biomarkers for Predicting Treatment Response in Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+---
+
 ### [Four-Drug Treatment Cuts Myeloma Progression or Death Risk - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZPNXlHZmN2aG4tYkNwWUgwaE5ibE90X013Ym5USUVpNnVVUE91Q2JTU09zZTdCTEhiNEhlZG5OcGlLS2JaVW5JYTdDWHVjUzdmRm10WVB2T29Od1lGZ1BrSTlXcFoyYl93Ymx5N2JZcmYxc0loZThKRnFyMll3SnVKUEZEQlh2b1FF?oc=5)
 
 2026-12-16 <span class="news-indication-tag">myeloma</span>
@@ -145,6 +185,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2ZPN
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [Korean biotech HLB Innovation adds CNS lymphoma patients to SynKIR-310 trial](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
 
 ---
 
@@ -205,6 +255,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVM
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0tLVV8xQ2plbW9JNU9MeVo3MjdLLWp2X2ZkSjN0QWd2TkpCaEhDNHhiMFdkQU4xOTV6Zm5PRWUySWZaNkRzc0xkU1VqdUFONkxTZWRCd01saUtJSE84LXE2dnhoVUpldWpEendkYUpNeVlWZUdzdVRCU1ktbHFQUm0ybDV3ZEk4TXpHdDFzSlJBYUZGRUNQS3FVZ1FtVk42eFpLUmY2UWE0VmIyckN0MA?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">smoldering multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
 
 ---
 
@@ -475,66 +535,6 @@ Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
----
-
-### [AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
----
-
-### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “myeloma” → original (approved) indication</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lenalidomide” → the news mentions this drug; “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
----
-
-### [Linvoseltamab Produces Durable Responses in R/R Multiple Myeloma: Updated LINKER-MM1 Results](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
-
----
-
-### [Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
-
----
-
-### [FDA Grants Fast Track Designation to Zaloblideg for Rare, Hard-to-Treat T-Cell Lymphoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
 
 ---
 

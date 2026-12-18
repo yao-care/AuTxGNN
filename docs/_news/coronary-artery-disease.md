@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 36 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 37 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [New AU findings point to artery health as key to heart disease risk - The Augusta Chronicle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTBtczdCWUo4aWtpWEhySTZ1SHluQTdFdTJkaTJUNDVRMFU4ajVkWG9Hd004b1ZTejV6RlczMmhDQTJYSlpvR0d5b0dnYlk2MjVyTmFTc0N3Z2RQUk1ZVnYyUmliMExKUVhlTzJacDBfSTlWY2N1dXI3cTJVclNiTmJjeHFWTVBXbXpwS1FkZHd1VzhVZ2JVdE85b0tTUjJYTU9JU3M3V2VGTTBER3c5SGx3ODRpeXJtWmtOa0ZVLTRqM0hvclI3RDRCcFU3RTExcGR5c0ZR?oc=5)
 
@@ -77,6 +77,14 @@ Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMimAFBVV95
 2026-12-15
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5)
+
+---
+
+### [Tectonic Therapeutic: Downgrading To Hold Despite Major Heart Disease Catalyst Due Q1 2027 - Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
+
+2026-12-14
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZxM0RTUEFqUFUxTHFiQmFlYmdJNmZpdW9vMkpCaVNRVHRocmpUT2x5cVNEZGIyTERKck5Ja1l2Rm1rNzlxamhDVHFBOGNycHh6ZXpSY0VWbF9NMldqb09aRGoxUlJJaG8teHk2VmFMQzY0N2xpSFdROGxFcXVhRUxWQnc0cUxyMnFNYklLQkJadGJSQm5mVTVqRnc5RVN6TldLUVlUXzFjVEZYVXRXSTVGZUg0M2gwZTZxSmJPc2V3VmM5dGVGVDhJRl9LSnFJdlZjdzhxMFktODg?oc=5)
 
 ---
 

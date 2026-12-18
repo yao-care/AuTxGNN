@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+---
+
+### [VB80 Fell Within Physician Tolerance in 65% of Lymphoma Cases](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+---
+
+### [The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Ewing's sarcoma</span>
+
+<span class="news-basis">Link: “Ewing's sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+---
+
+### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+---
 
 ### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
 
@@ -50,6 +90,16 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Justin Ferdinandus: PET-Based Biomarkers for Predicting Treatment Response in Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejdyRmlRNVZKMlp1RTdoVnZNd1Vpbm9fN01aNHFxd1ctd29SR0pSYUl3ckhwOU5DOEFvWG5ndm82SndVcXM1a1VzbndZazB5Q3lnTTdLbVBRbHVJV3MzV29FcHNpOUs2NHhmUmE0dTl4NENneU93UEM?oc=5)
+
+---
+
 ### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
@@ -57,6 +107,16 @@ Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [Korean biotech HLB Innovation adds CNS lymphoma patients to SynKIR-310 trial](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
 
 ---
 
@@ -477,46 +537,6 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95c
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
-
----
-
-### [Arvinas Receives FDA Fast Track Designation for ARV-393 (zaloblideg) in Relapsed/Refractory Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI) - The Manila Times](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVGZodlNLQk83VGxGMlJDLWxfU2VESEQ5S0xHUkpBS3B6WGM3b0FoR2djeWJYd1FoVUZfaTlPdGl3YVNSaVZLemRzWnQ2SVVGZC1pZE43NmxBQlpHQmZDYXJXTk9DOGx5Vmg1R200Mm5hUENCeE9WM1cxWTM1T3ZpaGxNaVpBdW9vOXZRLW44bXA5RjhJVHVzNFJFa1Z5VFc3enR4dm1pNTNiQ2hITk44aGxKaW1aMXZlcHROdDd0aU8zdDVucmh0QjZ1c3lubEE4RUg5NU56aWlBQ05Uc1NRTGJhZTN2ZEtUVWlWdXNqRGtHclc4OC1LU3lyNEM0SERfVjVwNkdWQXZuX0VPQzVIbUdMWXZ2cUNXYmVXMTZfRkVKN2ttcEZvaWdrQktnWlVRWXZjU2JmSU1ZdDNFOTd3c28tdUU2aXpFZ2lGbU1Cd3MwTnpxUXJjVUhR0gHfAkFVX3lxTE1SNHE4S25mbThsdkl3X0s2Sk5qX2xxMkZqRVFERDVJa2djUWhrd0dxQ1N3NmV5TEVEckNVakdzNEdZeTZtY0dxcGhCUEtmb1ZEcVdKdG9OT0JXWnlGMWx3STlyQmlLTG5PMjJMMzJJY01sVUg5VHFGT09ySFRiUWVHY1NVS0M1MmlzN1A1T2xEU1FBcURrMERQNElpR3Zmd0J2eGdvZnNjU19VMzRpbHpKREtubklDVm9vcWtwMzRJU0gydW1KamNoZEg1c1ZLZVJ3SUkzU21nSzl5Ymw4a3RFNU4xMHB5Sm5MTXJQMERTTDExUWJXY2sySnFCZ2JQc0pfRjFRdlJOQW01aEpYLTBHQXY0ZVUwamc4MUkxMHBGYndidVQ1ME96UXR6Ym55S3FtOEN3YVFMTXlwdVlsNWdTb2Z3TWg2T2NUbDRBYjExSVM5eF9IRmI5QkhTQXZtZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVGZodlNLQk83VGxGMlJDLWxfU2VESEQ5S0xHUkpBS3B6WGM3b0FoR2djeWJYd1FoVUZfaTlPdGl3YVNSaVZLemRzWnQ2SVVGZC1pZE43NmxBQlpHQmZDYXJXTk9DOGx5Vmg1R200Mm5hUENCeE9WM1cxWTM1T3ZpaGxNaVpBdW9vOXZRLW44bXA5RjhJVHVzNFJFa1Z5VFc3enR4dm1pNTNiQ2hITk44aGxKaW1aMXZlcHROdDd0aU8zdDVucmh0QjZ1c3lubEE4RUg5NU56aWlBQ05Uc1NRTGJhZTN2ZEtUVWlWdXNqRGtHclc4OC1LU3lyNEM0SERfVjVwNkdWQXZuX0VPQzVIbUdMWXZ2cUNXYmVXMTZfRkVKN2ttcEZvaWdrQktnWlVRWXZjU2JmSU1ZdDNFOTd3c28tdUU2aXpFZ2lGbU1Cd3MwTnpxUXJjVUhR0gHfAkFVX3lxTE1SNHE4S25mbThsdkl3X0s2Sk5qX2xxMkZqRVFERDVJa2djUWhrd0dxQ1N3NmV5TEVEckNVakdzNEdZeTZtY0dxcGhCUEtmb1ZEcVdKdG9OT0JXWnlGMWx3STlyQmlLTG5PMjJMMzJJY01sVUg5VHFGT09ySFRiUWVHY1NVS0M1MmlzN1A1T2xEU1FBcURrMERQNElpR3Zmd0J2eGdvZnNjU19VMzRpbHpKREtubklDVm9vcWtwMzRJU0gydW1KamNoZEg1c1ZLZVJ3SUkzU21nSzl5Ymw4a3RFNU4xMHB5Sm5MTXJQMERTTDExUWJXY2sySnFCZ2JQc0pfRjFRdlJOQW01aEpYLTBHQXY0ZVUwamc4MUkxMHBGYndidVQ1ME96UXR6Ym55S3FtOEN3YVFMTXlwdVlsNWdTb2Z3TWg2T2NUbDRBYjExSVM5eF9IRmI5QkhTQXZtZw?oc=5)
-
----
-
-### [Watch and Wait for Lymphoma and CLL: Your Questions Answered - Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSzBhSFFBRjh1ZVJnQUdUa21rZUN2ZEl4bXRjNENSb0h5c1dGc3VzV29tdlhiUzg2Z056WXBZMzA2OEhQTEpVTmZObGI1X3FncW55NXd6T3pvMmJkMTc3NUhaY3VLV1lsUVRTeUhkSnJ5cThKOU5HMHhZcVJxNFd0NlhYQTVmby1sd0txcG56dHg0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSzBhSFFBRjh1ZVJnQUdUa21rZUN2ZEl4bXRjNENSb0h5c1dGc3VzV29tdlhiUzg2Z056WXBZMzA2OEhQTEpVTmZObGI1X3FncW55NXd6T3pvMmJkMTc3NUhaY3VLV1lsUVRTeUhkSnJ5cThKOU5HMHhZcVJxNFd0NlhYQTVmby1sd0txcG56dHg0?oc=5)
-
----
-
-### [Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
----
-
-### [Conference MDAngle: ASH 2026 Diffuse Large B-Cell Lymphoma](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2NXYkdWbEkxQ3A2VVRmVFQxQ0FVTEZKYklRLWI1cXFDRWRNNTZVVkp2Q1BUZ1loRnkxcUxHbkYwT2pkY05RWjFkR1cwUkFyMWVBV2VpZkh4MXQ0ZmlsZmNJSVNpd29ZVV96WmFhT3p4YnlTV3pVYjNMT0cxWWlBU2c2cHNOSUdJ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2NXYkdWbEkxQ3A2VVRmVFQxQ0FVTEZKYklRLWI1cXFDRWRNNTZVVkp2Q1BUZ1loRnkxcUxHbkYwT2pkY05RWjFkR1cwUkFyMWVBV2VpZkh4MXQ0ZmlsZmNJSVNpd29ZVV96WmFhT3p4YnlTV3pVYjNMT0cxWWlBU2c2cHNOSUdJ?oc=5)
 
 ---
 

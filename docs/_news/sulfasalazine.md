@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Sulfasalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfasalazine?">
-<strong>Sulfasalazine</strong> currently has <strong>34 news articles</strong>, with 8 predicted indications.
+<strong>Sulfasalazine</strong> currently has <strong>35 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Outlook on the Inflammatory Bowel Disease Treatment Market Reveals Major Growth Opportunities Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+---
 
 ### [Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
 

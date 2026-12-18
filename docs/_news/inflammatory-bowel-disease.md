@@ -3,9 +3,9 @@ layout: default
 title: "inflammatory bowel disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inflammatory bowel disease. 1 articles, 3 related drugs."
+description: "Health news about inflammatory bowel disease. 2 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # inflammatory bowel disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about inflammatory bowel disease?">
-<strong>inflammatory bowel disease</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>inflammatory bowel disease</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “inflammatory bowel dis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Outlook on the Inflammatory Bowel Disease Treatment Market Reveals Major Growth Opportunities Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+---
 
 ### [Figure 1 Types of pediatric fecal incontinence. IBD: Inflammatory bowel disease. - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSWdWNzNlQzM0VEZSa0dHWmlvbVlDMlJKbE1NNmVIZTdkazRUVnllTExtSE9peXEwSXV2UFItRXJhWWN2UE5Oc1FLRWF4eXYzMWw3ODFXcnRkTklKb1JjMlpjTjFRVzhtWFE?oc=5)
 
