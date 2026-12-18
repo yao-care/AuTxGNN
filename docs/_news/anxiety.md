@@ -3,9 +3,9 @@ layout: default
 title: "nervousness (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nervousness (anxiety). 2 articles, 7 related drugs."
+description: "Health news about nervousness (anxiety). 5 articles, 7 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-18
 ---
 
 # nervousness (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about nervousness (anxiety)?">
-<strong>nervousness (anxiety)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
+<strong>nervousness (anxiety)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,31 @@ This page brings together the latest health news about “nervousness” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+2026-12-17
+
+Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+---
+
+### [Herb Pharm Certified Organic Lemon Balm, Alcohol-Free, 1 oz | Nervousness & Over-Excitement Support, Fast-Absorbing & Sugar-Free Calming Extract Made w/Lemon Balm Herb, Liquid Glycerite (Pack of 2) - Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
+
+2026-12-16
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
+
+---
+
+### [Merz noticed Putin and Lavrov's nervousness amid the unity of European leaders - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF9odVBLT1FFdGVRbVV3bkFiLVY2cFF2UW5sdlFlSHUwUlpoaXJZZ292eFRHQzBXRjU2WldkUE5LS1NPZjdac203VnAtQzVVYXRGR1VsaklHSEQxdXJ6eF92Q3NaSmFWYkhqMFhkeThjbm1KRlUwRGs0VGY1VnRpUFNkRXRZc3pkY3kyZkUyU1BENzVTazRSRHlvQ0tud3pZY1HSAaABQVVfeXFMUDU4WWRqUTY5dXlSOENiRndQWTBCdnY4TW5wWE9pT2o2TVFEbmhuWmo5LUhOOWFNV096TkhFRzNRVWlZWmMtSWVyMi1hTWFzRElzMGFFOHlCZnYwX0tWZHRVV0gwZUFzdFZLMU15Mmc3ZGt1dTlNN05fSl9ONFRDOVVkLUVpUUV0LTk4MGpBby0zRVV4VERicTN2bXdXMUVzMA?oc=5)
+
+2026-12-16
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF9odVBLT1FFdGVRbVV3bkFiLVY2cFF2UW5sdlFlSHUwUlpoaXJZZ292eFRHQzBXRjU2WldkUE5LS1NPZjdac203VnAtQzVVYXRGR1VsaklHSEQxdXJ6eF92Q3NaSmFWYkhqMFhkeThjbm1KRlUwRGs0VGY1VnRpUFNkRXRZc3pkY3kyZkUyU1BENzVTazRSRHlvQ0tud3pZY1HSAaABQVVfeXFMUDU4WWRqUTY5dXlSOENiRndQWTBCdnY4TW5wWE9pT2o2TVFEbmhuWmo5LUhOOWFNV096TkhFRzNRVWlZWmMtSWVyMi1hTWFzRElzMGFFOHlCZnYwX0tWZHRVV0gwZUFzdFZLMU15Mmc3ZGt1dTlNN05fSl9ONFRDOVVkLUVpUUV0LTk4MGpBby0zRVV4VERicTN2bXdXMUVzMA?oc=5)
+
+---
 
 ### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
 

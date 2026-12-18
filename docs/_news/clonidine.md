@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Clonidine News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Novo Nordisk’s next-generation obesity treatment gets FDA approval - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+---
+
+### [FDA Approves Glemway, First Amylin/GLP-1 Combo for Obesity](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+---
+
+### [Novo gets US approval for next-gen obesity drug in race with Lilly](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+---
+
+### [FDA Approves Glemway, First GLP-1 RA and Amylin Analog Combination for Obesity](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+---
+
+### [NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+---
+
+### [Novo gets FDA approval for first GLP-1, amylin obesity combo - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+---
+
+### [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+---
+
+### [FDA approves Novo's next-generation obesity injection, Glemway](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+---
+
+### [CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+---
 
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
@@ -101,6 +191,16 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
 
 ---
 
@@ -261,6 +361,16 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5jM290UVMw
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3NEN3h4aXRYdTZSUThzdzlBUGNya0lHd2dqUDZHb2pCbnotT0pvLUVERmM3b3NhZWJpME4xLTdUM0VEbzZaQ2dHaHd6Q2kyUGptdUpoenhqakFaYzhIblJ6V1l5aVRGOTUyY0NNTkVfSGk5aldYMzMzdjlTaUJiY0F1cnQyWm5HTEp1clNhNzZSOGpZaDAyRGQxX0lfRmhpMWZpMzVkZXRORU9qRE1haUpybzRZelhRc29lR1ZBOUp5U3dzN3Y0Wk5vQzVQcndKTEhWV3FGZEk?oc=5)
+
+---
+
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
 
 ---
 
@@ -431,116 +541,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRX
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L3)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
----
-
-### [Nicky Hilton Told ‘ADHD Is No Excuse’ After Her ‘Painful And Embarrassing’ Admission Amid Lobster Salad Scandal](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
----
-
-### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
-
----
-
-### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Skin alpha-synuclein rose over a year and tracked orthostatic blood pressure drops in early suspected MSA](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5)
-
----
-
-### [Eye specialists warn screen fatigue could mask diabetes, thyroid and blood pressure problems](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTTUzbng4OXp6UE9xQWJSVVJWN21pTXpaWHFYR1E2VktvMHo1OTI5SWRsLWVDQ200OHdNaXl0R1pDM3FhNThtZk42Tm1KT1ljR3pLNUxKaFFweVFGdVpVc3J6WjU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Daijiworld](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTTUzbng4OXp6UE9xQWJSVVJWN21pTXpaWHFYR1E2VktvMHo1OTI5SWRsLWVDQ200OHdNaXl0R1pDM3FhNThtZk42Tm1KT1ljR3pLNUxKaFFweVFGdVpVc3J6WjU?oc=5)
-
----
-
-### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye conditions</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
-
----
-
-### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication; “open-angle glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
----
-
-### [Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
 ---
 

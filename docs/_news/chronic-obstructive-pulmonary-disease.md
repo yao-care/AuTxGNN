@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 24 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 29 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (29)
+
+### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
+
+---
 
 ### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
 
@@ -48,6 +56,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeW
 
 ---
 
+### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ3ZVWk42b0s4eWQta1lld28zeGtqRWNCc3RlTFR2ZFNodkJKaXJkNlFPQl8wN3FyNXpTVllOaGxsZEV5Rk8tLTlrTzJRUFhDSUVWSDZaNWMwZ2tzb1VhVFgzVHJaa3BCeVJkcUQ3b1hBSG5penc1UUw0eE1EeXZLSkRnVFFfWkxKUlFLSi14OThpZkxjVVAteWxBZzhvSFRORkRjUUtWMDIyQ0lkRjY1aHFiY0ppblFkWWo5SU03WFRLTXZqTGFENENvWGI1dFJHMUJxcFFfZkp1eG5jZmRiSlpzNEotdGZFbHRzS1ZzZnVjN2J1MnQtdnNpM2l2LVRSMzlBQjZ2SU9MZk0xUzNaNndwVGhYUWlpYmRoNGs5RjJyM0lZbnRr?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ3ZVWk42b0s4eWQta1lld28zeGtqRWNCc3RlTFR2ZFNodkJKaXJkNlFPQl8wN3FyNXpTVllOaGxsZEV5Rk8tLTlrTzJRUFhDSUVWSDZaNWMwZ2tzb1VhVFgzVHJaa3BCeVJkcUQ3b1hBSG5penc1UUw0eE1EeXZLSkRnVFFfWkxKUlFLSi14OThpZkxjVVAteWxBZzhvSFRORkRjUUtWMDIyQ0lkRjY1aHFiY0ppblFkWWo5SU03WFRLTXZqTGFENENvWGI1dFJHMUJxcFFfZkp1eG5jZmRiSlpzNEotdGZFbHRzS1ZzZnVjN2J1MnQtdnNpM2l2LVRSMzlBQjZ2SU9MZk0xUzNaNndwVGhYUWlpYmRoNGs5RjJyM0lZbnRr?oc=5)
+
+---
+
 ### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
 2026-12-17
@@ -61,6 +77,22 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlMySGs2OHZaeUhKUTh0MXV1R09aM0JvbDQ1YzBReEtfR1RUSzRyM09WLUJzZTN3NGE4RG8yNHhiVlkzT19VaWpaNW94VGEtTTdaNU9uREdWOXJKU3BURDQ3OERGa1Y0OXdCNVlqREdSYnJXM29WUDBZUkVOQ2E5QThRa2Z5bjVtTV91MURSaWx1MlYtUHM5a050T1pzZ1ZUdVE?oc=5)
+
+---
+
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+---
+
+### [The Year COPD Biologics Stopped Being Simple](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
+
+2026-12-16
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
 
 ---
 
@@ -125,6 +157,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR
 2026-12-15
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92MEFpUk1ab0ZISUhUOXNnUWtwV1NLQ2U2dFRleTdoWTZIZzhfVWNaRGZxb0JVQTVPQlgzOWRud2JMMllMdmQ1bnpNYnJSR2pweEFfMEVuMlp0NVhsZVVtT2VWUTBZV2o4SnRiRDF3SkVwT0hlakpv?oc=5)
+
+---
+
+### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
+
+2026-12-14
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
 
 ---
 

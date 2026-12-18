@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin A. 10 predicted indications."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Vitamin A News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin A?">
-<strong>Vitamin A</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Vitamin A</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vitamin A with the latest he
 
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Bangladesh to run second Vitamin A Plus round on Dec 30 - The Financial Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3BDVnNvdWdnME9pbTNlOWZpNUs2ZkdfN3dSd0JIV1pmYk1tR29xZjNNYnJYbHlOdThQWEN1ejZuMHQzekxVR1l0d0lDV1FmOTFTSm5jdmc0d1VpUkdXQXQyTG0xN2VOV0hEaG51a3NOdXZnM1VSLU0xbnk3RTZCanEwOUgxVXlhMnc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [The Financial Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3BDVnNvdWdnME9pbTNlOWZpNUs2ZkdfN3dSd0JIV1pmYk1tR29xZjNNYnJYbHlOdThQWEN1ejZuMHQzekxVR1l0d0lDV1FmOTFTSm5jdmc0d1VpUkdXQXQyTG0xN2VOV0hEaG51a3NOdXZnM1VSLU0xbnk3RTZCanEwOUgxVXlhMnc?oc=5)
+
+---
 
 ### [Bangladesh to run second Vitamin A Plus round on Dec 30](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Mjk0NXlvbG5OUGZqa3ZueGpUampMaE1yOGV6MFYzOElxd28yUGdoTTlKU1FYSVRyVm5RSk5GWWZ5U2g4em1uRDYyREI4Qjg?oc=5)
 

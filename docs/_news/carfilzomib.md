@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Carfilzomib</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “carfilzomib” → the news mentions this drug</span>
+
+Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
 
 ### [Here’s How PCPs Can Spot Acral Melanoma](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
 

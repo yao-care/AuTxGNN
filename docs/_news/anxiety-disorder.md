@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 32 articles, 7 related drugs."
+description: "Health news about anxiety (anxiety disorder). 33 articles, 7 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>32 news articles</strong> and 7 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>33 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [AI anxiety moves from layoff worries to existential fears](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
+
+2026-12-16
+
+Source: [WTVB](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
+
+---
 
 ### [Anthony Albanese meets the CEO of Anthropic in Florida and warns of AI anxiety](https://news.google.com/rss/articles/CBMiggJBVV95cUxNTWNnWV9WNENMRmZFc1EySF9SaWZEa3lfenBkMlFkU1JwSHYzZUg1dG8xeUkzNGZ0VXhUTjBYWldjR1NBeHFsMWljRW84cWljME5YaUZOREl3TFNfTVNxcGwyamFkV210SVRnNGFRYnJsQlktTXluZXdjRGM0NkltRnM4VF9sTlFaVXMyNWttNllKWGw3QnhJajVhdk90TElKUFlRaDA5X1NfMnFKZXpyS0hmVE1DRWxfTWZkMFR5V2hWWWZqWnF0ZjIxdU16SGV6V0liUllqUUs4ZElkN0F1RS03ZHB4bktybEIxNll1ZUstdHRLN2F0NEk4V0RBbElZMHfSAYcCQVVfeXFMTVVWZ2Nac3NLb01hZW9kd0dDX3NGLTFwaUozdFRPbFctb2dfTGM4Y0JJSnhzeVFNUU42VkRCYTRqVlZmUGdNVEREV0JUOFlNMkxlQk1BaGhONUtYb3pLb19wMFRQenZzeHRpYnlSRlBJclhWSS1KRzItX05UTGhrOXNWdFFQMF9NVk1iSVRmYVVoVnRNUWtQSjNQMV93UGt6NkxHUWV2bkxxMHMtM1ZsR3BKZVJBM3d5bHR3NUFwMUxvOUo5OVBlOTZPSVV2Q3hYTTVfSFJnV29QRjItUnVXVHhLeEY4WDZ5anQ2dnVaXzBZT2swandJRm9DbUZXWGVITmxkcmNVRGc?oc=5)
 

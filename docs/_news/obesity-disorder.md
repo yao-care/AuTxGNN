@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 22 articles, 2 related drugs."
+description: "Health news about obesity (obesity disorder). 31 articles, 2 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,79 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (22)
+## Related News (31)
+
+### [Novo Nordisk’s next-generation obesity treatment gets FDA approval - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+2026-12-18
+
+Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+---
+
+### [FDA Approves Glemway, First Amylin/GLP-1 Combo for Obesity](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+---
+
+### [Novo gets US approval for next-gen obesity drug in race with Lilly](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+2026-12-18
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+---
+
+### [FDA Approves Glemway, First GLP-1 RA and Amylin Analog Combination for Obesity](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+2026-12-18
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+---
+
+### [NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+2026-12-18
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+---
+
+### [Novo gets FDA approval for first GLP-1, amylin obesity combo - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+2026-12-18
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+---
+
+### [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+2026-12-17
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+---
+
+### [FDA approves Novo's next-generation obesity injection, Glemway](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+2026-12-17
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+---
+
+### [CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+2026-12-17
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+---
 
 ### [Obesity Paradox in Patients Undergoing Percutaneous Coronary Intervention: A Single-Centre Service Evaluation](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0hqSUlIc2k0alNHV1Fud1JvRVZpaFBUZE1iQ1lMT2NQbmp6Y25YM1M0T3hzOVNEQm5UeDg1Ml8tVzlrZGtyZy1iTVpFdnRfdll2X01NN0FNUHhXOTNqb3RxSDdzZjlRYWVXN1NvbTEzWWk1a2xCSERkcm5UbVRROGc5czU2cHpvT2RzVGJBYnJGZ05sajE2dDBRdkpnTDFEQjRKVlpTNkJ6dUtwZHl3c0xXRmRpMHdVMm1zbVJyZzB1Vl96dmZkQldlWXBmeEFzMkhoanVLX2ZMaHBFRG02ZA?oc=5)
 

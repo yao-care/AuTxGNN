@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Rituximab May Improve Relapse-Free Survival in Children With Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+---
+
+### [Genetic Study of Idiopathic Nephrotic Syndrome Reveals New Path Toward Precision Medicine | Newswise](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTWtKVkFfb1M4OU5BZEVodFI2UkhQR0NTZEJJTDZ0M2xqSl9hUHE4N2hwZjNJUFpMMG85S0RxdlJtdFR3NWg3MllIbDdSMFZSNDE1a2tpS1EyQnh0a0FpUHRDTllmcXlmQzRLeVBXdkZiQTJ4ai13SlNZM2JGX1NpQ0hqOVJkcXBJUk9VTkFQb2l2ckU3cHdYNWtNSzVCdG5QZ1lmVHhqTEdjMUJIV1BiSzFXV2M1UnBNdHpTLWxRcDPSAcABQVVfeXFMUE1rSlZBX29TODlOQWRFaHRSNlJIUEdDU2RCSUw2dDNsakpfYVBxODdocGYzSVBaTDBvOUtEcXZSbXRUdzVoNzJZSGw3UjBWUjQxNWtraUtRMkJ4dGtBaVB0Q05ZZnF5ZkM0S3lQV3ZGYkEyeGotd0pTWTNiRl9TaUNIajlSZHFwSVJPVU5BUG9pdnJFN3B3WDVrTUs1QnRuUGdZZlR4akxHYzFCSFdQYksxV1djNVJwTXR6Uy1sUXAz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTWtKVkFfb1M4OU5BZEVodFI2UkhQR0NTZEJJTDZ0M2xqSl9hUHE4N2hwZjNJUFpMMG85S0RxdlJtdFR3NWg3MllIbDdSMFZSNDE1a2tpS1EyQnh0a0FpUHRDTllmcXlmQzRLeVBXdkZiQTJ4ai13SlNZM2JGX1NpQ0hqOVJkcXBJUk9VTkFQb2l2ckU3cHdYNWtNSzVCdG5QZ1lmVHhqTEdjMUJIV1BiSzFXV2M1UnBNdHpTLWxRcDPSAcABQVVfeXFMUE1rSlZBX29TODlOQWRFaHRSNlJIUEdDU2RCSUw2dDNsakpfYVBxODdocGYzSVBaTDBvOUtEcXZSbXRUdzVoNzJZSGw3UjBWUjQxNWtraUtRMkJ4dGtBaVB0Q05ZZnF5ZkM0S3lQV3ZGYkEyeGotd0pTWTNiRl9TaUNIajlSZHFwSVJPVU5BUG9pdnJFN3B3WDVrTUs1QnRuUGdZZlR4akxHYzFCSFdQYksxV1djNVJwTXR6Uy1sUXAz?oc=5)
+
+---
+
+### [Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNThra25odnlJeEgxSkVXT3RsZmloOTBLaFlzT2RSallQd0NMUGtxNVZydVozZ0pvbk5zRnVKVEdhZXdIRHVINDF2M2F6UVZKRF9tM2hGaG53R3ktV09j?oc=5)
+
+2026-12-11 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNThra25odnlJeEgxSkVXT3RsZmloOTBLaFlzT2RSallQd0NMUGtxNVZydVozZ0pvbk5zRnVKVEdhZXdIRHVINDF2M2F6UVZKRF9tM2hGaG53R3ktV09j?oc=5)
+
+---
 
 ### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
 

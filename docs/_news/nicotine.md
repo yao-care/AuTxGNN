@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicotine. 0 predicted indications."
 permalink: /news/nicotine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Nicotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Nicotine?">
-<strong>Nicotine</strong> currently has <strong>23 news articles</strong>, with 0 predicted indications.
+<strong>Nicotine</strong> currently has <strong>31 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page combines the AI-predicted indications for Nicotine with the latest hea
 <p><a href="{{ '/drugs/nicotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (31)
+
+### [Health Groups Slam Malaysia's Decision To Exempt Liquid Nicotine From Poisons Act, Calls For Vape Ban - BusinessToday Malaysia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYWtLdGkwWGs1Zzljc2p2OWpjUUVUeFl3dTZ6NWJJNGlmVDZqZEtCOWNER1daeVVUdEJ5SDlIcjNfQ0FNWmdjMmgwcFUtbU5MdTA0VFlwVHB1dEl6bG5OU2NzZ0dkbWVKSzB5MjRMTDF1ZnZneVpRSmRkdDZoMEFNUU5JZ0JROG9GRUNqM2h5TURoTGRWYTBxcEstV2FoRGF1NUpqNXlaQ2wtZGI2R0hSYlJlZDNOcWlSaVAzWHhjeU1HU2pGdzdvekxpalVMUDBnY3VxVDgwYkVIbzhq?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [BusinessToday Malaysia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYWtLdGkwWGs1Zzljc2p2OWpjUUVUeFl3dTZ6NWJJNGlmVDZqZEtCOWNER1daeVVUdEJ5SDlIcjNfQ0FNWmdjMmgwcFUtbU5MdTA0VFlwVHB1dEl6bG5OU2NzZ0dkbWVKSzB5MjRMTDF1ZnZneVpRSmRkdDZoMEFNUU5JZ0JROG9GRUNqM2h5TURoTGRWYTBxcEstV2FoRGF1NUpqNXlaQ2wtZGI2R0hSYlJlZDNOcWlSaVAzWHhjeU1HU2pGdzdvekxpalVMUDBnY3VxVDgwYkVIbzhq?oc=5)
+
+---
+
+### [Educators need better tools to address nicotine addiction](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Chalkbeat](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+---
+
+### [New Truth Initiative Data Reveals Majority of Young People Who Use Nicotine Want to Quit in 2027 - Truth Initiative](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN0hTUExWRXUwNHpkYkdxclpWQ2xwcmxsRmhSdkE4S2IwdGtxMDRMS0pQRF93STFTdHJTdGk4SWZlOFVQNzBoVUNfNDA5bk5nSHB5WVhnZGVwVDRDRTBwLXlQT0FpNmZSTDdRRVZtOUlmeWNGRHJJOG40eC1sN1NIRzcyc1ppak91cDBhZFlRYUlVSFBtQi0tdzNIc2NWXzVubjgtRXFuaE5CS0d2Tzdqa3JJRDdsU215V1pPOVlVWFYxSHM?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Truth Initiative](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN0hTUExWRXUwNHpkYkdxclpWQ2xwcmxsRmhSdkE4S2IwdGtxMDRMS0pQRF93STFTdHJTdGk4SWZlOFVQNzBoVUNfNDA5bk5nSHB5WVhnZGVwVDRDRTBwLXlQT0FpNmZSTDdRRVZtOUlmeWNGRHJJOG40eC1sN1NIRzcyc1ppak91cDBhZFlRYUlVSFBtQi0tdzNIc2NWXzVubjgtRXFuaE5CS0d2Tzdqa3JJRDdsU215V1pPOVlVWFYxSHM?oc=5)
+
+---
+
+### [MMA urges firm date for total vape ban, warns delays could fuel nicotine addiction among youths - The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow to $6.21 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow at a 10.1% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+---
+
+### [The Nicotine Replacement Therapy Market Is Expected to Grow Steadily at a 5.6% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOTgyNE9rN1Q3NExtMFJlU1pCaFNrdXIzUlM0NWgzN245T0JidFNSMGloWlZGVzI1bE9Mc3RHWk52NmUxQmZOeXFyYlhHUmNGUHlIcVJDMVY4ODRlREdSUGpLMkVwa3hhNDl0SEZLR3R3cmJUSFotUkZHbjRkUmxBVnk0MU14bHBVWUEwY1k5OEVnemZRY0Q4N3hIQlNicHFKNlotQWdxYncyY1J0eTA5YkdmUHQtNVZUbENHMDRrMG5fbWlISS01ckpiTTQ4eU9P?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOTgyNE9rN1Q3NExtMFJlU1pCaFNrdXIzUlM0NWgzN245T0JidFNSMGloWlZGVzI1bE9Mc3RHWk52NmUxQmZOeXFyYlhHUmNGUHlIcVJDMVY4ODRlREdSUGpLMkVwa3hhNDl0SEZLR3R3cmJUSFotUkZHbjRkUmxBVnk0MU14bHBVWUEwY1k5OEVnemZRY0Q4N3hIQlNicHFKNlotQWdxYncyY1J0eTA5YkdmUHQtNVZUbENHMDRrMG5fbWlISS01ckpiTTQ4eU9P?oc=5)
+
+---
+
+### [Early nicotine exposure put Kenyan children at risk of lifelong addiction - The Standard](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbnVnd1FKVVZWOVNkRWZQRGxWek1RWGV1UzFHeVVnemlqZG1RS19BZVpCRHdSZTA4QVZyMGRwdmJxTGpCZzRna3BYblJLU3BVQlQ4QlJnY0lBS2JxU0pJRk9zZDdTUm9iU1lHQTh1RXBLYUZkaFJhUVBoTE8wTDRPSVQ5cGhrUTlnYWM3b08xdHN6N0Q4T1Q3OGg4V0hjdTMycmZzdkRoOElSVThldFRZSVRhbWlBV3ViOW91U2FnbERyckZ4WkxZbUJ3a09xU2FCeDdUYnRzbk5HOU9XYWJZ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [The Standard](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbnVnd1FKVVZWOVNkRWZQRGxWek1RWGV1UzFHeVVnemlqZG1RS19BZVpCRHdSZTA4QVZyMGRwdmJxTGpCZzRna3BYblJLU3BVQlQ4QlJnY0lBS2JxU0pJRk9zZDdTUm9iU1lHQTh1RXBLYUZkaFJhUVBoTE8wTDRPSVQ5cGhrUTlnYWM3b08xdHN6N0Q4T1Q3OGg4V0hjdTMycmZzdkRoOElSVThldFRZSVRhbWlBV3ViOW91U2FnbERyckZ4WkxZbUJ3a09xU2FCeDdUYnRzbk5HOU9XYWJZ?oc=5)
+
+---
 
 ### [High-Nicotine E-cigarette Use Skyrockets - Respiratory Therapy](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzRTU0RIRXpoRVg1dXM1VFRkbTE1VmZjNVpBT0djY2xCSy1qR0xLazI0QlpSX0QwTDNGNE9LMlcwZE1peldSSEJweUduUk1XdmF2NnNsZnNwbmVfaTUyNXR2QTFLeTN0ekJRcVgzTmZHLTJ2SkhtTlFtV0hIRmhKSXVhOEpwVndzd1ctZ3MySkVpNzRXMTBiRl9pMzFUZXpMcVByRndobi1aTkgzOVNpSkw1bTI?oc=5)
 
