@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 24 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 25 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 
@@ -102,6 +102,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
+
+---
+
+### [7 Nutrients People With Diabetes Are Most Likely To Be Deficient In—And How To Get Enough](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
+
+2026-12-13
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
 
 ---
 

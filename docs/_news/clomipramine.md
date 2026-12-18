@@ -202,6 +202,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU
 
 ---
 
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+---
+
 ### [Anthony Albanese meets the CEO of Anthropic in Florida and warns of AI anxiety](https://news.google.com/rss/articles/CBMiggJBVV95cUxNTWNnWV9WNENMRmZFc1EySF9SaWZEa3lfenBkMlFkU1JwSHYzZUg1dG8xeUkzNGZ0VXhUTjBYWldjR1NBeHFsMWljRW84cWljME5YaUZOREl3TFNfTVNxcGwyamFkV210SVRnNGFRYnJsQlktTXluZXdjRGM0NkltRnM4VF9sTlFaVXMyNWttNllKWGw3QnhJajVhdk90TElKUFlRaDA5X1NfMnFKZXpyS0hmVE1DRWxfTWZkMFR5V2hWWWZqWnF0ZjIxdU16SGV6V0liUllqUUs4ZElkN0F1RS03ZHB4bktybEIxNll1ZUstdHRLN2F0NEk4V0RBbElZMHfSAYcCQVVfeXFMTVVWZ2Nac3NLb01hZW9kd0dDX3NGLTFwaUozdFRPbFctb2dfTGM4Y0JJSnhzeVFNUU42VkRCYTRqVlZmUGdNVEREV0JUOFlNMkxlQk1BaGhONUtYb3pLb19wMFRQenZzeHRpYnlSRlBJclhWSS1KRzItX05UTGhrOXNWdFFQMF9NVk1iSVRmYVVoVnRNUWtQSjNQMV93UGt6NkxHUWV2bkxxMHMtM1ZsR3BKZVJBM3d5bHR3NUFwMUxvOUo5OVBlOTZPSVV2Q3hYTTVfSFJnV29QRjItUnVXVHhLeEY4WDZ5anQ2dnVaXzBZT2swandJRm9DbUZXWGVITmxkcmNVRGc?oc=5)
 
 2026-12-13 <span class="news-indication-tag">anxiety</span>
@@ -529,16 +539,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1E
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dqSDVxa2pXbHhBS3RmSjFuSlQ5emZycDEycFdhcUx0c2l2Q2RIc2Vvc2xHQWZ2cl9FeUZ6OVJhSGxwd0M0NEFKVXVnTlhqT3E0c3lWa2x6VkxubDEtWE1lMGVJNThzejN2Wmd3eHBLTGFJZHZ5ZlFIYi01SlBxQ3pJUmozS3Q5WTZsUEpvNXQ1TWRvbzJDMUFvMFhYU00?oc=5)
-
----
-
-### [Jung Hyung-don Cites Anxiety for Exit, Says Ahn Jung-hwan Had Role First](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
 
 ---
 

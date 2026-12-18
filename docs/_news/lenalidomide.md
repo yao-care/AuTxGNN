@@ -278,6 +278,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5
 
 ---
 
+### [Miguel Bronchud: Anitocabtagene Autoleucel in Patients With Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
+
+---
+
 ### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
 
 2026-12-14 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
@@ -365,6 +375,16 @@ Source: [StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UG
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [Local 3 News](https://news.google.com/rss/articles/CBMivgJBVV95cUxON2pFNjRuTnBtTjF5R0ZwNHk4UXM0d2NtYnBSU1dxZGppckl5SzVIX3dRSW92ZTQ5YWhTS0dzLS15ajdDR1E0LXEtM2l2OTNNMWNoS1hpS1pQbGxlSjFnYzVYRHVMQl9DQ21qNzI0UXR2eVg1THduc1FzMGNBMlhkNDIwOXRYV2NTUm54MlExWE9RUHk0cEVFbU1rMHVmdkxROGJtMUU1aXZGeGNDRm0wSXlsQ1NWVk82cUdidFg4U0ZvXzhQMF9YLTVXbWs5ZWZELUF0djlwNFdUeFdUbndoTUpIMHRacGV6MHE0a3g5Z1pmaTU3d0IwVTlmc29nRGJaR2ZhZzR4akJIVE4xVmhES19jSzRmMDQ5SlgxVTZ5UHRvUERtN2RJTXctNFJNWWRrV3ZYQjZqQlVYT0syY1E?oc=5) · [mtairynews.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxQVU5BbHctUkg0UkktY2l3LW5ZUE5mcENGVjRJV0xtb2VOUWszUHpTZ291QjlGbUkxQXE3bXhDMzR2WG1kaS0zNE1nRG5STUV5dklDYlRXU1R0c2xBSGotU1JxMVpmTVlZc0V0Y1BsOW1TclAzOFFZWmZIblBKZ3dFN3ViZVZnbmI3TURKMExWNDJJMTZXYXhrMTBaSWZWaHRIMWV0S3libFE0b2Z1Q2V5eUxvN011NENHM1VKdkJiUGZtb0ttNHJZWnBORklxTWtFaTZIa3k2T1BhMlMzREFRcThIOHVRQ1NYVGQtUTUxcFZsaE1hNkk5cjRNSkszWXdiM1huZ3NBN2NIWHp3RmlEeVA5MWIxRmNzeHNPcXhmbHRtZjFCRW5HSEpfR0FMNUoyOEN1V2l5djQ5bWU2WGc?oc=5)
+
+---
+
+### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
----
-
-### [Multiple myeloma survivor: TCR NK therapy changed my life - UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUY1c3pXckh4OHdtUTJPQ08xZGlRSnVzazlUTDBKOWhlbFdQQ3RUZkZVOW9SUG1ZeXAwMFhOeEszMWRIcXV5aUpad3ktS0xDdVo3THRVbDlxOWpTWDk3MlFMY2RQWXZoUDBfUDdtV0FaLUFBOUpiZU9hcHlRNUQxSHVGaUlWWFkwNi1QQy1OTDhQanU3aGdUWVBSRU83UzI3TkZnMU14T3Nndkw5NTR1RnZoNlE?oc=5)
-
----
-
-### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
 
 ---
 

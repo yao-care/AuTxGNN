@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
 
@@ -72,6 +72,16 @@ Source: [WTVB](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpk
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF9odVBLT1FFdGVRbVV3bkFiLVY2cFF2UW5sdlFlSHUwUlpoaXJZZ292eFRHQzBXRjU2WldkUE5LS1NPZjdac203VnAtQzVVYXRGR1VsaklHSEQxdXJ6eF92Q3NaSmFWYkhqMFhkeThjbm1KRlUwRGs0VGY1VnRpUFNkRXRZc3pkY3kyZkUyU1BENzVTazRSRHlvQ0tud3pZY1HSAaABQVVfeXFMUDU4WWRqUTY5dXlSOENiRndQWTBCdnY4TW5wWE9pT2o2TVFEbmhuWmo5LUhOOWFNV096TkhFRzNRVWlZWmMtSWVyMi1hTWFzRElzMGFFOHlCZnYwX0tWZHRVV0gwZUFzdFZLMU15Mmc3ZGt1dTlNN05fSl9ONFRDOVVkLUVpUUV0LTk4MGpBby0zRVV4VERicTN2bXdXMUVzMA?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
 
 ---
 

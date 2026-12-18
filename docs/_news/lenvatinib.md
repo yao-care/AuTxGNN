@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenvatinib. 5 predicted indications."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 
 # Lenvatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lenvatinib?">
-<strong>Lenvatinib</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Lenvatinib</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Lenvatinib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li>angiolipoma</li>
 <li>familial spontaneous pneumothorax</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Lenvatinib with the latest h
 <p><a href="{{ '/drugs/lenvatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L3)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
 
 ### [Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
 

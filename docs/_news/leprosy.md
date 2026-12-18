@@ -3,7 +3,7 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 6 articles, 11 related drugs."
+description: "Health news about leprosy. 10 articles, 11 related drugs."
 permalink: /news/leprosy/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>6 news articles</strong> and 11 related drugs.
+<strong>leprosy</strong> currently has <strong>10 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,39 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Kenya Unveils Policy Framework to Curb Rising TB, Leprosy Cases in Prisons - Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+2026-12-18
+
+Source: [Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+---
+
+### [Ethiopian Scoping Review Finds Longer Patient Delays in Leprosy Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEZPZEt6SFczV1hFaHdldGVpOVdnak9pbnJ3R1liN0hPVm52OWpzZ1RkaDluNWlvRVNtdjhJdWU1Mi10Ml9rUkpwUjJXZ1hjMmhDN3hCeGZOQWtGdDFmd2o5eExJYmdZbG43aWI5UUR0ZFd4Wkxpem1FZU5Sb2t6VENrWUZGV3E5RDQzM0pLVGlGUlJjXzB5UTBUUk1ZdTg?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEZPZEt6SFczV1hFaHdldGVpOVdnak9pbnJ3R1liN0hPVm52OWpzZ1RkaDluNWlvRVNtdjhJdWU1Mi10Ml9rUkpwUjJXZ1hjMmhDN3hCeGZOQWtGdDFmd2o5eExJYmdZbG43aWI5UUR0ZFd4Wkxpem1FZU5Sb2t6VENrWUZGV3E5RDQzM0pLVGlGUlJjXzB5UTBUUk1ZdTg?oc=5)
+
+---
+
+### [Leprosy Reactions Linked to Severe Disability in Kenya County Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVktRSDBfdE9yVlQ3YnBDWjZYbTlzaUY5b3FDWV9rSzRRWGxwMzVyckZDNWVycTJSS0JHZnBqMWtrZ2VhWXFwZUlZZnhyZFJXSHVZSUl4eUtQMEhtaWNscTFnWFVFNTRFY0poZVczcnE5M0pWN3dxcHdQbm15OThwclBJWjJzdDZBTFE5Wko2WXVWdWZiSU9R?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVktRSDBfdE9yVlQ3YnBDWjZYbTlzaUY5b3FDWV9rSzRRWGxwMzVyckZDNWVycTJSS0JHZnBqMWtrZ2VhWXFwZUlZZnhyZFJXSHVZSUl4eUtQMEhtaWNscTFnWFVFNTRFY0poZVczcnE5M0pWN3dxcHdQbm15OThwclBJWjJzdDZBTFE5Wko2WXVWdWZiSU9R?oc=5)
+
+---
+
+### [Goa Cabinet Clears Amendments Dropping Leprosy References from Begging Act](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUgycU1QZjFvZ28xNVdaWjNOeDNoUjFsY2gyOGtjLUQwWm85T3V5SGIzbV9oSV9UYzdvSWVzeGlmclBxVko2X09UTmpaTllzdzZrckgtOUNpLTQ1TzR3aE9URkp2LWs1UFBhcWJpY3RzMURfX29xLVlNY29qbFJTZk53RkJjT1VhMkhNWU1GMm9HNlhDTlM2QnlDXzlsTXdlSHprc1pmYi1OeGtPakZ6WA?oc=5)
+
+2026-12-17
+
+Source: [Oherald](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUgycU1QZjFvZ28xNVdaWjNOeDNoUjFsY2gyOGtjLUQwWm85T3V5SGIzbV9oSV9UYzdvSWVzeGlmclBxVko2X09UTmpaTllzdzZrckgtOUNpLTQ1TzR3aE9URkp2LWs1UFBhcWJpY3RzMURfX29xLVlNY29qbFJTZk53RkJjT1VhMkhNWU1GMm9HNlhDTlM2QnlDXzlsTXdlSHprc1pmYi1OeGtPakZ6WA?oc=5)
+
+---
 
 ### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
 

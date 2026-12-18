@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
 
 ### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 

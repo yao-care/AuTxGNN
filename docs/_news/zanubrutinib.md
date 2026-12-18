@@ -290,6 +290,16 @@ Source: [StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UG
 
 ---
 
+### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+---
+
 ### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
 2026-12-12 <span class="news-indication-tag">ewing sarcoma</span>
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
-
----
-
-### [FDA Grants Fast Track Designation to Zaloblideg for Rare, Hard-to-Treat T-Cell Lymphoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
 
 ---
 

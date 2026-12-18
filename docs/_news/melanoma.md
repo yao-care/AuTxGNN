@@ -3,9 +3,9 @@ layout: default
 title: "skin cancer (melanoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin cancer (melanoma). 4 articles, 2 related drugs."
+description: "Health news about skin cancer (melanoma). 8 articles, 2 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # skin cancer (melanoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about skin cancer (melanoma)?">
-<strong>skin cancer (melanoma)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>skin cancer (melanoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,39 @@ This page brings together the latest health news about “skin cancer” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+2026-12-18
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+---
+
+### [Disseminated Melanoma Presenting as a Bulky Anterior Mediastinal Mass: A Case Report](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWl5YkhvaXNScmxsNkFCRTVzam1zV3dWdmhiSFNrb3Y4OXRSUi1QQjgtbmExY1E5eWZSLWlpbmF0U2g0VjVkczNCSnlrUFloUk9RNWYwY1VIU0xZSjlHMng2LXdjckNBWG9Cc2s0OVFZUWtjUWZCdzU4MWxDbDFqdTVaQ3lrYUhpenYwRWZWcGI1N2otSzYtN1BvVW56Y0tXbjlTX0RkUF9jdmJXVk5kSHhfaU1OdjBpN1M0MUdVdw?oc=5)
+
+2026-12-18
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWl5YkhvaXNScmxsNkFCRTVzam1zV3dWdmhiSFNrb3Y4OXRSUi1QQjgtbmExY1E5eWZSLWlpbmF0U2g0VjVkczNCSnlrUFloUk9RNWYwY1VIU0xZSjlHMng2LXdjckNBWG9Cc2s0OVFZUWtjUWZCdzU4MWxDbDFqdTVaQ3lrYUhpenYwRWZWcGI1N2otSzYtN1BvVW56Y0tXbjlTX0RkUF9jdmJXVk5kSHhfaU1OdjBpN1M0MUdVdw?oc=5)
+
+---
+
+### [US Adult Death Records Listing Melanoma Show Shifts in Death Locations](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+2026-12-15
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+---
 
 ### [Here’s How PCPs Can Spot Acral Melanoma](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRzdnNsZEJucHNCYlpoQk45NUxianVLNjdBOUo3NVV5cEFVelVBU2k3ZVZoMHBYSC1SZEd4RmdjN0wydC1xbmJIMEU5UEgxQWpaU0RxVmhlQXduLXRHS3h2b0NFZE5KRFNCb3BBS2tra0tpXzB1ZTRvYVRfc2wwVEljRmpWc2RCNUdkdzlMdw?oc=5)
 
