@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Moclobemide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>45 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>46 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [Fashion Neurosis (@fashionneurosis)](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlS3ZvYVVCLXBmck51VjMwUk9QY3pzYnZReEl3SWJVX0U5eXptemdtWUZVRHB2MExfZTU1QVpaYV9ObmxVbWNFbk12N25jMDNQdlJISnFLaXUwODVQd25RN2puTzY?oc=5)
 

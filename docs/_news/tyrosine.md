@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
-<li>traumatic glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
 <li>aqueous misdirection</li>
 <li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Culina and Aldi donate 10,000 porridge pots to children’s breakfast clubs - Retail Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxOekZSTi1Md0pNVjVwM0NMajZ3X2hlZnpvNmVqOEdmcGhGZFJNc2pmWnk0OXJEcVcxMUFwMWNFVHNmeHppN1ktSTBUQmR0VzdYQ2ZkOUE0ckpyX1F5ckVKLXRXVTJVOGlaLUlVTWVMN0tnZEJ2QmFkQkxjbGY5Ry1uRVVlcW9MUEpvNndwVHVPTlVrMTRjaHRGbEd6SXVEVzQ?oc=5)
 
@@ -131,6 +131,16 @@ Source: [OneFootball](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWN5R
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUlE5WDZmcjRHc0Q4OU1ibWdrNFlUcmdVOUdKb3F1M3RtUnlLaWhmUlVQei1XY1p0Y2Y2bmVQM2FyS1FnczFoNm9jMXFKSFhJZnlmTUotclpSdnprWkM3dGNoU0tOSE96ejdLTjdTOERwaFA2ci1BSlV0a29MSzZSaV9JbDNxRzV6cDVjc1gzamxBWkdpV0lPUkxiMGI5bWlEWXpxR0RoMWs2R2NGNU5mekVoUGQwM0x4UVVGRHNXZXJQZjlkZnlKVi1aQ1premd4RkQ5Y3pMREp3b3BRZkQzc081bGNaVmUydi1J?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

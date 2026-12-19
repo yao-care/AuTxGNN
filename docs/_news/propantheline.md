@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propantheline. 1 predicted indications."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Propantheline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Propantheline?">
-<strong>Propantheline</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Propantheline</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Propantheline with the lates
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (13)
+
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [FibroBiologics Raises $1.9 Million Ahead Of Interim Diabetic Foot Ulcer Trial Data - Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1NuN3N0WTNKZHhnSVpWMVZFSmx1dlV4OXpOU0FvTElvV2xvVXUzOHA2SzM4YTNGeTVOakY0QVJ1Z29EMUJlMWZXNFh1OGU3OUZibGdPRTZMdlh3VktKRWFqTEMwTVkwQnhWV21qclRTdEwyU083RE5NekY2Ty1waExFQ2h4WnFhV0UyRUNIeFdiN2FZOEtfY1N3?oc=5)
+
+---
+
+### [FibroBiologics raises $1.9M ahead of diabetic foot ulcer trial data](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+---
+
+### [Mouth Ulcer Treatment Market to Reach USD 2.41 Billion by 2036,](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">mouth ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+---
 
 ### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
 

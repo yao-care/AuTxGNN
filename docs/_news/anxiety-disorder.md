@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 34 articles, 7 related drugs."
+description: "Health news about anxiety (anxiety disorder). 35 articles, 7 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>34 news articles</strong> and 7 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>35 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [AI anxiety moves from layoff worries to existential fears](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
 

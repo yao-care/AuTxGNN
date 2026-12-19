@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunitrazepam. 8 predicted indications."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Flunitrazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Flunitrazepam?">
-<strong>Flunitrazepam</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
+<strong>Flunitrazepam</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Flunitrazepam with the lates
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
 

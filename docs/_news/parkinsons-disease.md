@@ -3,9 +3,9 @@ layout: default
 title: "parkinsonism (Parkinson's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinsonism (Parkinson's disease). 3 articles, 2 related drugs."
+description: "Health news about parkinsonism (Parkinson's disease). 4 articles, 2 related drugs."
 permalink: /news/parkinsons-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # parkinsonism (Parkinson's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about parkinsonism (Parkinson's disease)?">
-<strong>parkinsonism (Parkinson's disease)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>parkinsonism (Parkinson's disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “parkinsonism” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
 
 2026-12-18
 
 Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
+
+### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+2026-12-15
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nortriptyline. 2 predicted indications."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nortriptyline News
@@ -46,6 +46,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY
 
 ---
 
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
+
 ### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -53,6 +63,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 ---
 
@@ -153,6 +173,16 @@ Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE82LVN
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95c
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
-
----
-
-### [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
-
----
-
-### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
-
----
-
-### [Health Minister Blair Boyer reveals private anxiety battle: Full interview - The Courier Mail](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVHJzOWJpT2JHOWdTX1AtcWtnUWNkcWNKQV9ybXlhRU41MlVMMUpPaDZReUdIYTlHdkVsSjN4aEtRRHJFbW9UVllFeFQ4dlpZcDZ0VXNfbHlWQjJMWGEtWTk2RHhnenYtUmswcFNBUjlpVWtHNjRMMFhzT2thY05jSEVJSUp3MFBhR0tMS2M0NGd4YWVtdmNwQWxKcDM1UUNPUkJWMzAwX1hFeTFkdXZWQ3NpWU01anR4Sm5aenpsbUZTR3h3Q3NkU3Nha1dyUlJuak5MdHUyUlI5VzV1WTIwUy01dXNRMnRHQUtaREZ6QU96R2ZKdVpN?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Courier Mail](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVHJzOWJpT2JHOWdTX1AtcWtnUWNkcWNKQV9ybXlhRU41MlVMMUpPaDZReUdIYTlHdkVsSjN4aEtRRHJFbW9UVllFeFQ4dlpZcDZ0VXNfbHlWQjJMWGEtWTk2RHhnenYtUmswcFNBUjlpVWtHNjRMMFhzT2thY05jSEVJSUp3MFBhR0tMS2M0NGd4YWVtdmNwQWxKcDM1UUNPUkJWMzAwX1hFeTFkdXZWQ3NpWU01anR4Sm5aenpsbUZTR3h3Q3NkU3Nha1dyUlJuak5MdHUyUlI5VzV1WTIwUy01dXNRMnRHQUtaREZ6QU96R2ZKdVpN?oc=5) · [NT News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWXI3dkdEcTZqRk43Q1RpWXFSVE51aHJGdklLNWNJUDFCNVh0QWRRNWNWeEp0MTVTRHpBem5EUjZWQWt0SEp1c3c4bERjNU10a2U0RmFnQzFHNkZ2a3ItNlpqVHFZaWs1ZVdIeUxMVU80TFVTb0RONi12MG5kTkJFV3IzLUpkdkZxYzlFRWVMdVpkWW9VZTZUUFpkUXI0YnFac0p2ck9semFNYTBhaFRGT0EwdnYwc3c0eDRJSy1nLWQ3d3FyWXM4bk1NQzd0RUNrUHBKS0dfcjJlcG9rRGtJV2ZRbHFHcExXdGJ0a3d0Rjg?oc=5) · [Herald Sun](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ3NSeWVhLUYyajZhMk9yOXIyWmpicFRvOU1DU3RSUUo3STVaTVRvRlJjMlZkbUQwRTZhX3ZhVHpZMzJncC1vVDN2OXEzUGREZkFHb0lMZXpyTVdhbmh3Rnd0Tkk1Y3FES1p2dnplWUtRWWFLLXJmMnBLcUFyWnpneFBOemNfc0Q3SVBEVllnVWpGXy1yRmJDNzA0eEUzdGRJdEZpbnBVdlZvUlV2clR3dWtWa3h1Y2JrdXJfa3lRSlFCYWVLX2toV0dtOEFZai0zUk9ZZEFDaE5rNlB4SW5naGkxelFaeFdCUTU4MUR6NTN3bkF0?oc=5) · [The Daily Telegraph](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUUzQmZOemsxYzRWZ3RqdVUxTTY5bkliSVpuTnZTRHBUOE4td0R6akx2dE02ZVZHckRnVGFoaUV1SUtZTnVpOXBzd0cwS21NX0dBTWkwSzA3WHI5QmdDMHdqa3FzUUNtOHFydlJtMHczaFRuM25sdE9MQk90U0lpTVY4VDFweG9DZFA3MEZrRzc5MGRuM0JTX2tOeTNsOTdQeFFUeWxOcDFqZXRCSHcyX2JDMTNzdHItR085UHc5c09UZ0pjNU9vSVpxSkhWU21xVXc1dHZxUHVzZXprbGdQamhiNDNPU243RXE2U1dpQ0Z6Tm5TREFJa3YxMA?oc=5) · [Toowoomba Chronicle](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSnJVY20xY1llU1JySzlrM1JUODFfSEtFTjhGS1BPR1NMMHZMZTRwQzR3UXM5cnJiTmVSNjRpOEIxSzNEQ29pT1hRemp5b2N3VnZTMk5VbExJV3cxalZ2Tnl1Ukl2VUh0OGZuTGUySlB6WGp5Qm1mWDF4YlZkdHhWVDZuakJVQkJaQWMtZFZSdFVTVHE4V3RFdC1COEhQajhicU83azlpRWdPNEwtOHRFck9lbHBOOTByVWtLOUJ2S0FPUDR2ZHdPNlZzbm1ua2kyNzFGZ3pZcVZpbjFpMFMtb0VRUVM2RTBMRWpqdlRWQnFsQm5MLTI3QQ?oc=5) · [The Cairns Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZlVBTW9yVXRYWVkwNEV5bVgtOW9XZVdpalktaHhVUEZaTFZhZ1pFWnZ6RVlxa3hfQ2RkQ014b3kwVGlJWHVUM3VEM1JNdkFLb1lLTWFoUmhiWG5lcGpsbzM0V2RhdWpBaC00eEx4c0dMQWZqOWZmUkljMFh6TmFlOUFGYTNqUDByTXo0YlZBM0t1MHVsdmRxZS1WaGZicWdaTkx3dENMcUZPaUJLV21JNEtOaHp4RzEwX3F2WVQ0eXVTekpYTGJ2dTlyV1pGNE9jWUNGN0JDbnJHcmtHWkdZTjc2R0VOZjBqTTZrZVdxRlpHYVhQQmc?oc=5) · [Townsville Bulletin](https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2pYaVlXdkh6aUViOVB5bXI1eU42ZUVCWm5qdVRTbGVGZTR1eUQ3d05DWl9NbV8zaVAxd2lhWUhGeXFSY1RJcXYwV2dHQWY3emxLYTRiY04xUXJ1RXVKVkRZUWZDeDdiU0NZc1J5ekp4UTZmVGFpcElSZ0h4T3RNVkNzOUZCMGU0SlR6WHNtQjNFNlZaazA0eEJzN2ZWRkh5dktjSHAtLW1NZFd0Ym83NzNEV1FNRjM4NW5oQzgybkZTZzlXTW50WUtCZ1NHV2IwbDdBQlhfNFB3ZXBXcXF4dlFCTHlLOXV0VVFNaVFkajFXRzdiaUlOOUxhT25UMU1l?oc=5)
 
 ---
 

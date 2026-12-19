@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Lenalidomide News
@@ -358,6 +358,16 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS
 
 ---
 
+### [CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition - The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
+
+---
+
 ### [Legend Biotech Reports LB2501 Lymphoma Trial Results](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">lymphoma</span>
@@ -525,16 +535,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0l
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
 
 ---
 

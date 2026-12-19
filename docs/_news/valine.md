@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valine. 10 predicted indications."
 permalink: /news/valine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Valine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Valine?">
-<strong>Valine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Valine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <li>angle-closure glaucoma</li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 Graves' disease</span></li>
 <li>aqueous misdirection</li>
-<li>traumatic glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
 <li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 <li>glaucomatous atrophy of optic disc</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <p><a href="{{ '/drugs/valine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Biohaven advances Phase 3 trial for BHV-1300 in Graves' disease](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <span class="news-basis">Link: “Graves' disease” → predicted indication “hyperthyroidism” (L5)</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

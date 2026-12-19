@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### [Mike Evans Has Achilles Tendinitis, No Tear](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [RealGM](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+---
 
 ### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Pregabalin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Mike Evans Has Achilles Tendinitis, No Tear](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [RealGM](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+---
 
 ### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
 

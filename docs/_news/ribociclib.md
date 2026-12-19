@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ribociclib News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
-<li>thrombocytopenia</li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Scientists identify additional risk factors for bleeding in dogs with thrombocytopenia - Ветеринария и жизнь](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNFamdZVUFiVlVXRUd0Y3VBeGd5OHgwVEVsRnVVZVc5c0FWZXZCaGtiNW8xai1ZZXE5WVpHTTNScjNlU2ZqRUtWTzM5bTNyaGwtWW1ZOGJjek9qSTk5eWNBaTJKN3dkUnJ2cXBBRGtNZmZjOExXaGgxV29hS0RiMmRVZGRVbkxfcnNQTjVBc3d1NW1zMko0VHBFbHdFVDd4NFRlakY5cVFDVUhzcXE4S3FIQ2ZCeGJhaTlEWQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Ветеринария и жизнь](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNFamdZVUFiVlVXRUd0Y3VBeGd5OHgwVEVsRnVVZVc5c0FWZXZCaGtiNW8xai1ZZXE5WVpHTTNScjNlU2ZqRUtWTzM5bTNyaGwtWW1ZOGJjek9qSTk5eWNBaTJKN3dkUnJ2cXBBRGtNZmZjOExXaGgxV29hS0RiMmRVZGRVbkxfcnNQTjVBc3d1NW1zMko0VHBFbHdFVDd4NFRlakY5cVFDVUhzcXE4S3FIQ2ZCeGJhaTlEWQ?oc=5)
+
+---
 
 ### [Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
 
@@ -118,6 +128,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWkJ3NGFac
 
 ---
 
+### [Insight on bleeding risk in dogs with immune thrombocytopenia - Vet Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2xyQmNFZ2ZCeldNSXFZNG9Dam1WTWN6NGZlRFdod0hOQms0VXc2cllKTHVGUkp0SjJwVUlpX1VmMFVSUFMtaVBCbk81RDcxYkpwTjNHdl85dUZZOUFaLUVVZ3huM05vajFuSjNub3BGRXlfTXZPSHItcFFMNzNIdmhrTXZNTG1QeE1Pcm84VUlkX2Q2SW1jZDd1SDcydHNfaFhIWkdsaERaYWNLY2d2SFhVaUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2xyQmNFZ2ZCeldNSXFZNG9Dam1WTWN6NGZlRFdod0hOQms0VXc2cllKTHVGUkp0SjJwVUlpX1VmMFVSUFMtaVBCbk81RDcxYkpwTjNHdl85dUZZOUFaLUVVZ3huM05vajFuSjNub3BGRXlfTXZPSHItcFFMNzNIdmhrTXZNTG1QeE1Pcm84VUlkX2Q2SW1jZDd1SDcydHNfaFhIWkdsaERaYWNLY2d2SFhVaUQ?oc=5)
+
+---
+
 ### [Surgery Omission Feasible for Certain Patients with HER2-Positive Early Breast Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNXNZQ3hBUi1EVTNuc1V5R0dodjMzS0UyVDhVdzM5Z2J5VUFHNnpubWhYbC1yc1VuaGdUMlNVQ0JDWjZPLXJkUnp4bE1UWHNINUtQRG0weXFrSDFrTUZLd0xXVkJ5cWgyOE82a3VXMUNYRWh0eDVtcEtDbVc2WldaUThqc3doTUQ2alhuN21wOU1EdTM2WEFzZ1RoZGE5V3Zwc2lUMldyWk1TY0trYXYwTGRBQWtlNXE3SEY5VGxiSkFVRUhKa1pJaWN2OVhPcTJzUkxTSERQeDhNQQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">breast cancer</span>
@@ -128,6 +148,16 @@ Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gF
 
 ---
 
+### [Can Rafutrombopag Improve Chemotherapy-Induced Thrombocytopenia in Patients With Solid Tumors? - The ASCO Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjJ5U09FbGpRbFZVTFZyVGZqUXVwdTJRYTh0aThXOXZoRWtjbDluUk1fRnpEbFVMQjZmRGNZY3BIeUJKczJTMzA2RDBvRDVQbzRqRXRZbzhEbnhieXJfeHlKTzdxemZ6NF9zSV9iRVNPUVVmUGN2cGU2TVdpeFh0QWgwQUVzdU5QaEZNZDhXQkxxalBBQTZBc0xtdDg5cVdILWRVT3VlQTliSW5HaFZjdDlvdkRsYjNnS29PR1U3cXMxdjViY0Z4MThNMXlkTXF6UmFzMlNXZ1g?oc=5)
+
+2026-12-16 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjJ5U09FbGpRbFZVTFZyVGZqUXVwdTJRYTh0aThXOXZoRWtjbDluUk1fRnpEbFVMQjZmRGNZY3BIeUJKczJTMzA2RDBvRDVQbzRqRXRZbzhEbnhieXJfeHlKTzdxemZ6NF9zSV9iRVNPUVVmUGN2cGU2TVdpeFh0QWgwQUVzdU5QaEZNZDhXQkxxalBBQTZBc0xtdDg5cVdILWRVT3VlQTliSW5HaFZjdDlvdkRsYjNnS29PR1U3cXMxdjViY0Z4MThNMXlkTXF6UmFzMlNXZ1g?oc=5)
+
+---
+
 ### [Qurient Announces First Patient Dosed in Phase 2 Trial of Mocaciclib (Q901) in Combination with Trodelvy® for Triple-Negative Breast Cancer - Business Wire](https://news.google.com/rss/articles/CBMingJBVV95cUxNVnZ5NFpOMUtUUEEwS1ZPT3pDSXhaUFA3c0psekdoY1lfS0liWlJfMS11S0xsWTByQXZzZUtZWHMta24yS0VIbGM5OGRvWW5YUTRkZDVTUkJFNGgzVXo0MlhMbW9QZE9UbWxjMVo3MnpIazBzeHBpajRoU1pGTlp4ZkR5Z1RYWUc3UjlYdkdiajRJVWN1akxtdEJNS3M0SE5PQU1yMVVVc3F2a0RkQ0FBQ0c4bk8xRmNaVFJuVkE0MGNCekprYjRVb2htVmlEMlJiLW1mWEItVWNNQmdyemszbDZmUmFKTTZaLU9meW05WFc2WlZpSTZfM2lNMXI4OG1nc2VJNnZRQUtUeFBrbTFhTVB6aHFOcnhWTi0zN2hn?oc=5)
 
 2026-12-16 <span class="news-indication-tag">breast cancer</span>
@@ -135,6 +165,16 @@ Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi2gF
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMingJBVV95cUxNVnZ5NFpOMUtUUEEwS1ZPT3pDSXhaUFA3c0psekdoY1lfS0liWlJfMS11S0xsWTByQXZzZUtZWHMta24yS0VIbGM5OGRvWW5YUTRkZDVTUkJFNGgzVXo0MlhMbW9QZE9UbWxjMVo3MnpIazBzeHBpajRoU1pGTlp4ZkR5Z1RYWUc3UjlYdkdiajRJVWN1akxtdEJNS3M0SE5PQU1yMVVVc3F2a0RkQ0FBQ0c4bk8xRmNaVFJuVkE0MGNCekprYjRVb2htVmlEMlJiLW1mWEItVWNNQmdyemszbDZmUmFKTTZaLU9meW05WFc2WlZpSTZfM2lNMXI4OG1nc2VJNnZRQUtUeFBrbTFhTVB6aHFOcnhWTi0zN2hn?oc=5)
+
+---
+
+### [Cancer Stratification Shrinks ADC Thrombocytopenia Reporting Signal](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWS1ScWNPdGxoNlRIcFVFWUJKSDNPSHhkQ19xTG51a05wWXZ2dkNLQ0dxN18tT3JpQi1WSThxM2tQMzJ1QjFuOVBqbkg4NXowU3hzcXFzenlza1FXLXh6RVlVbVlRNEFQemJoc1FXTVRTUlFEZ3JkVTQ5bThvTFZBeE9KaE5TamkzLXNhbWxIR2RwN2tCS0ZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWS1ScWNPdGxoNlRIcFVFWUJKSDNPSHhkQ19xTG51a05wWXZ2dkNLQ0dxN18tT3JpQi1WSThxM2tQMzJ1QjFuOVBqbkg4NXowU3hzcXFzenlza1FXLXh6RVlVbVlRNEFQemJoc1FXTVRTUlFEZ3JkVTQ5bThvTFZBeE9KaE5TamkzLXNhbWxIR2RwN2tCS0ZZ?oc=5)
 
 ---
 
@@ -255,6 +295,16 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2J
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGhJMlNNZVVtelRLaTdKb2kwWm9LSlg4VlJ2cGJaUmtLUlc5TTR5UHlWdm9udjU2d19vUHpyemlBM1paYkNOb092WEFkN0JRV0FyYTNUZnNiMVFIcUZZUFJ4ZG14RGFPOWN1SU4zYmN1UE5LQk9Nd09VR3JmV1FUVWhuMjRIVTFpRkRjdllBM2NlODFwWTdvSg?oc=5)
+
+---
+
+### [Lakefront Biotherapeutics: 84% of responses to immune thrombocytopenia treatment are maintained - Idéal Investisseur](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXB0aENHdlJrUFUyUVA4dy1lbnZyQjFsZHhpMmZKNmVlTllKb2syUWxOQmVGbU5tTnBfajdMclhBc3hjZUozZWducXRJRFp3ek1HRnBTNFd0alp0VFoxQVVUS3VhSmxnT1VseVR2THJjZXhnSXpBNDc4cWVOaWlUN3FHN1l6bDliOWRMZUV0cmdKV3Rjd1JCWW8zdTI3U1RSLVlEV0VqT2F5SjlrNDNTZkV3c3hnUE9uZWh0MXhPUEZwdERDcVRfd1FFakRydWczbHRZbUZwXzVrZzQwWUJiS19YcGEwMDA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXB0aENHdlJrUFUyUVA4dy1lbnZyQjFsZHhpMmZKNmVlTllKb2syUWxOQmVGbU5tTnBfajdMclhBc3hjZUozZWducXRJRFp3ek1HRnBTNFd0alp0VFoxQVVUS3VhSmxnT1VseVR2THJjZXhnSXpBNDc4cWVOaWlUN3FHN1l6bDliOWRMZUV0cmdKV3Rjd1JCWW8zdTI3U1RSLVlEV0VqT2F5SjlrNDNTZkV3c3hnUE9uZWh0MXhPUEZwdERDcVRfd1FFakRydWczbHRZbUZwXzVrZzQwWUJiS19YcGEwMDA?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisAFBVV95cUxNV01jYXh
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbktXY3VDcmNhSUQ1aDhfWVpjdVdrdmpZMlBwSFVSUVFGMWNwSzRJVEFaQTlRUUxBS0VpOW5UbVc0RHhMeDVYYWhPelFmdHlQcnNuSllOQW1pTHQzQ3dZTkt5US1GUEVsVUE5Q182VW1DMGd5RHFSbFhnWURkR3pwYlY3NXFYU3FmRzJTY1VFTGs5RDNTX2xkVkd4blh3MHI5bXlRV3pydU00N0JGMllxSHhLc0U2N3N2X2F6MVdoTU5nRFp0TEJaamZRM3VqbDROZFJtLUtIOXppZVdybXZEZVcyQ1NWN04zM0xqc0hmbHlsR2x3U2c?oc=5)
-
----
-
-### [Maxwell R. Lloyd, MD, on AKT Inhibitor Resistance in HR-Positive, HER2-Negative Metastatic Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
-
----
-
-### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
----
-
-### [FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
----
-
-### [Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
----
-
-### [Pembrolizumab Plus Chemotherapy Improves PFS But Not OS in HR-Positive Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5)
 
 ---
 

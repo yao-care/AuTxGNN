@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 1 articles, 5 related drugs."
+description: "Health news about NSCLC (lung cancer). 2 articles, 5 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Rockland County Legislature Issues Proclamation Reinforcing Importance of Lung Cancer Prevention - American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+2026-12-17
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+---
 
 ### [Zidesamtinib Is Added to NCCN Guidelines for Pretreated ROS1-Positive NSCLC - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
 
