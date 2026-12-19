@@ -3,7 +3,7 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 41 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 43 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (41)
+## Related News (43)
 
 ### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bW
 2026-12-18
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+---
+
+### [Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
+
+2026-12-17
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
 
 ---
 
@@ -125,6 +133,14 @@ Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXZ
 2026-12-14
 
 Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
+
+---
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 

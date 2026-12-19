@@ -3,7 +3,7 @@ layout: default
 title: "dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (eczema). 34 articles, 2 related drugs."
+description: "Health news about dermatitis (eczema). 35 articles, 2 related drugs."
 permalink: /news/eczema/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
-<strong>dermatitis (eczema)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>dermatitis (eczema)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Higher Hyaluronan Tracks With Dermatitis and Shorter Survival in Female Mice](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU5MU0NvVElabmx6TTMzWmdLNmQzUDVBNkNJZTUwb3RlVG1qT2xvSXhwYmFGbHNkbTRXX2xWNXN2bWtycFJlQ2Uwa05DUEVzYVowcVZFck5DQk4zZU9uSG5HSE9QdVNUYmFzSWpLRW9TaGwyQ0U3TzVBV1JkbHV0YXdCM2Vuc2NUR2E0TlVMMmpRcy1Ma1duU0c5VndDa3BOdHJz?oc=5)
 
@@ -70,6 +70,14 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 2026-12-18
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+---
+
+### [Skin atlas could prove key to curing eczema and psoriasis - Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
+
+2026-12-18
+
+Source: [Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
 
 ---
 

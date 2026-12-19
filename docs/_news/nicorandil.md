@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -87,6 +87,16 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2Q
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+---
+
+### [Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEtORlJnem96YzdNUl9tb0FkbWRKVUdPa3l4bkpkYlJ2Qmh1RS01S0JXR3ZXOHpDTjNmRmsxOTFtUXNVOTh0Vks4M2dqVEdRRUVLTkV2MHU4dlhLdDZJNzRrcW82eHBzVnA3T1ZPWjMzT1dnNmVTNXRwSW5jdG1XSFpwNlpDakpwYUVwSmg2U1Q5UUxjak1HQQ?oc=5)
 
 ---
 
@@ -340,6 +350,16 @@ Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV
 
 ---
 
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+---
+
 ### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
@@ -517,26 +537,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEd
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5) · [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
----
-
-### [Can a Simple Notification Letter Prevent Heart Disease?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
 
 ---
 

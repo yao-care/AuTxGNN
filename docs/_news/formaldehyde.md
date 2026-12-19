@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <li>cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency</li>
 <li>mucocutaneous leishmaniasis</li>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>X-linked lymphoproliferative syndrome</li>
 <li>trigonitis</li>
 <li>hemophagocytic syndrome associated with an infection</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Northeast Radio SD](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOREwwXzRsbDNOcnROclpwRC1rLWN5OHBSZ0dhS2RpeVBDZmthRVFNT052UzBidWU3emR4UEtaaEtMcWNlZVVibnMxNFJPWWMxOHBsZ2h5eVVoblBaY3I0SDU4b1hDWXkyeVAxZ1lyejViNDBCcWwzb0xicTZLNV9oSA?oc=5)
+
+---
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L5)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 
 ---
 

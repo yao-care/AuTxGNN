@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Paliperidone?">
-<strong>Paliperidone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Paliperidone</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Paliperidone with the latest
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (44)
+
+### [GTA VI psychosis is not a clinical disorder, psychologist says - Mix Vale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Mix Vale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5)
+
+---
+
+### [Delphi murder case overturned after court ruled Richard Allen was in ‘psychosis' - NBC 5 Chicago](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanF2ZlFCa0VGUmJzWlVmd2lzdC1Xcm0wREJNQWlYc1FqdXQ3cTgxUExWOTRDY1A5QVBSdkNUMUJydk1ILVppQmdPaVZmN2R6Mk95Y05KOUY0ZTByUVlJT3h6WlF3cHd3U1M5NFp5dHk2WmotMzhpd04tUjRRUFZLbVFYVU9tTVpkTlV0MWRudVVMTVhJS3hmSURoWkM1akRDZjBfTGVZY1lYVnNjc1I2bXNiV2tyVUFZY0xud1hUcHhTcUZHMmVYT0ZUQk1fTE84TlHSAdoBQVVfeXFMTjMyeWdLOHU5ZlpPRjhIXy1CMGN1bE51TDJhelpSQUcyME8yWXp5QXc3YWJNWFdqbW9hRndJQXJOU3ZrUHRRSGlKdnI4RnpMclRQbWRZS0F5MWl0Vnp4OV84bHdrOW5ydGFYWlotS3JzRUhSMjR6SzQ5WWVWcE96SDZTbWwyRjhvNjZoTUhSS0JKc1ZoNlM3NUlxMWc4TnhsbUZ4WWwtUGtQanNJV1g0YnQ3VmJESFpBN0Y0bkdsQ19mamJkelJScHJmSXRRVUhOWndVNkdrTXFEb3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [NBC 5 Chicago](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanF2ZlFCa0VGUmJzWlVmd2lzdC1Xcm0wREJNQWlYc1FqdXQ3cTgxUExWOTRDY1A5QVBSdkNUMUJydk1ILVppQmdPaVZmN2R6Mk95Y05KOUY0ZTByUVlJT3h6WlF3cHd3U1M5NFp5dHk2WmotMzhpd04tUjRRUFZLbVFYVU9tTVpkTlV0MWRudVVMTVhJS3hmSURoWkM1akRDZjBfTGVZY1lYVnNjc1I2bXNiV2tyVUFZY0xud1hUcHhTcUZHMmVYT0ZUQk1fTE84TlHSAdoBQVVfeXFMTjMyeWdLOHU5ZlpPRjhIXy1CMGN1bE51TDJhelpSQUcyME8yWXp5QXc3YWJNWFdqbW9hRndJQXJOU3ZrUHRRSGlKdnI4RnpMclRQbWRZS0F5MWl0Vnp4OV84bHdrOW5ydGFYWlotS3JzRUhSMjR6SzQ5WWVWcE96SDZTbWwyRjhvNjZoTUhSS0JKc1ZoNlM3NUlxMWc4TnhsbUZ4WWwtUGtQanNJV1g0YnQ3VmJESFpBN0Y0bkdsQ19mamJkelJScHJmSXRRVUhOWndVNkdrTXFEb3c?oc=5)
+
+---
+
+### [Greek Psychosis Service Reports Descriptive Peer-Support Engagement Patterns](https://news.google.com/rss/articles/CBMiowFBVV95cUxOR015TFFoQjZNUG90ME9rbk1ua2FTc0Rza2tueHZDZldkN3FHSm5LbERDZ2dzQWZ0N3Fablc1U25ic0JTcnpMLUMxTFJWQmxDR0JIcjFabUlJajg1Q3VCZDNxdXUtN1piRFVjOGNrVWFrSmd2RTF5VTJDSkpYekduOXZ0MzFqX0NnakRlaDJjazZ2dnBRU2Z3UjI5QkllRllmQl9Z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOR015TFFoQjZNUG90ME9rbk1ua2FTc0Rza2tueHZDZldkN3FHSm5LbERDZ2dzQWZ0N3Fablc1U25ic0JTcnpMLUMxTFJWQmxDR0JIcjFabUlJajg1Q3VCZDNxdXUtN1piRFVjOGNrVWFrSmd2RTF5VTJDSkpYekduOXZ0MzFqX0NnakRlaDJjazZ2dnBRU2Z3UjI5QkllRllmQl9Z?oc=5)
+
+---
+
+### [“Every Time I Took a Pill, I Felt I Was No Longer Myself”: Young Adults Describe Antipsychotic Use After First-Episode Psychosis - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMjE0Q296bFdWYW5ObEhXdndrRlMtV3Vya25xRHpjX3g2VVd4QkV5N3ZMZVdIT1FjVG1zR3B2ME1DSXJqUlZFRzlDWUROWFVWUlRKdFBxY0RxejB4S08xcVFFTUFLcWlGbjZpbWpBSDRLRkNpODVkRnF4TnpDWXo0RWQ2WERMVmVzVi1ocUZ6dVQxXzYtOUxiY2NZcnk5ZkhfZ2RBUHE1U2hOUVdGRXlYRGdYRU9iQklhUFp3blVjNkZQZlN6aXZ6eDVEeUZobjM5clA2VFBFbHJYWkdvaTVJZXlkN3JCNzdFQU54ZGNXSXhtWFBCNmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMjE0Q296bFdWYW5ObEhXdndrRlMtV3Vya25xRHpjX3g2VVd4QkV5N3ZMZVdIT1FjVG1zR3B2ME1DSXJqUlZFRzlDWUROWFVWUlRKdFBxY0RxejB4S08xcVFFTUFLcWlGbjZpbWpBSDRLRkNpODVkRnF4TnpDWXo0RWQ2WERMVmVzVi1ocUZ6dVQxXzYtOUxiY2NZcnk5ZkhfZ2RBUHE1U2hOUVdGRXlYRGdYRU9iQklhUFp3blVjNkZQZlN6aXZ6eDVEeUZobjM5clA2VFBFbHJYWkdvaTVJZXlkN3JCNzdFQU54ZGNXSXhtWFBCNmc?oc=5)
+
+---
+
+### [Yunyun Syndrome!? Rhythm Psychosis Surpasses 200,000 Units Sold Worldwide - Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
+
+---
+
+### [George Conway flags a disturbing 'manifestation of Trump’s psychosis'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [AlterNet](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
+
+---
+
+### [Fatal family stabbing in Detroit: Defense attorney cites acute psychosis](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWWZ4aVdGRVZ4azhpX3J6dUhEcmJOY2xLdGN6ZFEyb2Y3TnJ4RWdYMXJxYTU4UkZLLWF1bmllS3lOcjNiY0ZCUmRBc25QaFA0UFFrR0ZDSHpfX0dmY29FeWlTV1RoTk1BTnJEZjliLXNmR2IzNzlkMUlsWld5NkI0RmU3M0RHQTZhWkxsZUF0QkF1WU90azhwM3ljVUp0NHgxdHdPUnFucWlZVF9MOFZBYXp0ODJkZWNZUEZQTENnVVFrdFRVSnRjd0lTYnRCTnR2M1N6aFdwNWdZTVFpTEdycm5jT0lkVjRLQ2o0clpYN2ZUQ2MxTEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [ArabAmericanNews](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWWZ4aVdGRVZ4azhpX3J6dUhEcmJOY2xLdGN6ZFEyb2Y3TnJ4RWdYMXJxYTU4UkZLLWF1bmllS3lOcjNiY0ZCUmRBc25QaFA0UFFrR0ZDSHpfX0dmY29FeWlTV1RoTk1BTnJEZjliLXNmR2IzNzlkMUlsWld5NkI0RmU3M0RHQTZhWkxsZUF0QkF1WU90azhwM3ljVUp0NHgxdHdPUnFucWlZVF9MOFZBYXp0ODJkZWNZUEZQTENnVVFrdFRVSnRjd0lTYnRCTnR2M1N6aFdwNWdZTVFpTEdycm5jT0lkVjRLQ2o0clpYN2ZUQ2MxTEE?oc=5)
+
+---
+
+### [Texas Early Psychosis Study Finds Outcome Gains Vary by Program and Region](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEcwb1c1LWxCT1VZMU1yZFNobzRUMTVfRjZwV0dlYUVXTGRRb0FKdXlmMkp2RGVKNC1SRHVxR1JTOGk1VFFyZkRwOUZUX2I0ckJMdlczYUdaNDNhRmFMTkZQVnN3eHlPdzF1QWIyamFfZnkzdEpEOUM2VlJRSUFhMHBaZ2wybGFvVEZYRFU1bmp4cTdTUHFoTDAwNjBsbFRm?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEcwb1c1LWxCT1VZMU1yZFNobzRUMTVfRjZwV0dlYUVXTGRRb0FKdXlmMkp2RGVKNC1SRHVxR1JTOGk1VFFyZkRwOUZUX2I0ckJMdlczYUdaNDNhRmFMTkZQVnN3eHlPdzF1QWIyamFfZnkzdEpEOUM2VlJRSUFhMHBaZ2wybGFvVEZYRFU1bmp4cTdTUHFoTDAwNjBsbFRm?oc=5)
+
+---
 
 ### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
 
