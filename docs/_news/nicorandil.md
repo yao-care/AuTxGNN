@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 
 ## Related News (50)
 
+### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [MassLive.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+---
+
 ### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 
 2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
@@ -50,6 +60,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 
 ---
 
+### [GENinCode Shares Jump 14% as Heart Disease Risk Test Submitted to US FDA - Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+---
+
 ### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
@@ -57,6 +77,36 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
+
+### [New Study Highlights Potential of Rapid Ultrasound for Early Heart Disease Detection - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+---
+
+### [Eating Fried Chicken Too Often, Doctors Warn of Heart Disease Risk](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SUlR4ZFVoZlJXVktKQlNPM3NkX1ZPZ0hXQ1UzTHNIODNuQWpoWUFINjJ5dEZmU2tJNUNNM09nYlVQMEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SUlR4ZFVoZlJXVktKQlNPM3NkX1ZPZ0hXQ1UzTHNIODNuQWpoWUFINjJ5dEZmU2tJNUNNM09nYlVQMEE?oc=5)
+
+---
+
+### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
 
 ---
 
@@ -280,6 +330,16 @@ Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV9
 
 ---
 
+### [Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
+
+<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
+
+---
+
 ### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
@@ -477,66 +537,6 @@ Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxP
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
-
----
-
-### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
----
-
-### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
----
-
-### [Lakeville Fire Chief Michael O'Brien Undergoes Open Heart Surgery After Severe Coronary Artery Disease Is Found](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
-
----
-
-### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
----
-
-### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
----
-
-### [New Guidelines Call for Much Earlier Screening for Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
 
 ---
 

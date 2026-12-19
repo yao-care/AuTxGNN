@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Vildagliptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [Higher Inflammation-to-Albumin Ratio Linked to One-Year Mortality in CAD and Diabetes](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWc4T0dKUXltUnRZU3hjS1ZDclNrb0I1YndSclVLZWZtdGZYc09nQ0xPendadWZaM3hGOHpWaGZqaGdIb0RMaDdvMll5UHc4THRVaTVib3pEVUdjaFlzMkE2TTQzbnZLZ1NaSWdxZ3lJVzV3SGhOZnVhNkN2OHpZZjZHVHVEeF9SaDhnRzEtSTZjZkM4MEN5d2hBYW0xUVpzV1A2MzZld0pNY1lRQjdJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWc4T0dKUXltUnRZU3hjS1ZDclNrb0I1YndSclVLZWZtdGZYc09nQ0xPendadWZaM3hGOHpWaGZqaGdIb0RMaDdvMll5UHc4THRVaTVib3pEVUdjaFlzMkE2TTQzbnZLZ1NaSWdxZ3lJVzV3SGhOZnVhNkN2OHpZZjZHVHVEeF9SaDhnRzEtSTZjZkM4MEN5d2hBYW0xUVpzV1A2MzZld0pNY1lRQjdJ?oc=5)
+
+---
 
 ### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
 
@@ -60,6 +70,16 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxP
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
+
+---
+
+### [Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
 
 ---
 
@@ -130,6 +150,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
+
+---
+
+### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
 
 ---
 

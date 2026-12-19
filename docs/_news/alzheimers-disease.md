@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 16 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 22 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # dementia (Alzheimer's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (22)
+
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+2026-12-18
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+---
 
 ### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
 
@@ -48,11 +56,43 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ
 
 ---
 
+### [Dementia Was Underlying Cause in 5.1% of Lithuanian Decedents With Dementia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+---
+
+### [Shouting and kicking during sleep may signal early dementia - samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+2026-12-17
+
+Source: [samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+---
+
 ### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
 
 2026-12-16
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+---
+
+### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+2026-12-15
+
+Source: [Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
 
 ---
 
@@ -69,6 +109,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb
 2026-12-14
 
 Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [Surprising early sign of dementia may appear during sleep, long before memory problems - The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
+
+2026-12-12
+
+Source: [The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
 
 ---
 

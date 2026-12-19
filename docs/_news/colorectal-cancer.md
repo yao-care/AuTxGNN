@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 7 articles, 2 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 9 articles, 2 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+2026-12-18
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+---
+
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+---
 
 ### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 3 articles, 1 related drugs."
+description: "Health news about pancreatitis. 4 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [K-Wellness Medical Warning: Fried Foods Can Raise Triglycerides and Pancreatitis Risk, Use an Air Fryer Instead](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
 
 2026-12-14
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
+
+---
+
+### [Acute pancreatitis caused by gallstones; additional ovarian cyst discovered in young girl.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
 
 ---
 

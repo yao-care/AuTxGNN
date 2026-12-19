@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 37 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 41 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (37)
+## Related News (41)
+
+### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+2026-12-19
+
+Source: [MassLive.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+---
+
+### [GENinCode Shares Jump 14% as Heart Disease Risk Test Submitted to US FDA - Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+2026-12-18
+
+Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+---
+
+### [New Study Highlights Potential of Rapid Ultrasound for Early Heart Disease Detection - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+2026-12-18
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQW1yaXVrTkxPUEpGbVhxcmNGTGYtRXB2dFl5SEZjTzZTVDVIVVlWNllUWm1JQ0o3NU1LSmhDWG5BeVlvTDRoczVqaXdVVzdKOTBVZnZGVUwtRFB5LVl5SEdBTlkzV0RCNXB3Q1pHb3AwQjRndmV6bFd6VGk4ZGk5VnBwRHcyeFpIbzZVMFZ5MnhHN3pLZlY1MVd1bUlMM1RPUVBFN2JNUzBVZXZvVkRnRXlEUk54NkdSckdTZFE2MjhNZ1paQkdzazdOS2RqRDB2Vi1hcXkyLWFPUdIB3wFBVV95cUxPWFVtc2cxVlZpT3kzSUd0V1BXeDlRY05mTjl6TVFZTHgwYnNid2NScEZOZmZKZWF1dDlKcjdwQl9DQVc4a0N2NnZNQkFpdFlBMTQzdG0xZllPZlJQVmJlWXhuRW1MaHlNSVQtTzZ6V3lCQUpQMUVkZGRzSGVzYmdXeVpNejhhbHlIRlVidXh1MXRuV0o3dERDQlB5T2lkYmpYVkJ5WUpCX1A4WDVkWjhGSWp1RXdhR2NrSGktU2JGRm1YOGJzSWVBeUVFWVFuQlJuZF9RYkJZRjlrTEw2TGhz?oc=5)
+
+---
+
+### [Eating Fried Chicken Too Often, Doctors Warn of Heart Disease Risk](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SUlR4ZFVoZlJXVktKQlNPM3NkX1ZPZ0hXQ1UzTHNIODNuQWpoWUFINjJ5dEZmU2tJNUNNM09nYlVQMEE?oc=5)
+
+2026-12-17
+
+Source: [VOI.ID](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SUlR4ZFVoZlJXVktKQlNPM3NkX1ZPZ0hXQ1UzTHNIODNuQWpoWUFINjJ5dEZmU2tJNUNNM09nYlVQMEE?oc=5)
+
+---
 
 ### [New AU findings point to artery health as key to heart disease risk - The Augusta Chronicle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTBtczdCWUo4aWtpWEhySTZ1SHluQTdFdTJkaTJUNDVRMFU4ajVkWG9Hd004b1ZTejV6RlczMmhDQTJYSlpvR0d5b0dnYlk2MjVyTmFTc0N3Z2RQUk1ZVnYyUmliMExKUVhlTzJacDBfSTlWY2N1dXI3cTJVclNiTmJjeHFWTVBXbXpwS1FkZHd1VzhVZ2JVdE85b0tTUjJYTU9JU3M3V2VGTTBER3c5SGx3ODRpeXJtWmtOa0ZVLTRqM0hvclI3RDRCcFU3RTExcGR5c0ZR?oc=5)
 
