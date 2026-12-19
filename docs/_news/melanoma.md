@@ -3,9 +3,9 @@ layout: default
 title: "skin cancer (melanoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin cancer (melanoma). 8 articles, 2 related drugs."
+description: "Health news about skin cancer (melanoma). 9 articles, 2 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # skin cancer (melanoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about skin cancer (melanoma)?">
-<strong>skin cancer (melanoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>skin cancer (melanoma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “skin cancer” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWl5YkhvaX
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
+
+2026-12-15
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
 
 ---
 

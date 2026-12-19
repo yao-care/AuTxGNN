@@ -3,7 +3,7 @@ layout: default
 title: "lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma. 36 articles, 6 related drugs."
+description: "Health news about lymphoma. 37 articles, 6 related drugs."
 permalink: /news/lymphoma/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma?">
-<strong>lymphoma</strong> currently has <strong>36 news articles</strong> and 6 related drugs.
+<strong>lymphoma</strong> currently has <strong>37 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
 
@@ -57,6 +57,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR
 2026-12-17
 
 Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
+
+---
+
+### [Pulmonary and Gastrointestinal Amyloidosis Mimicking Sarcoidosis in a Young Adult With Suspected Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
 
 ---
 

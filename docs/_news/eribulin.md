@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+---
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 

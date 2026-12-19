@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cobimetinib. 9 predicted indications."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cobimetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWl5YkhvaX
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
 
 ---
 

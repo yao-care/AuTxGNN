@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 4 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 5 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+2026-12-18
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+---
 
 ### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
 

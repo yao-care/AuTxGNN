@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb
 <span class="news-basis">Link: “carfilzomib” → the news mentions this drug</span>
 
 Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDJ3MFhvblZpZXlUQ0ZRRGlLRVZRcTNpWHRpTW00THBZS0piOXVvMnpjaG9XUjcyRnEwc2NJaDlXQnpFMUlGeXh5X2JVYkVVZEZFRkZmNm9Yb3VkMExHQ2pqMURTVmY3M0FJTzQ1VU95b0QweEtSclNweHktWnRDY2xQaXNHdHZPODVQdnIxNWlvRE1YWHRvXzAtX3dXcVRHMWNYODNIVmRPdGZPVVV4bEFJejgwbEU0eG9POG5PbklTN3c?oc=5)
 
 ---
 

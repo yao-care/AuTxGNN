@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+---
 
 ### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
 
