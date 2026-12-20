@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>Ewing sarcoma</li>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>fibromatosis, gingival</li>
 <li>dermatofibrosarcoma protuberans</li>
 <li>ovarian myxoid liposarcoma</li>
@@ -41,7 +41,177 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (34)
+
+### [Following the passing of Hau Hoang, what should be done to detect leukemia early?](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
+
+---
+
+### [Abnormalities during blood cancer chemotherapy that need to be immediately reported to the doctor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
+
+---
+
+### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
+
+### [The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Ewing's sarcoma</span>
+
+<span class="news-basis">Link: “Ewing's sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+---
+
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
+
+### [Armored CARs bringing new hope to Ewing sarcoma treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMifEFVX3lxTE5aY25xNjFFZHJiYW5Cemw1ZnluQmZwdk5xb3lPOU9QakxSbWxJMTNrcTNxWHlQZW40MnF2NDZIX0M4Vmt1NUliQ3ZYdEgySXkzLWI2T3djRS1ZWkd3dHlfQlJlbWV6WE5JbW9HaXd5cnlndEhmZTFISU1yOTA?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [On the Path to Sainthood: A Young Spanish Woman Who Died of Leukemia Offers Her Illness for Priests and Vocations - ZENIT](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [ZENIT - English](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY3VJMkNaTXdZSy1yMkVsNmpwWWRBcW1oczhwdVZ3WXZrLXpSZm85NmcxU2R6NGdTZ2pSYVVVWFhkWjBQZlZ1bnd3RzNSQXBLNkEwTXhrMjNURGpObDdfbFBXTUZfMXJIUWNIU252V2pWb3RpcDN0RUlrcTdYdGRGSERJTGxQaEJJM0pqUXlnV0xUNkpGOVk2Tk1NRzE3ZUlpbzlNUnkyTGpRYlJxWS1pZUtMSE84cDRuMHlvYlFYczFKVzZBQmhiYzItRFFKa00zTzhxbzVMRmlidw?oc=5)
+
+---
+
+### [Ascentage reports 84.6% remission in leukemia study](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd2RGhBSWhUbE90NnNBanNFcTBfamxEdm9tZHBPLVpvTmlhdHA1RFFleVdVMjFmRUdZaG9xaHZmTGxuc2tUVHRKaTRhRDJMZzdfY1FGR21XSFdMRWV5UDFpdHRRQTVOVjJVNkdkUkRIVzFkMzZ3NW8yOUFTaWl4Q3ozdUFzZDJ4anNqR2EwNTlDdzRHRFQxY3hUWjRYVV8w?oc=5)
+
+---
+
+### [Amalya Sargsyan: Honored to Speak at the 9th Greek Sarcoma Masterclass on Relapsed Ewing Sarcoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taXVWQVVrZVRDX1FaR0MxYlVFVkllcmxKdkN3eXBvckpFSS1pTGRWdXZNRXN6bDdIMFNvMTFHR201Qy1wNndwSjN5UThTN2ZsRjJNYnE2dTViSDN5NUUxald3SkE?oc=5)
+
+---
+
+### [Ascentage Pharma reports 100% remission in pediatric leukemia study](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5)
+
+---
+
+### [Ascentage Pharma reports 100% remission in pediatric leukemia study](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5)
+
+---
+
+### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
+
+---
+
+### [Mum's plea to parents after three doctors failed to spot daughter's blood cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
+
+---
+
+### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
+
+---
 
 ### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
@@ -50,6 +220,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
+
+---
+
+### [Promising Responses in Ewing Sarcoma Trial(2) - Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTVkU2x1OEhwbHVlMVV1Qkw2SjFkNGJISExTMWVlTkN2MHk4aWMxNk9FRmxBN01NZGw3a3NSWXNDaWoyYllTcFF1dG81RWV3SC00cVJWdWZaX2FQZ1BDMmdXcVdjblk4MFZkRXAzcUFtVmFfTlNDN3Bvdzk2VGotUjY0Yw?oc=5)
 
 ---
 

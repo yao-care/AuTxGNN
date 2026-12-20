@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bowel cancer (colorectal cancer) News"
+title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel cancer (colorectal cancer). 5 articles, 2 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 9 articles, 2 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# bowel cancer (colorectal cancer) News
+# colon cancer (colorectal cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bowel cancer (colorectal cancer)?">
-<strong>bowel cancer (colorectal cancer)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bowel cancer” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colon cancer” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,39 @@ This page brings together the latest health news about “bowel cancer” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+2026-12-18
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+---
+
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+---
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
+
+### [Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
+
+2026-12-13
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
+
+---
 
 ### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (13)
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+---
+
+### [Chickenpox cases ‘high’ across Island as school issues warning to parents - Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+---
+
+### [Chickenpox warning signs: When a common infection turns dangerous](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
+
+2026-12-13 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Jagonews24](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
+
+---
 
 ### [Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
 

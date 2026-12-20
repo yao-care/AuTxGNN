@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,84 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>sclerosing cholangitis</li>
 <li>methemoglobinemia, alpha type</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>methemoglobinemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
+
+---
+
+### [Immune response modulation by podocyte-specific expression of regulated in development and DNA damage 1 in diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX2dRUHNTQ1BNWEc3MkJmdVFmXzBGWm5HbXpKeDNLTDhlMFdLS1FWYy1BTWh1aUZHMExYbVBQWEc3NlB5SC1ydW5vUEd4bHNJSmN5eWhzd0R5R1ZUbnRF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX2dRUHNTQ1BNWEc3MkJmdVFmXzBGWm5HbXpKeDNLTDhlMFdLS1FWYy1BTWh1aUZHMExYbVBQWEc3NlB5SC1ydW5vUEd4bHNJSmN5eWhzd0R5R1ZUbnRF?oc=5)
+
+---
+
+### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
+
+---
+
+### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
+
+---
+
+### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Chronic Gout Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+---
+
+### [Vivoryon announces a €7 million raise at €0.50 per share for a trial in diabetic kidney disease - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 

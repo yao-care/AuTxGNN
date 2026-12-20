@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>23 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,107 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (23)
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
+
+### [First UK patients given laser procedure that could slash glaucoma treatment time](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [www.the-independent.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNck5Uc0s2UTFra05Xc0JzRlkxZXIxdnNiejJmM1FWUjVneGFZYVF0b3Z5bV9ac0JPY3E4eGtLVWpvUS1vVmwxQVNYTUMxOEMzdDBXTk9xUFFTbG1WMlpNcVRqaHMxaEdnR3gwX0FVVzFpdngtWTJMMGdPWmw0UXBOMFJac3M?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+---
+
+### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Bupropion</span> <span class="news-drug-tag">Topiramate</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
+
+---
+
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+---
+
+### [Santen’s DE-117B Glaucoma Study Reaches a Key Milestone in China](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTFQd3pXeC0zTXZfWm0zRHlzZWxFR1ozcEtDeThILXpSVVNwbG9Bd1puWFhnX3BST01pR1hmME90TkstMXRfVkpBOXFvNjhjNm9SMDVmeEFlY2dMcUFXZVU0T0F3a2x2NHdmV0dMbDJPdGtXWkpCUW5sTVJoQlNHbnFXU0owOGY1RmxxUkg2Ym1NNHc0T28xR0w3d0FqNzBXUGNySEpyMFVDMjFIQXhuUVl1YnUxdw?oc=5)
+
+---
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+---
 
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 
@@ -46,6 +146,16 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 
 ---
 
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+---
+
 ### [Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
 
 2026-12-09 <span class="news-indication-tag">glaucoma</span>
@@ -53,6 +163,16 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+---
+
+### [ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
 
 ---
 

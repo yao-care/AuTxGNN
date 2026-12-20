@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Palbociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>25 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 Graves' disease</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 blood clots</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -36,7 +36,77 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (25)
+
+### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+---
+
+### [Ill 63-year-old man with blood clots at Shunpike Road, Waterford PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
+
+---
+
+### [Jalen Hurts Is Reportedly Back in the Eagles’ Weight Room as He Recovers From Blood Clots - The Quintessential Gentleman](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5)
+
+---
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+---
+
+### [Lower Cystatin C Estimates Linked to Blood Clots in UK Biobank Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1VScVE0eEJjSFdpSmVzaTdVR1ZjbjVfWWwzakMtdURGZTdqN0ZDNXhNSzRod0FWbXpILVB3N2VGd3FIakJpMUlFMElsSG53ZlpaYWY4MUFvM29pLW53UjRQcTlNZXlVQnZTM3FsTXp1cWI4Y0YxeXcyNXgyb2I5WUhVa2pzM19WT0lSZWNoTS1nZlFrVm1IYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1VScVE0eEJjSFdpSmVzaTdVR1ZjbjVfWWwzakMtdURGZTdqN0ZDNXhNSzRod0FWbXpILVB3N2VGd3FIakJpMUlFMElsSG53ZlpaYWY4MUFvM29pLW53UjRQcTlNZXlVQnZTM3FsTXp1cWI4Y0YxeXcyNXgyb2I5WUhVa2pzM19WT0lSZWNoTS1nZlFrVm1IYw?oc=5)
+
+---
+
+### [Biohaven advances Phase 3 trial for BHV-1300 in Graves' disease](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Graves' disease</span>
+
+<span class="news-basis">Link: “Graves' disease” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmZYcFJyc2JhQWg3a0FId0JJRlFFNmk4OEtKdTNIdXVnb3FWaXVQYi1NNjFqUi14VDBXd3ZhU1owbHFPREF6TGNHNXhMOE1lb215eW9qOG9KaW9mN1FfWTBhcDVTdGE3cnNRWW5wbHNMcjJmSWtpWk9mZDFHN3ZvZzNkTWVwWmtKcFdyZ2k3RkdDUWJ2MFB2MXZ1WkVONlVNRkQwWndFV0RiYVJTTVp5ZC1n?oc=5)
+
+---
+
+### [One Simple Habit on Flights Can Lower Your Risk of Blood Clots](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
@@ -175,16 +245,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPO
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
-
----
-
-### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>HIV infectious disease</li>
 <li>brachydactyly-syndactyly syndrome</li>
 </ul></li>
@@ -36,7 +36,47 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
+
+---
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [Innovating HIV infection prevention efforts in the community.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+---
+
+### [Chronic Gout Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
@@ -55,6 +95,16 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cU
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
+
+---
+
+### [After PCI, Rivaroxaban Plus Clopidogrel Met Bleeding Noninferiority vs Aspirin Plus Clopidogrel](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Clopidogrel</span> <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0lhOEIxSXp5MURFamtnSDFVYnNkbllwdk1lZ0xucWVfMXVQSkJ0QVRTLVZYaHJDczNZV0tzZ0tHbGRNVVlHam83WGlsY3JzM2pTQ3RiRUpHR3dldm9YTjduZnVPUVpuQ0lfRzRYT3ZOdFNWb19id1Y2Z2c5ajRWWFZvV3hwajViVW1sYVlsaXp2TDhTUGw1Si1FVVVRSkdZR1VTdl9BMkZ3S3lEM1Y3aXdqQ2hhOGFJeEFz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,185 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (34)
 
-### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">bleeding gums</span>
+2026-12-18 <span class="news-indication-tag">dementia</span>
 
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+---
+
+### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Years Before Dementia Diagnosis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+---
+
+### [Study: Short bursts of vigorous exercise linked to lower dementia risk - Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
+
+---
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+---
+
+### [Dementia Was Underlying Cause in 5.1% of Lithuanian Decedents With Dementia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+---
+
+### [Shouting and kicking during sleep may signal early dementia - samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+---
+
+### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
+
+### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+---
+
+### [Closing Gaps in Tardive Dyskinesia Screening and Risk Assessment - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+---
+
+### [Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+---
+
+### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">parkinsonism</span> <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+---
+
+### [Choosing and Accessing VMAT2 Inhibitors for Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+---
+
+### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+---
+
+### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+---
+
+### [GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity - Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [Surprising early sign of dementia may appear during sleep, long before memory problems - The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
 
 ---
 
@@ -60,6 +230,16 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+---
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaE92QTNzYUFWei1FemVBLVhQaWJ6YllLdE9kZThleU1iSmtOSUJ4WkhjSjJpSEVaR3lPczY0enpZQlRYTEFNdFdSY1dISmR3SlRxSDcwMGc1RWJGV2NjaEhJdERPTXRTXzNZU2l0S2k4OUtpaGY2Z3FJaG9vcFBCdVdn?oc=5)
 
 ---
 

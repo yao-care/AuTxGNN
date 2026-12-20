@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,19 +29,39 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>catecholaminergic polymorphic ventricular tachycardia</li>
 <li>incessant infant ventricular tachycardia</li>
-<li>obsolete bundle branch block</li>
+<li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 bundle branch block</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>heparin cofactor 2 deficiency</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Neurocardiac Crosstalk in LGI1 Encephalitis: A Case of Ictal Tachycardia Induced Left Bundle Branch Block - Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bundle branch block</span>
+
+<span class="news-basis">Link: “bundle branch block” → predicted indication “obsolete bundle branch block” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
+
+---
+
+### [Chronic Gout Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmtzLW1DclFkdUFwN2NDTmlySUlPWUJFd3BEd19JLW9uRUc4cjJuNzdKMVhGVEotZ1d3dmlaNmRpRnZVVVhWOWpjclVJVGMteEotWEgxYkJ6RnU5UFRWa0hMYUxoc0cwSU5kX2JVU2M1MEF6cHZzSkxGVlVjWTBhaXpoaFVXR0VKWUFSN3R2WXFjeVJwLWE4?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 

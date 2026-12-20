@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "atopic dermatitis (eczema) News"
+title: "dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 22 articles, 2 related drugs."
+description: "Health news about dermatitis (eczema). 35 articles, 2 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# atopic dermatitis (eczema) News
+# dermatitis (eczema) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
+<strong>dermatitis (eczema)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dermatitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,111 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (22)
+## Related News (35)
+
+### [Higher Hyaluronan Tracks With Dermatitis and Shorter Survival in Female Mice](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU5MU0NvVElabmx6TTMzWmdLNmQzUDVBNkNJZTUwb3RlVG1qT2xvSXhwYmFGbHNkbTRXX2xWNXN2bWtycFJlQ2Uwa05DUEVzYVowcVZFck5DQk4zZU9uSG5HSE9QdVNUYmFzSWpLRW9TaGwyQ0U3TzVBV1JkbHV0YXdCM2Vuc2NUR2E0TlVMMmpRcy1Ma1duU0c5VndDa3BOdHJz?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU5MU0NvVElabmx6TTMzWmdLNmQzUDVBNkNJZTUwb3RlVG1qT2xvSXhwYmFGbHNkbTRXX2xWNXN2bWtycFJlQ2Uwa05DUEVzYVowcVZFck5DQk4zZU9uSG5HSE9QdVNUYmFzSWpLRW9TaGwyQ0U3TzVBV1JkbHV0YXdCM2Vuc2NUR2E0TlVMMmpRcy1Ma1duU0c5VndDa3BOdHJz?oc=5)
+
+---
+
+### [Nodular dermatitis: quarantine in the Dzerzhinsky-Taseevsky district - Говорит НеМосква](https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQXdBUUU4WUVEWWFxN1l0cGEtUmowSk1JRnVtUGJYY21fYzdwc1JXbFlfSFg3dXhwUDRoVURSN3Zhb19rQnBHQU5TZ1FmcVpwZWZ5VF93ekZILXVQbTBWeGI4NDBwLVBFWW1rVjNCM04tR0J3Z0puWFRta1duZw?oc=5)
+
+2026-12-19
+
+Source: [Говорит НеМосква](https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQXdBUUU4WUVEWWFxN1l0cGEtUmowSk1JRnVtUGJYY21fYzdwc1JXbFlfSFg3dXhwUDRoVURSN3Zhb19rQnBHQU5TZ1FmcVpwZWZ5VF93ekZILXVQbTBWeGI4NDBwLVBFWW1rVjNCM04tR0J3Z0puWFRta1duZw?oc=5)
+
+---
+
+### [Coordinators, Pharmacy Teams, and Dashboards Offer Practical Routes Around Atopic Dermatitis Access Barriers - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5)
+
+2026-12-18
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBzVGk1TmdkbnBDbnJkdmlwZjJrR29JN09lTzBCLXp5NWhGY1pvWFRJNlc1ZzhBQVA3enZMMGNaWHVyRE5SSkN0Vjdlby0xcnZCYzVaeHhKaFFielBxYjlrTXpVS0NZak5GRFlpUDVBYVZKUUpLZU1wcmhPUmZSckZGU2JMdDEwVVBUT05wbFRZRldEVWNqMldGN2ZWazdSQmp6dXJoQ0VfdWJ1cFF5TzZRUXdOVlNIVkJ5LWR5Nk80X1YzVTVNRWlwMlQ?oc=5)
+
+---
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+---
+
+### [Skin atlas could prove key to curing eczema and psoriasis - Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
+
+2026-12-18
+
+Source: [Cambridge Independent](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdQWFV5Z3FaN0x0eEVtVHhfWVpaOTZBQThaSFY0cUJPb2Q0SjNBWXBvTGk2aVpQUzFOUGtSY1QyTkhWQk9vV2xqaGNvTUNvWXhudnVEZ2lqNkRrckNodXc2MXFsQnBFS25MXzY1Q2dfOXFqS1o4THJPRHdJNC1zOWFkYmJEendTTUpiZEt1RXhIQ3FsY0dONXVEeDVFUW9qUXBrb0hwbC1UWWt0NWRN?oc=5)
+
+---
+
+### [Chewable Oclacitinib Linked to Easier Dosing in Dogs With Dermatitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXE4d1ZnaTZKdXdxTHhZS1JkM3RUVGhuWHMzdmZyN1VOU1ZPdVI0NmlGWlZNMjR3OUw4Z0E4cVVwbmgtVXcwa0VtQk5HX2VYcWZfSkMtMUxKZEpKanR2M1FRaVNIWDBCWFh4RHBlSDlELWMyZ2tWZGtjQU0xa09RWEZUbWFmak5sbzBDeVpCbDNqSVlDbnVfWA?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXE4d1ZnaTZKdXdxTHhZS1JkM3RUVGhuWHMzdmZyN1VOU1ZPdVI0NmlGWlZNMjR3OUw4Z0E4cVVwbmgtVXcwa0VtQk5HX2VYcWZfSkMtMUxKZEpKanR2M1FRaVNIWDBCWFh4RHBlSDlELWMyZ2tWZGtjQU0xa09RWEZUbWFmak5sbzBDeVpCbDNqSVlDbnVfWA?oc=5)
+
+---
+
+### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+2026-12-18
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+---
+
+### [Fresh canine atopic dermatitis guidelines issued - Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+2026-12-17
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+---
+
+### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+2026-12-17
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
+
+### [Lebrikizumab Shows Higher Ocular Event Reporting in Atopic Dermatitis Reports](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJLalJuXzBMVTJsM1B4Sy04SVU2MGxOZnpUY2t6ODlueTJTcDU3aUM2N0hvWGhGbU5tVWZEOU9KWjNLcnZ2SVpRZlZFZDNUWk1rSGVFX0JEVW1CWFpVN1A5d2tSWEFZNHRrRGRJbkhTMnhTc05RQ3ZxZ1BMX2VOVFJ1OF9mMEloeGFqUGxwZFFjX2JzNUlRRWlDNExydXRCM0lzMQ?oc=5)
+
+---
+
+### [FDA Approves ANZUPGO® (delgocitinib) Cream for Adolescents Aged 12–17 with Chronic Hand Eczema](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
+
+2026-12-14
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTlQd3gwb1YtajRNZTd4UXNERFRtSGpOb3kzTklOSklTQjItNXJGVXl0QTlhYlE1ekswNXBmUHQ3cFUzdWExZ2F2ZEpOMkFYVzBTbFhiU0ZxTWVkY25XMzRaQXQ2RlA3ejZyV1hSb09yLXNrZkh6VTVIUDlVeDdpNHlXTFlmb081alBlYmVpTHRHcXlWSlV2V25ibWhoTjFWUWN0Q2RMYW4wNGx4a2tZbUlNYktjNDBPd19tRTZ6VTE4eVJxdjEwQjNoTQ?oc=5)
+
+---
+
+### [Is It Okay to Use Self-Tanners if You Have Atopic Dermatitis? - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
+
+2026-12-11
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1lINnFaU2d4VER3cU5zYVZLT2JYUkk2bC1FUU5xUFRFQlFEd20wVkVvajJXaWVBVzlFNmw1OHZoTE54MkJXbkFEVnREVkdrTUpLNWsxcHJiRl85RThjRTlxVnlIeE1Ld1JoMUp2blFCSm5jRnU2MkR3LVVXN29Vem55Uk96WkFJVEtla0dzNlRucjRNSTJ0NVN2bi0xc29ZSU1tNDgwQW5VOGkzNmNsOGpWQQ?oc=5)
+
+---
 
 ### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 

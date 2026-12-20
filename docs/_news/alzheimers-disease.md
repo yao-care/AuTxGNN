@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (Alzheimer's disease) News"
+title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer's disease). 11 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 23 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
-# Alzheimer's (Alzheimer's disease) News
+# dementia (Alzheimer's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
-<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,101 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (23)
 
-### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
-2026-12-11
+2026-12-18
 
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+---
+
+### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+2026-12-18
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Years Before Dementia Diagnosis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+---
+
+### [Study: Short bursts of vigorous exercise linked to lower dementia risk - Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
+
+2026-12-18
+
+Source: [Harvard Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZubzA1Nm1nVE9VaDZXZzRHeHNQbGhfV3hGemJ1LWFYelhndWtzb0w4SS0zbHdCYkFmTmhrX1Y4YlZ4bU1PSktWck52ZVAzNTZRcFBESGxiUlpRMFdBcmNsUTh1MFVPSmNhQnBXcDdUd0ZNNHo0RDEydmVKOEt6VHNmVWdsT1B4TEVXS3RPUEppc25DMFE4MG5IWjc4akxRNWFIZ0ZEMWFlYlpVVThnZzBn?oc=5)
+
+---
+
+### [Dementia Was Underlying Cause in 5.1% of Lithuanian Decedents With Dementia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+---
+
+### [Shouting and kicking during sleep may signal early dementia - samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+2026-12-17
+
+Source: [samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+---
+
+### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+---
+
+### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+2026-12-15
+
+Source: [Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+---
+
+### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+---
+
+### [GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity - Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+2026-12-14
+
+Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [Surprising early sign of dementia may appear during sleep, long before memory problems - The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
+
+2026-12-12
+
+Source: [The News International](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFBZZEN0VXFLYVhrblVaak1hbGlCQ1pfU1ZCUTdpRlZnb29xaVRXQjBSYlBkTDI5azBTLXVrVGtFWDl4QTBWYVJZZ19ENUxnUXFQUnAwR3l6dll5SGpfY3B4cjItUS1SZUZfMHhpMFF1bXRLYzZvbUo0S0dhN3R5QUFneG1aWXFYaXRIZWNjdXg3S0pWTE1kS3U0MTZvM3JlV2tabXVhZFVGcTIwSFFUSVV5aGFCOEtIcUt0bW4ybzBYWnpNa2fSAcIBQVVfeXFMTVcycWxkdkR2ZFpLV2U0bEU2UEd2T1BjNDRZT05EUHJMM1BpOGU0Mm4yWHBxXzBNdkxlbm1OZGRabTJuaEJVNjFLU1d3RGxjY1BYVXhIMzBsejNFUWliY09vTUZ6V2tYbVNBeFJXRDF0aXBYdkdoczFpenIwV1FpVEJtZUtjakRNU0xWMmxDTk5MeWxNY1Vvd240MWVzSXR1amtjWkFDQ0lNMUV4dlc4MVQ5Yl9DSXFxOGI4M0U5ejBBLXc?oc=5)
 
 ---
 
@@ -45,6 +133,14 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 2026-12-11
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+---
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-10
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaE92QTNzYUFWei1FemVBLVhQaWJ6YllLdE9kZThleU1iSmtOSUJ4WkhjSjJpSEVaR3lPczY0enpZQlRYTEFNdFdSY1dISmR3SlRxSDcwMGc1RWJGV2NjaEhJdERPTXRTXzNZU2l0S2k4OUtpaGY2Z3FJaG9vcFBCdVdn?oc=5)
 
 ---
 

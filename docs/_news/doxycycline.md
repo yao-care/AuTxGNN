@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+---
+
+### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+---
 
 ### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
 
@@ -51,16 +71,6 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
-
----
-
-### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">bleeding gums</span>
-
-<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
 
 ---
 
@@ -74,6 +84,16 @@ Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0
 
 ---
 
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaE92QTNzYUFWei1FemVBLVhQaWJ6YllLdE9kZThleU1iSmtOSUJ4WkhjSjJpSEVaR3lPczY0enpZQlRYTEFNdFdSY1dISmR3SlRxSDcwMGc1RWJGV2NjaEhJdERPTXRTXzNZU2l0S2k4OUtpaGY2Z3FJaG9vcFBCdVdn?oc=5)
+
+---
+
 ### [Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
 
 2026-12-10 <span class="news-indication-tag">bleeding gums</span>
@@ -81,6 +101,16 @@ Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0
 <span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
 
 Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - The Des Moines Register](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFg1WUFad3RKWUxFYjdmZ0U0eHFuMF9Oc01kbTZ6dDNiUHB5aDZlLW5jZ2dqWnoxaEswQUtpTVNEUDA2SklHUEJkT1M4cEMyOUNoWjY2bDV4QklSZVJGVkNUWFpnbFVQU2RKS082UzBxblJPZzJ6QzFibXotbzZtVWlhdEVmSThmT0VoYW5TX09XTm95RUdTTW9iV0pVTEFzc2RYangtLVFqa2dhcE53VEpXUGtBVkd0WTZ5aUFRMVJQbEhiVVRtZUZUR0RKZzE1TUQ2aGJpMHpTVEVhNmlFYWJNUVBGdjg1S3hDTWdn?oc=5)
 
 ---
 

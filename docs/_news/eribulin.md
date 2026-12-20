@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span> <span class="news-indication-tag">pericardial mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+---
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
+
+---
+
+### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [Recap: 2026 International Symposium on Malignant Mesothelioma](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSmlnQXN1c25KREZXTlEyWGUtck95S04zWkVlaXpad1M1eHNTWTV0RUVDU08zdVpPdEo3aEpHMTEtLVEtUkctYzZGOUMzMnlpUnhVY1B5QUZGZF82czFkSHNNMUl3VTRNanRyUlRCYmpPS0pQYXJoeUdPbDBuUG8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSmlnQXN1c25KREZXTlEyWGUtck95S04zWkVlaXpad1M1eHNTWTV0RUVDU08zdVpPdEo3aEpHMTEtLVEtUkctYzZGOUMzMnlpUnhVY1B5QUZGZF82czFkSHNNMUl3VTRNanRyUlRCYmpPS0pQYXJoeUdPbDBuUG8?oc=5)
+
+---
 
 ### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
 

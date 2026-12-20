@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenfluramine. 4 predicted indications."
 permalink: /news/fenfluramine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Fenfluramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Fenfluramine?">
-<strong>Fenfluramine</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
+<strong>Fenfluramine</strong> currently has <strong>31 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,207 @@ This page combines the AI-predicted indications for Fenfluramine with the latest
 <p><a href="{{ '/drugs/fenfluramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (31)
+
+### [Novo Nordisk’s next-generation obesity treatment gets FDA approval - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
+
+---
+
+### [FDA Approves Glemway, First Amylin/GLP-1 Combo for Obesity](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
+
+---
+
+### [Novo gets US approval for next-gen obesity drug in race with Lilly](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
+
+---
+
+### [FDA Approves Glemway, First GLP-1 RA and Amylin Analog Combination for Obesity](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
+
+---
+
+### [NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
+
+---
+
+### [Novo gets FDA approval for first GLP-1, amylin obesity combo - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
+
+---
+
+### [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
+
+---
+
+### [FDA approves Novo's next-generation obesity injection, Glemway](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
+
+---
+
+### [CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity - Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5)
+
+---
+
+### [Obesity Paradox in Patients Undergoing Percutaneous Coronary Intervention: A Single-Centre Service Evaluation](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0hqSUlIc2k0alNHV1Fud1JvRVZpaFBUZE1iQ1lMT2NQbmp6Y25YM1M0T3hzOVNEQm5UeDg1Ml8tVzlrZGtyZy1iTVpFdnRfdll2X01NN0FNUHhXOTNqb3RxSDdzZjlRYWVXN1NvbTEzWWk1a2xCSERkcm5UbVRROGc5czU2cHpvT2RzVGJBYnJGZ05sajE2dDBRdkpnTDFEQjRKVlpTNkJ6dUtwZHl3c0xXRmRpMHdVMm1zbVJyZzB1Vl96dmZkQldlWXBmeEFzMkhoanVLX2ZMaHBFRG02ZA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0hqSUlIc2k0alNHV1Fud1JvRVZpaFBUZE1iQ1lMT2NQbmp6Y25YM1M0T3hzOVNEQm5UeDg1Ml8tVzlrZGtyZy1iTVpFdnRfdll2X01NN0FNUHhXOTNqb3RxSDdzZjlRYWVXN1NvbTEzWWk1a2xCSERkcm5UbVRROGc5czU2cHpvT2RzVGJBYnJGZ05sajE2dDBRdkpnTDFEQjRKVlpTNkJ6dUtwZHl3c0xXRmRpMHdVMm1zbVJyZzB1Vl96dmZkQldlWXBmeEFzMkhoanVLX2ZMaHBFRG02ZA?oc=5)
+
+---
+
+### [Early, Late Time-Restricted Eating Similar in Youth With Obesity - Pharmacy Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGJuLV9GNXE2bTltYUNrY1RoQzFla1ZUck8ySl8wREh0Z1JxSHh4WHI4SFkta0l2a0Q1OG1MR0VHXzFYOXoweUtYOXFiREZVZEpxNDhicHVFNXkxdkF0cld6R21qX1dYZEt3djMzRy1YUnppUmpkS2xHTmlBRWFwX0pxRGhfM2FIcV9RaHdSWXkyNFJTOUxoWXgxUUt3SDQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGJuLV9GNXE2bTltYUNrY1RoQzFla1ZUck8ySl8wREh0Z1JxSHh4WHI4SFkta0l2a0Q1OG1MR0VHXzFYOXoweUtYOXFiREZVZEpxNDhicHVFNXkxdkF0cld6R21qX1dYZEt3djMzRy1YUnppUmpkS2xHTmlBRWFwX0pxRGhfM2FIcV9RaHdSWXkyNFJTOUxoWXgxUUt3SDQ?oc=5)
+
+---
+
+### [AstraZeneca Close To $10.5B Buy Of Rare Obesity Drugmaker Rhythm Pharmaceuticals - Forbes Middle East](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmtsb1VsRTYxb2ZObnNfM2JfcjVHUDF0ajNoZFRwUnYtaVZzbU1RdU1GOWJTbnFhLU1YbXRDUFR4LWI4eGU3ZnlmQmxCUUU5VWlkeUNodTJBcThVdkJVR0VtbVZtQ2hjMFVmenBDN1dJcEhJbWtJNmV5d2RNUUJtVVRTeEtrSXlLZGFRMGU5VTFJYTdQNlRjMHM2QVdSS3NuZmJfV3J6dkVhRWJScGpRakFhSW5fVGF2cmQwRDVqTXFrdU93U0t4cm1Saw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Forbes Middle East](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmtsb1VsRTYxb2ZObnNfM2JfcjVHUDF0ajNoZFRwUnYtaVZzbU1RdU1GOWJTbnFhLU1YbXRDUFR4LWI4eGU3ZnlmQmxCUUU5VWlkeUNodTJBcThVdkJVR0VtbVZtQ2hjMFVmenBDN1dJcEhJbWtJNmV5d2RNUUJtVVRTeEtrSXlLZGFRMGU5VTFJYTdQNlRjMHM2QVdSS3NuZmJfV3J6dkVhRWJScGpRakFhSW5fVGF2cmQwRDVqTXFrdU93U0t4cm1Saw?oc=5)
+
+---
+
+### [The AstraZeneca-Rhythm rumor points to a more selective obesity strategy](https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2dzdEZBaEMzVjRaZHFicy1RWUhDWDNMdG56azV4YzY1eXR0SXZTS0tkQVM3RERqbmNlSzBwOGVsTmpjV1Bxb1hYa3NEdzlsWVVCVG5XdVhTUnNpS0t0cTR5bVRReC1jOGtHbHNEVzdoOV93V2ppQVJSdHVsbzNIV093elNpcWdCa0I4X2drVm9LYW8ycm5YX2g1aWRvWWRsemJ2MkdPOVlvemxmOENZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BioXconomy](https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2dzdEZBaEMzVjRaZHFicy1RWUhDWDNMdG56azV4YzY1eXR0SXZTS0tkQVM3RERqbmNlSzBwOGVsTmpjV1Bxb1hYa3NEdzlsWVVCVG5XdVhTUnNpS0t0cTR5bVRReC1jOGtHbHNEVzdoOV93V2ppQVJSdHVsbzNIV093elNpcWdCa0I4X2drVm9LYW8ycm5YX2g1aWRvWWRsemJ2MkdPOVlvemxmOENZ?oc=5)
+
+---
+
+### [Why exercise can sometimes be less effective for people with obesity](https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1JjM3ZOYTgwV3RvUG5JTjhoS1gyMm1SQWFxZ0V2QnUzcXUxREVhM09KRzVzTFNsaHJwQXBDWnZydG1YUzkxVERKaWNHdXhlZFBTRlI4akF6OTloSmNvVXJPSUFjR0xtRjhrdlY2SERiWDZlY21BcVlNLXE0a1NHVEx6RWFNUk9vbDhjRW4xTlBLOVVwQ0MtMU9UVQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [WHYY](https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1JjM3ZOYTgwV3RvUG5JTjhoS1gyMm1SQWFxZ0V2QnUzcXUxREVhM09KRzVzTFNsaHJwQXBDWnZydG1YUzkxVERKaWNHdXhlZFBTRlI4akF6OTloSmNvVXJPSUFjR0xtRjhrdlY2SERiWDZlY21BcVlNLXE0a1NHVEx6RWFNUk9vbDhjRW4xTlBLOVVwQ0MtMU9UVQ?oc=5)
+
+---
+
+### [GLP-1 drugs tied to 14% lower dementia risk in patients with diabetes and obesity - Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Economics](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXFfVncxdUk4VVFwcEhiZWFwTHZoZFdqbm5XOFJrUVdzeXZNd2xjUnIxT19iMFZWQnJaSlJoNUFFZlFvUjJxdF9OQ0REa0J6ekFaUVRiNm9VbmhRbFNpUS1GMGxFZU5SX0daSGNFRTZ0dGVhbWY2UFFqaWE1SGo4TTAySjlnZUpfanVwT2xIaE95cHB5WldFdXRMWVoxdmtMUnlaYnVwVzZhY1BIa0U0YmxuSGo3cWdEcVE?oc=5)
+
+---
+
+### [AstraZeneca Nears $10.5bn Rhythm Deal in Push Beyond Conventional Obesity Drugs - Distilled Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFZRZlc2X2pYa3E4M2Q4YzhzM25OLUxxUEk2c05EaTR1ZDZYQXMyMERhcFlrQjJiOFlmTWNhbmN5UW5HUU4waEFnd1h4THItc1NYSl9kM1JjQTVVTnlPQjI5c21sYnl2bnZJRnp0WldIc0EwLUNqdHBGSEVlUFZKcWxla0d1Z0tNVElNWHYxZjFzSjJMZ2NWUEtKT3BTWG0wYXhJa01wckV2eGItQlJQZGZ2cw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Distilled Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFZRZlc2X2pYa3E4M2Q4YzhzM25OLUxxUEk2c05EaTR1ZDZYQXMyMERhcFlrQjJiOFlmTWNhbmN5UW5HUU4waEFnd1h4THItc1NYSl9kM1JjQTVVTnlPQjI5c21sYnl2bnZJRnp0WldIc0EwLUNqdHBGSEVlUFZKcWxla0d1Z0tNVElNWHYxZjFzSjJMZ2NWUEtKT3BTWG0wYXhJa01wckV2eGItQlJQZGZ2cw?oc=5)
+
+---
+
+### [AstraZeneca closes in on multibillion-dollar obesity deal](https://news.google.com/rss/articles/CBMib0FVX3lxTE5jM290UVMwcjctN0JWSjVxWDVVR2hFQjk3SVBVX1ZrVjdmcU82b0w3U1h6bW1RY2c5UFdWb0F3a3VDaGlTbGFnZWFYS19wbWVlWXduTDhLYXpzenQtOWZ1RmwxbkFLcEpucU14NEtVaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE5jM290UVMwcjctN0JWSjVxWDVVR2hFQjk3SVBVX1ZrVjdmcU82b0w3U1h6bW1RY2c5UFdWb0F3a3VDaGlTbGFnZWFYS19wbWVlWXduTDhLYXpzenQtOWZ1RmwxbkFLcEpucU14NEtVaw?oc=5)
+
+---
+
+### [Weekly Recap: Palatin targets 2027 obesity studies and presents peptide findings](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3NEN3h4aXRYdTZSUThzdzlBUGNya0lHd2dqUDZHb2pCbnotT0pvLUVERmM3b3NhZWJpME4xLTdUM0VEbzZaQ2dHaHd6Q2kyUGptdUpoenhqakFaYzhIblJ6V1l5aVRGOTUyY0NNTkVfSGk5aldYMzMzdjlTaUJiY0F1cnQyWm5HTEp1clNhNzZSOGpZaDAyRGQxX0lfRmhpMWZpMzVkZXRORU9qRE1haUpybzRZelhRc29lR1ZBOUp5U3dzN3Y0Wk5vQzVQcndKTEhWV3FGZEk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3NEN3h4aXRYdTZSUThzdzlBUGNya0lHd2dqUDZHb2pCbnotT0pvLUVERmM3b3NhZWJpME4xLTdUM0VEbzZaQ2dHaHd6Q2kyUGptdUpoenhqakFaYzhIblJ6V1l5aVRGOTUyY0NNTkVfSGk5aldYMzMzdjlTaUJiY0F1cnQyWm5HTEp1clNhNzZSOGpZaDAyRGQxX0lfRmhpMWZpMzVkZXRORU9qRE1haUpybzRZelhRc29lR1ZBOUp5U3dzN3Y0Wk5vQzVQcndKTEhWV3FGZEk?oc=5)
+
+---
+
+### [Using Obesity Drugs Without Being Obese: Safety Concerns and Side Effects - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md3duZFFjVGF5dUtBQlQyWVFPX3Jqb0lZSjJrT1lMT2k1Z1E3SFBZRi1pUXFYQ0hGbThqWDJ1RzkyMXFGQzRFSS1MM3lFTzZWVlZQdkJ2S3JsV2x2UFJsRGRYM3lkZE9IUWV1MVhR0gFmQVVfeXFMUE5Sekp5c0hxUHFlVV84YkhhdTVUOWpCbXJ5R2xfN3dqb3RDVWxMbzF0aFlWZTM2bmtvd1lNa09mSlVwXzVQTG1GM0JsTm9NRkg2SS05UGlMTFNUTnE1dkwzNXg4ZVZ3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Md3duZFFjVGF5dUtBQlQyWVFPX3Jqb0lZSjJrT1lMT2k1Z1E3SFBZRi1pUXFYQ0hGbThqWDJ1RzkyMXFGQzRFSS1MM3lFTzZWVlZQdkJ2S3JsV2x2UFJsRGRYM3lkZE9IUWV1MVhR0gFmQVVfeXFMUE5Sekp5c0hxUHFlVV84YkhhdTVUOWpCbXJ5R2xfN3dqb3RDVWxMbzF0aFlWZTM2bmtvd1lNa09mSlVwXzVQTG1GM0JsTm9NRkg2SS05UGlMTFNUTnE1dkwzNXg4ZVZ3?oc=5)
+
+---
+
+### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+---
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>gastroduodenitis</li>
 <li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 ulcer</span></li>
 </ul></li>
@@ -35,7 +35,97 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (15)
+
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [FibroBiologics Raises $1.9 Million Ahead Of Interim Diabetic Foot Ulcer Trial Data - Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1NuN3N0WTNKZHhnSVpWMVZFSmx1dlV4OXpOU0FvTElvV2xvVXUzOHA2SzM4YTNGeTVOakY0QVJ1Z29EMUJlMWZXNFh1OGU3OUZibGdPRTZMdlh3VktKRWFqTEMwTVkwQnhWV21qclRTdEwyU083RE5NekY2Ty1waExFQ2h4WnFhV0UyRUNIeFdiN2FZOEtfY1N3?oc=5)
+
+---
+
+### [FibroBiologics raises $1.9M ahead of diabetic foot ulcer trial data](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+---
+
+### [Mouth Ulcer Treatment Market to Reach USD 2.41 Billion by 2036,](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">mouth ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+---
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5) · [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Biologics Market: Progress in Biologic](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+---
+
+### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
+
+---
 
 ### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
 

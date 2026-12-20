@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (18)
+
+### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span> <span class="news-indication-tag">pericardial mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+---
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdE9RVExSWUJIRHY2LU91Qk9qSGJGQnhjZTRnVzFpR0Z2ZXJiM0xRN2ZpbjZOWVo5OW1GV3ZRelNxMDVTdEJVUktfV3FXd0RydnY0XzNmbnV0eldaNGk4MkJ1TDE1Q0c5Z0xjWVMyaDZJVmZYTGRfUEpvLXBoaERuWWhiRm4xMFZ6UnNLaUc2RG81VVFHMTN6SVBqbjVQN0Y4TnZ4WW9WRk5uSFlNZDNWWTBtQ0w5LWNIM3JqNzdMZDZzSkp4RFFkT3dlSFJWX0EtOWItaUNXLXRtZzVy?oc=5)
+
+---
+
+### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
+
+---
+
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Rutland Herald](https://news.google.com/rss/articles/CBMioAJBVV95cUxNeS1oN1hPVGd4bkhkTFo2SFhyUGhiTVZBU1h4SGVfSXpBMGdKZW5ZYUlTcFRTWElQcm03dHVZRTJFM1NLTGVJV1paVTBIeHVGQjhzNHNvRlZTLWZfLXZUU1Fid1ByaW15Ykt3aF9tWU9ZYTdDYlZTanZtNC1nTDh2M21ZTFc5ZDZaWHd6UHpxUUNCWTVnS0VjVjYxU3UxdnQwRzRBZlRCNnQ4LXdaa0stNlRIakVpMG5aSDZlZ0NhZnd6a1JxQ0ZnR21GMHJiTHJaYmJtUkV3QWpwTHJtRVFDS2lZZkJGWTZ1YU5xVTNIZ2cxQ25yWEcycmxpMWc3SXRsQk11eXFkdlFjbVRoLXZSaklDZjlDYVdxeVBNRzJxRWw?oc=5)
+
+---
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
+
+### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Times Argus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTktVWFfV2VjRVNwMVNETUZFcVJSbjZXOC1wSXBtMGUyWGF4RkVoR1JlX2FOa0xVaUtEM2FtY3AwakNod3hIRTJlMFJDNHdpcGQtMWR3OHVfeWJoVVFwZlBJZXBLUHFtZUhCeUVTSVctQTZBNWlvaWI1Y0NubmIxWk8xaVJ3Y3VDeTc1dkVTa21SejVmeERremMxbHJMcVU4OTlfQjZNM0NEcHZLRHlSdHVaS3gxcURCRHkyS2tVR2cxU1pDY3hCMEl4ZExhOThudXBDSnBwR2JHbVhoSnFqbXVTX19jVFJOaDNFWVE5RzlPWXdwQXI3LWhOTVFYN2N4ZkVPb3NSZV85cDh4VXh5ZVNFWlk4T3V0eGlsbzhBV3c?oc=5)
+
+---
+
+### [Recap: 2026 International Symposium on Malignant Mesothelioma](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSmlnQXN1c25KREZXTlEyWGUtck95S04zWkVlaXpad1M1eHNTWTV0RUVDU08zdVpPdEo3aEpHMTEtLVEtUkctYzZGOUMzMnlpUnhVY1B5QUZGZF82czFkSHNNMUl3VTRNanRyUlRCYmpPS0pQYXJoeUdPbDBuUG8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSmlnQXN1c25KREZXTlEyWGUtck95S04zWkVlaXpad1M1eHNTWTV0RUVDU08zdVpPdEo3aEpHMTEtLVEtUkctYzZGOUMzMnlpUnhVY1B5QUZGZF82czFkSHNNMUl3VTRNanRyUlRCYmpPS0pQYXJoeUdPbDBuUG8?oc=5)
+
+---
+
+### [Neoadjuvant Ipi-Nivo Yields Long-Term Survival in Locally Advanced dMMR Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUpPLUI3U2pHaFM5ZncyZUowM1V2T3gwQnJ5NndmLWhxTzljUS14Z0k5c1FucUthZWxWYUlzZnVrNVMxVTlQZmEzQ1EyZlNscnlkdEludTk1MVE2WFJxN2lwanYxMlpIN1RzVVhyRmRhamxnOXdaTXYwMktHTE96QVJXZHhic0J1eVk5VHZ4QzFxZDRwbmxGdkNyM2hjRFdQNFV0VGJlck1wOWItQnFoTGpRQWhHZ2F5MVUw?oc=5)
+
+---
 
 ### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 

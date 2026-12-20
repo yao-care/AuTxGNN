@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-19
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,11 +28,11 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>amenorrhea (disease)</li>
-<li>primary ovarian failure</li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 early menopause</span></li>
 <li>breast fibrocystic disease</li>
 <li>isolated growth hormone deficiency</li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
-<li>blepharophimosis-epicanthus inversus-ptosis</li>
+<li class="indication-matched">blepharophimosis-epicanthus inversus-ptosis<span class="indication-tag">📰 BPES</span></li>
 <li class="indication-matched">hypogonadotropic hypogonadism with or without anosmia<span class="indication-tag">📰 Kallmann syndrome</span></li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 5</li>
 <li>blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome</li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+2026-12-16 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+---
+
+### [Study highlights link between early menopause and poorer brain health - KU News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEVKRWN5cGhOLVVXb2M1OWJwdXNVTEJoSVNEVGFTYmdmeDcyUWV2bGpoR2ZNYmFpSWdjUTQ0dGxsTkxPWWh5NXFJRWJLSzhwUnhXcTJpZGp3VlpJNUlnVkpoa1o0cWtzdWlnQl8tcVdNbmJ5MUFYNWtPWExRSzMtLXhTcGtNMTdRX01zNGFpVjRlNG92TEdnLWZTd3ZYRHJCYjc2MQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [KU News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEVKRWN5cGhOLVVXb2M1OWJwdXNVTEJoSVNEVGFTYmdmeDcyUWV2bGpoR2ZNYmFpSWdjUTQ0dGxsTkxPWWh5NXFJRWJLSzhwUnhXcTJpZGp3VlpJNUlnVkpoa1o0cWtzdWlnQl8tcVdNbmJ5MUFYNWtPWExRSzMtLXhTcGtNMTdRX01zNGFpVjRlNG92TEdnLWZTd3ZYRHJCYjc2MQ?oc=5)
+
+---
+
+### [Punjab rejects BPEd, BPES as equivalent qualifications for primary PTI posts - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">BPES</span>
+
+<span class="news-basis">Link: “BPES” → predicted indication “blepharophimosis-epicanthus inversus-ptosis” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
+
+---
+
+### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+
+---
 
 ### [Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabozantinib. 5 predicted indications."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Cabozantinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cabozantinib?">
-<strong>Cabozantinib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Cabozantinib</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 amyotrophic lateral sclerosis</span></li>
 <li>bilateral parasagittal parieto-occipital polymicrogyria</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
 
 ### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
 

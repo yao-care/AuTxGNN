@@ -3,9 +3,9 @@ layout: default
 title: "salmonella (salmonellosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella (salmonellosis). 9 articles, 2 related drugs."
+description: "Health news about salmonella (salmonellosis). 10 articles, 2 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # salmonella (salmonellosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>salmonella (salmonellosis)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “salmonella” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [An Unusual Case of Salmonella Sternoclavicular Joint Infection Associated With Concurrent Gastroenteritis in an Immunocompromised Patient](https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjluakg4QUQybS1xS2JVNzJQc1dHTmNTcHpxajVGc09lWlpIdHJlcVJRRDhWRWNEbGQ4RVdVU3hJUmcwUkZSeUNmZmsycklFeU5rbV9MWV9ZcEUza2JnRklWbnZNSUdQYmc4cEJWWGVyNFJsWVRubTZic2FKeTdCcTZqMHRTamhnYmYwUEpuMzBvYjZSUVEyT2NLdFoxWGNoYmc5eDhOOHhjTzlHSXZnN2ZPVndmM0F3bEpJbnFpY3RwenBGV0lpTUtOSnkxSy1FUjJJYXZGbWpBb056M2ZoX0RiMnlRaldFN1lVM0tta2hwZldRQU1nWXlMUldzOHJWbmFJVmlFRThnTktXOVc3T3hiaHRnVk9udGdQeWhxSXg?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjluakg4QUQybS1xS2JVNzJQc1dHTmNTcHpxajVGc09lWlpIdHJlcVJRRDhWRWNEbGQ4RVdVU3hJUmcwUkZSeUNmZmsycklFeU5rbV9MWV9ZcEUza2JnRklWbnZNSUdQYmc4cEJWWGVyNFJsWVRubTZic2FKeTdCcTZqMHRTamhnYmYwUEpuMzBvYjZSUVEyT2NLdFoxWGNoYmc5eDhOOHhjTzlHSXZnN2ZPVndmM0F3bEpJbnFpY3RwenBGV0lpTUtOSnkxSy1FUjJJYXZGbWpBb056M2ZoX0RiMnlRaldFN1lVM0tta2hwZldRQU1nWXlMUldzOHJWbmFJVmlFRThnTktXOVc3T3hiaHRnVk9udGdQeWhxSXg?oc=5)
+
+---
 
 ### [Population structure inflates genomic source attribution accuracy in three Salmonella serotypes](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUpIWlRTUF95Q1dkSm5hYjJLdTdzVXBQY0F4SmJURFZ2eG9XMDFqRzNtR3NuRVFjQnN5M244aVExM3gwX3daeXlweFpjdE4zLTU0VjZhd2JFUEhXUFhfUmZFenhaejY2MG5hbHM1TS1LTnJDUEI5THdwRG9WTGJoWEJXbC0xb051S2J5TnpwTzV2SVJiYVpQY0dsaHdOdmwyOTgtTDQyNVdaSi1mRFhpM0RUS2I2WXV2SWU2bA?oc=5)
 

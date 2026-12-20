@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,115 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (23)
 
-### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+### [InvestingPro’s overvalued call on IMNM proved right with a 45% drop By Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5)
+
+---
+
+### [Why Has Immunome (NASDAQ:IMNM) Gained 8.66% in Thursday Trading After Its ASH Data Week?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+---
+
+### [Could Immunome (NASDAQ:IMNM) Hold an 8.66% Thursday Advance After Its ASH Week?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+---
+
+### [IMNM Jul 2027 14.000 call (IMNM270716C00014000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMVptSVV5QnByalR5eEVtWjgwbk9pYW41Zmk4OU10VGxQcVZEblQzdlIza2REWHJSX1BHbFFaZ1YxUThXRGxLcy16c3lIYmZFVXczZDl0NmxrSndaNjJtdVJtb1ViRjFmMUdIdEhB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMVptSVV5QnByalR5eEVtWjgwbk9pYW41Zmk4OU10VGxQcVZEblQzdlIza2REWHJSX1BHbFFaZ1YxUThXRGxLcy16c3lIYmZFVXczZDl0NmxrSndaNjJtdVJtb1ViRjFmMUdIdEhB?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qcXVwLVVaVDJveG1VbnI4bVIzTnpNaHZPMFhTTDNpTmcyTnhmR2ZZUzV1ZnVnV0NIRHM4OXZPYTcycVJIUVB6QUxDMklIYU5lT2ZKZl82dlhqNi1uLTFOS2ItSGMtRDkxT1VrRmJ3?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,VSNT,TSLX,FRST,LAKE,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2JmZUNUNGdQVGFlR05Lenc1V09udXBLeEdBOGFONS0zdHFvM2VQaEd6TG9EazZzZEhsVXFweGIxY0dxVGZsaGFKbTZZLUJZTzRjZmRqeHdGdVJHQ1ZETHRvb21KSVo3aVk3OV9TLUVaZWdaSno1djZLM2hzMUxLUHJfRTdjUm1FOGtrQnk4QUdEenp4YlFyS211Zzl4Z3lGLThjYzlraGExSmtuMnM5cFNCS01ESXpWdGNnaElXZ0JGMTFCbXI1dmwxSldOTzBTN2FNY1pUMm9EdFU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2JmZUNUNGdQVGFlR05Lenc1V09udXBLeEdBOGFONS0zdHFvM2VQaEd6TG9EazZzZEhsVXFweGIxY0dxVGZsaGFKbTZZLUJZTzRjZmRqeHdGdVJHQ1ZETHRvb21KSVo3aVk3OV9TLUVaZWdaSno1djZLM2hzMUxLUHJfRTdjUm1FOGtrQnk4QUdEenp4YlFyS211Zzl4Z3lGLThjYzlraGExSmtuMnM5cFNCS01ESXpWdGNnaElXZ0JGMTFCbXI1dmwxSldOTzBTN2FNY1pUMm9EdFU?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFJ2OW95Z0dyX04xRk9SZ3BWVkdESXQzajcwRjRPdGtVdHluOXhDZEJaei1hZlJQYUlRQ3RodmVfT0lHSGk4V3pXcjBkaDdqQVJjbUo1X0VOU1hxVFdpZGlNeWVOVkhLZTdHWWZUZTNDVTZ0VnBZWVFMMFZfNDRrWm9POTR2ZFN3a0VqMERYb0Zxc3N2amlNbGg4MlUteW1Vb2k3Q21JSkFYX0RwbTNOeUxmMnMtMHZTLVdudXdhOFpLVDlyVFV3QUpFZ0JYN0xzWkZXTXFvQ25JWFdFTEZsXw?oc=5)
+
+---
+
+### [K-Wellness Medical Warning: Fried Foods Can Raise Triglycerides and Pancreatitis Risk, Use an Air Fryer Instead](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
+
+---
+
+### [Acute pancreatitis caused by gallstones; additional ovarian cyst discovered in young girl.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
+
+---
+
+### [Pancreatitis explained: Causes, symptoms and treatment - Daily Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQk1hbDRwcVBEYlU0UlpJdjJFYllkdXljeTRFdG1wOHVZc3pacEhyLXRJVGFYaG5rY1pxdGlyQkVrSXF2UEpMQXdKQmR0eUhlb0E3MzlSMElFNXNIWHZXOGlDaXFuQ184a2JSU0xuak5LaHFkZk94Mkk0dS0tS1YxTDlreTBjSWUwNXhJaUtKNmFOTDhYN28wMHlYOTJHbWlVZ3RjbzJ3OHFfZkZrWXp5cnE0Y1ZaQ1o1dnFz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Daily Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQk1hbDRwcVBEYlU0UlpJdjJFYllkdXljeTRFdG1wOHVZc3pacEhyLXRJVGFYaG5rY1pxdGlyQkVrSXF2UEpMQXdKQmR0eUhlb0E3MzlSMElFNXNIWHZXOGlDaXFuQ184a2JSU0xuak5LaHFkZk94Mkk0dS0tS1YxTDlreTBjSWUwNXhJaUtKNmFOTDhYN28wMHlYOTJHbWlVZ3RjbzJ3OHFfZkZrWXp5cnE0Y1ZaQ1o1dnFz?oc=5)
+
+---
+
+### [Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">IMNM</span>
 
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVdLMXZKUWROOVUtOFVqbkZvOFV2dmFpQmlNYU81TVlISGt2N1J2cWRrSHpzazlJMGFnSFloclRpbUZVeS1mcXFlOVB1V3ZCN1IyY3YxeEh1ZXdfUlZmeVk5UldMd3ZCZFcxTzBVUFBkTVBfMDItX3NBaE9EaWZidEs3UmNGNXR3VW96Z3QzdlhBcFFsdmg2ZVpJWldZQkM3a29qZWhwakdIT2JZTXB4Z2ZoMERtb2tDREpZQjQtZVBmeFI0UG40SUwtTXQyRTVKVkY3ZFBjdGVGUzRCWWx3Zw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMXBDNnlzemdQNzR6cWRLVmh6Y2JvWjBQck1WNDBLdlQ2aklYY0swaGlJZ3AwQ1M4c2dGUkJEWFRuLVdyd2xvazlqVHlzUDdVLW9oNVNkYTdTV1ZUb3YzWFVGV2ZIMlhWSmU4bk96d3dpUGFjWGVCdVpCWUNwNktmSmNnNFF1eHlSVG5OTVpXd3NfVHdDUVVWaVB4bUlhN1ZNUWRTREt4TFBRQkFrMjhnZVpUcGQ1OFFnWE9qa0haaWtEbXlPeHYzZXI4UTVhNDJsaGV4cEUxRnlEU2FsaGN5Yw?oc=5)
 
 ---
 
@@ -100,6 +200,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRU82SnlKSGpLYTQzdkJPSlYwUDYtWFBrcWlXSFdpeTZ6RnNDdHZrbHNocTloUlU1azhGSEpQM0FaS0xOUTE3bXZDdVM1ZG1IZXNWVFRFR3E2UEJOSVdHUTRoUHlPVDBmMDA2b2d4dGN6NUNYTGZLYnJPODZKOTdKR1VsU3lhUHZzWXdjR0RaNW9DVXZ3SUtMY0FuSU01cG9zVWJyaHRFN3BVZjZZdjNGeXZZNTJjbnJTeVNLd0M3SVdJS1dUSHFyWGVDSHpHekxvS29vcXpyX0dmUGRFTk1ueQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmJ6NVEtd3JkamVQeklGcENJamhhdjBQQlVIN0VCbUYwNEdvLTJSalZnQWpCQXJxMWRYYURvUzRwWTFFYnVNU3U0dHhhSUJZZjlDR2U5M1ZqMmlKS0JGSVZodHZjWll1Tkgyc3pqbG00WE9Ra3ZNcG5haGs0dlhSQ2VVcFM3Nnp2cUVWNE93RVFrMTF6dTVUWFNxdkJQUXhidWJXd3N5eURnQlM4N1ZBd2ZVaWhnOTFPd0hnOE5zWWI5cjJtVFZKM2dzemdqSnlQa1lrWGxheGxTbE1YR3hzRw?oc=5)
+
+---
+
+### [IMNM Dec 2026 23.000 put (IMNM261218P00023000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5)
 
 ---
 

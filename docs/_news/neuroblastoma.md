@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 10 articles, 6 related drugs."
+description: "Health news about neuroblastoma. 12 articles, 6 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>12 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,23 @@ This page brings together the latest health news about “neuroblastoma” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [FDA Grants Breakthrough Therapy Designation for 18F-mFBG Neuroblastoma PET Agent - Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
+
+2026-12-15
+
+Source: [Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
+
+---
+
+### [18F-mFBG Earns FDA Breakthrough Therapy Designation in Neuroblastoma - Targeted Onc](https://news.google.com/rss/articles/CBMikgFBVV95cUxORXQzTGZTY0lqSDE5R3Z6cU9nS3FOM0t5ZThMaHB3YW1zQTRCbmhpNjBZbzZRa2t5aUIyZXlBQnU1cFpvcnpXY29jR2FueFhmODkwZDVsQ2tYWXZ4cVd6RXlERkxTM2tLUHFwdnNMTG5xYklvNENkaExpRHpCaGdlQ2trWGJBNjNVc29EaFBjQndiZw?oc=5)
+
+2026-12-14
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikgFBVV95cUxORXQzTGZTY0lqSDE5R3Z6cU9nS3FOM0t5ZThMaHB3YW1zQTRCbmhpNjBZbzZRa2t5aUIyZXlBQnU1cFpvcnpXY29jR2FueFhmODkwZDVsQ2tYWXZ4cVd6RXlERkxTM2tLUHFwdnNMTG5xYklvNENkaExpRHpCaGdlQ2trWGJBNjNVc29EaFBjQndiZw?oc=5)
+
+---
 
 ### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
 

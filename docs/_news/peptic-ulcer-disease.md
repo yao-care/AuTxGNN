@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 6 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 12 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,55 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+2026-12-18
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [FibroBiologics Raises $1.9 Million Ahead Of Interim Diabetic Foot Ulcer Trial Data - Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5)
+
+2026-12-18
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG8tNDFWTDFyTHRHMVI0NzdabkFkeVRlcGpnYnpmVHBqRERDWGpNdzg3OW9CdVdjYVRyNjFyN2hwZDM4bmhUVjRPWm12ZUpFbzNEYjIzaElvMjBnbnZQMlB3M0JpR0Q3cjBwX2M2NXFmYWRSQ3VsZklnUXhnZ2N2NFpSclRqVE9OWGFTWUpVazVoc1Z0Rzl4bVJyODhRZmZBRzRz?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1NuN3N0WTNKZHhnSVpWMVZFSmx1dlV4OXpOU0FvTElvV2xvVXUzOHA2SzM4YTNGeTVOakY0QVJ1Z29EMUJlMWZXNFh1OGU3OUZibGdPRTZMdlh3VktKRWFqTEMwTVkwQnhWV21qclRTdEwyU083RE5NekY2Ty1waExFQ2h4WnFhV0UyRUNIeFdiN2FZOEtfY1N3?oc=5)
+
+---
+
+### [FibroBiologics raises $1.9M ahead of diabetic foot ulcer trial data](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+2026-12-17
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUU15Q1N3XzVTQktsYkdGZ2xibVVEVk0wS3EyTG55YXpOOWl3MkFMWG51RlN2SkF3VGYwQ1Jkc080by1IV2ltbkRYZ2Z2MUw5bXlLSXNvY2JuUmo5TWJnMlZTUnF5a2V1YkJwbC1HbVh6VTNGaWNUOW14cjQ0R1R6R0xDUHdTM1AzQ3lSQzF6Qjk2SUlhQlhYc1FZWEpCNHc4T1NjaVp1N1VTTDAwV0NOTGJMZlJTUl9wZzhhbWVDUmVqVGtW?oc=5)
+
+---
+
+### [Mouth Ulcer Treatment Market to Reach USD 2.41 Billion by 2036,](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+---
+
+### [Duodenal Ulcer Treatment Market Set to Reach US$ 7.2 Billion by 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+2026-12-16
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE84YWVoUF9uMkwyQTN4QnE0SC1lOU5XLTBJaUhUZ2luU2E0LTRzb0VQYVpYQ0puNWNLQml5SG41QVczTVpNc0gzNUN3dmZZLWRnYU9mN05xaFVIVUR1WHVPWWxLWWxKLWl6dGdnNWVB?oc=5)
+
+---
+
+### [Diabetic Foot Ulcer Biologics Market: Progress in Biologic](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlBQRGZmY0VoQzFuQWN0bXNVR0pMRFJjTVRXZE9EeTJSdElHM0xUZTRJcWJ0U0wwbEZJbi1xQ3pkeE1Od3JXcXVfV2FhaEkxN2hjVVd6UExqRHNLZG5DZ1dUNXhGdGIxbmxXcnNQYkxlWDRad2xXQVF6NE1vbHljWVFkd1NyUzZsblVuZFkxeTZkSjFGaUZGbQ?oc=5)
+
+---
 
 ### [Compact Plasma Protein Panels Classify Diabetic Foot Ulcer Healing in Small Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXdwdURHdDhrSk1nZ1BLTXFwOFVyU1VNRWVhV0VXS0hIODZTUTZSaThuS21pTENyTnQ3WHhQTjFwZVpQeXNfREZiSXNkV3RRdnhDdVlhV1l1U0hibGZFTmtSTzEwTzBfc21wMDVkczVtaE04MVR1VGh5bDNQVnZKdFpOTUFxcGoxNmMzLV9yQmVURnpCSTMwUWhjU29lWHhHUjV3R3BGMUoydw?oc=5)
 

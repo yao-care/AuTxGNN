@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 7 articles, 1 related drugs."
+description: "Health news about allergies (allergic rhinitis). 8 articles, 1 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Common winter food combinations that often trigger allergies and discomfort silently - The Times of India](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5)
+
+2026-12-16
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5)
+
+---
 
 ### [Severe allergies don’t clock out](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GZ1RrMkp4d2tOcEhtZUZsUWdFNE5GU2NuTklPM0pJRTFuc1N1LUE0R0pLRS1mM2pNX0paQnI4eFJ4VXg5SVotMFB4MUw3SzkxOURTZzJ4bmE2ZnAwMFNKVGlDX3VLX0ZXdUJCa0I1MlNqNTNRWFhMT2ZPejg?oc=5)
 
