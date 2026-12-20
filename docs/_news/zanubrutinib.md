@@ -50,6 +50,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX
 
 ---
 
+### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+---
+
 ### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">lymphoma</span>
@@ -277,6 +287,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjRoNXpacmxfV3YtXzlFYmdXTHl6WlQxSHROX1U4UlNmYWRzN3V5TkJ6UlBXSXhraHJHLWJkV1JfaDdMNXYyc0lGOHV6dVNJeXVEWWtsZHZCMFJ5bFdDcnd5VzBNdWNVNHladmZjZU5kS1h0bUh3UlVIRGtORDRNdER3cXRUeVB4U0NOSDNGcllWb1RQdm91Qks2QnBDdU9rTV9OZEZOUVRrWUxNVjh2cmo2T08tazJXTWc?oc=5)
+
+---
+
+### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
----
-
-### [Experimental mRNA vaccine shrinks neuroblastoma tumors by 70% in preclinical tests](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
 
 ---
 

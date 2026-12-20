@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
@@ -180,6 +180,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+---
+
+### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
 
 ---
 

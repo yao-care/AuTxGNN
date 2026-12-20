@@ -3,7 +3,7 @@ layout: default
 title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 23 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 24 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
@@ -93,6 +93,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9E
 2026-12-16
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+---
+
+### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
+
+2026-12-15
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
 
 ---
 

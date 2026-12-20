@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV/AIDS). 11 articles, 10 related drugs."
+description: "Health news about AIDS (HIV/AIDS). 13 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # AIDS (HIV/AIDS) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV/AIDS)?">
-<strong>AIDS (HIV/AIDS)</strong> currently has <strong>11 news articles</strong> and 10 related drugs.
+<strong>AIDS (HIV/AIDS)</strong> currently has <strong>13 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+2026-12-20
+
+Source: [3News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
