@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # stroke News
@@ -32,6 +32,30 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [A Neck Bone Pinching Her Carotid Caused a 40-Year-Old's Stroke, and a Stent Wasn't the Fix - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDFVZ2F4VkVUUGR1UFQ4UVpYeUxxdklDb2FSQzZrWk1KeHRfMEZ2UGtST01DOU9ZMk9lVUFEM01lbVVydDVSYU9kZGpielNxZ0NVV09JN1NDVTd1WWx6ZVRpblRienpQeDhpNXNCUmFheGdmQ2pVNnlJNDQ4MEp1b0JITjRsR00?oc=5)
+
+---
+
+### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
+
+---
+
+### [New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
+
+2026-12-18
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
+
+---
+
 ### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
 
 2026-12-16
@@ -53,6 +77,14 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2
 2026-12-15
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+---
+
+### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+2026-12-15
+
+Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95
 2026-12-02
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2FlNDFTZ283STNMbkpuVzR4bHdreUdhV1FRVVVZa1ZlTkZ0dV9qYmZxeEExcll0SFY4OVJuell4WjRjVmw2aFVLVnRMN2lhdkd3alpvdTRnUmVMTTdZS1diQWg5U2RxSlNNMlduaU10eUo0WnFlSVJLVXhKaGRtbEVxSlRIa1RuME5Ed1Q4MVduVUJNY1BISGV5LTZOWjNFaEQ0MEtzWQ?oc=5)
-
----
-
-### [FDA grants fast track status to Basking’s stroke therapy BB-031](https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3c3Ykx1NzNvZ2NrTVRvMG5yaWoxR0w1Z0tJc0VNTjV5OVBvYXFSV0wwWXI5YmQ2NXI4b3JDX0dIMVdPaUhENXh3OV81TGp5dDMtTS1CYmpJbS0tWktZbWF1SFRqQkF1UnBLRWFuQjRhZ1pDNHRVTkFKNV9pYzRrUzc3dGpPSkl5TUVlQUV6Slc?oc=5)
-
-2026-12-02
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3c3Ykx1NzNvZ2NrTVRvMG5yaWoxR0w1Z0tJc0VNTjV5OVBvYXFSV0wwWXI5YmQ2NXI4b3JDX0dIMVdPaUhENXh3OV81TGp5dDMtTS1CYmpJbS0tWktZbWF1SFRqQkF1UnBLRWFuQjRhZ1pDNHRVTkFKNV9pYzRrUzc3dGpPSkl5TUVlQUV6Slc?oc=5)
-
----
-
-### [Stroke Survivors Still Face Elevated Dementia Risk](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
-2026-12-02
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5)
-
----
-
-### [Dual Antiplatelet Therapy Offers Optimal Benefit-Risk Balance in Minor Ischemic Stroke: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
-
-2026-12-01
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFyc9IB7wFBVV95cUxOY2VpaWxsZF9tYjRtamlMVlNHVTFQM0xKd190cG1STThucFROYkZBWmFadzdLei0xQlpUVTNGYk1qMTEya3AwTUFIUWFwTHhIZmctZDItRThzQjJqZjk0R2pCcmYyU0dtSnhfVmZpcVdoZERUeHhhRTNpTmhDeWRFMV9hTjFYTllRQXhkYTlNVFNybXJLbjNVSFRNbUtFM3ZDNVlNUXJZVl9xSEJQNlY0Ynl1c19wdWdqMmd2YWNPQWpxX2lXN1N1OW44RnlhN0FzTDRPY3dDanY4UU1nbnl1MnVLNFlONU5Ob2poTkFycw?oc=5)
 
 ---
 

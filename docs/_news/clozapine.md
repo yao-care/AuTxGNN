@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clozapine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 
 ## Related News (50)
 
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+---
+
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Tourette's</span>
@@ -60,6 +70,26 @@ Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNq
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
+
+---
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Recent Release, "His Love," from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkZpSmtJUXFuY2ZQN1JhWVkyVHJUUlJUTnhTOUVzdlMzY0xDN0J4Q1Z1TFRmNkRQS2Z6NTMwN1A1NkRsT3dXTEdGOGNBMFhTNkRkb1pmYkJjM0dyYUdhZ3pFRUNLekFqNUdKTWxhTjRoMUhXRTlkaEpJQmdTMWZhNmpHanRYMk9Sb2RVa2tGZFIzdG83cXNOeTZGb3hvVzR5VXFCeVNHUEFVYzR1azBVNHlDdFU0TXpTMzBEZ2NOWkJkZw?oc=5)
-
----
-
-### [Pre-recruitment ADHD not linked to recognized service-related PTSD in IDF conscripts](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
----
-
-### [Live Webinar December 3: The Invisible Connections Between ADHD, Autism, and Chronic Pain Syndromes](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
 
 ### [Mike Evans Has Achilles Tendinitis, No Tear](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
 
@@ -51,6 +51,16 @@ Source: [RealGM](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNl
 
 ---
 
+### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+---
+
 ### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
@@ -58,6 +68,16 @@ Source: [RealGM](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNl
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
 
 ---
 

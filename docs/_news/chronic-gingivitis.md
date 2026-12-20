@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bleeding gums (chronic gingivitis) News"
+title: "gum disease (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleeding gums (chronic gingivitis). 10 articles, 1 related drugs."
+description: "Health news about gum disease (chronic gingivitis). 11 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
-# bleeding gums (chronic gingivitis) News
+# gum disease (chronic gingivitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bleeding gums (chronic gingivitis)?">
-<strong>bleeding gums (chronic gingivitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about gum disease (chronic gingivitis)?">
+<strong>gum disease (chronic gingivitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bleeding gums” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “gum disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bleeding gums” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+2026-12-14
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
+
+---
 
 ### [From bleeding gums to jaw pain – dental lasers can help!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
 

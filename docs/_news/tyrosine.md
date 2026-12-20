@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Culina and Aldi donate 10,000 porridge pots to children’s breakfast clubs - Retail Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxOekZSTi1Md0pNVjVwM0NMajZ3X2hlZnpvNmVqOEdmcGhGZFJNc2pmWnk0OXJEcVcxMUFwMWNFVHNmeHppN1ktSTBUQmR0VzdYQ2ZkOUE0ckpyX1F5ckVKLXRXVTJVOGlaLUlVTWVMN0tnZEJ2QmFkQkxjbGY5Ry1uRVVlcW9MUEpvNndwVHVPTlVrMTRjaHRGbEd6SXVEVzQ?oc=5)
 
@@ -211,6 +211,16 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFlnTX
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [This is the Coast](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY29qU3VmUUc1dGE2MXdNd2JwOU5USlQ1eFpmc2s4QXA3LWs5bEZiMWVieGNiVnJlaTlWYnN0UUc0NnREU3NtVG45b1BWUEZwakNpRFAtODNZUVZ1cHVxY2M5dVg4WTR2QW9ZUUhBbTRXTVUteER6OGRITmpHY2dnVTcxcTFmX2JyNG1oNkFTMVJrOXRsN202cmoyaEpLdVNQd2QzYklORTNVZkZ2bm5HUXdaWXFsa3JoMWJVR3hNalk?oc=5)
+
+---
+
+### [Tyrosine-containing fungal HscA orthologues contribute to host membrane damage](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Tyrosine</span>
+
+<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
 
 ---
 

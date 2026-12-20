@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dasatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Following the passing of Hau Hoang, what should be done to detect leukemia early?](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
+
+---
+
+### [Abnormalities during blood cancer chemotherapy that need to be immediately reported to the doctor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
+
+---
 
 ### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
 

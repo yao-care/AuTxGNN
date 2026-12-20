@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 1 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # breast cancer News
@@ -31,6 +31,70 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Deep learning-based ultrasound imaging for early detection of estrogen receptor-positive (ER+) breast cancer: current advances and challenges](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5)
+
+2026-12-20
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5)
+
+---
+
+### [Do GLP-1s Affect Breast Cancer Treatment? A Conversation with BCRF Researcher Dr. Sherry Shen - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
+
+2026-12-19
+
+Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
+
+---
+
+### [Radio City Rockettes Talk Fitness Routines And Breast Cancer Screening](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eTNxNk9wZzRsQ3pLZ2VVVnYtRw?oc=5)
+
+2026-12-19
+
+Source: [Forbes](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eTNxNk9wZzRsQ3pLZ2VVVnYtRw?oc=5)
+
+---
+
+### [After Breast Cancer, When Did I Become the Cancer Guru? - Cure Today](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEQyX0ZuZE1PSnB5MDFjNlI4cElRQ0FtaUJiUEk5Yk9MaHFjbEdpSlBSTFNVV1ZyckppcnF5eVUyM3VpVEhGNTQzc3RFRVdxY2kycjBkdWZvZjNqYk9jWk82RjlJc3RPTG5GVWNRLWhJdWt0TUhoUVViSDVoY1RnQnVVZFZfRzhweFloZA?oc=5)
+
+2026-12-19
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEQyX0ZuZE1PSnB5MDFjNlI4cElRQ0FtaUJiUEk5Yk9MaHFjbEdpSlBSTFNVV1ZyckppcnF5eVUyM3VpVEhGNTQzc3RFRVdxY2kycjBkdWZvZjNqYk9jWk82RjlJc3RPTG5GVWNRLWhJdWt0TUhoUVViSDVoY1RnQnVVZFZfRzhweFloZA?oc=5)
+
+---
+
+### [SABRINA Meta-Analysis Evaluates Stereotactic Ablative Radiotherapy in Oligometastatic Breast Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
+
+---
+
+### [Weight Loss Over 10% on GLP-1 Agonists Marks a Lower Breast Cancer Risk](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHhUdWlUOFVfSnJfdmJtaVBXZEJ1TVFlR0xLaXc1VTN4TUxZak1sT0NFUG1ybmlqc2RURTBUWjdvLS1pTmx4cFh1NFpQX25sVFZ1cUpDZEQ2RzAzNnVqWi1YMFdIZk15Y3pqakM5UmpQeVhiV3VweTVOYUJEQmFwWmwyNG5yWHZ0MTBldVlDUmQ3ek1Pd0dUdEpMcE1oM3A1aWhCaXVvaWU?oc=5)
+
+2026-12-19
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHhUdWlUOFVfSnJfdmJtaVBXZEJ1TVFlR0xLaXc1VTN4TUxZak1sT0NFUG1ybmlqc2RURTBUWjdvLS1pTmx4cFh1NFpQX25sVFZ1cUpDZEQ2RzAzNnVqWi1YMFdIZk15Y3pqakM5UmpQeVhiV3VweTVOYUJEQmFwWmwyNG5yWHZ0MTBldVlDUmQ3ek1Pd0dUdEpMcE1oM3A1aWhCaXVvaWU?oc=5)
+
+---
+
+### [Breast cancer prevention and early detection: What every woman should know - 6abc Philadelphia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHdKYWllTTltM25XZW9ENXYzbzd4Q0pLMUJMNEg4VE1ld1U0eTgzMnFOeXowMFdldFpob3JxZXpHWXZZQTQ5Y0o4dkNiN2JBaU8xdXREbjhVNmhpdVJXNEpiTFVCSUlJV2JaaVVlaVVmRnlxVXJIeUhiSEUyS1lpNXUzcXdYdWRsb0VkS2tENEUzeUtXUWNhLUpPVWh4QWwwZXRJ?oc=5)
+
+2026-12-19
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHdKYWllTTltM25XZW9ENXYzbzd4Q0pLMUJMNEg4VE1ld1U0eTgzMnFOeXowMFdldFpob3JxZXpHWXZZQTQ5Y0o4dkNiN2JBaU8xdXREbjhVNmhpdVJXNEpiTFVCSUlJV2JaaVVlaVVmRnlxVXJIeUhiSEUyS1lpNXUzcXdYdWRsb0VkS2tENEUzeUtXUWNhLUpPVWh4QWwwZXRJ?oc=5)
+
+---
+
+### [Developing the Breast Cancer Control Plan for Da Nang City – C/Can](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MzZVZHI3YlUtdnktcko0V1MzWFRRSlFwZ1lSaDlZYzhwOXlaZEVJX0d3dGpIUmlFQ01waEtkUndKaGF3T1lQcjgzcG80R3ZjRkRqR3FNZ0xjeXpWNlFLR0JuU0ZhQQ?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MzZVZHI3YlUtdnktcko0V1MzWFRRSlFwZ1lSaDlZYzhwOXlaZEVJX0d3dGpIUmlFQ01waEtkUndKaGF3T1lQcjgzcG80R3ZjRkRqR3FNZ0xjeXpWNlFLR0JuU0ZhQQ?oc=5)
+
+---
 
 ### [Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
 
@@ -365,70 +429,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDBBQmx4M
 2026-12-11
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GSGtubm83V1hfR3JlOWlqZHo5d2drNk9obXllM0hxQk0zRkNFYUREV1FPaTVLSm9oa2FyVEliMTN3OGw2OTVJRFd5RWZDbVpHS09nOFpaWU82cktvLUMxX1B3dUpqSHY0?oc=5)
-
----
-
-### [Breast Cancer Patients With HR-Positive Tumors Benefit From Kisqali No Matter Additional Biomarkers](https://news.google.com/rss/articles/CBMisAFBVV95cUxNV01jYXhiaDlndjhtVk1paUhRZHV3YXI0RTgxOTN3eGI3bXpVSWlMVW9QbU9LRVlrRzFYLWttckVPWnJncEZEUUxTaEt2U1BDUHlyVFRYRGU2djdXcnFDc2djajZRaWExeDE3N0tRVHcxdGdtRjdMbE1JbW1QazFtRVdRQThvTWpzcjBuSzlUaG1sNFJDMG9ELTI2X1QwbWdlUHFhSV9xSDZxWjg4UEJUQw?oc=5)
-
-2026-12-11
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMisAFBVV95cUxNV01jYXhiaDlndjhtVk1paUhRZHV3YXI0RTgxOTN3eGI3bXpVSWlMVW9QbU9LRVlrRzFYLWttckVPWnJncEZEUUxTaEt2U1BDUHlyVFRYRGU2djdXcnFDc2djajZRaWExeDE3N0tRVHcxdGdtRjdMbE1JbW1QazFtRVdRQThvTWpzcjBuSzlUaG1sNFJDMG9ELTI2X1QwbWdlUHFhSV9xSDZxWjg4UEJUQw?oc=5)
-
----
-
-### [SABCS 2026: Preclinical Research Examines Vaccine for PARP Resistance in BRCA1/2-Mutated Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbktXY3VDcmNhSUQ1aDhfWVpjdVdrdmpZMlBwSFVSUVFGMWNwSzRJVEFaQTlRUUxBS0VpOW5UbVc0RHhMeDVYYWhPelFmdHlQcnNuSllOQW1pTHQzQ3dZTkt5US1GUEVsVUE5Q182VW1DMGd5RHFSbFhnWURkR3pwYlY3NXFYU3FmRzJTY1VFTGs5RDNTX2xkVkd4blh3MHI5bXlRV3pydU00N0JGMllxSHhLc0U2N3N2X2F6MVdoTU5nRFp0TEJaamZRM3VqbDROZFJtLUtIOXppZVdybXZEZVcyQ1NWN04zM0xqc0hmbHlsR2x3U2c?oc=5)
-
-2026-12-11
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbktXY3VDcmNhSUQ1aDhfWVpjdVdrdmpZMlBwSFVSUVFGMWNwSzRJVEFaQTlRUUxBS0VpOW5UbVc0RHhMeDVYYWhPelFmdHlQcnNuSllOQW1pTHQzQ3dZTkt5US1GUEVsVUE5Q182VW1DMGd5RHFSbFhnWURkR3pwYlY3NXFYU3FmRzJTY1VFTGs5RDNTX2xkVkd4blh3MHI5bXlRV3pydU00N0JGMllxSHhLc0U2N3N2X2F6MVdoTU5nRFp0TEJaamZRM3VqbDROZFJtLUtIOXppZVdybXZEZVcyQ1NWN04zM0xqc0hmbHlsR2x3U2c?oc=5)
-
----
-
-### [Maxwell R. Lloyd, MD, on AKT Inhibitor Resistance in HR-Positive, HER2-Negative Metastatic Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
-
-2026-12-11
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHk3cUtuM3F2RzFzY3V2cmZQVFdGRmRYM3dRUDYyeElseTRYS1J3YUUyS1VOYTFjNVRiUzRfUVJyUzVsYlRtMEdQSk5UNVBUMGhqMFpfTkFHVUk5SzZXY0tOT0Y3bGVGNjBoelZXeTdmQmlNWnJ5eEJncVcwQ2RtTER3NkJlbzNPWUdMb1UwcVd1S3BwT3FZYld2THF1aUwybkRUZnd5ZXp0S283aHVlV1JuTHZKVzkxSGJGaFZEQXh2VEJKYjNTXzlWQ0FKbk1kbHVRN0pMSksxQQ?oc=5)
-
----
-
-### [TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
-2026-12-11
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUkZWMkNaS1VSSmdaTkZ1bWhLUjFWaGNWbWlrN18xVDhfX2FnM0JHM3ZZYUZCVnFPdzlGV0d5ZVdWeEFwYTcyX3p0SlNLNTVQR1BKTHhobVpmeUJTZ2UyWGJYVQ?oc=5)
-
----
-
-### [FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
-2026-12-10
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
----
-
-### [Key Breast Cancer Research Takeaways From the 2025 ASCO Annual Meeting - Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
-2026-12-10
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE11V3ZPQ1d4aHFMT3AwTlVpRFhlTGpoY0FFVEN0d0N2T09ZWVpEbVNHVGQ0enJQcXRmcXFWYmNMYnI5WG84aVJidDhwT1RtUXRzTVBhbldRMU5qeW9IVTlpNlh2VzZVZUVzeFg1UUpkMA?oc=5)
-
----
-
-### [Pembrolizumab Plus Chemotherapy Improves PFS But Not OS in HR-Positive Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5)
-
-2026-12-10
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHlvb0ZteDAtMWhkcXdVYUI2dmwwV2h3czJxYy1vckNnWmZ3ZW5keFdyWDYxdEtJQWJVV1JfbTJRbVRtMFkwUWgtR0F2VmlzZHFQZnhYUXI1R1VwNUVleUU2aTF1bUo3a2laOTVwaW01Vy1UMl9OclN0T2RxYnh2cVNlcktQa2lET21YMUUtY21YTlVOazRMRTFsd05EQ1BrbU5oVlpndFBKVXVtMURVS3lrS2VCeUZ4bS1BYk4xbmotT1psTWJoWko0dlRGOUItdFBKcVZ5NUxISExJQ3UyOElraEhKeXBPLUQ4?oc=5)
-
----
-
-### [MV Chandrakanth: Exploring the Role of Pembrolizumab in Advanced HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1UcDgyMkI0amhsN2ZDcmZrbldhY0VNYkx1ZjVXT0l5OTM5R2prQ3lQeXNGNWtFRGFhNThaY0pkT0JIaTdSdzlEc1h1b1EtOVFkX2poRDlvOERNVHpRN2V3RnhhYlBHNlg1WFViUUQ0?oc=5)
-
-2026-12-09
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MajV2eU1UcDgyMkI0amhsN2ZDcmZrbldhY0VNYkx1ZjVXT0l5OTM5R2prQ3lQeXNGNWtFRGFhNThaY0pkT0JIaTdSdzlEc1h1b1EtOVFkX2poRDlvOERNVHpRN2V3RnhhYlBHNlg1WFViUUQ0?oc=5)
 
 ---
 

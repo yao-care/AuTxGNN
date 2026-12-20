@@ -3,9 +3,9 @@ layout: default
 title: "intracranial aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about intracranial aneurysm (brain aneurysm). 13 articles, 1 related drugs."
+description: "Health news about intracranial aneurysm (brain aneurysm). 22 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # intracranial aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about intracranial aneurysm (brain aneurysm)?">
-<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>intracranial aneurysm (brain aneurysm)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “intracranial aneurysm�
 </ul>
 </div>
 
-## Related News (13)
+## Related News (22)
+
+### [14-year-old soccer player recovering in ICU after brain aneurysm](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR0J2SVVOVExFWHlKblUxeEVfcVNjNWd4bC1OYm9OQW9Va3hjUG9CWFV3aGI4Q1JBR0V0emhEb0R0LVNYUU5Sa1hkQS04ei1ybzhsdGVleFU2RGQzOV8zeDkyRWYtMlRGSm5hZVJ6YVlnWDhaaU1la1AyS0cwQ0tqbkV5WGRlaTJzd1NPbWJ2MjBQV2hXREMxVjh6SlNlUFNOM0tjaGxpVktCdXVJaTh4NG1kMm9IdjU5bFE0aUxVc3dQZWJubkRiT01aOE40WXdFYkRGb1h6YWVTUnJMaUpDQQ?oc=5)
+
+2026-12-19
+
+Source: [9News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR0J2SVVOVExFWHlKblUxeEVfcVNjNWd4bC1OYm9OQW9Va3hjUG9CWFV3aGI4Q1JBR0V0emhEb0R0LVNYUU5Sa1hkQS04ei1ybzhsdGVleFU2RGQzOV8zeDkyRWYtMlRGSm5hZVJ6YVlnWDhaaU1la1AyS0cwQ0tqbkV5WGRlaTJzd1NPbWJ2MjBQV2hXREMxVjh6SlNlUFNOM0tjaGxpVktCdXVJaTh4NG1kMm9IdjU5bFE0aUxVc3dQZWJubkRiT01aOE40WXdFYkRGb1h6YWVTUnJMaUpDQQ?oc=5)
+
+---
+
+### [‘A Lot of Life Ahead’: Holy Cross’ Braylon Thornberry Focuses on Recovery After Brain Aneurysm - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYnFlcnBGVHJrN2s4VTg2aEVxcFdxTlJPT0czcWpHNWNQcXZiWW1qM3paaDl6VjlZbmZXSl82OXluXzRfMFU2dTIyRkRodnpvbER5cnBkMnhTU0I1RXp1WUtBZDZscl9pMzIza1A5WFRWcXF6TTdTRWt4UkRBLWFBVjFXbHl2aG81Q3Q3SkZ0bmJKZjJIMmx0dmZEZmhfbWJtVjZOUENJajJUU2VHa3ZIeDVKejBuU0tIWUhvNjZFQlVScDdwb0ZyNXg4Nnh5NGJX?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYnFlcnBGVHJrN2s4VTg2aEVxcFdxTlJPT0czcWpHNWNQcXZiWW1qM3paaDl6VjlZbmZXSl82OXluXzRfMFU2dTIyRkRodnpvbER5cnBkMnhTU0I1RXp1WUtBZDZscl9pMzIza1A5WFRWcXF6TTdTRWt4UkRBLWFBVjFXbHl2aG81Q3Q3SkZ0bmJKZjJIMmx0dmZEZmhfbWJtVjZOUENJajJUU2VHa3ZIeDVKejBuU0tIWUhvNjZFQlVScDdwb0ZyNXg4Nnh5NGJX?oc=5) · [LINK nky](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNckVsUC00TllVMVY1UFc3TUwtRk1BQTRGNUthZ2V1NU4yZXRnOV9hWFEzVzM2UW5WM1NSM2NQXzhDbXJDdFFNdUl6NzA2RS1lMDhiemFpcUNrNzQ0YzFxQmtrdHdGRThsSmt0ZmtfSHhZMWhJZXkwNDdDUlBJQXdYaFpqVVZDNGdicnRpNnFlUHNybEpqb21uMk11Q0pTbDBnbmFYMDNOc2QzLUNXNzRpaWk2ajJaX2lPYVNaeFlaOTJ4VkhXWXVqbQ?oc=5)
+
+---
+
+### [Castle Rock Teen Hospitalized After Brain Aneurysm Rupture](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDV1ZGdTWDM0TmlYaEVMc0wxcG9tTHR3QlRWd0ZYMndsM2QyTlEtTXltbmRJX1laTXo5emdRVFA2WkpXVkduTGZ3eVlCOGd4MDY2SE5VdktjOU1zVmZuLVloak9YRVhsdVhmZlBUaTVoNF9iSk1sV0I0LVRzdXpRa2ZMV3dQb29qV2FwZmFIS3FuWDRJT1RZbjhHUi1TYWtjUGc?oc=5)
+
+2026-12-17
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDV1ZGdTWDM0TmlYaEVMc0wxcG9tTHR3QlRWd0ZYMndsM2QyTlEtTXltbmRJX1laTXo5emdRVFA2WkpXVkduTGZ3eVlCOGd4MDY2SE5VdktjOU1zVmZuLVloak9YRVhsdVhmZlBUaTVoNF9iSk1sV0I0LVRzdXpRa2ZMV3dQb29qV2FwZmFIS3FuWDRJT1RZbjhHUi1TYWtjUGc?oc=5)
+
+---
+
+### [Penélope Cruz opens up about brain aneurysm scare - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KMXJ6MWlOc1AyUm1BZndOSTREdTZSU3Z4SG9TUElCMkdEQnBHZjdWb1RCQV9lTm5CSS0xbGhYWk9ub21hcGpHSVQyYVJLcU9GTGdvUkRBc24zTWVDUUE40gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+2026-12-17
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KMXJ6MWlOc1AyUm1BZndOSTREdTZSU3Z4SG9TUElCMkdEQnBHZjdWb1RCQV9lTm5CSS0xbGhYWk9ub21hcGpHSVQyYVJLcU9GTGdvUkRBc24zTWVDUUE40gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5)
+
+---
+
+### [Penélope Cruz reveals during Variety's Actors on Actors that she had a brain aneurysm scare an hour before filming a key 'La Bola Negra' scene. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirwJBVV95cUxObFdFQlI3T3puRy03NFBjWHFDMnMybDRfaWdwWmNqR0daRzVNQ0VQLWhsY1d0b0tRWTJiUk9NOGEtTFR6cUdJTlFTZkFtYlhxYlJEbWJQaUlSdXA1ZWF1Z2ZQbDlNNUVmeVE1M0FLczB1MUtyWDBFQS1nYkxBQ3RJdE9jUWU0QzJMT2JpcFNlOVBuSExMYXpRLW5IcmFVSUExX18taVdkcENlREprMEd6d1FMUDNmYldkdEtWRGVMSjNNUGZJOTZHcW9VTElXSTk1cHN3SEE2clRKTmVaVWlOT2pqY1lha2JObUJSaE10djZDTm1lbGduNGRtd0dFU3lfXzlWNWE3VTFoLTd1Q0hHbTB3dm9ZbkdReFRjVGZWOG9KSnVua2NkMThPRTV5QjA?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirwJBVV95cUxObFdFQlI3T3puRy03NFBjWHFDMnMybDRfaWdwWmNqR0daRzVNQ0VQLWhsY1d0b0tRWTJiUk9NOGEtTFR6cUdJTlFTZkFtYlhxYlJEbWJQaUlSdXA1ZWF1Z2ZQbDlNNUVmeVE1M0FLczB1MUtyWDBFQS1nYkxBQ3RJdE9jUWU0QzJMT2JpcFNlOVBuSExMYXpRLW5IcmFVSUExX18taVdkcENlREprMEd6d1FMUDNmYldkdEtWRGVMSjNNUGZJOTZHcW9VTElXSTk1cHN3SEE2clRKTmVaVWlOT2pqY1lha2JObUJSaE10djZDTm1lbGduNGRtd0dFU3lfXzlWNWE3VTFoLTd1Q0hHbTB3dm9ZbkdReFRjVGZWOG9KSnVua2NkMThPRTV5QjA?oc=5)
+
+---
+
+### [Penélope Cruz Recalls ‘Crying’ on Set After Brain Aneurysm Scare While Filming ‘La Bola Negra’: ‘I Was Praying With the Fear of Dying’ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilAJBVV95cUxOeF9pVXlDN0R3UmpERzBSMTY4aDRJMmU0ZHRRQmJzenllYXhUdW1sWktlUk45NGlQRU14OTVYOXJOdHhLc3V1TzRGUlc5cWxfNUFjNHZ2NFJNRER5TnQwcjFwYW5PWHJuZkpFSDJlZGpMNmVGN3Y5TUE2d1VRVWh3ME4zQjA4bG9ESlRMLXZqVTU5dUt0Zkc2bGNfcy1BVFQ5alBva043bDVTekljWlJ2UEh3aWpBY0pvcnl1RFBXU1pESWhJVE1Ca2xZNVNMY0dEam45bEZsUXMwWkk2SExXZlU3Y29jNVdEM3FNc2M5RGVicTdTYmQwaEFxYW9DOUlWcEVEUWtkQmVsQ1Zyc2FxQlNUVkk?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilAJBVV95cUxOeF9pVXlDN0R3UmpERzBSMTY4aDRJMmU0ZHRRQmJzenllYXhUdW1sWktlUk45NGlQRU14OTVYOXJOdHhLc3V1TzRGUlc5cWxfNUFjNHZ2NFJNRER5TnQwcjFwYW5PWHJuZkpFSDJlZGpMNmVGN3Y5TUE2d1VRVWh3ME4zQjA4bG9ESlRMLXZqVTU5dUt0Zkc2bGNfcy1BVFQ5alBva043bDVTekljWlJ2UEh3aWpBY0pvcnl1RFBXU1pESWhJVE1Ca2xZNVNMY0dEam45bEZsUXMwWkk2SExXZlU3Y29jNVdEM3FNc2M5RGVicTdTYmQwaEFxYW9DOUlWcEVEUWtkQmVsQ1Zyc2FxQlNUVkk?oc=5)
+
+---
+
+### [Boy, 14, in hospital after brain aneurysm ruptured during soccer game - Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LWUwSV81ekRORnhiVVBfOFZvSjdIOENkLVFPWE9mYU9oc0gwWkI1WUgzRk9NVldENTdsclFkS1E3aTB0ZmtpeGMzQ0dKVjgwREpGRmdaWHZ6XzFfcDZsaVhRdk1vd1dEVWRYd1RoQkVzM1lHNURwaHFJOVo5bTUzZ0hrYkZvMGFEMXY0QmM1dFNt?oc=5)
+
+2026-12-16
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUh2LWUwSV81ekRORnhiVVBfOFZvSjdIOENkLVFPWE9mYU9oc0gwWkI1WUgzRk9NVldENTdsclFkS1E3aTB0ZmtpeGMzQ0dKVjgwREpGRmdaWHZ6XzFfcDZsaVhRdk1vd1dEVWRYd1RoQkVzM1lHNURwaHFJOVo5bTUzZ0hrYkZvMGFEMXY0QmM1dFNt?oc=5)
+
+---
+
+### [`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+2026-12-16
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5)
+
+---
+
+### [‘A part of her is still living on’: Woman, 60, dies from brain aneurysm, saves 2 lives through organ donation - Stomp Singapore](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOREc3QllfR2NZOGVlM0ZGRHcyYWw2Z3NqbHdsUXZBUWp3YW9qU3FjS3VDQms4RTR5dUN1ZTBmUUJRWkREYS1CajdZc0thTDlnNnNtbnFmVDhpc2VzdmNLUVh6MVFCQlBrWmFoOU1CRWhmNkw0SU82azNkOFdkTGZNSlJVS2tHZFlsaE5UQXRTaEtYdWhMdS1xSXBTVWxma2wzSjRLVlN6cWZQOUJoSHRiNFAya0hTR2VYNUtHWVFVeFdmV2FhdG5TY01yYkdSSE1CNTZXZktCOWNyNm92?oc=5)
+
+2026-12-16
+
+Source: [Stomp Singapore](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOREc3QllfR2NZOGVlM0ZGRHcyYWw2Z3NqbHdsUXZBUWp3YW9qU3FjS3VDQms4RTR5dUN1ZTBmUUJRWkREYS1CajdZc0thTDlnNnNtbnFmVDhpc2VzdmNLUVh6MVFCQlBrWmFoOU1CRWhmNkw0SU82azNkOFdkTGZNSlJVS2tHZFlsaE5UQXRTaEtYdWhMdS1xSXBTVWxma2wzSjRLVlN6cWZQOUJoSHRiNFAya0hTR2VYNUtHWVFVeFdmV2FhdG5TY01yYkdSSE1CNTZXZktCOWNyNm92?oc=5)
+
+---
 
 ### [Local philanthropist advances brain aneurysm care at Kingston hospitals - Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
 

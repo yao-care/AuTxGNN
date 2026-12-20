@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dupilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dupilumab?">
-<strong>Dupilumab</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Dupilumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>acne keloid</li>
 <li>exanthem (disease)</li>
 <li>neonatal dermatomyositis</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Dupilumab (Dupixent) Approved in Japan for Young Children With CSU - BioPharm International](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGk4djVRWWFqRFJWWEJfbkZBcENYc2o0MzNzcER6T2EyUUZEMGlJV081TmJZZXAwWEFiTTA5dDZqWURNZktKV0FuUDNYY0QtdzZWVTN2NkFtendySzNMME0zQnNYQ1I1Z3BxNWdfem02TC02eWIxQUZwLU5tZG5VTEdiWUdYSWk4a0hza2RUMElDZWR4RV9PXzlhU3lFT01KQk84dUxId2FteVdUVmVrbk1JSjdydw?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <span class="news-basis">Link: “dupilumab” → the news mentions this drug</span>
 
 Source: [BioPharm International](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGk4djVRWWFqRFJWWEJfbkZBcENYc2o0MzNzcER6T2EyUUZEMGlJV081TmJZZXAwWEFiTTA5dDZqWURNZktKV0FuUDNYY0QtdzZWVTN2NkFtendySzNMME0zQnNYQ1I1Z3BxNWdfem02TC02eWIxQUZwLU5tZG5VTEdiWUdYSWk4a0hza2RUMElDZWR4RV9PXzlhU3lFT01KQk84dUxId2FteVdUVmVrbk1JSjdydw?oc=5)
+
+---
+
+### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
 
 ---
 
