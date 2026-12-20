@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [6 Supplements That May Raise Your Blood Pressure - Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
+
+---
+
 ### [Blue Toe Syndrome in a Patient With Syphilis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTZLR1RkZ0dqOTJOelVabVg3dkRLN1kzV2ZzY0MzM29CZWdGcUZwM1JBMDZJdDl4eDMtclhvS2x2X3U0dnhMeXBMOHFYTTc5UEl4ZlItem05di1STUdTRmNHUnBCc2dZNVRDekFmNVk1TEMwd0x1YXVySF9Ed2FwWGgyNG1HdjVxVjBr?oc=5)
 
 2026-12-18 <span class="news-indication-tag">blue toe syndrome</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">eye diseases</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

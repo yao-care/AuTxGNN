@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>10 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
+
+---
+
+### [Zanubrutinib and Rituximab Combo Shows Promise in MCL](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmVwTTEwYkx4YVRKb2hFbUthRUloY19RY1Y1RlpDRnNkb25TbDl0RVZqNFRHVndlck9yUm1yZ0Y1dUw1RDM2bWJ1ZEVkVDY3QlJ5WlYzbWVkYXVfOXpfcGhGZ2F5OHpQbHd1ZDhncW91UTN1VkJ6eWFBVjBwTlN4NlExRnBSSXU5MjlPcGhDS0tTc2VNamp1bHpIQW1YVGF5dkk1RA?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Rituximab</span> <span class="news-drug-tag">Zanubrutinib</span>
+
+<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmVwTTEwYkx4YVRKb2hFbUthRUloY19RY1Y1RlpDRnNkb25TbDl0RVZqNFRHVndlck9yUm1yZ0Y1dUw1RDM2bWJ1ZEVkVDY3QlJ5WlYzbWVkYXVfOXpfcGhGZ2F5OHpQbHd1ZDhncW91UTN1VkJ6eWFBVjBwTlN4NlExRnBSSXU5MjlPcGhDS0tTc2VNamp1bHpIQW1YVGF5dkk1RA?oc=5)
 
 ---
 
