@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phylloquinone. 9 predicted indications."
 permalink: /news/phylloquinone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Phylloquinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Phylloquinone?">
-<strong>Phylloquinone</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Phylloquinone</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Phylloquinone with the lates
 <p><a href="{{ '/drugs/phylloquinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Children with NAXD deficiency survived after vitamin B3](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUk5Q0hCbmFIakFQRFY2Xzl1VWVtMk9FNW5kbzZzRHkwMDlGU1ZMYy1kSnA3Y0pXMUlwb1lUM3pRcl90X1ZfNk45VmdvQ01FaVY1cksyMktkWnN2cGdwWW9zamlGNTl3U2N0TGZrUHlnWGt0VFBWUDI4VUFUaWZ3WVR4SDR2TWtCb1BUaUNTZmttMDd6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">NAXD deficiency</span>
+
+<span class="news-basis">Link: “NAXD deficiency” → predicted indication “NAD(P)HX dehydratase deficiency” (L5)</span>
+
+Source: [Denkstrom](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUk5Q0hCbmFIakFQRFY2Xzl1VWVtMk9FNW5kbzZzRHkwMDlGU1ZMYy1kSnA3Y0pXMUlwb1lUM3pRcl90X1ZfNk45VmdvQ01FaVY1cksyMktkWnN2cGdwWW9zamlGNTl3U2N0TGZrUHlnWGt0VFBWUDI4VUFUaWZ3WVR4SDR2TWtCb1BUaUNTZmttMDd6?oc=5)
+
+---
 
 ### [Leukocyte Adhesion Deficiency Management Market Outlook Report wi - The National Law Review](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVlQ5U1dnUHp4VXF2dkRuNmdHOXdKTFFualVhT1hiYzNMUXZMNW03ZGdtcXh5QnoyZ21VU0MtWG5qbWtNS2diazE1Y1Z4Zjl3cER6emllaXlUV3pmNU1TTE91ZHplNUE5ZEI4WE5xdU5FeU4zeGhvbUpyYl9fZ0JQTnNIUm5xY3ByaUJqTnZTTnFFZEJOUFJVSDZGV0ExdkZudjJVdjBKU01yOEpzMG1N?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mechlorethamine. 2 predicted indications."
 permalink: /news/mechlorethamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Mechlorethamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Mechlorethamine?">
-<strong>Mechlorethamine</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Mechlorethamine</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Mechlorethamine with the lat
 <p><a href="{{ '/drugs/mechlorethamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Serum Biomarkers Were Associated With Disability Severity in Cross-Sectional RRMS Study](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5)
+
+---
 
 ### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Flucloxacillin?">
-<strong>Flucloxacillin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Flucloxacillin</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [Diet Supply Row: HC Stays 1-Day Contempt Jail Term Of Odisha Leprosy Home Superintendent - Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
+
+---
+
+### [Orissa HC stays 1-day jail term for Leprosy home superintendent - The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+2026-12-20 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMivwFBVV95cUxONDlMMnJweXBGYXltMmI5UkVMc1ZjTGFKTHQ0Ym1nclI1T3R0dDMzRTlqLUQ5WnhzR0pnb290d3NxTnlrdzlqU2c3ZlFaOFNoR1dUX292WS1oY2xDUUVuMTVYNUV4V1FjODduaS1fdXM3b3JtY3JXU19BWkpIVlRzOUhxTF9kQUhZSGE0N0tBZDUyZll6T211WVVvWG1QU2N4cF9RZ0VpRDJSbEVaMXV0dFg4cnBOVVlwM3ZGMW54a9IBzAFBVV95cUxPQWlEckJwbkNkWGYwMldIZWUteWdId2E3N1BseFIwRkVrYThGdlVjbV9rbUZIbllyVXVlbHE3d19JZ2pSeW40aUtFdjFGUGFleWFGa1VnWmVUUFpDRml1dVdIUnQtZzVUVkEyU3I4ZXJ6RnVwNFdpQzF4d19Fak01MlBKTWRSSW5mSUZzcDlCallXeWF4ZmNpaEpHTWVfMDRLdjhOUFFpaVdyTGxiYmFJbmh6NEd4a0tGd2VKbVF4Qk9HSzYzYXFZLS1NQ1M?oc=5)
+
+---
 
 ### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>28 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
 
 ### [Following the passing of Hau Hoang, what should be done to detect leukemia early?](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
+
+### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 
 ---
 
@@ -118,6 +128,16 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OUR
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5)
+
+---
+
+### [LigaChem Biosciences' Blood Cancer Drug Candidate Posts 57% Response Rate in Phase 1 Trial](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
 
 ---
 

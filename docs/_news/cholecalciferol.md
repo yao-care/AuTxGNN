@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cholecalciferol. 4 predicted indications."
 permalink: /news/cholecalciferol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Cholecalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cholecalciferol?">
-<strong>Cholecalciferol</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Cholecalciferol</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Cholecalciferol with the lat
 <p><a href="{{ '/drugs/cholecalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Are urban kids missing the ‘sunshine vitamin’? Paediatrician reveals everything about vitamin D deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
+
+---
 
 ### [Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
 
