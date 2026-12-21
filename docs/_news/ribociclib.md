@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ribociclib News
@@ -37,6 +37,36 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Breast Cancer Radiation and Shoulder Pain: What Helps - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
+
+---
+
+### [Carboplatin Linked to Higher Response, Toxicity in HER2 IHC 2+/FISH-Positive Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzZ2OEdmMGRrTXZDUE5tUzZuNjhPd25adUgyS0R4dUdNMFZJTFhMaUhMZy01czV6LXB4MEo2blkyQ1RzNHp1aFFmU3pCVWc2R3pPZElBQlhQVmc5V29kOVBXZlh2MHFoSFpiY0o2YTRWX2ZyTDYtLUJzeS1DWWkwcVRLTk1vUXMxeHItbXZ0NFJjb3JBczluaC0wek53ZlowY0U0T2puOXFxbFhrYk5LcUF6RQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Carboplatin</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzZ2OEdmMGRrTXZDUE5tUzZuNjhPd25adUgyS0R4dUdNMFZJTFhMaUhMZy01czV6LXB4MEo2blkyQ1RzNHp1aFFmU3pCVWc2R3pPZElBQlhQVmc5V29kOVBXZlh2MHFoSFpiY0o2YTRWX2ZyTDYtLUJzeS1DWWkwcVRLTk1vUXMxeHItbXZ0NFJjb3JBczluaC0wek53ZlowY0U0T2puOXFxbFhrYk5LcUF6RQ?oc=5)
+
+---
+
+### [Breast Cancer Clinical Trials Assessment, MOA, Market Drivers &](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1F3LW1vU0trSU9hZEFveERZNkNWRkRETnVUSjVIblY1X25VSDdFbFpmemQ0MEtHal9MOWw5b3JjUzNhNVJmd3ZyTVdNRFdGWGhFcHFFQ1NzTjhrOUgtc3d5ZllFdzhSQjdaVm9VSTlJcGNVcHpmblFDWG03MF9LeU1iWUF1QlJHZ1IxQXdJeE9GdS1wTmF5alRUcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1F3LW1vU0trSU9hZEFveERZNkNWRkRETnVUSjVIblY1X25VSDdFbFpmemQ0MEtHal9MOWw5b3JjUzNhNVJmd3ZyTVdNRFdGWGhFcHFFQ1NzTjhrOUgtc3d5ZllFdzhSQjdaVm9VSTlJcGNVcHpmblFDWG03MF9LeU1iWUF1QlJHZ1IxQXdJeE9GdS1wTmF5alRUcw?oc=5)
+
+---
 
 ### [Rasha Aboelhassan: How Can We Translate Clinical Trial Results Into Meaningful Real-World Practice in HER2-Positive Breast Cancer?](https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZ0xRZko2WGU5TmhDRk5mX3R3S2ItVU9JOXc1d012NUJTbUJqTWwzWUxSbmN3a1d3Z2k5dUFSRDdiaHBkVHVVUHBmNWVkOG9VdTRWLWkyVU5NUEV2ZHBNWTRHSzFIYk1vaGJHRkE2blFHNEplY3c?oc=5)
 
@@ -165,6 +195,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdORW5ablhmWHlOVmJHWUlIMm1BY291RGpuZnE2TGpEeDN4bGZ4YXNGYlFyMG1FY2p5NjdtcXNhMGhEUTR2a19HLVJxeFRkUDZydUpsVko3Z01KbThlQWhvSTJnb2FreE9pMG9nNVdtSUpLZGxob1lZRnF1MWlweWtTZWZPdkllbDMxbW1NMlBnZG0wQ293UTllYmdWeFhl?oc=5)
+
+---
+
+### [AI-Grade Shows Prognostic Power in NSABP B-20 Breast Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQen
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNllWTEZXTW1OTktnN1Y3MXp6a1VGLTF5bVpnSVZTamFCam1RdFZkdXlGMDVvNF8tWnVReGhXTEZNWG1YRWNCcDM2ZmtTVlZUTmVGeUltc3lIX3RCc19tZ1Y1ZmkyMms1bWRTV05XUHE1cExpNURtNFgyd0NSX3I1S1NPWHlOZG00cHRRcHQ0a0dhRjQ?oc=5)
-
----
-
-### [ES2B-C001 Induces Anti-HER2 Antibodies With Functional Activity in Phase I Breast Cancer Study](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Onco'Zine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUVSTUJnTFVud2ljWmtnUllubUsyUGxuRFdkWGlBSnBWVWNWQnBTd1ZzQXdVTFZ6UlV6ZWtxdkdaaHRlSVlIUVBDV2d4WG5wemFkeVVLTDNqa0xFQ2NJYjhyd01sZVoxaUZDUTlIR2k4MmIybU9FVElIa21vbnU1bG5FaDlYOE1HeGNQMGZUV24xQ3JBZkU4eS1qZGVHclhMRHN4QzBzRjFid194Y0tIZmdHdUN5SThIdmxVUw?oc=5)
-
----
-
-### [Alfredo Sebastián Golemba on the Evolving Role of ADCs in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
-
-2026-12-12 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VGl6ZC1GelNvV0hTTGxHaW1yU1NZOWwtYjdrYWxUeDZYTUI1Zk13YVB5MDFOY3ZienBpelFMWGVBRnVlZ0ZDeUNyYXVtSm1CbFpCSXZJTzJDN0dUSkdWSWlkUHQ5aDdrYnB6UFU1andYbW00?oc=5)
-
----
-
-### [What Changes After SABCS 2026? Top 10 Major Insights Reshaping Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11djFCWFpFNC0xOXZlN2twdHBKRXpqWmFWTGVNUHJodFdhSVJwVi1qWHhYNF9iNnB4cHB6TXpGSGRfU0NoUEhJMVJZbkdScEFmYV9DTklYblVzNFVJdEFGLTVjejk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11djFCWFpFNC0xOXZlN2twdHBKRXpqWmFWTGVNUHJodFdhSVJwVi1qWHhYNF9iNnB4cHB6TXpGSGRfU0NoUEhJMVJZbkdScEFmYV9DTklYblVzNFVJdEFGLTVjejk?oc=5)
-
----
-
-### [‘Life-changing.’ She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
 
 ---
 

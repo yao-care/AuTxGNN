@@ -3,9 +3,9 @@ layout: default
 title: "GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach). 4 articles, 1 related drugs."
+description: "Health news about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach). 5 articles, 1 related drugs."
 permalink: /news/gastric-adenocarcinoma-and-proximal-polyposis-of-the-stomach/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)?">
-<strong>GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “GAPPS” and lists the
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Football: Locals secure GAPPS all-state recognition - Forsyth County News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZk9wYkNhd3otM2IxSXNlaFc1endLZXhvV3RaVUNPYmpCN0YzQkJMN0ZBZjd2THZHQ2dBRzNoSkZZRWl2QUJNb0sydXNDaFJXZTM3THNobVZJNDdDX05QdDN4ZG5NMUxqeDJ6V2FtTW5GVWRlNWt0RVJIdzlqTHM5OXJ6WkJvYUpJeENJZC1lTEo3T1NfYk9TR010OA?oc=5)
 
 2026-12-18
 
 Source: [Forsyth County News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZk9wYkNhd3otM2IxSXNlaFc1endLZXhvV3RaVUNPYmpCN0YzQkJMN0ZBZjd2THZHQ2dBRzNoSkZZRWl2QUJNb0sydXNDaFJXZTM3THNobVZJNDdDX05QdDN4ZG5NMUxqeDJ6V2FtTW5GVWRlNWt0RVJIdzlqTHM5OXJ6WkJvYUpJeENJZC1lTEo3T1NfYk9TR010OA?oc=5)
+
+---
+
+### [Division GAPPS Class AA District 1 Boys Basketball (2026-27) Rankings](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRGV3OVFaSFM2eWd1UEppY0twOEZoXzJGNzBzeGZyQkZXNXFIc2RhUkpGc0pPejhIOXVKcEFfbk5hSmxDYl9MOW1vRmQxX3B6RjhFRVpqYjFpeGcwbm5zVFJ1TlV2TFVTUUxHdXc4UTc3MzBUc1VETG01Q3FVRE9Sc1ZSY2dzS0VTZkpzVlJHTnVkaUd5b0JiM1FZR3pHX1VrbWhFN2pUMkJIQVhGaTZoNGMwME40RE10T2FwOTNHMEZlRUhZZC1OeU5vb25fT0RDOUpabHU1N1FXQ0w4eHdFbw?oc=5)
+
+2026-12-17
+
+Source: [MaxPreps](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRGV3OVFaSFM2eWd1UEppY0twOEZoXzJGNzBzeGZyQkZXNXFIc2RhUkpGc0pPejhIOXVKcEFfbk5hSmxDYl9MOW1vRmQxX3B6RjhFRVpqYjFpeGcwbm5zVFJ1TlV2TFVTUUxHdXc4UTc3MzBUc1VETG01Q3FVRE9Sc1ZSY2dzS0VTZkpzVlJHTnVkaUd5b0JiM1FZR3pHX1VrbWhFN2pUMkJIQVhGaTZoNGMwME40RE10T2FwOTNHMEZlRUhZZC1OeU5vb25fT0RDOUpabHU1N1FXQ0w4eHdFbw?oc=5)
 
 ---
 

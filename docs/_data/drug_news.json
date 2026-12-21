@@ -73,12 +73,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/common-wart/",
       "title": "warts (common wart) News",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -204,12 +204,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -518,12 +518,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Baclofen News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -601,12 +601,12 @@
     {
       "url": "/news/benzatropine/",
       "title": "Benzatropine News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     }
   ],
   "/drugs/benzylpenicillin/": [
@@ -775,7 +775,7 @@
     {
       "url": "/news/buprenorphine/",
       "title": "Buprenorphine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -788,6 +788,11 @@
       "count": 3
     },
     {
+      "url": "/news/continuous-spikes-and-waves-during-sleep/",
+      "title": "CSWS (continuous spikes and waves during sleep) News",
+      "count": 1
+    },
+    {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorders (extrapyramidal and movement disease) News",
       "count": 1
@@ -797,12 +802,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     }
   ],
   "/drugs/busulfan/": [
@@ -907,11 +912,23 @@
       "count": 1
     }
   ],
+  "/drugs/calcitriol/": [
+    {
+      "url": "/news/calcitriol/",
+      "title": "Calcitriol News",
+      "count": 1
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
+      "count": 1
+    }
+  ],
   "/drugs/calcium/": [
     {
       "url": "/news/calcium/",
       "title": "Calcium News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/camphor/": [
@@ -962,12 +979,19 @@
     {
       "url": "/news/capecitabine/",
       "title": "Capecitabine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gastric-adenocarcinoma-and-proximal-polyposis-of-the-stomach/",
       "title": "GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News",
-      "count": 4
+      "count": 5
+    }
+  ],
+  "/drugs/carboplatin/": [
+    {
+      "url": "/news/carboplatin/",
+      "title": "Carboplatin News",
+      "count": 1
     }
   ],
   "/drugs/carfilzomib/": [
@@ -1080,12 +1104,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1119,12 +1143,17 @@
     {
       "url": "/news/cholecalciferol/",
       "title": "Cholecalciferol News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
       "count": 2
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
+      "count": 1
     }
   ],
   "/drugs/ciclesonide/": [
@@ -1198,7 +1227,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1232,7 +1261,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/hypertension/",
@@ -1311,7 +1340,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -1570,12 +1599,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -1628,12 +1657,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide News",
-      "count": 41
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2570,12 +2599,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Imipramine News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     }
   ],
   "/drugs/imiquimod/": [
@@ -2882,12 +2911,12 @@
     {
       "url": "/news/lisdexamfetamine/",
       "title": "Lisdexamfetamine News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/narcolepsy/",
@@ -3504,7 +3533,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -4058,7 +4087,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     }
   ],
   "/drugs/prasugrel/": [
@@ -4227,12 +4256,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -4518,7 +4547,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/parkinsons-disease/",
@@ -4868,12 +4897,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -5134,12 +5163,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl News",
-      "count": 37
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/myelitis/",
