@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 29 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 30 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
+
+2026-12-21
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
+
+---
 
 ### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
 

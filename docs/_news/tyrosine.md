@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>angle-closure glaucoma</li>
-<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 Graves' disease</span></li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
 
 ### [Valsalva Responses Point to a POTS Subgroup With Greater Neurovascular Transduction](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmlUcWM3YnB3M2hxbGpyX2xvTDd2STZvN05mQ0ZQZ0JsaTdZdkIyZFpGR2h2eklCUnJDd2NsTkYzNXgyNXF4SjhxWEZBSFgyN0RTUmZCa00yOURFaF9ZaWdjcEZIeG5qRU5zNURiWk5PRlBsdnV6R092b0hxNTZRNjROVmoyTVVoRndGRWhPbUNVUmJ0TE5NNHc4UEg2SmtzcGRMemFJWmswOEl3?oc=5)
 
@@ -134,6 +134,26 @@ Source: [Kotaku](https://news.google.com/rss/articles/CBMibkFVX3lxTE40X0FiajRWaW
 
 ---
 
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+---
+
+### [Medical transport for hyperthyroidism patient in New London, New London CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+---
+
 ### [Culina and Aldi donate 10,000 porridge pots to children’s breakfast clubs - Retail Times](https://news.google.com/rss/articles/CBMinwFBVV95cUxOekZSTi1Md0pNVjVwM0NMajZ3X2hlZnpvNmVqOEdmcGhGZFJNc2pmWnk0OXJEcVcxMUFwMWNFVHNmeHppN1ktSTBUQmR0VzdYQ2ZkOUE0ckpyX1F5ckVKLXRXVTJVOGlaLUlVTWVMN0tnZEJ2QmFkQkxjbGY5Ry1uRVVlcW9MUEpvNndwVHVPTlVrMTRjaHRGbEd6SXVEVzQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">POTS</span>
@@ -211,6 +231,16 @@ Source: [National Business Review](https://news.google.com/rss/articles/CBMic0FV
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [OneFootball](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWN5R0RkTTltZV9xUlRHOVpSTlRaVGFCSnZiZUI2UE56Y0hkN3ZnbkN5Q3VRN2I5dU8yck5ya1BybUhwLWZMWUdBaFo0dlplSzNNUmVQSDdTa1ZFLUxTUU1OdU5MOG5Cb2VieVoyWktJTnYybTVTSHhRWGRoYU1TWjZ2LUUwaFpqQWEwMnZtbW91Zl9Hd3ZSV3M5REhpd1R4cUQwbjRHYw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjFHdE9rT05Fb3NOTmZkamN3MGs5T092YmYyR2EyTXQ1dThVZG05TUhoNWpHWUhXTlZnWmw3eTUxY0NwRmdFZWRPdGtCNV9sQjRoTjU0S3czSGlCZzlObmx1dVAxejBmeWowVmdkd08wXzYxaWdQc3E0b2xLNjhjdy1hMk96NmRjaFg4RHVXY1M?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Abemaciclib. 0 predicted indications."
 permalink: /news/abemaciclib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Abemaciclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Abemaciclib?">
-<strong>Abemaciclib</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Abemaciclib</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Abemaciclib with the latest 
 <p><a href="{{ '/drugs/abemaciclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Giredestrant Plus Abemaciclib Shows No New Safety Signals in Early Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXB6RVFRRC0xVUdua1Zkb1J1RmdoRkd4WEx0NzNsS2t3bkdSQUR3Wkc1d2kyMW1kdlcyVmMxQnBKR2wyT1BpaXRfZXhfMnpTTlR3SGxMaE9MdU1DUVJCNzh1Y0dDUGNZY3FCdG1GUzAxc3E3amxwSVNvUE5vNjNoRlBEZGRlSjRIcG4xRkpDY2dodEZCLU9zVmZOc2xjWGQ3VGxxSFMyN21GNTh0TkJoSFRMb0tXZw?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Abemaciclib</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “abemaciclib” → the news mentions this drug</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXB6RVFRRC0xVUdua1Zkb1J1RmdoRkd4WEx0NzNsS2t3bkdSQUR3Wkc1d2kyMW1kdlcyVmMxQnBKR2wyT1BpaXRfZXhfMnpTTlR3SGxMaE9MdU1DUVJCNzh1Y0dDUGNZY3FCdG1GUzAxc3E3amxwSVNvUE5vNjNoRlBEZGRlSjRIcG4xRkpDY2dodEZCLU9zVmZOc2xjWGQ3VGxxSFMyN21GNTh0TkJoSFRMb0tXZw?oc=5)
+
+---
 
 ### [Nearly 40% of Eligible Patients Did Not Receive Adjuvant Abemaciclib: New Study Exposes the Gap Between Evidence and Practice](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YM0w3aTFCYUlhT1V1dkhHSjQ4ejR3YWJ2Zzg0RGVvNWVtdUNYNjJkVkhvMTgxWU5NT3dwQTF1SkUzR1U5UDdRXzktdV9MeTlYU3FDeWdmZnlKcXVVSnQta1RiVFpZeGxs?oc=5)
 

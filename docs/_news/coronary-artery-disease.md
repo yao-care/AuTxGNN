@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 44 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # heart disease (coronary artery disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [A widely used tool may underestimate heart disease risk among breast cancer survivors - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
+
+2026-12-21
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
+
+---
+
+### [Think you’re too young for heart disease? New guidelines suggest otherwise - FOX 5 San Diego & KUSI News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzZ4NEY1Mkh3OUdYaG5uZ1hpSDdycGU2WXctMGVZdUNLSXFnbmd0ZERSbm9yS29fT256WEw0bXJCSUplV1NUZzVBVW5JcXo5LW5DaGJGMzVTNEJqcWwxVDBSbFpFXzdFcDdCQVVoS3BENGtzOHlmdG1JaW11dnViakZhd1VUQlRSSF9LZng3MnJJSl9SN0k2SVhpOHY5Rk9xSmh1M2R30gGrAUFVX3lxTFB2Qnc5VmlJTE9fbThNRDlZVmRWVlE2M0xQQnMyY1NpOEVfRXIycTg1alVQalpzcVZTc25IYTNDVGFqRG9vTkpVLXhGbW5fSjBjbXJjdl81UmRiZHBQUmFVZkh2Z3pwWE10ZnFFOEtfRFI0QTJUY2FVNW9YWWdZRktsUDliNXFNb1lROWJISnl3RUhaRjZXOFBVcFV5NUUxdEJpaU82U1BoaGJUVQ?oc=5)
+
+2026-12-21
+
+Source: [FOX 5 San Diego & KUSI News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzZ4NEY1Mkh3OUdYaG5uZ1hpSDdycGU2WXctMGVZdUNLSXFnbmd0ZERSbm9yS29fT256WEw0bXJCSUplV1NUZzVBVW5JcXo5LW5DaGJGMzVTNEJqcWwxVDBSbFpFXzdFcDdCQVVoS3BENGtzOHlmdG1JaW11dnViakZhd1VUQlRSSF9LZng3MnJJSl9SN0k2SVhpOHY5Rk9xSmh1M2R30gGrAUFVX3lxTFB2Qnc5VmlJTE9fbThNRDlZVmRWVlE2M0xQQnMyY1NpOEVfRXIycTg1alVQalpzcVZTc25IYTNDVGFqRG9vTkpVLXhGbW5fSjBjbXJjdl81UmRiZHBQUmFVZkh2Z3pwWE10ZnFFOEtfRFI0QTJUY2FVNW9YWWdZRktsUDliNXFNb1lROWJISnl3RUhaRjZXOFBVcFV5NUUxdEJpaU82U1BoaGJUVQ?oc=5)
+
+---
+
+### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
+
+2026-12-21
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
+
+---
+
+### [Study Shows Eating Cheese Doesn't Increase Heart Disease Risk - Yahoo Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmMycnhOZFR0NFFhVVpQd21UZVQta2FiNGJwNDRtU0tBU2I2RmhoNkh0TEZmZU9OVXNuVHd5N29sWDE4NlVhM0pISUlSUHJTOGl6UDJreU1nRjhoNi1ya2lkaHUtTDAyVVBlbDJNWUJUNkUxbzN0SWltYWIxRGRJc1M2UTZRVE1nSXEyeHhyS29lbkpabnFpUVJCLWNfbEhNZUN1cVAzNkJKQXEwZlVaWkl2Uk50dw?oc=5)
+
+2026-12-21
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmMycnhOZFR0NFFhVVpQd21UZVQta2FiNGJwNDRtU0tBU2I2RmhoNkh0TEZmZU9OVXNuVHd5N29sWDE4NlVhM0pISUlSUHJTOGl6UDJreU1nRjhoNi1ya2lkaHUtTDAyVVBlbDJNWUJUNkUxbzN0SWltYWIxRGRJc1M2UTZRVE1nSXEyeHhyS29lbkpabnFpUVJCLWNfbEhNZUN1cVAzNkJKQXEwZlVaWkl2Uk50dw?oc=5)
+
+---
+
+### [Without the need for open surgery, a 73-year-old patient with severe heart disease recovered quickly after a 3-hour procedure.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
+
+---
 
 ### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
@@ -45,6 +85,14 @@ Source: [MassLive.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1Nt
 2026-12-18
 
 Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+---
+
+### [CSL licenses UWA peptides to tackle deadly 'big heart disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
+
+2026-12-18
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5)
 
 ---
 

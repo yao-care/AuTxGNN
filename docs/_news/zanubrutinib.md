@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Zanubrutinib News
@@ -290,6 +290,16 @@ Source: [Applied Radiology](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 
 ---
 
+### [Atrazine Lawsuit Links Decades of Weed Killer Exposure to Non-Hodgkin’s Lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+---
+
 ### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
 
 2026-12-15 <span class="news-indication-tag">lymphoma</span>
@@ -527,16 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUj
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
----
-
-### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
 
 ---
 

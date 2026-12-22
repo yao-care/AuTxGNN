@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Lenalidomide News
@@ -358,6 +358,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4eWtYVW5
 
 ---
 
+### [Atrazine Lawsuit Links Decades of Weed Killer Exposure to Non-Hodgkin’s Lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+---
+
 ### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
 
 2026-12-15 <span class="news-indication-tag">lymphoma</span>
@@ -525,16 +535,6 @@ Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
-
----
-
-### [M. Bilal Abid: Top 5 Indolent Lymphoma Abstracts at ASH 2026](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
 
 ---
 

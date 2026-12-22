@@ -1,7 +1,1441 @@
 {
-  "generated": "2026-12-21T15:35:12.301768+00:00",
-  "count": 1432,
+  "generated": "2026-12-22T00:44:23.211096+00:00",
+  "count": 1474,
   "news": [
+    {
+      "id": "4b253d2c00be",
+      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
+      "published": "2026-12-22T00:16:46+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR3ptT3JjNGJDdkF3Vm9odFZaZDdDbFdjWm12cXNrekwtSXNBWXpkM3ZVTHpwX0JaR2padUlha3lwMm1XTS12V3hMT0FEZExoSHkyVGt5RGlURHZCbWwtbC04NU1Rb2JmMXV2ZnJIRGdES3lUcVVKcXE5ZFpuR2Y4ODJkOWxFMmRaX3JDcDZYSk4xXzNDY3otWFpWVWREVHBuU2ZVcWJ6WHdtc1NDaFpVREhEOC1veHprY2tPcW5xSmdjNHk4VXNPbUpuQlBKWWNqVFBIejRteUJIMXJoLXFHRm94ZzRYSldlN1hxTEpvcjh6cU1sbkJMNlZBNC1VdlZFVm9yMzlZdEVnU2dCN3RIX1ZuQXc2TVQwYlVUOHc2Z3hFVTROSy1XdnpvRDBELTZpMFVNVFNEUGFzNlBDUEJCa0hibWxEdjBmRjZXeXJNa05TdWZz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "macitentan",
+          "name": "Macitentan",
+          "slug": "macitentan",
+          "url": "/drugs/macitentan/"
+        },
+        {
+          "type": "drug",
+          "keyword": "tadalafil",
+          "name": "Tadalafil",
+          "slug": "tadalafil",
+          "url": "/drugs/tadalafil/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0e574db8a93",
+      "title": "Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition",
+      "published": "2026-12-21T23:55:20+00:00",
+      "sources": [
+        {
+          "name": "Midwest Medical Edition",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c228b24c3452",
+      "title": "FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill - MedCity News",
+      "published": "2026-12-21T23:45:45+00:00",
+      "sources": [
+        {
+          "name": "MedCity News",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjMwS1BscDBXa0xKSWh0ek1fcncyUk01Szladkt5Y3FYZWVjTDdrWWQ2ZzhZME1nM2NDSkhVRnZadHEwTWJtNWNFVTNsajhKRi1lS1JFQUYyZXIyT2ota09aSy1aWmx0WkZlRThZZzI0T0YycFJOazlmYlZTbkRWd3NpclVnQmpJbFhxRW5aZzZUYkFndktaWmxobmJlMXg4ajRnbnd3ZklCWldxSVJfcGhSeXhpTjFfeTJOcUpTdXo0UDNxNzBVRm0zczZxZlhVRExlRg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "14dcd3b1c1b7",
+      "title": "Mineralys Joins Uncontrolled Hypertension Battle With Lohypto Approval",
+      "published": "2026-12-21T22:52:36+00:00",
+      "sources": [
+        {
+          "name": "Scrip",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTllSMldmMExhVDc0OGY2RnFRUDlVemxJc08zX29mNUhfZFlzN3pMSWZqZkNWM2t4Wm94ZWx6ZGJiODZxSzh0LUNtanc2ZzFTMlppWE5qUFlnZWQxY2RObzhPSGhhOTB5amtnSERub1dnaUE3b1NwZ2thNS0xQmFEMk1RSVYySWV6UmFWX2tFT0ZJOGg4dmU4QWl5aW1kWF9RTS1MTDdqcXFtNVlRcFQ1UWdScXI0TmhfeWpIbVk3RnZUeVVnbngtT3BYQ0dkWDZydFN3WGxuc0gxZWZQVmF4U09UaUhMQ2VEWDhSa0R2NUV1cVZyR1NoQ1JPQ0Fkd28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b3839022844f",
+      "title": "RE-AIM evaluation of the Ghana Heart Initiative for hypertension and cardiovascular disease care",
+      "published": "2026-12-21T22:22:28+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqOUFvT3psSmVqYkRhY1BxUmVVUkhHVllLNklzNXl3eG5Va2E4UU5Td0tBY2RPbUZmakxlNlI5WWdkbWxtdHluYlFCMGdMQVFnLVdocVROTmtsdEJxeGpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d894cc459b1a",
+      "title": "A widely used tool may underestimate heart disease risk among breast cancer survivors - Medical Xpress",
+      "published": "2026-12-21T22:00:06+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "94f8b5b174ab",
+      "title": "Think you’re too young for heart disease? New guidelines suggest otherwise - FOX 5 San Diego & KUSI News",
+      "published": "2026-12-21T21:05:50+00:00",
+      "sources": [
+        {
+          "name": "FOX 5 San Diego & KUSI News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzZ4NEY1Mkh3OUdYaG5uZ1hpSDdycGU2WXctMGVZdUNLSXFnbmd0ZERSbm9yS29fT256WEw0bXJCSUplV1NUZzVBVW5JcXo5LW5DaGJGMzVTNEJqcWwxVDBSbFpFXzdFcDdCQVVoS3BENGtzOHlmdG1JaW11dnViakZhd1VUQlRSSF9LZng3MnJJSl9SN0k2SVhpOHY5Rk9xSmh1M2R30gGrAUFVX3lxTFB2Qnc5VmlJTE9fbThNRDlZVmRWVlE2M0xQQnMyY1NpOEVfRXIycTg1alVQalpzcVZTc25IYTNDVGFqRG9vTkpVLXhGbW5fSjBjbXJjdl81UmRiZHBQUmFVZkh2Z3pwWE10ZnFFOEtfRFI0QTJUY2FVNW9YWWdZRktsUDliNXFNb1lROWJISnl3RUhaRjZXOFBVcFV5NUUxdEJpaU82U1BoaGJUVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "74380719f8a5",
+      "title": "2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News",
+      "published": "2026-12-21T20:26:15+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86243e7c5fa6",
+      "title": "Patient transport for covid, heart failure, and weakness, Osceola AR - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T20:09:46+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONzhzd2JlcG9zeEZWTnR5cXFfbnpnaTRENWR1blVKRkhEV3NaTUpBUXZSWE90YmlBSVpvbkNxejJPOUxSU0FHZ1BMX2t4MkFZaVVEUTllYVg2bks5ZUJLYjg4aGdWZDRDS0t0cjdQTkd5Q3dHNDJNRWFWa1lId1h0ZTV5Umxjcm1nbzhIWDd5LUgzYjVxMFdHZnZleDBNTjlFMFowVnQwYXBOdkZrODhhNTVLdnFBSHRmTzRzNzl6VER4eGpKeDRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de1575f87c91",
+      "title": "Cardiac troponins in patients with acute heart failure: Clinical characteristics and outcomes",
+      "published": "2026-12-21T20:05:44+00:00",
+      "sources": [
+        {
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONklkRWF3Tm16d0twSGttZGFkdm1pNWtYTlM3d0pUa1IzaEVaS1VkWVFBVU9pRUhyMy1pdDVCUUw0RGlXei1oUjdVRXRNYklKVXo0SkFtY2tIU3IyWE1Ia3RfS2EzejNWa3pyMWJXZTZQZzdKNE93UUpPbFQzYUIzX1BBRl9uWUNu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee0e170101aa",
+      "title": "Lorundrostat Gains FDA Approval for Hypertension Treatment",
+      "published": "2026-12-21T19:17:24+00:00",
+      "sources": [
+        {
+          "name": "TCTMD.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXNuMmI4OXZqajVwTHJRYUJkRXJXLUJGc0owWUJCcXpVVWR1YnhkYUhkZlBZWUlkWEcwQnV0SFRaT2NIN1YwR2FzZzNCcFczOGIyWnEwM25TUHJncEtUSVBicWRBbTYtSlBsY0J6U3lFME9XVlNzdHFscEtsVE1GcXdJTUJ5R1BL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b0617fdfed91",
+      "title": "Love your weekend lie-in? Sleeping an extra 90 minutes on Saturdays may be linked to lower blood pressure - The Times of India",
+      "published": "2026-12-21T19:14:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOelpzbGZIVEFRaVQtNEFfREhEall1Sl9rYlp1YVV0NmF1VmE2alRLSHM1WXh5VUZXTWVONVlWSXZNX0F5MTc5MElpdE9kTjJYMFRub3hWUHU3X0JvWkpDWjRacDN4VWNZdjdxOUZtak0xSm1Wc1RZQ1BsXzdyMzNLRWxHYlVqanZNQWw5eGxmTzA5NGQtOHNrNUVVbTBzUS1TekRoV0tncFkxRlJ3REtfZl96OS1sVkh0cFlCMHFkdFhHZ1dwSVhnSEFtV3MybDkxbFFTY1RGSGVpQXRpSC0zZGxVZ0RkV1ZUMkUzd3FPcEI3QjVmbTRNek1sZHFxMmdvcUZ5SHdkWVFQaXBJRkZIaTFTdXFGWloxb2Z1d1BtZ0F4cVBBMHo3S2FyTmRmWDFlUzVXZVhxeHg4SzRacEo0RTJodG1ZZ2E0SkNTWmg0VzFhdlNXTjdIYzBmYm4wVTFkcjF4aDduOF9lWm9XeDFzbGF0eUhKT2tyUVduQnFRWlc5SzlSN1BLbC1OX01Lc1N3V2FkU2FvYzFuU1lqM1JwRUJxZlNJaUU3Vk11cNIBsgNBVV95cUxQaVkyZkdEUE9fUHFoeGhueDRYQ0xJRnRadTQ4T2xiRndlajNxMzFOdU5kOVR6YkNaUndYaFI3YnhaVjhvdTZvdXlMUk4wZFFBdTlyOTJiVnNwZm1tV05EaGNyeTFFT0RjWE5scDJMRzJnbURBMDR2YmNoVUMybXhpTnVIaEhSVVdhVVNSdGJLYzluUVpWTE5oZ0h2UHdTNWNoVnVJSHctRTFwdlY1QmFMcmhXY3lqUDVCcW0wYVhLS0VCTjhXSmhQYzdXbU1OSWxvcERqbUp3dW5aeG5PR0hWZUQ2Unc3YWl2Q0JVcTFZQ0ZZOGl3UDNLcEdFcFpkbC11NUl3cjJNLWlyRGhJcDlLQzNRY0pFMTJkVUNPZWN2a2NsYU1CSTMxanY5bWwxSTVyUVBCQVYwVTYzcjJTNTZVaW1XalhiMzI4eEtTWXpxZVY0NWJ3YXV1VkpLZGxuQ2hLRlh5N25OdWRuNjBmWFNmSTNwVVdQRENHMi1HRG9EUENobGU2aWZYcGlETHNUYXhPaWFJMm4tMlhZWmFjOFBMZnM2R2JOWXpXdG4zS1ctQjJZdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "95dbe13b15e3",
+      "title": "Wayne's Avalon Rehab and Care Center Earns American Heart Association Heart Failure Certification",
+      "published": "2026-12-21T19:04:33+00:00",
+      "sources": [
+        {
+          "name": "TAPinto",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFM2eE9IT0pMOUpCVkM2ZE5oWGk3LUV3RkFmX2VUc3JvNXVzbnBEclA3bjc1Z29udmJDMXZCdHJFYlhWSkRsMUp5UlFNWlg4dEVFTU5HWE4wXzhsM0ZaQTRwZHV0c3dyaG1MSVpfMEhtLUtMYVliQktkc1k3T3diMkNnRERxajZmeWJua0g0NG1CSS1WZWN0T3I0WTZyam04eC1XOFZUdXM3ZmpYMDRwdnB5a0o0R3lmQ3N3ZjZxcndsanZ6SHRzV0NBem1MT1FnZndtQUJhYVFheExWeS10SGlvci10WWo3SFVHZjVpdTVmNVdYMS1PN0RFbk1IWjMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eba6ecf791d4",
+      "title": "Mineralys Therapeutics wins FDA approval for second-in-class hypertension drug",
+      "published": "2026-12-21T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGJmTm5tUkdfNmRmbHhVRXRZVzNZaTJTNldORDVfdndRNnVlY2ZlQXI0UEgza3dJNzNBWXk0eGg4ei1HMi1FS1kzLWp0YjJGNE53LXlPUmFnQlBQU2s3akNOZWpQVTFOcjdub01NNF9UeGd1M0pTTVFqc2hfWUd3X3IwZl9TWEx4ZTNmM0ZkcDlRMWtUYTJ2YXNoTFVkXzRVNDRzYUZRNkJuNERl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5fb95d14b92c",
+      "title": "Young-Onset Hypertension: The First Manifestation of a Systemic Autoimmune Disease",
+      "published": "2026-12-21T18:56:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSklFNURSVUpQX1EwZk1OOGVCR1RRTjZudFdBTEZsNlNLblZZck5rYU9wdFVNXzhrV3pWZ2hzeGhPR1lXdlluMEJGZ0htMnBrV2pVbjNleFJyZ01FQ3FDT1lCUlhQcWh5NlVieFNxWEZZYWwwTWV5a1V4ZUd1NndfeFRZMEVkb2lHQXVySWtSekJiUDZ0dFQyb00yaThKbkROaF82OUpiNDN5U3dyVGtDenIyMkg3VXN4QTFVSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cc5120f6ae46",
+      "title": "FDA approves second aldosterone synthase inhibitor for uncontrolled hypertension",
+      "published": "2026-12-21T18:35:22+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXdFbTVhOWJldFJrZkFGUngtOVFkU3lIM2NTbmlYWk5FdXJ0V0xjT2t0eGV4SWpCWXlaQkJsc2FqVGN4Y292X1Zhbzh2ajF6dGVIOGNaY2tNcVJ6OTdkdDZvWFNpdzM2SmE3T3VFVDNKd2k5amJoMmFKZ3BfS0dsMnZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "90edde2eb4ae",
+      "title": "Study Shows Eating Cheese Doesn't Increase Heart Disease Risk - Yahoo Health",
+      "published": "2026-12-21T18:26:57+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmMycnhOZFR0NFFhVVpQd21UZVQta2FiNGJwNDRtU0tBU2I2RmhoNkh0TEZmZU9OVXNuVHd5N29sWDE4NlVhM0pISUlSUHJTOGl6UDJreU1nRjhoNi1ya2lkaHUtTDAyVVBlbDJNWUJUNkUxbzN0SWltYWIxRGRJc1M2UTZRVE1nSXEyeHhyS29lbkpabnFpUVJCLWNfbEhNZUN1cVAzNkJKQXEwZlVaWkl2Uk50dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cebd2f505abc",
+      "title": "Detecting early signs of heart failure | Startup behind new-look device raises $62M | FDA clears AI-enabled tech - Cardiovascular Business",
+      "published": "2026-12-21T18:25:38+00:00",
+      "sources": [
+        {
+          "name": "Cardiovascular Business",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVzVzZm9zLTNsOG5wLXdRQ1NTRWpJV0hDNG9nRk1TUDZ6enBlcF9mQ1VxdFdKOHNFV1Q0TlZIZVlBZ2R2MlFhMFgycGtaSU45UU9CR0MzZWJvSUtMdjZjWUd2bFFQMTRGSTZ0R1BpQ19WUzRZWXRXMnlNTUNfMHFMWXVkaUtkbnVjUFNtWlZsSlVLSGx0ZFB0dGZHTHZoN1NaS2FGTUdybHpUWExiLUN2X3dqWC1aTnRrYWRyXzc2V2dsZXJQVHUzM1BtRHpkWUo2WUg5WGNhd1NaZS1wZ2E5YVgwbXdpbGswMUhHYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3059fc6bfd2",
+      "title": "The Cardiometabolic-Renal Fingerprint of United States Heart Failure Underlying Cause Deaths: A National Ecological Analysis, 2018-2024",
+      "published": "2026-12-21T16:41:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMVNxdl80azRidTVrQkZkVHpJZ2xjMVJtSnhaMjNXS3hnN28xeExobEJEdEs4NEM4MGtjSFRSQXJ2d2xmSDdmd1FRM0t0MFdkLWc4UHh6TFNZWTRMekp2dkl0NWs5UFdIX21Ba2xJdy1SOTlfc3Y0QWVGYndHekIxRUdZQ01PRnk3bktfVXhIRFlVTlM3Ui1sSXFlYkJoUkdMUnJjSkRzWUJSVnJCYlMwUHdaMjJZQnRaVUEwSHQ1Y3RJUzNOSnVCRVI4eHlSRlFLaHlCZDZHZ1I4N3c5V0ExZzZIbUxzMDlzZjhTcjNGQVdhZmJCcGJxOThGWThZeHRVeFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdfcbde82608",
+      "title": "Dr Tolaney on the Design of the Phase 3 KANDELA-302 Trial in HR+ Breast Cancer",
+      "published": "2026-12-21T16:30:37+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblJ1RlpEbHF3TWlXNHZiMUNKZnZSQk9aVnEwd0liVXVFM1pad1NURjRNZV9yVEhRVjR1NzF3MDBkVHhDVDFWbW9XU0VVV2VUd1BiR05jQVVTTzQwRldRTXJzWEc2LWljZGpQUElwUDJOSzVSbUJHa25jMFRNbURHbkNWc3JXT2VJQWVJTHY3RHNuVWZlbWZ2MVNDUmFILXMwX1FXNGV2RXV6dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e41dee3b28f7",
+      "title": "Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing",
+      "published": "2026-12-21T16:13:01+00:00",
+      "sources": [
+        {
+          "name": "Healthline",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b16a3ca1aedb",
+      "title": "Without the need for open surgery, a 73-year-old patient with severe heart disease recovered quickly after a 3-hour procedure.",
+      "published": "2026-12-21T12:31:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6b357a219be1",
+      "title": "Bayou Time 12/18: Dr. Craig Walker Addresses Heart Failure - HTV 10",
+      "published": "2026-12-21T12:28:23+00:00",
+      "sources": [
+        {
+          "name": "HTV 10",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wN2ZfMURRU3ZqMFR2U2FMTnZ6eGQ3OFVuZW9HSm9XcWJDWFppRUJuVjB1R2dFU2lKVkxyMC1VZUZHdGRkUnREaDVDcmdoQUVRMHB2VlhsanBqMEttMXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e2898118a2e",
+      "title": "ADARx Completes Enrollment in Phase 3 Clinical Trial for Onvuzosiran in Hereditary Angioedema - The Manila Times",
+      "published": "2026-12-21T12:10:21+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWNfMmNfMkF0NWRCVFJRcmM2ZkFLdW5fZXVldTRJamR5Y0FQb0RiblE0NjJMV1lrT1ZraTlUc0Q1cXlDTmtFejZfTWc2VjdzMGxnbnJSZm9wNmNCcVFqSEZIc1hpSFo4X2l5amZmWGNEdU1ZeU1kb1NFRTR4U2tJMkZCZjE1ZUROdkw2dDhPZFo3RDlTbGNVZmttZ0FPYzEtSTJxU0pBeTg4a050T29NS0N6VU8wVTRaM3B2Ry16b3JPT1kyR3VrVERnbkJGbjhEVFRCSXBrWTBhQ0lveC0zeEFzZnM2MloxVXQ3aGdzOTRrWU9SdjlXSkxVb9IBgAJBVV95cUxOd1AwRlpHWnE0T1VlcXEtdXl0ZXlFaW4yMWpfTzR6Nkx4VllxSEtzck51N0dmR0dYa2gxcEpDQ0lILXFCR0tCRU8xUDZkcFpUV3htdEJYOGJlQWRtLXVjMEVJZENJTXJTemVUaXlaZk1pV19xR3NkMF9Ea2ZmaEFzSjlCcm9jaHZaY3UxSG9vVVd1elNEclVnUzlCazU2WTZ6V3dIallObG54SEtkYU9kSG5sazBYR09DalRFczBOdTlzNWxvejFUcVduSVM2MXdFOE1vT1VnWkNUdlR4ZkNkNjRkdWlzUTVpdEo0NzRLcXpxZUdDNE9Sa0NIM2ZjRmtw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5080720b766",
+      "title": "7 Best Minoxidil for Men and Women",
+      "published": "2026-12-21T05:12:59+00:00",
+      "sources": [
+        {
+          "name": "Healthline",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "827c45b8b6c5",
+      "title": "Possible hepatitis A exposure reported at downtown Winnipeg facility - Kenora Miner & News",
+      "published": "2026-12-20T16:09:00+00:00",
+      "sources": [
+        {
+          "name": "Kenora Miner & News",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZi1iNi1LTnRoaWo1dHI1dURGMnV6NnpnS1pPYXFRX3k2NUJGaFRSOFJadUgyUnhXbkthN0t2ckxQQlQxR2NHR0ltelB4UzlCTmZFN3p1UE1kUUJfNW9mX2lPY3V0U29qb09JUDd4VndiWnlTaktSZGMtckplakRFc3AzTEhVWXFqTEpuMzZpYlFwazhURmNmWTJzWTlBTFdsbFZlSHhaNFE1TEM2Z3pGRW4yeXJ4SUpnNUQ4X2Z1ZDdqYUMwNXdkSC11Z2VnZFBFako4MG1xa1dHQXp5UmRLQVRfYmN1ckZsUk8tOTQwMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ee3e5cab212",
+      "title": "Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care",
+      "published": "2026-12-19T20:23:30+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3387443aaf1a",
+      "title": "NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio",
+      "published": "2026-12-19T10:46:42+00:00",
+      "sources": [
+        {
+          "name": "WRNJ Radio",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de7812a1ba76",
+      "title": "Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?",
+      "published": "2026-12-19T08:08:34+00:00",
+      "sources": [
+        {
+          "name": "联合日报",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d8704c52a83",
+      "title": "Medical transport for hyperthyroidism patient in New London, New London CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-19T04:02:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b54fb0084058",
+      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
+      "published": "2026-12-19T01:52:44+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de0c5d66db75",
+      "title": "Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House",
+      "published": "2026-12-18T21:33:39+00:00",
+      "sources": [
+        {
+          "name": "CBC",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91f1b6ded1c0",
+      "title": "Giredestrant Plus Abemaciclib Shows No New Safety Signals in Early Breast Cancer - Pharmacy Times",
+      "published": "2026-12-18T16:01:45+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXB6RVFRRC0xVUdua1Zkb1J1RmdoRkd4WEx0NzNsS2t3bkdSQUR3Wkc1d2kyMW1kdlcyVmMxQnBKR2wyT1BpaXRfZXhfMnpTTlR3SGxMaE9MdU1DUVJCNzh1Y0dDUGNZY3FCdG1GUzAxc3E3amxwSVNvUE5vNjNoRlBEZGRlSjRIcG4xRkpDY2dodEZCLU9zVmZOc2xjWGQ3VGxxSFMyN21GNTh0TkJoSFRMb0tXZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "abemaciclib",
+          "name": "Abemaciclib",
+          "slug": "abemaciclib",
+          "url": "/drugs/abemaciclib/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6b70a4f29d19",
+      "title": "Men aren't immune to breast cancer, experts warn - Bol News",
+      "published": "2026-12-18T13:57:17+00:00",
+      "sources": [
+        {
+          "name": "Bol News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFRqeXUtQVJsQmp6Mkl5cFhJam51eEZNTkF3XzBidklQVnFoeGhPZDUyYldMY29Tc3JpWUZwdFlnd0Q0cGNDS0o4TVZOTHd0cTROUjMyNTdxRXI2ekhEZUpfTlFwSkU1SkE5Q2xZdnpBSEt6Y2otNERLay11V3gtTjZXbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e07ce5f6e4e2",
+      "title": "Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc",
+      "published": "2026-12-18T13:07:04+00:00",
+      "sources": [
+        {
+          "name": "Targeted Onc",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9757b493ac7",
+      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+      "published": "2026-12-18T11:20:57+00:00",
+      "sources": [
+        {
+          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22a64511e85b",
+      "title": "CSL licenses UWA peptides to tackle deadly 'big heart disease",
+      "published": "2026-12-18T10:43:00+00:00",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUJ1OXZUY2d3MW1nSmZlTUsxUk13RnkwZjRVeWlqQkkycmJkVXZmTVl5S210ZVBwSXowNGMzOTU2RExnRUpIV1o0SldBYlBWZ0JOU3FYYWxDbXQyR3hodTRJYWZGZEp0ZzJWRGNmS1NLYzFfWlRnZUxxb19VN3Jqb3poODh3ejZpaTAzbjhJTDh3ZktFRE51SEhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d886c3d3d175",
+      "title": "Can I Still Have a Baby After Breast Cancer? A San Antonio Expert on Fertility, Treatment and Timing",
+      "published": "2026-12-18T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "SurvivorNet",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z3V0eFlROW4zOVpwUkFkSmY4YmtzNlFETUZqTTY3OVpwR1Q4RTQ4TWhBYWcyUzAwMm40LVNVWW1iZHJzM0dyQnowQjIwVWJwVDBlSEMteU16bTR1dzNaVDBmNFBGMHRZNVJockwwbGpvSlJic09IZWtyRWtQLV84b3poZWV3M3RsSUhjeHV6Tm0tYVNFRnRvR0VxS1FOTlR1dkFrcnQyUG9UUUh1MVBzb2Vkc3ZjUDNRRnZ5dUlrSEdtUVFlV3ZsNVRzLXlmc0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee3b01de200d",
+      "title": "The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "hyperthyroidism",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3f588eef3b0",
+      "title": "Urine tests may guide porphyria treatment during pregnancy - Porphyria News",
+      "published": "2026-12-16T19:51:08+00:00",
+      "sources": [
+        {
+          "name": "Porphyria News",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acute intermittent porphyria",
+          "keyword": "porphyria",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "tetrabenazine",
+              "name": "Tetrabenazine",
+              "url": "/drugs/tetrabenazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3cfb601031b",
+      "title": "Genetic Study Maps Opposing and Shared Cardiomyopathy Risks",
+      "published": "2026-12-16T17:52:34+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efdd364d5549",
+      "title": "Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28",
+      "published": "2026-12-16T13:49:49+00:00",
+      "sources": [
+        {
+          "name": "Tampa Bay 28",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adbbe4ef1cf0",
+      "title": "Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:",
+      "published": "2026-12-16T13:19:28+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cecaee6e1620",
+      "title": "Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis",
+      "published": "2026-12-16T11:15:00+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmdLZDh5bmdrS1ZCaXRiUWhpZWFHQzhKbGlkdl9WNHZ3aFFKNG9yNDZ5cFA4QlZkQzJVb29Jb1dJSTE3ZmlpRXZiMkF0V0Z3Wlc4QmVnaUNMWGJ6b3dOWm5lUlJjSnIzUUR3NWM1MGpHdXRsN3FQSlM4Q2RmN3o0ZlFFRmRoR0NPUWRuU0FnWEpEbFdaTUlpTkhHVW12M05GU0ZrV2pHbUJjc01MMElleS1XdlV5RVNMQmF5eXRmZkU4cnpHQXB4aHF5NG1XcmYtcWNONGp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cystinosis",
+          "keyword": "cystinosis",
+          "related_drugs": [
+            {
+              "slug": "lactose",
+              "name": "Lactose",
+              "url": "/drugs/lactose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ec9b17e828d",
+      "title": "Infant’s cholesterol normalized after transplant in single HoFH case",
+      "published": "2026-12-16T07:41:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "homozygous familial hypercholesterolemia",
+          "keyword": "HoFH",
+          "related_drugs": [
+            {
+              "slug": "darolutamide",
+              "name": "Darolutamide",
+              "url": "/drugs/darolutamide/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34656b60237e",
+      "title": "Atrazine Lawsuit Links Decades of Weed Killer Exposure to Non-Hodgkin’s Lymphoma",
+      "published": "2026-12-15T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "AboutLawsuits.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7a4bddccbff2",
+      "title": "Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Breast Cancer.org",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "039fd8272656",
+      "title": "Analysis of the Atypical Hemolytic Uremic Syndrome Treatment Market Reveals Major Growth Opportunities",
+      "published": "2026-12-15T05:04:32+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infection-related hemolytic uremic syndrome",
+          "keyword": "hemolytic uremic syndrome",
+          "related_drugs": [
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "062f4f5da44d",
       "title": "Breast Cancer Radiation and Shoulder Pain: What Helps - Everyday Health",
@@ -1248,25 +2682,6 @@
       ]
     },
     {
-      "id": "e07ce5f6e4e2",
-      "title": "Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc",
-      "published": "2026-12-18T13:07:04+00:00",
-      "sources": [
-        {
-          "name": "Targeted Onc",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "77c70e206127",
       "title": "Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch",
       "published": "2026-12-18T09:23:28+00:00",
@@ -1746,25 +3161,6 @@
           "name": "Abemaciclib",
           "slug": "abemaciclib",
           "url": "/drugs/abemaciclib/"
-        }
-      ]
-    },
-    {
-      "id": "7a4bddccbff2",
-      "title": "Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org",
-      "published": "2026-12-15T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Breast Cancer.org",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
         }
       ]
     },
@@ -2367,31 +3763,6 @@
       ]
     },
     {
-      "id": "b54fb0084058",
-      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
-      "published": "2026-12-19T01:52:44+00:00",
-      "sources": [
-        {
-          "name": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b3498be36325",
       "title": "Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates",
       "published": "2026-12-18T20:10:46+00:00",
@@ -2678,36 +4049,6 @@
           "name": "breast cancer",
           "keyword": "breast cancer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4ec9b17e828d",
-      "title": "Infant’s cholesterol normalized after transplant in single HoFH case",
-      "published": "2026-12-16T07:41:22+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "homozygous familial hypercholesterolemia",
-          "keyword": "HoFH",
-          "related_drugs": [
-            {
-              "slug": "darolutamide",
-              "name": "Darolutamide",
-              "url": "/drugs/darolutamide/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            }
-          ]
         }
       ]
     },
@@ -3349,26 +4690,6 @@
               "url": "/drugs/tezacaftor/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f5080720b766",
-      "title": "7 Best Minoxidil for Men and Women",
-      "published": "2026-12-18T22:48:47+00:00",
-      "sources": [
-        {
-          "name": "Healthline",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOGlNYnQ2REhGMmotQnJaSlEtb3BZamdYTVZUUzB0TDBFYV9CSVdfZ3RYdFN5bmRnS3NObGFjMUFyRWgzUUJmNkR4OVlqMS1PbWNOeVZjMWg5UzR4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
         }
       ]
     },
@@ -7048,46 +8369,6 @@
               "slug": "pralatrexate",
               "name": "Pralatrexate",
               "url": "/drugs/pralatrexate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c3f588eef3b0",
-      "title": "Urine tests may guide porphyria treatment during pregnancy - Porphyria News",
-      "published": "2026-12-16T19:51:08+00:00",
-      "sources": [
-        {
-          "name": "Porphyria News",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acute intermittent porphyria",
-          "keyword": "porphyria",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "buprenorphine",
-              "name": "Buprenorphine",
-              "url": "/drugs/buprenorphine/"
-            },
-            {
-              "slug": "galantamine",
-              "name": "Galantamine",
-              "url": "/drugs/galantamine/"
-            },
-            {
-              "slug": "tetrabenazine",
-              "name": "Tetrabenazine",
-              "url": "/drugs/tetrabenazine/"
             }
           ]
         }

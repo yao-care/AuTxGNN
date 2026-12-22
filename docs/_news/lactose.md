@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactose. 10 predicted indications."
 permalink: /news/lactose/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Lactose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Lactose?">
-<strong>Lactose</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Lactose</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lactose with the latest heal
 <p><a href="{{ '/drugs/lactose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmdLZDh5bmdrS1ZCaXRiUWhpZWFHQzhKbGlkdl9WNHZ3aFFKNG9yNDZ5cFA4QlZkQzJVb29Jb1dJSTE3ZmlpRXZiMkF0V0Z3Wlc4QmVnaUNMWGJ6b3dOWm5lUlJjSnIzUUR3NWM1MGpHdXRsN3FQSlM4Q2RmN3o0ZlFFRmRoR0NPUWRuU0FnWEpEbFdaTUlpTkhHVW12M05GU0ZrV2pHbUJjc01MMElleS1XdlV5RVNMQmF5eXRmZkU4cnpHQXB4aHF5NG1XcmYtcWNONGp3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cystinosis</span>
+
+<span class="news-basis">Link: “cystinosis” → predicted indication “cystinosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmdLZDh5bmdrS1ZCaXRiUWhpZWFHQzhKbGlkdl9WNHZ3aFFKNG9yNDZ5cFA4QlZkQzJVb29Jb1dJSTE3ZmlpRXZiMkF0V0Z3Wlc4QmVnaUNMWGJ6b3dOWm5lUlJjSnIzUUR3NWM1MGpHdXRsN3FQSlM4Q2RmN3o0ZlFFRmRoR0NPUWRuU0FnWEpEbFdaTUlpTkhHVW12M05GU0ZrV2pHbUJjc01MMElleS1XdlV5RVNMQmF5eXRmZkU4cnpHQXB4aHF5NG1XcmYtcWNONGp3?oc=5)
+
+---
 
 ### [Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmdHNkktQnhMVGRoR0lwR0YzMld6LWtaeXROVTVONDV0cnk2MHM1SlBLVUdfS09JWncxck56aEtPamxsVXFINk9WdmV1RXM0MVJTaU1MVjBiSV9kQjQ3emR0dHpTRl9XRGt0YjlKQW9tYldMeXRRQ3loRHVpZ2tGWURfYmFnbGNYTGNVR2stMXJaX3R3cGliMHgwU1h4bERyaXc4ZWlxeENadF81Y21xZGRFMUFKaXY0dVdWaw?oc=5)
 

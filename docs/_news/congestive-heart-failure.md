@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 15 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 21 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (15)
+## Related News (21)
+
+### [Patient transport for covid, heart failure, and weakness, Osceola AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxONzhzd2JlcG9zeEZWTnR5cXFfbnpnaTRENWR1blVKRkhEV3NaTUpBUXZSWE90YmlBSVpvbkNxejJPOUxSU0FHZ1BMX2t4MkFZaVVEUTllYVg2bks5ZUJLYjg4aGdWZDRDS0t0cjdQTkd5Q3dHNDJNRWFWa1lId1h0ZTV5Umxjcm1nbzhIWDd5LUgzYjVxMFdHZnZleDBNTjlFMFowVnQwYXBOdkZrODhhNTVLdnFBSHRmTzRzNzl6VER4eGpKeDRZ?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxONzhzd2JlcG9zeEZWTnR5cXFfbnpnaTRENWR1blVKRkhEV3NaTUpBUXZSWE90YmlBSVpvbkNxejJPOUxSU0FHZ1BMX2t4MkFZaVVEUTllYVg2bks5ZUJLYjg4aGdWZDRDS0t0cjdQTkd5Q3dHNDJNRWFWa1lId1h0ZTV5Umxjcm1nbzhIWDd5LUgzYjVxMFdHZnZleDBNTjlFMFowVnQwYXBOdkZrODhhNTVLdnFBSHRmTzRzNzl6VER4eGpKeDRZ?oc=5)
+
+---
+
+### [Cardiac troponins in patients with acute heart failure: Clinical characteristics and outcomes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONklkRWF3Tm16d0twSGttZGFkdm1pNWtYTlM3d0pUa1IzaEVaS1VkWVFBVU9pRUhyMy1pdDVCUUw0RGlXei1oUjdVRXRNYklKVXo0SkFtY2tIU3IyWE1Ia3RfS2EzejNWa3pyMWJXZTZQZzdKNE93UUpPbFQzYUIzX1BBRl9uWUNu?oc=5)
+
+2026-12-21
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONklkRWF3Tm16d0twSGttZGFkdm1pNWtYTlM3d0pUa1IzaEVaS1VkWVFBVU9pRUhyMy1pdDVCUUw0RGlXei1oUjdVRXRNYklKVXo0SkFtY2tIU3IyWE1Ia3RfS2EzejNWa3pyMWJXZTZQZzdKNE93UUpPbFQzYUIzX1BBRl9uWUNu?oc=5)
+
+---
+
+### [Wayne's Avalon Rehab and Care Center Earns American Heart Association Heart Failure Certification](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFM2eE9IT0pMOUpCVkM2ZE5oWGk3LUV3RkFmX2VUc3JvNXVzbnBEclA3bjc1Z29udmJDMXZCdHJFYlhWSkRsMUp5UlFNWlg4dEVFTU5HWE4wXzhsM0ZaQTRwZHV0c3dyaG1MSVpfMEhtLUtMYVliQktkc1k3T3diMkNnRERxajZmeWJua0g0NG1CSS1WZWN0T3I0WTZyam04eC1XOFZUdXM3ZmpYMDRwdnB5a0o0R3lmQ3N3ZjZxcndsanZ6SHRzV0NBem1MT1FnZndtQUJhYVFheExWeS10SGlvci10WWo3SFVHZjVpdTVmNVdYMS1PN0RFbk1IWjMw?oc=5)
+
+2026-12-21
+
+Source: [TAPinto](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFM2eE9IT0pMOUpCVkM2ZE5oWGk3LUV3RkFmX2VUc3JvNXVzbnBEclA3bjc1Z29udmJDMXZCdHJFYlhWSkRsMUp5UlFNWlg4dEVFTU5HWE4wXzhsM0ZaQTRwZHV0c3dyaG1MSVpfMEhtLUtMYVliQktkc1k3T3diMkNnRERxajZmeWJua0g0NG1CSS1WZWN0T3I0WTZyam04eC1XOFZUdXM3ZmpYMDRwdnB5a0o0R3lmQ3N3ZjZxcndsanZ6SHRzV0NBem1MT1FnZndtQUJhYVFheExWeS10SGlvci10WWo3SFVHZjVpdTVmNVdYMS1PN0RFbk1IWjMw?oc=5)
+
+---
+
+### [Detecting early signs of heart failure | Startup behind new-look device raises $62M | FDA clears AI-enabled tech - Cardiovascular Business](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVzVzZm9zLTNsOG5wLXdRQ1NTRWpJV0hDNG9nRk1TUDZ6enBlcF9mQ1VxdFdKOHNFV1Q0TlZIZVlBZ2R2MlFhMFgycGtaSU45UU9CR0MzZWJvSUtMdjZjWUd2bFFQMTRGSTZ0R1BpQ19WUzRZWXRXMnlNTUNfMHFMWXVkaUtkbnVjUFNtWlZsSlVLSGx0ZFB0dGZHTHZoN1NaS2FGTUdybHpUWExiLUN2X3dqWC1aTnRrYWRyXzc2V2dsZXJQVHUzM1BtRHpkWUo2WUg5WGNhd1NaZS1wZ2E5YVgwbXdpbGswMUhHYg?oc=5)
+
+2026-12-21
+
+Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVzVzZm9zLTNsOG5wLXdRQ1NTRWpJV0hDNG9nRk1TUDZ6enBlcF9mQ1VxdFdKOHNFV1Q0TlZIZVlBZ2R2MlFhMFgycGtaSU45UU9CR0MzZWJvSUtMdjZjWUd2bFFQMTRGSTZ0R1BpQ19WUzRZWXRXMnlNTUNfMHFMWXVkaUtkbnVjUFNtWlZsSlVLSGx0ZFB0dGZHTHZoN1NaS2FGTUdybHpUWExiLUN2X3dqWC1aTnRrYWRyXzc2V2dsZXJQVHUzM1BtRHpkWUo2WUg5WGNhd1NaZS1wZ2E5YVgwbXdpbGswMUhHYg?oc=5)
+
+---
+
+### [The Cardiometabolic-Renal Fingerprint of United States Heart Failure Underlying Cause Deaths: A National Ecological Analysis, 2018-2024](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMVNxdl80azRidTVrQkZkVHpJZ2xjMVJtSnhaMjNXS3hnN28xeExobEJEdEs4NEM4MGtjSFRSQXJ2d2xmSDdmd1FRM0t0MFdkLWc4UHh6TFNZWTRMekp2dkl0NWs5UFdIX21Ba2xJdy1SOTlfc3Y0QWVGYndHekIxRUdZQ01PRnk3bktfVXhIRFlVTlM3Ui1sSXFlYkJoUkdMUnJjSkRzWUJSVnJCYlMwUHdaMjJZQnRaVUEwSHQ1Y3RJUzNOSnVCRVI4eHlSRlFLaHlCZDZHZ1I4N3c5V0ExZzZIbUxzMDlzZjhTcjNGQVdhZmJCcGJxOThGWThZeHRVeFE?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMVNxdl80azRidTVrQkZkVHpJZ2xjMVJtSnhaMjNXS3hnN28xeExobEJEdEs4NEM4MGtjSFRSQXJ2d2xmSDdmd1FRM0t0MFdkLWc4UHh6TFNZWTRMekp2dkl0NWs5UFdIX21Ba2xJdy1SOTlfc3Y0QWVGYndHekIxRUdZQ01PRnk3bktfVXhIRFlVTlM3Ui1sSXFlYkJoUkdMUnJjSkRzWUJSVnJCYlMwUHdaMjJZQnRaVUEwSHQ1Y3RJUzNOSnVCRVI4eHlSRlFLaHlCZDZHZ1I4N3c5V0ExZzZIbUxzMDlzZjhTcjNGQVdhZmJCcGJxOThGWThZeHRVeFE?oc=5)
+
+---
+
+### [Bayou Time 12/18: Dr. Craig Walker Addresses Heart Failure - HTV 10](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wN2ZfMURRU3ZqMFR2U2FMTnZ6eGQ3OFVuZW9HSm9XcWJDWFppRUJuVjB1R2dFU2lKVkxyMC1VZUZHdGRkUnREaDVDcmdoQUVRMHB2VlhsanBqMEttMXc?oc=5)
+
+2026-12-21
+
+Source: [HTV 10](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wN2ZfMURRU3ZqMFR2U2FMTnZ6eGQ3OFVuZW9HSm9XcWJDWFppRUJuVjB1R2dFU2lKVkxyMC1VZUZHdGRkUnREaDVDcmdoQUVRMHB2VlhsanBqMEttMXc?oc=5)
+
+---
 
 ### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
 
