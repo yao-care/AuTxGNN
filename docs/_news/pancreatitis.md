@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 4 articles, 1 related drugs."
+description: "Health news about pancreatitis. 10 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Machine learning predicts pancreatitis risk after extracorporeal shock wave lithotripsy](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5)
+
+---
+
+### [Young girl with pancreatitis suffers hemorrhage, Bremen GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkxLNnhYX0lYLTRPdG43M05aT09DTFYxd001aGdfczQyUlo2Z1F6OGQyVERNOXBNczJwYnZadzNoWFh2Tk9faUxCVVpoWmR0NExQV1JqbmtrbDdPR1JQOGdqRkFMYWxSWUNseHN0RlRldWRsa3ZvNWQxdE9EcWYteHRvV3lFeUM5SFlEMDh3Rlo1UTdJaHVpXy1QaHViYTdIUFliOV9hbktzWnpoT2ROS0JseFdhdw?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkxLNnhYX0lYLTRPdG43M05aT09DTFYxd001aGdfczQyUlo2Z1F6OGQyVERNOXBNczJwYnZadzNoWFh2Tk9faUxCVVpoWmR0NExQV1JqbmtrbDdPR1JQOGdqRkFMYWxSWUNseHN0RlRldWRsa3ZvNWQxdE9EcWYteHRvV3lFeUM5SFlEMDh3Rlo1UTdJaHVpXy1QaHViYTdIUFliOV9hbktzWnpoT2ROS0JseFdhdw?oc=5)
+
+---
+
+### [Clinically Diagnosed Mumps in an Adult With Bilateral Parotid Swelling and Diffuse Pancreatic Enlargement Mimicking Autoimmune Pancreatitis](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5)
+
+---
+
+### [Person with pancreatitis treated in parking lot, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXhLcUxfaVA4VHgtUTVfaEFOLVhPOER5X1N4S2VVQ01oV0hWVnViUHZsOW5KYm5Yd2FMMjdVbUdXMlFTTnQ4SVVvczlVYnQ2YVRrTlZZckx1anVKZjJ2djFoMlhwVUpPWWRFclg3TUtXUUFuUHJESTdCczNHSDJsVnBLNXB4MlFHc2N0RmhleDQ5NnlHM3hLMlA5WkRrRlNqZXZTQzgzQjZWWDRzTkRIZEpEeHpLdm82WVZ4Vm52Uzd5QQ?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXhLcUxfaVA4VHgtUTVfaEFOLVhPOER5X1N4S2VVQ01oV0hWVnViUHZsOW5KYm5Yd2FMMjdVbUdXMlFTTnQ4SVVvczlVYnQ2YVRrTlZZckx1anVKZjJ2djFoMlhwVUpPWWRFclg3TUtXUUFuUHJESTdCczNHSDJsVnBLNXB4MlFHc2N0RmhleDQ5NnlHM3hLMlA5WkRrRlNqZXZTQzgzQjZWWDRzTkRIZEpEeHpLdm82WVZ4Vm52Uzd5QQ?oc=5)
+
+---
+
+### [54-year-old man transported with pancreatitis pain, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEcwazVKWmVkMFN0ZFJ1bzdaTm1BWmdVS3pQRHllU0k5V05aYm9IMjgxWGZDUVJyZkhfSlMxY0VQQ0thTjg3T1g3WkpmN01CUHJXMUhvVFZCdm1VSk5wQ0NRV1lIRExFbENKOEdLcWh1SWtOTnAydVFnWnZaOVg1Si1rMGVEMjgzLWZ1aV9RaXNPZ3h5NU1Jb0RNNVVKMmp2TjhxRWVYWGw0WDJxSHJHaTQtRzcxcmQzdmFRSjIwNDMxMm9Fdnc?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEcwazVKWmVkMFN0ZFJ1bzdaTm1BWmdVS3pQRHllU0k5V05aYm9IMjgxWGZDUVJyZkhfSlMxY0VQQ0thTjg3T1g3WkpmN01CUHJXMUhvVFZCdm1VSk5wQ0NRV1lIRExFbENKOEdLcWh1SWtOTnAydVFnWnZaOVg1Si1rMGVEMjgzLWZ1aV9RaXNPZ3h5NU1Jb0RNNVVKMmp2TjhxRWVYWGw0WDJxSHJHaTQtRzcxcmQzdmFRSjIwNDMxMm9Fdnc?oc=5)
+
+---
+
+### [MC Fullstop’s Son Andy Deh Reveals Battle With Acute Pancreatitis After Heavy Drinking](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTG1yczlJellSYS1kV2xTMGMtUmhZUEpWd25Xd0w4eVR2TTR0UzJCR2hjNVpnZUlCOTVrS19jcE5BUVRyS0VCQ01jSWhzRWF1UmgwRUkzTnk0ZE1QRDgwb2ZTeXYzV0FXblQxUFFzdXBmY3VIUmZ1T19xUzNQRHZsbG96YjNWeFkwMURRd2R5UzBxOTRhUUw3X3FVZGtudW9HcXpZY3pncFBpMzZNcTMxNg?oc=5)
+
+2026-12-21
+
+Source: [Ghafla!](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTG1yczlJellSYS1kV2xTMGMtUmhZUEpWd25Xd0w4eVR2TTR0UzJCR2hjNVpnZUlCOTVrS19jcE5BUVRyS0VCQ01jSWhzRWF1UmgwRUkzTnk0ZE1QRDgwb2ZTeXYzV0FXblQxUFFzdXBmY3VIUmZ1T19xUzNQRHZsbG96YjNWeFkwMURRd2R5UzBxOTRhUUw3X3FVZGtudW9HcXpZY3pncFBpMzZNcTMxNg?oc=5)
+
+---
 
 ### [K-Wellness Medical Warning: Fried Foods Can Raise Triglycerides and Pancreatitis Risk, Use an Air Fryer Instead](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEVZWTRWSVBXQXh5T1ZscUw0TFhBZHdsc1FUdE9HSTNoU21kM2gxNDF0VW1hMzNQQWctMVZKbjBQcnZuYnpPVHFBQXU5YXc5S1JvZWNEY19TYlFiRVhQaUJCbEc2MWRUMTFSbzlzOElaR0k5Y1Nlamg1bDVNbFF0R05waEd2cEprdnc?oc=5)
 

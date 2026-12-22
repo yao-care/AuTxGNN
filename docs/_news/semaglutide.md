@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Semaglutide. 0 predicted indications."
 permalink: /news/semaglutide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Semaglutide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 <p><a href="{{ '/drugs/semaglutide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Novo Nordisk Pairs Glemway's Cash-Price Undercut With a Fresh Semaglutide Bet on Long Covid - AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 <span class="news-basis">Link: “semaglutide” → the news mentions this drug</span>
 
 Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHBsLVJPY2RhMVpSWmg1SEpSZmxxNVcxOGNWWjZybWdjdlY3MWtyb0FLN0U5YkU0RmVlZWFjaFV4WnFnM3ZLWjJJQXJTenI0ZWFRVjB3M1NZTjJzNVRwcFJldWs4ZWFRVV9ISDQtUmNKT0hrQWozb0VYNVl3ZlRqQXR0U21HRDNuVmJOU3BEUGFCVV9CWHNDQ3VVTG5kdzhiajYwazRod211aEV2elNaOFdtal9YVWtISE1wMzZVdlZRWUxXWU9aclJ2NlZQUDZmdVRJWE52cTBlRzRiV0xMQnJOMnppdXAzbVVkX1BmLWRoVWlBbkE?oc=5)
+
+---
+
+### [Approved oral semaglutide still has low estimated bioavailability](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVJDREd5cEdJTDIxZFYxYXpaVktTaFYtdXdOZnJJbEltRmJTT1BwZ1JKMGlyeVVCNTNVRXR6Y2FYRTVGVHlpemgtaVFpNGViN2YybEpCWWc2OThmUkttQTZMZUlYUEdUZFRfaUZ2eHFqdE8xdWo0dXVnLUZRR3lER3VqTjJ2aTNxTDBhZDZtb1R1WkdW?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Semaglutide</span>
+
+<span class="news-basis">Link: “semaglutide” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVJDREd5cEdJTDIxZFYxYXpaVktTaFYtdXdOZnJJbEltRmJTT1BwZ1JKMGlyeVVCNTNVRXR6Y2FYRTVGVHlpemgtaVFpNGViN2YybEpCWWc2OThmUkttQTZMZUlYUEdUZFRfaUZ2eHFqdE8xdWo0dXVnLUZRR3lER3VqTjJ2aTNxTDBhZDZtb1R1WkdW?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [FDA nod for ulcer drug marks first for Apiject’s new injectables production process - Fierce Pharma](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFMtVVNabmduQzJES3IzY2I2NklDN1JpY0kybFB2OXkxbklzVjQ5NVVXTUpSUGcwbHp2cG1wVU9VeENQWkkydHFfM1hHX1NWU0tkWmdvTHA3X3ZjX2VZeHZPcUlrb016OTY2R1Fsc2FDdWZxMXduNXBlZGRpTFZtN1Y5UndhUHVfOFpjbHp5LWZ0S05Sb2I2Q2tpeHBZdG5WOTdiT3ZMbGxDdUp4R0hzZENNd3hBQW9iZ1ZEcXNYYw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFMtVVNabmduQzJES3IzY2I2NklDN1JpY0kybFB2OXkxbklzVjQ5NVVXTUpSUGcwbHp2cG1wVU9VeENQWkkydHFfM1hHX1NWU0tkWmdvTHA3X3ZjX2VZeHZPcUlrb016OTY2R1Fsc2FDdWZxMXduNXBlZGRpTFZtN1Y5UndhUHVfOFpjbHp5LWZ0S05Sb2I2Q2tpeHBZdG5WOTdiT3ZMbGxDdUp4R0hzZENNd3hBQW9iZ1ZEcXNYYw?oc=5)
+
+---
 
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 

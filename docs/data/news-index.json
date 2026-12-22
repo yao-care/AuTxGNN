@@ -1,7 +1,1138 @@
 {
-  "generated": "2026-12-22T14:12:22.549471+00:00",
-  "count": 1512,
+  "generated": "2026-12-22T23:16:43.258098+00:00",
+  "count": 1546,
   "news": [
+    {
+      "id": "c1f7570dc3a7",
+      "title": "Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine",
+      "published": "2026-12-22T22:52:25+00:00",
+      "sources": [
+        {
+          "name": "2 Minute Medicine",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b7cdabdf85a",
+      "title": "Orforglipron Reduces Sleep Apnea Severity in Adults With Obesity - Pharmacy Times",
+      "published": "2026-12-22T19:07:28+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamUtOFV2OE02YnRhY19xc3M3Znk1SmlqYmFyS1dTNFZvM0E0RHVzQmwxckZVc2QtM0trUm9KbXVwZWVLamdQc0dKVFNTWi1KMEVhVlloTmplRHctVTBVbWtWcWFXUWtZTDVTTFI1X015RFU0RWw2Y0gybU1QZk9nV2NOOVk3RDdMaDBXWlNzcVhZcWl1ZFZ4S2p4bDE5TDZm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad21a386df2",
+      "title": "FDA nod for ulcer drug marks first for Apiject’s new injectables production process - Fierce Pharma",
+      "published": "2026-12-22T18:53:07+00:00",
+      "sources": [
+        {
+          "name": "Fierce Pharma",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFMtVVNabmduQzJES3IzY2I2NklDN1JpY0kybFB2OXkxbklzVjQ5NVVXTUpSUGcwbHp2cG1wVU9VeENQWkkydHFfM1hHX1NWU0tkWmdvTHA3X3ZjX2VZeHZPcUlrb016OTY2R1Fsc2FDdWZxMXduNXBlZGRpTFZtN1Y5UndhUHVfOFpjbHp5LWZ0S05Sb2I2Q2tpeHBZdG5WOTdiT3ZMbGxDdUp4R0hzZENNd3hBQW9iZ1ZEcXNYYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8df2a18c9f4f",
+      "title": "Machine learning predicts pancreatitis risk after extracorporeal shock wave lithotripsy",
+      "published": "2026-12-22T18:01:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a904cc34ea29",
+      "title": "Swedish Osteoarthritis Questionnaire Identifies First-Line Treatment Gaps",
+      "published": "2026-12-22T17:08:20+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ae39a500deb",
+      "title": "Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World",
+      "published": "2026-12-22T17:00:42+00:00",
+      "sources": [
+        {
+          "name": "Woman's World",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "def15f734613",
+      "title": "Abbvie bets $2.2B on Chinese obesity drug as biweekly race heats up - BioWorld News",
+      "published": "2026-12-22T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "BioWorld News",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3h5UHFYZTZGazdWOEFSOTFYOExWRUIxNUJMVEluMS1COWtNQzVaVWlfVEQ4MXVpMTlPYlNzNktKUXA2QXB2c1NRUTlLVU5RTG8wU2JJdEdSQk1ZSEhQNlo4WW5SQzQ0TFJteVU0cU9QbHlsamtfb3hfRFplbkcwdEJQczdVVEEyaURoOWF2SFZMWTJzSzh0ZWZ6UHF2TmQ1UjJabEc3dEoydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "297f04983080",
+      "title": "Glaucoma Severity Linked to Eye-Movement Pressure Changes",
+      "published": "2026-12-22T15:37:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d37d28bfef3",
+      "title": "What Could Shift for Viking Therapeutics (NASDAQ:VKTX) After AbbVie's Obesity Licence?",
+      "published": "2026-12-22T13:36:11+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFd4UUFqdEhoaHFLZHo5bVFYcTEtWkxCbkxVdTZrVFRXaFFqTFNBRTg2YU1vanlEMFNfTGhlSmNrRklsT0t1SEt0MGlCMjhMclF6Z3hCQnU2aTNvd0J6YzRBMmpyNUx0VlM2S0ZyY3M1UWlJWlFoNjJDVmlfTHRzeEkxYi1rNnlCRGh0bXA5V2FtOGdodTBZRmV1eUYxMjVYYTVsMFRPWFZZalh3Wk50LXpDWDVvQlgtTHFDTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb863e9569af",
+      "title": "Colorado Researchers Reverse Osteoarthritis With Single Injection",
+      "published": "2026-12-22T13:24:17+00:00",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9d438411e46",
+      "title": "Which Obesity Name Carries the Heaviest Load From the AbbVie Licence for ASX Watchers: Viking Therapeutics (NASDAQ:VKTX), Novo Nordisk (NYSE:NVO) or Altimmune (NASDAQ:ALT)?",
+      "published": "2026-12-22T12:32:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQYldUU2hVZHZhSC1ZQkVlX2VzVmpHdjZiZk9UU01iWEFfclVZd1hjaTFockt4dXpIX1ZMcnk4YW1Sa1NORl9RdFRVWEhvald0VFI0bnhEUHZGQ013dkUxRnJWbTdWX2M0U1BrZE0wTF9jX3JWUzd2cEZybTJEbG9Sd1NTOFFkMXgtTFN5UERoNXRZdXVuV214SkVZVHBXZWJJVzVOVEhrTWVaU25UUnVhSUs3UHE4NGgwRWZJaHZtMWNYZExCRTFsdHJSdlRzU0F2OFpJb3dRdDJRb1EtY2JZNDdvMmxuUy01YVZUMUFuSHBQRFpxenNmaWNWN3BTY2FOSHRaR2JrNmpvZUVVRjlPWVlQS3prdGNnZmhqSHhUMlNBNzJ0ZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ea3ab4a2e2e",
+      "title": "What Sent Viking Therapeutics (NASDAQ:VKTX) Down Roughly 25% When AbbVie Chose a Chinese Obesity Asset?",
+      "published": "2026-12-22T12:32:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVXhpZFA5Rk5wUzRnT2p2TE9qVTgzS0hQUm1kbFdyX1Bmd2QtVUZ0eGJqWS1ZVWxKM2VjZ3FDVDl3TTFHRlhUdkdZRVZBQll2cnVSTVlZcVN6XzFKYWVFOEpEQ0wxcV9LTUNGTE9oRFJrRFVTMlBYSkZNQlJuUVh1S3A4RG82d01XUDctMGU5NEFmZ09xWFZoTEtOV0twQW9oanp5TzN0cXFCN0dudjZqallhcGF3aXljTEp0VlRSUFNjYnRlc1VBc0EtOTY3LVFKT3Zr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67cb74712f72",
+      "title": "Colorado Researchers Reverse Osteoarthritis in Animal Tests",
+      "published": "2026-12-22T11:42:16+00:00",
+      "sources": [
+        {
+          "name": "bsinews.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd1113e19815",
+      "title": "NHS Must Act Earlier on Obesity to Prevent Heart Disease",
+      "published": "2026-12-22T09:11:59+00:00",
+      "sources": [
+        {
+          "name": "https://politicsuk.com/",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef1fa4ddc183",
+      "title": "Real-World Data Show Heavier COPD Burden on Triple Therapy",
+      "published": "2026-12-22T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "37d5e75bacd2",
+      "title": "Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report",
+      "published": "2026-12-22T07:56:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFJmR0ZKVGhsNi1CV0V3RWxKbDB5QjNiYWlGTkJDLWlvWlVpODVNTmNDeWk0VTY1Z2EwVEFfNzhOZEVmN05MMHFVbmdpZ3BQZ2tTWDA3RV92R0RJWnIzWEdBVTlCVW5TVkFjb3RHdFZ3bjFPYXlDLWNuQld6b29ESWZ4OGV4S0gxdnFYVVhDWkNzVVI3RkF5WVhUc2xIWHVINzZ4dFY2Mk5WRW54TXZyMUp3dUV5SXFhNWFlTlY3SDU3S3lMdi01VDRTSEZWR29hRG1aV0FidnFsdVRBRlNr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "gabapentin",
+          "name": "Gabapentin",
+          "slug": "gabapentin",
+          "url": "/drugs/gabapentin/"
+        }
+      ]
+    },
+    {
+      "id": "760a7b6cb508",
+      "title": "Ranitidine (Zantac) Plant Setup Cost 2027: Manufacturing Business Plan, Investment & Financial Model",
+      "published": "2026-12-22T07:27:32+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnRrMVBfZjZELW43eTR0aWNxRVg2QWx3bTNBVUtTanNVNFhQUG1Xd0pkdUptRGJ5QVo3ckhnTDhkTWEtYkJNQkFyNWV6NmplU012Q0YzNHk5dEVMV25oZDFKVERiV1pfNXJKdkpUUHoyam4taTZYMExMYnAxZmMyZVB4dVV5ZTJJOWFxTk5TLWhBaXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ranitidine",
+          "name": "Ranitidine",
+          "slug": "ranitidine",
+          "url": "/drugs/ranitidine/"
+        }
+      ]
+    },
+    {
+      "id": "79d99ed18f77",
+      "title": "Celltrion to seek FDA clearance for obesity drug trial in January - Korea JoongAng Daily",
+      "published": "2026-12-22T06:12:41+00:00",
+      "sources": [
+        {
+          "name": "Korea JoongAng Daily",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "681993c5a603",
+      "title": "Young girl with pancreatitis suffers hemorrhage, Bremen GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T06:07:38+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkxLNnhYX0lYLTRPdG43M05aT09DTFYxd001aGdfczQyUlo2Z1F6OGQyVERNOXBNczJwYnZadzNoWFh2Tk9faUxCVVpoWmR0NExQV1JqbmtrbDdPR1JQOGdqRkFMYWxSWUNseHN0RlRldWRsa3ZvNWQxdE9EcWYteHRvV3lFeUM5SFlEMDh3Rlo1UTdJaHVpXy1QaHViYTdIUFliOV9hbktzWnpoT2ROS0JseFdhdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acdde1014fcc",
+      "title": "Clinically Diagnosed Mumps in an Adult With Bilateral Parotid Swelling and Diffuse Pancreatic Enlargement Mimicking Autoimmune Pancreatitis",
+      "published": "2026-12-22T05:46:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYm4tcXhYUDcxUjJzWWlLSGxQNnA1TTlTRW1sZ3NEa1lER0V4M1cxRzBMUXgyWVpCbTlJb2Jzb2ZpcXdfZ2E4OHFIaGVxT2xyMTJuSVhSd05SZ2JsS3ZobkhNZ1Q2Z2pmRnRsRFJyY0hiTmR0UTJoUm1zQS1jdmJ5N1A3djQ4Z3RGNUpvcFVyNldJb2MxOG5MYkdEQ0NKQkI3UHM1MXBBaUdBRi1yczk4enFyeVJQSjNPWWZiUjZNdHVSU2hJVVdLdFY4SU83d2tJd0pSRmJfRFpmSUhnZ05reEZfeXRUSDRMWjZXZ2V4RmJJQ0dCQURubkxsY0I5c3UxbTFUa2VYZGpmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9df75cba47fe",
+      "title": "Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention",
+      "published": "2026-12-22T01:52:30+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "56497bc93404",
+      "title": "Person with pancreatitis treated in parking lot, Westborough MA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T20:25:03+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXhLcUxfaVA4VHgtUTVfaEFOLVhPOER5X1N4S2VVQ01oV0hWVnViUHZsOW5KYm5Yd2FMMjdVbUdXMlFTTnQ4SVVvczlVYnQ2YVRrTlZZckx1anVKZjJ2djFoMlhwVUpPWWRFclg3TUtXUUFuUHJESTdCczNHSDJsVnBLNXB4MlFHc2N0RmhleDQ5NnlHM3hLMlA5WkRrRlNqZXZTQzgzQjZWWDRzTkRIZEpEeHpLdm82WVZ4Vm52Uzd5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2a5a64439cf",
+      "title": "54-year-old man transported with pancreatitis pain, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T15:34:22+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEcwazVKWmVkMFN0ZFJ1bzdaTm1BWmdVS3pQRHllU0k5V05aYm9IMjgxWGZDUVJyZkhfSlMxY0VQQ0thTjg3T1g3WkpmN01CUHJXMUhvVFZCdm1VSk5wQ0NRV1lIRExFbENKOEdLcWh1SWtOTnAydVFnWnZaOVg1Si1rMGVEMjgzLWZ1aV9RaXNPZ3h5NU1Jb0RNNVVKMmp2TjhxRWVYWGw0WDJxSHJHaTQtRzcxcmQzdmFRSjIwNDMxMm9Fdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee78f406bfbb",
+      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
+      "published": "2026-12-21T12:51:40+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bc81ecba716",
+      "title": "Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3f50ab75bfc",
+      "title": "MC Fullstop’s Son Andy Deh Reveals Battle With Acute Pancreatitis After Heavy Drinking",
+      "published": "2026-12-21T04:43:56+00:00",
+      "sources": [
+        {
+          "name": "Ghafla!",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTG1yczlJellSYS1kV2xTMGMtUmhZUEpWd25Xd0w4eVR2TTR0UzJCR2hjNVpnZUlCOTVrS19jcE5BUVRyS0VCQ01jSWhzRWF1UmgwRUkzTnk0ZE1QRDgwb2ZTeXYzV0FXblQxUFFzdXBmY3VIUmZ1T19xUzNQRHZsbG96YjNWeFkwMURRd2R5UzBxOTRhUUw3X3FVZGtudW9HcXpZY3pncFBpMzZNcTMxNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac2143d27617",
+      "title": "Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful",
+      "published": "2026-12-20T06:21:33+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f939945466e4",
+      "title": "Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express",
+      "published": "2026-12-19T13:30:54+00:00",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "cortisone",
+              "name": "Cortisone",
+              "url": "/drugs/cortisone/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "oral candidiasis",
+          "keyword": "oral thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "536fc2c3cd5a",
+      "title": "Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study",
+      "published": "2026-12-18T01:17:34+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chemotherapy-induced oral mucositis",
+          "keyword": "oral mucositis",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd7b0bac2929",
+      "title": "Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser",
+      "published": "2026-12-17T18:22:38+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab7b01003274",
+      "title": "Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital",
+      "published": "2026-12-17T15:45:18+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8c6680269720",
+      "title": "The Year COPD Biologics Stopped Being Simple - HCP Live",
+      "published": "2026-12-16T20:05:18+00:00",
+      "sources": [
+        {
+          "name": "HCP Live",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ce6f3a7a3685",
+      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "edfc4b795002",
+      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
+      "published": "2026-12-16T10:49:52+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "intestinal obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "colon adenocarcinoma",
+          "keyword": "colon adenocarcinoma",
+          "related_drugs": [
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba5b9e3e99c9",
+      "title": "Approved oral semaglutide still has low estimated bioavailability",
+      "published": "2026-12-16T10:21:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVJDREd5cEdJTDIxZFYxYXpaVktTaFYtdXdOZnJJbEltRmJTT1BwZ1JKMGlyeVVCNTNVRXR6Y2FYRTVGVHlpemgtaVFpNGViN2YybEpCWWc2OThmUkttQTZMZUlYUEdUZFRfaUZ2eHFqdE8xdWo0dXVnLUZRR3lER3VqTjJ2aTNxTDBhZDZtb1R1WkdW?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "semaglutide",
+          "name": "Semaglutide",
+          "slug": "semaglutide",
+          "url": "/drugs/semaglutide/"
+        }
+      ]
+    },
+    {
+      "id": "df302d0776f2",
+      "title": "Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "nwitimes.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "swimmer's ear",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f726748fbc6",
+      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "paratyphoid fever",
+          "keyword": "paratyphoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "247682cadef9",
+      "title": "CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group",
+      "published": "2026-12-16T01:49:12+00:00",
+      "sources": [
+        {
+          "name": "European AIDS Treatment Group",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "350dc8248615",
       "title": "Why Adding Tukysa May Help Delay Brain Metastases in HER2+ Breast Cancer - Cure Today",
@@ -287,37 +1418,6 @@
               "slug": "acetazolamide",
               "name": "Acetazolamide",
               "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bd1113e19815",
-      "title": "NHS Must Act Earlier on Obesity to Prevent Heart Disease",
-      "published": "2026-12-22T09:11:59+00:00",
-      "sources": [
-        {
-          "name": "https://politicsuk.com/",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesity",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -4147,25 +5247,6 @@
               "url": "/drugs/voxilaprevir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ce6f3a7a3685",
-      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
-      "published": "2026-12-16T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "AIDS",
-          "related_drugs": []
         }
       ]
     },
@@ -8265,43 +9346,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "edfc4b795002",
-      "title": "Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis",
-      "published": "2026-12-16T10:49:52+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "intestinal obstruction",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "colon adenocarcinoma",
-          "keyword": "colon adenocarcinoma",
-          "related_drugs": [
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
             }
           ]
         }
@@ -16536,25 +17580,6 @@
       ]
     },
     {
-      "id": "bde1c7cba039",
-      "title": "The Year COPD Biologics Stopped Being Simple",
-      "published": "2026-12-16T20:05:18+00:00",
-      "sources": [
-        {
-          "name": "HCPLive",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "44458c599af7",
       "title": "Four-Drug Treatment Cuts Myeloma Progression or Death Risk - Mirage News",
       "published": "2026-12-16T19:48:00+00:00",
@@ -17185,25 +18210,6 @@
           "type": "indication",
           "name": "influenza",
           "keyword": "influenza",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ab7b01003274",
-      "title": "Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital",
-      "published": "2026-12-17T15:45:18+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "chronic obstructive pulmonary disease",
           "related_drugs": []
         }
       ]

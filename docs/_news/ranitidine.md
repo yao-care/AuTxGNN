@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranitidine. 6 predicted indications."
 permalink: /news/ranitidine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Ranitidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ranitidine?">
-<strong>Ranitidine</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Ranitidine</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Ranitidine with the latest h
 <p><a href="{{ '/drugs/ranitidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ranitidine (Zantac) Plant Setup Cost 2027: Manufacturing Business Plan, Investment & Financial Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnRrMVBfZjZELW43eTR0aWNxRVg2QWx3bTNBVUtTanNVNFhQUG1Xd0pkdUptRGJ5QVo3ckhnTDhkTWEtYkJNQkFyNWV6NmplU012Q0YzNHk5dEVMV25oZDFKVERiV1pfNXJKdkpUUHoyam4taTZYMExMYnAxZmMyZVB4dVV5ZTJJOWFxTk5TLWhBaXM?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Ranitidine</span>
+
+<span class="news-basis">Link: “ranitidine” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnRrMVBfZjZELW43eTR0aWNxRVg2QWx3bTNBVUtTanNVNFhQUG1Xd0pkdUptRGJ5QVo3ckhnTDhkTWEtYkJNQkFyNWV6NmplU012Q0YzNHk5dEVMV25oZDFKVERiV1pfNXJKdkpUUHoyam4taTZYMExMYnAxZmMyZVB4dVV5ZTJJOWFxTk5TLWhBaXM?oc=5)
+
+---
 
 ### [Zantac (Ranitidine) & Zantac 360 (Famotidine) | Uses & How They Work](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcjlhRVhteEVhV1NhdURZelVEdlFWVzJiTkxYeGgzTU5WZVI1Z015REpGVktZWWFiV2NzeTZLQ3REQUYzcFQ4Sw?oc=5)
 
