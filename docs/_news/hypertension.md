@@ -3,7 +3,7 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 45 articles, 7 related drugs."
+description: "Health news about blood pressure (hypertension). 47 articles, 7 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>45 news articles</strong> and 7 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>47 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+2026-12-22
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [Longitudinal TCBI Measures Track Cardiovascular Risk in Hypertension](https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZ3WkpoSXRqSkV1SXRqWHFfUExYTWYwTTN6eklzNGRoUmxzT3hDWDd3MUwybXc1MVhsUWc3QndHemhkdFB4RlhTZjhVMXEzLWlyMVJIMkJHbld0N1cyd1Vmald0cWstU0JmVkRaQm5LQjJ3VUlmUlQtS09hY1UyNmdxNmpGS3NHbmwzbnhlNzhRdDVaLXFfag?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZ3WkpoSXRqSkV1SXRqWHFfUExYTWYwTTN6eklzNGRoUmxzT3hDWDd3MUwybXc1MVhsUWc3QndHemhkdFB4RlhTZjhVMXEzLWlyMVJIMkJHbld0N1cyd1Vmald0cWstU0JmVkRaQm5LQjJ3VUlmUlQtS09hY1UyNmdxNmpGS3NHbmwzbnhlNzhRdDVaLXFfag?oc=5)
+
+---
 
 ### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR3ptT3JjNGJDdkF3Vm9odFZaZDdDbFdjWm12cXNrekwtSXNBWXpkM3ZVTHpwX0JaR2padUlha3lwMm1XTS12V3hMT0FEZExoSHkyVGt5RGlURHZCbWwtbC04NU1Rb2JmMXV2ZnJIRGdES3lUcVVKcXE5ZFpuR2Y4ODJkOWxFMmRaX3JDcDZYSk4xXzNDY3otWFpWVWREVHBuU2ZVcWJ6WHdtc1NDaFpVREhEOC1veHprY2tPcW5xSmdjNHk4VXNPbUpuQlBKWWNqVFBIejRteUJIMXJoLXFHRm94ZzRYSldlN1hxTEpvcjh6cU1sbkJMNlZBNC1VdlZFVm9yMzlZdEVnU2dCN3RIX1ZuQXc2TVQwYlVUOHc2Z3hFVTROSy1XdnpvRDBELTZpMFVNVFNEUGFzNlBDUEJCa0hibWxEdjBmRjZXeXJNa05TdWZz?oc=5)
 

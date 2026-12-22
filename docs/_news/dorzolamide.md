@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>48 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Patient transport for covid, heart failure, and weakness, Osceola AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxONzhzd2JlcG9zeEZWTnR5cXFfbnpnaTRENWR1blVKRkhEV3NaTUpBUXZSWE90YmlBSVpvbkNxejJPOUxSU0FHZ1BMX2t4MkFZaVVEUTllYVg2bks5ZUJLYjg4aGdWZDRDS0t0cjdQTkd5Q3dHNDJNRWFWa1lId1h0ZTV5Umxjcm1nbzhIWDd5LUgzYjVxMFdHZnZleDBNTjlFMFowVnQwYXBOdkZrODhhNTVLdnFBSHRmTzRzNzl6VER4eGpKeDRZ?oc=5)
 
@@ -98,6 +98,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMVNxdl80az
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [HTV 10](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wN2ZfMURRU3ZqMFR2U2FMTnZ6eGQ3OFVuZW9HSm9XcWJDWFppRUJuVjB1R2dFU2lKVkxyMC1VZUZHdGRkUnREaDVDcmdoQUVRMHB2VlhsanBqMEttMXc?oc=5)
+
+---
+
+### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
 
 ---
 

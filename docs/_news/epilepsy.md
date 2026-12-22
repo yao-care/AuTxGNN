@@ -3,9 +3,9 @@ layout: default
 title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 6 articles, 1 related drugs."
+description: "Health news about fits (epilepsy). 7 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # fits (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>fits (epilepsy)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [EEG Slowing Marked Encephalopathy in 25 Hyperammonemic Epilepsy Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxNajhkQXBIbXAwRnQwOXhvZzRCY3g1SFh0a1QwelBIUlBZRlV5dkM0Q2diWmxjSDhnZDl3SUVUeFNOc3Y3Y2E0dTY4XzJZLXgxOGdWQlcyX01lVkxHS2ZSN1NJOTZMM3JjZHVDRjJEMGJUb18tWUZPVDZxckF4V0ZVQXVyVkdpZ0ZYNmlqLUdJdW9lU3J5QmRLV3VNNy01QQ?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNajhkQXBIbXAwRnQwOXhvZzRCY3g1SFh0a1QwelBIUlBZRlV5dkM0Q2diWmxjSDhnZDl3SUVUeFNOc3Y3Y2E0dTY4XzJZLXgxOGdWQlcyX01lVkxHS2ZSN1NJOTZMM3JjZHVDRjJEMGJUb18tWUZPVDZxckF4V0ZVQXVyVkdpZ0ZYNmlqLUdJdW9lU3J5QmRLV3VNNy01QQ?oc=5)
+
+---
 
 ### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 

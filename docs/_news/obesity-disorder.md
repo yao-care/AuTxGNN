@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 31 articles, 2 related drugs."
+description: "Health news about obesity (obesity disorder). 32 articles, 2 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [NHS Must Act Earlier on Obesity to Prevent Heart Disease](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+2026-12-22
+
+Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+---
 
 ### [Novo Nordisk’s next-generation obesity treatment gets FDA approval - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
 

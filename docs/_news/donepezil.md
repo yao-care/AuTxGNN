@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+---
 
 ### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
 

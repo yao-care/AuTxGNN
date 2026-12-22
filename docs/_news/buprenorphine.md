@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Hoti says he will take half of the responsibilities from CSWs: Funds are being reallocated to other areas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <span class="news-basis">Link: “CSWS” → predicted indication “continuous spikes and waves during sleep” (L5)</span>
 
 Source: [KOHA.net](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
+
+---
+
+### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
 
 ---
 

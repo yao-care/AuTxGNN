@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (26)
+
+### [Family fights to save loved one after brain aneurysm scare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW9IWjh3ajFZYVBiTXVibmk0cFQwb0pFZkxtRUQ4Y0hzLUlEeHVnNkNSZXRacHVHOUNWVldWLWpER2t2dGw0dHVJQjJjWUlmZUFMQlNCdi1lYXB5eGNHRTdWREZETlVGdGlXdmRuSl9uLXhyeWRWVzJNTlV6aFVtU1Z3azBTTU9l0gGOAUFVX3lxTE5NVE02TlpBaTZ5Y3I0aHJKa05YT3Y0YTdvVEtxTTBXR2VyczhUMVpTNXlhUllHd2QyQy1TaEtCc0Y4XzN1VzE0OExkajd3Q0NDTnQyZ2xlX1M0OV9GZVZwWG5tVjQybzRMeWV4RlVycGh4ZDVlMHoyMlg3eVM3LUxzMF9VM2FUbjVDMlBpb2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [WHNT.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW9IWjh3ajFZYVBiTXVibmk0cFQwb0pFZkxtRUQ4Y0hzLUlEeHVnNkNSZXRacHVHOUNWVldWLWpER2t2dGw0dHVJQjJjWUlmZUFMQlNCdi1lYXB5eGNHRTdWREZETlVGdGlXdmRuSl9uLXhyeWRWVzJNTlV6aFVtU1Z3azBTTU9l0gGOAUFVX3lxTE5NVE02TlpBaTZ5Y3I0aHJKa05YT3Y0YTdvVEtxTTBXR2VyczhUMVpTNXlhUllHd2QyQy1TaEtCc0Y4XzN1VzE0OExkajd3Q0NDTnQyZ2xlX1M0OV9GZVZwWG5tVjQybzRMeWV4RlVycGh4ZDVlMHoyMlg3eVM3LUxzMF9VM2FUbjVDMlBpb2c?oc=5)
+
+---
+
+### [Family Fights to Save Loved One After Brain Aneurysm Scare | Dec. 21, 2026 | News 19 at 9 p.m.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWc3YjJxSDVwV0dGa2EyZld0WlYzQTd5V1hONElkRXJvWTRDNlN2cUpvUWxHaW1WbTBtUEVCMFN3V0V6Tk44OUZlS1AzamdiUEdRVjlxT2RkZk5md3BVMG5pTlk3cEtBUjJVZW9MamVCZTc0NzREdEFtQnM1MGxJcEQxaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWc3YjJxSDVwV0dGa2EyZld0WlYzQTd5V1hONElkRXJvWTRDNlN2cUpvUWxHaW1WbTBtUEVCMFN3V0V6Tk44OUZlS1AzamdiUEdRVjlxT2RkZk5md3BVMG5pTlk3cEtBUjJVZW9MamVCZTc0NzREdEFtQnM1MGxJcEQxaw?oc=5)
+
+---
+
+### [SRN doctors save man with ruptured brain aneurysm - The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1xbzQ4aDNSaTZJcmI1S0hId2RneUhIYThUdVB3UURXTmQwR1Bkdk1jUjJFLVJ6UWJvM2JBMk9VMzIzc2xlM1hFR1RKMWQxemVfN3djNnJjbmh3OGRDLW1KN2NuMVJXV2NBSUhwUHpNblVqdHZQNS12aHljalVBa3ZkMHUwdnJvMEtiWFBFX0duLTE2aUwyRnVSakFMU0ppOENWME45OXNCOHdIQ3p1TnNYY0Nla0EwejItenZaVUZDZUFI0gHKAUFVX3lxTFB6Qks2UnhTcWtuNFJzS1FPa3Qtc1E0c0dDaTZzZnhQeUxMRFpsdC1qamxHQm5lSmpNWTJKSDVVNkloYWJRYjBfcUptU3IxTkhHeUxMbjVVX3g4TVd3SmxudVZKWW1tZ0hfU0FYaGh5bXg5VGVLQjNBbXdmSU1ubEl1NGtPQ3VOMnM2LWdLcTRZOFRxYThKV2VuSTRVQ085ZEZ1SEVPR3gwbDctR1R1U1JwOVdCTFhKQURFcGNJT2VmRjY0Z050d29RVnc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1xbzQ4aDNSaTZJcmI1S0hId2RneUhIYThUdVB3UURXTmQwR1Bkdk1jUjJFLVJ6UWJvM2JBMk9VMzIzc2xlM1hFR1RKMWQxemVfN3djNnJjbmh3OGRDLW1KN2NuMVJXV2NBSUhwUHpNblVqdHZQNS12aHljalVBa3ZkMHUwdnJvMEtiWFBFX0duLTE2aUwyRnVSakFMU0ppOENWME45OXNCOHdIQ3p1TnNYY0Nla0EwejItenZaVUZDZUFI0gHKAUFVX3lxTFB6Qks2UnhTcWtuNFJzS1FPa3Qtc1E0c0dDaTZzZnhQeUxMRFpsdC1qamxHQm5lSmpNWTJKSDVVNkloYWJRYjBfcUptU3IxTkhHeUxMbjVVX3g4TVd3SmxudVZKWW1tZ0hfU0FYaGh5bXg5VGVLQjNBbXdmSU1ubEl1NGtPQ3VOMnM2LWdLcTRZOFRxYThKV2VuSTRVQ085ZEZ1SEVPR3gwbDctR1R1U1JwOVdCTFhKQURFcGNJT2VmRjY0Z050d29RVnc?oc=5)
+
+---
+
+### [Family Fights to Save Loved One After Brain Aneurysm Scare | Dec. 21, 2026 | News 19 at 9 p.m.](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3hxVmVmeEhrb3N4XzI4anJyTWZnZ05ZU1UzS0oyQVctY1hWcUduNl92UGxseTI5WlM5TXJRLTZEYjUzZlZHbU9McnZHNVRPUUl6djlLMFdQLTlqbXBjWkM4MEpkLUdpRGxhZkZGejl3RFdWYlppck44bjgyNmx5TVd6NUg2LTZRYVI2cXkyT05IZnFjOTh5eWV3OGtpaVVYUThETkc2bTF5X3NSR2daY18tdmZfajJZZEFhdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [WHNT.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3hxVmVmeEhrb3N4XzI4anJyTWZnZ05ZU1UzS0oyQVctY1hWcUduNl92UGxseTI5WlM5TXJRLTZEYjUzZlZHbU9McnZHNVRPUUl6djlLMFdQLTlqbXBjWkM4MEpkLUdpRGxhZkZGejl3RFdWYlppck44bjgyNmx5TVd6NUg2LTZRYVI2cXkyT05IZnFjOTh5eWV3OGtpaVVYUThETkc2bTF5X3NSR2daY18tdmZfajJZZEFhdw?oc=5)
+
+---
 
 ### [14-year-old soccer player recovering in ICU after brain aneurysm](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR0J2SVVOVExFWHlKblUxeEVfcVNjNWd4bC1OYm9OQW9Va3hjUG9CWFV3aGI4Q1JBR0V0emhEb0R0LVNYUU5Sa1hkQS04ei1ybzhsdGVleFU2RGQzOV8zeDkyRWYtMlRGSm5hZVJ6YVlnWDhaaU1la1AyS0cwQ0tqbkV5WGRlaTJzd1NPbWJ2MjBQV2hXREMxVjh6SlNlUFNOM0tjaGxpVktCdXVJaTh4NG1kMm9IdjU5bFE0aUxVc3dQZWJubkRiT01aOE40WXdFYkRGb1h6YWVTUnJMaUpDQQ?oc=5)
 

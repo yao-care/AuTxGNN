@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Metformin No Longer First Choice? What ADA's 2027 Guidelines Say About GLP-1 Drugs For Type 2 Diabetes - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY3I5ejEwWjRpdDNnTFB2Qm9YZzlEczZnb3VLaVdPLXpxTEdYQkhhMFJaZGdwc01wbHo3Z01TY0NxVVBIVFBfQVZYcldrMnM3eU5yT19CNDZXRk9YcGdMdUowMU01Q0hBVE5DUl80M0dMQkgycnVyV3RiTTAzTFVXVWdZbjFlSERUNURDOFZkLTBlQzFQWHpBWkxnNy1tRmtKcG5wLXR2dDVFbS1ONW1RVHloeDJYUUNnbGRCUVNIZ0xBMF9USFA1ZW5aX0RRY3Z6Y21zRC02aXVmWVkyTDZ1UVZVVEVKLWE1QllvaENPOA?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY3I5ejEwWjRpdDNnTFB2Qm9YZzlEczZnb3VLaVdPLXpxTEdYQkhhMFJaZGdwc01wbHo3Z01TY0NxVVBIVFBfQVZYcldrMnM3eU5yT19CNDZXRk9YcGdMdUowMU01Q0hBVE5DUl80M0dMQkgycnVyV3RiTTAzTFVXVWdZbjFlSERUNURDOFZkLTBlQzFQWHpBWkxnNy1tRmtKcG5wLXR2dDVFbS1ONW1RVHloeDJYUUNnbGRCUVNIZ0xBMF9USFA1ZW5aX0RRY3Z6Y21zRC02aXVmWVkyTDZ1UVZVVEVKLWE1QllvaENPOA?oc=5)
+
+---
+
+### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
 
 ### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
 

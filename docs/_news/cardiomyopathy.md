@@ -3,7 +3,7 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 18 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 20 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Dilated Cardiomyopathy Clinical Trials Assessment, Emerging](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTXNubldTLUc1RC1nN2I0Z2t1UWl0SEs4blJOaWNhWFR4U2tON011a1NZRTZLVnNnc1JDcHliLUg2czExVmphMjVmT1dlaWZHWTFXSEdRcjhNaFdibFJYMkNYNlNIZWdvVXgteFRwaEJRS3JUNkxYVzFKOFN1V3dmNzJXWmhSeVJLSU5vTXFWOG96ZjFZcERMTUZ3?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTXNubldTLUc1RC1nN2I0Z2t1UWl0SEs4blJOaWNhWFR4U2tON011a1NZRTZLVnNnc1JDcHliLUg2czExVmphMjVmT1dlaWZHWTFXSEdRcjhNaFdibFJYMkNYNlNIZWdvVXgteFRwaEJRS3JUNkxYVzFKOFN1V3dmNzJXWmhSeVJLSU5vTXFWOG96ZjFZcERMTUZ3?oc=5)
+
+---
 
 ### [Children’s Nebraska, Nebraska Medicine Named National Hypertrophic Cardiomyopathy (HCM) Centers of Excellence - Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
 
-2026-12-21
+2026-12-22
 
 Source: [Midwest Medical Edition](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzZKYlB4TFJEVlFxRmhsa3A4TXVQTng5c0o4VFJLOEtkWHBldDRJcUZYWGY5UVU4N2NXNVp6X1FrNC1YYmdmQWI1Rl92TW5DS2NzTVFBd2UwZEgxT1BzbkZGd1Z6dklNYWJBcXpsXzFQT1VpQlRQLU5pZ1FSdC1xSHBnSWw?oc=5)
+
+---
+
+### [Left-Dominant Arrhythmogenic Cardiomyopathy Revealed by MINOCA: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
+
+2026-12-21
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNjBKSXdMRG9VVjFSRXRKY3k4Tm4wS3dMMVU3WmhKU0QwcUMzRTREYjZKYXhadTVqbGJsSWNjTGVoTGlmS3NWdHFPWkpEVVZTVk5EcXB1dXg3YVdYQ1BEZUdkRlVhWDIxalE?oc=5)
 
 ---
 
