@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tocilizumab News
@@ -86,6 +86,16 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE5s
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [bsinews.id](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5)
+
+---
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication; “arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [The Lantern](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemI5WDBZUjNHUm5WUlRNSXJ0UkpxX2dqWU1DT1RSR0kycXA0Yy1IaW9xbFpFQVZKOHFPU0pQelVCazFOZVRrVGpLcnF5MXpOUXZfMV9rRERsYUJDcXNTNHE2UHNacUxNMHZPWUJwWnMxbkwzRkl6cmgxSG5jYXhBSVZfa09CaVg1N3JydUF5dEVFZUZBTWE3R2taUHJxeW02TmxHcGVTR1d1d05HSW5qcTdPeF9GQVJSWldpVm9BaTY?oc=5)
-
----
-
-### [Swansea boy Ryan, 13, has lived with arthritis since he was six - Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZPcTRraS1jZ1ZTTXdneGtMRVRSanpOV2dJa1p3X3owYXlfX2x4OWZQUzZtMG9JRUhPMi16a2EzdjJkVHNFbzJGVFJtXzJaTWcyRUNMRjIycURQZXdhdmxpWHVjRkFrSlJoZjF5QjNKYzdIVUpKNDVTR2M4c2stdE9zSXdjd0VGdzBidU9NTW9NWVdTM1NjNUp6Yw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Swansea Bay News](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZPcTRraS1jZ1ZTTXdneGtMRVRSanpOV2dJa1p3X3owYXlfX2x4OWZQUzZtMG9JRUhPMi16a2EzdjJkVHNFbzJGVFJtXzJaTWcyRUNMRjIycURQZXdhdmxpWHVjRkFrSlJoZjF5QjNKYzdIVUpKNDVTR2M4c2stdE9zSXdjd0VGdzBidU9NTW9NWVdTM1NjNUp6Yw?oc=5)
 
 ---
 

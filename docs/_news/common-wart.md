@@ -3,7 +3,7 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 16 articles, 1 related drugs."
+description: "Health news about wart (common wart). 17 articles, 1 related drugs."
 permalink: /news/common-wart/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [MMR Showed Higher Distant Wart Clearance in a Review of 17 Trials](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM
 2026-12-20
 
 Source: [The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0RVBQdVM4V0czZTBqOVhsUjc3VjdJcGIwek9yOXZGcjN2M255S1l6cl9sWmhlWTZVajF1Vk5pb3draWxzd1FfZnRMTElBUzFWU1FHazAxdGZfcmkzQTFQd3lHb0czR3lzWHRKV2M5WTJiVmUyeGNzblJzbGt5Y3ZCRDlGVlQ1QzFKQ3hIc3pQOVJvdTd2N1FFZw?oc=5)
+
+---
+
+### [Canadian Growers to Trial More Than 70 Wart-Resistant Potato Lines in 2027](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpBNi1tNmhzOGVlM0h0Zm1xclRCbFlpRFdSNW1wRjFzMzdvWEZqTEo1UTVZbTJOWjV2Zl93eGJpT01VUlNHQkxzZnd1eXVZNlZwMVhDUmxUSTd3R0VybFAzNm9xU3JiNy1rMEtmUVVtTzI5NUFhOU1wdGlTSUNMd2ZfZ0JxVGkzR3ZCbFFGSzY5amRnbmtKRmZ5RDMwb3V3?oc=5)
+
+2026-12-20
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpBNi1tNmhzOGVlM0h0Zm1xclRCbFlpRFdSNW1wRjFzMzdvWEZqTEo1UTVZbTJOWjV2Zl93eGJpT01VUlNHQkxzZnd1eXVZNlZwMVhDUmxUSTd3R0VybFAzNm9xU3JiNy1rMEtmUVVtTzI5NUFhOU1wdGlTSUNMd2ZfZ0JxVGkzR3ZCbFFGSzY5amRnbmtKRmZ5RDMwb3V3?oc=5)
 
 ---
 

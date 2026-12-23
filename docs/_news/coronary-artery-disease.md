@@ -120,6 +120,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTU
 
 ---
 
+### [Anaesthetic Management of Caesarean Delivery in a Patient With Severe Mitral Stenosis After Previous Mitral Valve Repair for Rheumatic Heart Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+2026-12-19
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+---
+
 ### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMiuANBVV95cUxP
 2026-12-08
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1FUY2ZZYnNxWjl4X3YybzQ5TVZDRmtMeWJ6LUt3UXlDYWhMeU5KS0kwUTBVVmtHNFB2ejMzRFhBd0xBR0k2aUljVzB6bFhhYXBhSWhOWWduUkdfaGV1RExJcW5kRkRVZzh4bk1tenBIYV8zLVd4WVZyN3V4THZtTWZGMGlxUDB6OERmMHRVS1lzc2NCLWp5NzBabHhqMnc0WWpwYVlRenRXcmd0UHlQNGFpa21NQVBmbTVUMUd2eVhtYQ?oc=5)
-
----
-
-### [Heart disease can be reversed. "It isn't rocket science," says the Australian engineer who did it - Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
-
-2026-12-08
-
-Source: [Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
 
 ---
 
