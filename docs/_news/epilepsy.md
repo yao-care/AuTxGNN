@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 7 articles, 1 related drugs."
+description: "Health news about seizures (epilepsy). 8 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+---
 
 ### [EEG Slowing Marked Encephalopathy in 25 Hyperammonemic Epilepsy Patients](https://news.google.com/rss/articles/CBMingFBVV95cUxNajhkQXBIbXAwRnQwOXhvZzRCY3g1SFh0a1QwelBIUlBZRlV5dkM0Q2diWmxjSDhnZDl3SUVUeFNOc3Y3Y2E0dTY4XzJZLXgxOGdWQlcyX01lVkxHS2ZSN1NJOTZMM3JjZHVDRjJEMGJUb18tWUZPVDZxckF4V0ZVQXVyVkdpZ0ZYNmlqLUdJdW9lU3J5QmRLV3VNNy01QQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Sacubitril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Sacubitril?">
-<strong>Sacubitril</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
+<strong>Sacubitril</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Retrospective Heart Failure Study Links Sacubitril/Valsartan to Lower NT-proBNP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Sacubitril</span> <span class="news-drug-tag">Valsartan</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “sacubitril” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+---
+
+### [Efficacy and safety of sacubitril/valsartan in pediatric heart failure: a systematic review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Sacubitril</span> <span class="news-drug-tag">Valsartan</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “sacubitril” → the news mentions this drug</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+---
 
 ### [Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
 

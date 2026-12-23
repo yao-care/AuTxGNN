@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 15 articles, 1 related drugs."
+description: "Health news about wart (common wart). 16 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [MMR Showed Higher Distant Wart Clearance in a Review of 17 Trials](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+---
 
 ### [Repeated Questions Shortened DeepSeek Answers on HIV-Related Anal Warts](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0Zkdzk0YlZ0Y2JrSU9GaDNsZHh5d3kwT19GeTJfaHE3dFU1UjJEaGtuNmNBNDZpWjZLZnJTb0NGWFdreXpzLUNXOHVVbGowcHNpWmxaakJlREpsaTd4c2ZEbDB3X0FhVkRCOENRcHhLLU5uV25zQ001YmgxamNlRVRvYm10UmwtbVNVUzVsaWwzdUVnbFVBZG5jM2U?oc=5)
 

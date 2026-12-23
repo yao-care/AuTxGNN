@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nicorandil News
@@ -32,13 +32,113 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Is Your Diet Causing Hair Loss? (HX-KKHY) | 6 Nutrients You Need Now](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saEE1NFJacE5laWI4T1NFMFp3dW1zM2tpY2Iwd2ZZalM3T0F0T1E4Y3dZbTVZcTlOMlBPZ1d4S3pFSXJ5TUg0ZGFkT2MtTlpZdU9FTnAzVlQ5aHJE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saEE1NFJacE5laWI4T1NFMFp3dW1zM2tpY2Iwd2ZZalM3T0F0T1E4Y3dZbTVZcTlOMlBPZ1d4S3pFSXJ5TUg0ZGFkT2MtTlpZdU9FTnAzVlQ5aHJE?oc=5)
+
+---
+
+### [Nouveau Hair & Wigs helps women with cancer and hair loss feel beautiful - Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
+
+---
+
+### [Ischemic heart disease still top cause of death in PHL](https://news.google.com/rss/articles/CBMirgFBVV95cUxPanJhTUtDcjZhQzVrOGE4WTFUQ2Vxd0NucDRnS0MxMzJ1U0p4aVEzYWFhbDVXRnY3WVljVW5pVnZWQjV1MnI1WmNxUkNkbEdHRnpEamd6X3VDTlZOc0ZHUU93azBqeGZBMDZRUlIxSDFRSXRiRkZ4TGJiZlVGZ2dHM0FvaU9laHdneUszckw2Z1ExdmZsaHpNcTgtdkFyVTdPVDNYdnBLM2ZBQjZTZUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [BusinessWorld](https://news.google.com/rss/articles/CBMirgFBVV95cUxPanJhTUtDcjZhQzVrOGE4WTFUQ2Vxd0NucDRnS0MxMzJ1U0p4aVEzYWFhbDVXRnY3WVljVW5pVnZWQjV1MnI1WmNxUkNkbEdHRnpEamd6X3VDTlZOc0ZHUU93azBqeGZBMDZRUlIxSDFRSXRiRkZ4TGJiZlVGZ2dHM0FvaU9laHdneUszckw2Z1ExdmZsaHpNcTgtdkFyVTdPVDNYdnBLM2ZBQjZTZUE?oc=5)
+
+---
+
+### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+---
+
+### [Why One Mother Uses This Leave-In Conditioner ‘Religiously’ For Postpartum Hair Loss](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
+
+---
+
+### [Heart Disease Is 80% Preventable: Know Your Numbers - Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
+
+---
+
+### [Kidney function could help predict heart disease death](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
+
+---
+
+### [Hair loss isn't just cosmetic: This doctor thinks the Philippines is ready to lead in hair health - GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
+
+---
+
+### [Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
+
+---
 
 ### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
 
@@ -437,106 +537,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQS
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Egyptian Gazette](https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ViQkNuWU9YVmRmVnFYSjBGbHloVFZKalgxUko4aVFMZlY2TUJaUXkwWWlDRGV1LUpsdUlrQVZtVko5V1lfZGZQOE1IMDBoaHFEQVJlQ0dacmFIWW4xcjZzV1M5VnYwLVEtcVo1STI2RS1Pdmg4eWhJaTlhWmZaS05HY3cxbE9aUWhTc0xvdzU2ZFlOVGhHY09rMm9MeGxWVDg4S21jV3lSaFF6WkQyUmFuVk5raEFmTUE?oc=5)
-
----
-
-### [In One Test, Nine Chatbots’ Knee Arthritis Recommendations Were Mostly Accurate](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjJicUlEaEVqekdvUVlpUmI2MEk0SjRNQW9MSDF3clhfT0FmaTZkS2NxSWdNamxQVUdnQnZLdmJRcnh6YnQ2S2VqMzJqZzE4WFlhSXp5ekpXQm94SnNOUnhMMDloYThDMUdUQjJGeTZ2N3ZvVkY0U0hjeFVkTm5uNTNVWnAxLV9oNV90c2NyVmtCazVqRjJRT3BRR3VUQlRRZEZzbw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjJicUlEaEVqekdvUVlpUmI2MEk0SjRNQW9MSDF3clhfT0FmaTZkS2NxSWdNamxQVUdnQnZLdmJRcnh6YnQ2S2VqMzJqZzE4WFlhSXp5ekpXQm94SnNOUnhMMDloYThDMUdUQjJGeTZ2N3ZvVkY0U0hjeFVkTm5uNTNVWnAxLV9oNV90c2NyVmtCazVqRjJRT3BRR3VUQlRRZEZzbw?oc=5)
-
----
-
-### [Large Australian Trial Finds Diacerein Fails to Ease Knee Osteoarthritis Symptoms](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUxKdVNWMmJtNHNSVno1aGZSMXhuUzYxbzAtNTdnWDVLT01VWFlmQW1haW13VjlZcldmblRVQ09pemtHekR6WDgtNmtHblJMNVlFLU1waWxnbW51Nl83d3pxSElHVkRZUHE2cVdlNGllNGFWMGZ3Q3BUWHFlS2JVX2RrOHliVy1nRXZ0TjY1RmVnVFk3U19GN3AtZ2JveVhROTc0UkhsaVA0eWRx?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUxKdVNWMmJtNHNSVno1aGZSMXhuUzYxbzAtNTdnWDVLT01VWFlmQW1haW13VjlZcldmblRVQ09pemtHekR6WDgtNmtHblJMNVlFLU1waWxnbW51Nl83d3pxSElHVkRZUHE2cVdlNGllNGFWMGZ3Q3BUWHFlS2JVX2RrOHliVy1nRXZ0TjY1RmVnVFk3U19GN3AtZ2JveVhROTc0UkhsaVA0eWRx?oc=5)
-
----
-
-### [The Great American Heart Disease Paradox: What Are We Missing? - The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPRHRKVHpIQU1BTnRlQ25tYjNQODY0ejNBOEZjWl9mU1E4QUV4eGtKN3NFQ3BBVGdCTVgxRmQ3c2JSNkxnSWZQSGc3Sm1IS1BRMDl4d0VHMlpid0hFOTBkTGgweUNnQ3l4OFA3TERtQXpTSkNBSm96VlREZkRMeUstN2JXZDJoS3JRcXRuYlpzcUJ0WDZUdnRxeS1hVDBKQWpn?oc=5)
-
----
-
-### [Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
-
-<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Orange County Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5)
-
----
-
-### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
-2026-12-14 <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
-
-Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
----
-
-### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
----
-
-### [Transcatheter heart valve replacement saves 73-year-old man with severe heart disease.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
-
----
-
-### [Single-stage TKRs are comparable to two stage interventions in Tuberculous Arthritis: study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1RvSHVBTFBpSXlYYzV4SHJQR3M1bGpzNnRESHdJMEhYSnU1OVZFRTBmWjVjbjVzME5YeUlYTjh1OTZ0Q3pBUmxBQlpjSHlFTFQyZ2x3Y0g3YWhYSlhmdmNpNnQ0d3pJcHhtc1hGRnNVX0NjYngzN3ZrbGxlQW02SjM1a1IyOHN4ODBMNGVuTlFsUXBQd3hzTkZKYWMzYjZ2TTJ5ZzVGelFsY2NSMkZOaEgyRXpXMnNDZ1JMTXVlMHctdWF0R0NxRnVHWDJRamRWQjg4WWNuQVpoVGPSAeABQVVfeXFMUGNsUVR6dlVzdVJyNVRqX0N1M1hGQWlNZkNaNlp4c29ZWDJzdVdPRnpYTHNZRGJFRFFsMTFJSm51SUVjcGE5ZHdKVTJ2amlvV3Npcm1iUDMyZHVXUE1IbEg1V3o5Z2tZUHZDemwtUnk1aUZtbkVYTjRQTUtCcWxFRmdPdXBwNmlmQmxvWHpmZG9yTklWSW9nRU5TVTFnemc1WXRqbG9fZ1kzbGdvUGFld2hER3dmM2Fmd05RX3dfN1hIM0o4bUh5YzNPV2lvRnBWZk5sQjZPb2tNVWdBNDVYUlE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1RvSHVBTFBpSXlYYzV4SHJQR3M1bGpzNnRESHdJMEhYSnU1OVZFRTBmWjVjbjVzME5YeUlYTjh1OTZ0Q3pBUmxBQlpjSHlFTFQyZ2x3Y0g3YWhYSlhmdmNpNnQ0d3pJcHhtc1hGRnNVX0NjYngzN3ZrbGxlQW02SjM1a1IyOHN4ODBMNGVuTlFsUXBQd3hzTkZKYWMzYjZ2TTJ5ZzVGelFsY2NSMkZOaEgyRXpXMnNDZ1JMTXVlMHctdWF0R0NxRnVHWDJRamRWQjg4WWNuQVpoVGPSAeABQVVfeXFMUGNsUVR6dlVzdVJyNVRqX0N1M1hGQWlNZkNaNlp4c29ZWDJzdVdPRnpYTHNZRGJFRFFsMTFJSm51SUVjcGE5ZHdKVTJ2amlvV3Npcm1iUDMyZHVXUE1IbEg1V3o5Z2tZUHZDemwtUnk1aUZtbkVYTjRQTUtCcWxFRmdPdXBwNmlmQmxvWHpmZG9yTklWSW9nRU5TVTFnemc1WXRqbG9fZ1kzbGdvUGFld2hER3dmM2Fmd05RX3dfN1hIM0o4bUh5YzNPV2lvRnBWZk5sQjZPb2tNVWdBNDVYUlE?oc=5)
-
----
-
-### [UK's first in-depth study of farming with arthritis aims to improve farmers' quality of life - Farmers Guardian](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnh6LVdzNmljMjRvQ2M1OE16ZEJYRnI0bHZNd1lOdHBqeWdvS1JaU0d2WFhUNUlaTmNkeG85UWM3ZnpmUlVrX0JURXJCN0NsSk9yZGJzaVRmajcxNHUzcTlFYnpZeTZhNC1pYmRfR1oySm5UWDVuWjhFcGpGb091WEpPekQzdWc0NTducE94dzNVV3ZfcTl2cmY2OU5tTHZNUGJmcUJWSlRaSVdWbi1CY3ln?oc=5)
-
-2026-12-13 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Farmers Guardian](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnh6LVdzNmljMjRvQ2M1OE16ZEJYRnI0bHZNd1lOdHBqeWdvS1JaU0d2WFhUNUlaTmNkeG85UWM3ZnpmUlVrX0JURXJCN0NsSk9yZGJzaVRmajcxNHUzcTlFYnpZeTZhNC1pYmRfR1oySm5UWDVuWjhFcGpGb091WEpPekQzdWc0NTducE94dzNVV3ZfcTl2cmY2OU5tTHZNUGJmcUJWSlRaSVdWbi1CY3ln?oc=5)
-
----
-
-### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
 ---
 

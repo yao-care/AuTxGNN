@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # heart disease (coronary artery disease) News
@@ -31,6 +31,46 @@ This page brings together the latest health news about “heart disease” and l
 </div>
 
 ## Related News (50)
+
+### [Ischemic heart disease still top cause of death in PHL](https://news.google.com/rss/articles/CBMirgFBVV95cUxPanJhTUtDcjZhQzVrOGE4WTFUQ2Vxd0NucDRnS0MxMzJ1U0p4aVEzYWFhbDVXRnY3WVljVW5pVnZWQjV1MnI1WmNxUkNkbEdHRnpEamd6X3VDTlZOc0ZHUU93azBqeGZBMDZRUlIxSDFRSXRiRkZ4TGJiZlVGZ2dHM0FvaU9laHdneUszckw2Z1ExdmZsaHpNcTgtdkFyVTdPVDNYdnBLM2ZBQjZTZUE?oc=5)
+
+2026-12-23
+
+Source: [BusinessWorld](https://news.google.com/rss/articles/CBMirgFBVV95cUxPanJhTUtDcjZhQzVrOGE4WTFUQ2Vxd0NucDRnS0MxMzJ1U0p4aVEzYWFhbDVXRnY3WVljVW5pVnZWQjV1MnI1WmNxUkNkbEdHRnpEamd6X3VDTlZOc0ZHUU93azBqeGZBMDZRUlIxSDFRSXRiRkZ4TGJiZlVGZ2dHM0FvaU9laHdneUszckw2Z1ExdmZsaHpNcTgtdkFyVTdPVDNYdnBLM2ZBQjZTZUE?oc=5)
+
+---
+
+### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+---
+
+### [Heart Disease Is 80% Preventable: Know Your Numbers - Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
+
+2026-12-23
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
+
+---
+
+### [Kidney function could help predict heart disease death](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
+
+2026-12-23
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
+
+---
+
+### [Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
+
+2026-12-23
+
+Source: [The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
+
+---
 
 ### [NHS Must Act Earlier on Obesity to Prevent Heart Disease](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
 
@@ -389,46 +429,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR25vMW5GX1
 2026-12-08
 
 Source: [Get the Word Out](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0VORUNyTEtCWVA3aWJIUHdYdGdwMEg0a21ic3h0eTEwbzBVcndfb1dHenZqZG4tU2RzX0NESVRwc3JTRVRaNDA1TnNGdWoyVWxDVGxaN2JTZ1RDS2R1UVlvMHBKMjNtRjdpX1p0SVRmQ1ZUVjEzeVR6RzBXSmZBd1RzcVBnQzB3WGRuMjZqSkZ4NWhPMGRsbGdUWDhYUDhjZ0EzS1VZQ1I2SE5IRFFJdUZEYllzZUNlZmN2M21CSk9Nb3hPdjU5YWRPcnhmcWJwWXc?oc=5)
-
----
-
-### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
-2026-12-06
-
-Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
-
----
-
-### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
-2026-12-05
-
-Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
-
----
-
-### [How Targeted Medical Nanobots and Nanoparticles Could Clear Blocked Arteries Without Open Surgery](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
-
-2026-12-04
-
-Source: [Engineerine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHY5VFFCMEZjcEhLYlVCaTdHTUI0WFo2Q3NwZ2w0enRwdnBWU3otaHd6WTdPczRYaG12QVZ2LU1aTzByTjY4c0RvVGtoTHdDOWxsM2dSS3plX000X2tnQjNPbFhhbGcyZDJiall0eWZLbjg3Z0xLckNqS1FBbHdnYmtlU2xZbTJYcWRtcFotYw?oc=5)
-
----
-
-### [Q&A with Amanda Verma: When pregnancy and heart disease meet - WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
-
-2026-12-03
-
-Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
-
----
-
-### [Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
-
-2026-12-02
-
-Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
 
 ---
 

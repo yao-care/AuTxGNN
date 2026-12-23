@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Flecainide News
@@ -90,6 +90,32 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJVOXRfX1BCajlzSGxsdW0xR2R6TklkYWtKZmsyY08wVkFYc0JXZjRSdHVLNUhfTnZ5MzZ0bXhraXM1amt3elNvQ04xOHJWUHJ4LW5meFJockx6MzFHOVZ4SjRlTnZXd2tjazdKRUNCanhsQmxETVpEV2RnMVYzUXJydFhZU3RmRFFzUXE1SXRoMF9iZEdYckN6Wm5lQTdRZmFXT3gzT291WmJzZnc?oc=5)
+
+---
+
+### [Megan Burgess' life changed overnight after she began to feel sick in school. The 14-year-old had been sat in class at Rainhill High on October 13 when she began to feel nauseous.
+
+Teachers called Megan's mum, Emma Burgess, to come and collect her daughter and take her home, telling her the schoolgirl had had a 'funny turn'. But when the 42-year-old arrived at the school she found her daughter's legs were quite wobbly and she had to help her to the car.
+
+Things failed to improve when Megan got home, with her headache continuing to worsen so her concerned mum decided to take her to A&E. She continued: "I said, 'Go for a wee while I get the bags together.' And I turned my back as I was picking things up and when I turned back around she was on the living room floor." 
+
+Megan was taken to Whiston Hospital and underwent various tests, with doctors initially struggling to work out what was causing her symptoms. However, after ruling out a stroke and a number of other conditions, Megan was d](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
+
+---
+
+### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
 
 ---
 
@@ -520,26 +546,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
-
----
-
-### [This Bonkers 750cc Six-Cylinder 2-Stroke GP Replica Is Going Into Limited Production](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [RideApart.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWc5anZwdnV5a0dOWk5VNmhkNmM4SUoyNVNZSF9wQzNsS3VZQXdJdlZiWGJKX2swX1pMU2l2MEtMNURqUkJ5TnJuc0tqYkk1djIxaERSRzBuTXN1T21HMVVUcTVpS0h0dDRVaXdXZ0tDRHQ1TWNCMHAxZnNvdFM0RkhROVhqSzhxSVM3LVJrSzcyQ255Q1VoR1hwRQ?oc=5)
-
----
-
-### [The acceleration of a lightweight 2-stroke under 100kg is fresh and exhilarating: DT125 [Webike My Bike Pickup] - Webike Japan](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa1FnV25CMXJNYV91cWlWZ09NZGtOeDZOQ0pjM3FXVW1ZMS1yeUxJOTJEOExPcElwU2RRejBZb2JuYzBFQjE4M0Rob1pvcDRpZ3RhQzlrd0dxSmM4S1hJZ3Vma3BKcG1feDdQY3g0YW5JTThCZjE3a1ZGcExSMmJsM09iNXlqUWotdlRzZnZUd0FLSVpQWVpOWEVGUjRjemljZXdRdjRScDEzaEdOcWp6Sk11dEg4bU50V2hTZmgxaHdqN3Q2d0gwaFdxVlFzSW1iNDRreUdEamxzV0px?oc=5)
-
-2026-12-04 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Webike Japan](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa1FnV25CMXJNYV91cWlWZ09NZGtOeDZOQ0pjM3FXVW1ZMS1yeUxJOTJEOExPcElwU2RRejBZb2JuYzBFQjE4M0Rob1pvcDRpZ3RhQzlrd0dxSmM4S1hJZ3Vma3BKcG1feDdQY3g0YW5JTThCZjE3a1ZGcExSMmJsM09iNXlqUWotdlRzZnZUd0FLSVpQWVpOWEVGUjRjemljZXdRdjRScDEzaEdOcWp6Sk11dEg4bU50V2hTZmgxaHdqN3Q2d0gwaFdxVlFzSW1iNDRreUdEamxzV0px?oc=5)
 
 ---
 
