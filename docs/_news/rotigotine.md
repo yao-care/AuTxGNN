@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Rotigotine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 psychosis</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -324,6 +324,16 @@ Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpf
 
 ---
 
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
+
+---
+
 ### [Canberra GPs Gain ADHD Diagnosis Powers - Oz Arab Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE82LVNoN0d0X2hXQUswbHA4bk96SlBNalY5UE1KVmhHcGJqUkZHLXJaZ3JXRmFzOFNqbHR3OFN1X1pKVnNzcWZ6aS1tNjlaQnJGMnRIRG10MjA4THVqM29MNW9QYXV6djVSNGVOdVhn?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ADHD</span>
@@ -341,6 +351,16 @@ Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE82LVN
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmp0ZktzVlFGeDlNb2t3QjA3ai1rbmpDcVBzeEdzUnZIcEVhM25jU1JhYXR6cG9mR2h1R1U0Y3B0OVl1a3V0UnVyWjZzejJRSHBSaXExeW5YVF9Rd2JGdFZlMzdUWHdTcjJCS2JJMnJtclBoMlJuLWYtQ2JkQ0hBVFM5WUJBTHVKV09qVGNZSHJSWW8?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV20
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
-
----
-
-### [Man with schizophrenia took a loan of 4700 UAH and did not repay – creditors demanded 26 thousand hryvnias, and the court declared the contract invalid - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxQMkhFMUpxeDNZUjlNazlnTm1RQ2FNTkhJNXNtQkhEYi1mNEFDTC1kS1VQa3hwdGpvdElJVlltYWxuSEJNS2ZfWnpOV1dXTlhFNGx2T3ZpZkNvWDB0RTMxNFh6aFQ3VEhrSTN2WmZ3MWxsZjVZNW82UG56OUxVcmZUM0JGdnB6MlNCWXBCNGdmSWNBTEJiMkhScGZ5UFZYSFRnWGFaa1d3QkNtRkNKNS04R2M1ZVVxNWphX3BvTDhod3hrRkNRWDZhVEpidzFqMkJ0WUtpNkNsVWtmalZUbzExMkxLekQ0ZHpwa0M2SEY4WUVGV29FMlJfc1g2SDBNRjI4elJLdFE5c0w0N0tMZmNQaXJDWU9ON0lJ?oc=5)
-
----
-
-### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+---
 
 ### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
 

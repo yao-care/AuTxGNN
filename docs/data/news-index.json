@@ -1,7 +1,1167 @@
 {
-  "generated": "2026-12-22T23:16:43.258098+00:00",
-  "count": 1546,
+  "generated": "2026-12-23T06:11:05.993883+00:00",
+  "count": 1573,
   "news": [
+    {
+      "id": "97707380c0a3",
+      "title": "Cutter Gauthier pots a pair as Anaheim Ducks take down Vegas Golden Knights",
+      "published": "2026-12-23T05:43:10+00:00",
+      "sources": [
+        {
+          "name": "TSN",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmlFanBHakgwd1Zvc1N0Wnp5dERuNkFyLXIyRDlwZEpCZFJRZkFfUmJwTmxHZzh3RV9uR3kyd0F4UzhoSTAtdHVxSEZ6c2Vnbk9LeGZ0Ylk5dVZCRndlbDhZcFFJcWhzcW81QVNzeVdlU2F2MFFjV3ktMGNiT2YwcHB0Z1BJMl95bEtvUVVVTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f78edff52ab4",
+      "title": "Kerala High Court Asks State To Investigate, Trace Out Two Silver Pots That Went Missing From Chittoor... - Live Law",
+      "published": "2026-12-23T05:10:52+00:00",
+      "sources": [
+        {
+          "name": "Live Law",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlk0dWhfbjFNVEhmXzZVbFNNVHJRUjJtV1M1bllBczhiLUlhUktBZjhxMmVGd1BrOHJEQlR4TWJSVWpXOWk3N0pmakJrcENWRDltV0hib0dlWXlWN1RCT1NTS1U3ZDBrUzVqMjVIYWxnMVBFMzFjY3M1Q0VIendaS0RKdTVJNmxIRDBBeTMwRnF4bkZPRmkxaWUyX05qTTBOVF9QaFBzeV90YnVjemp6eWdqVUZvb3FNSFFiRmszONIBxAFBVV95cUxPMm8wZElxTmxmLW5oQm1yLU1Mb3V2U1o2MnNCSG92cEpWV2t3NXNWcWVBWVU1aUdXVnZJUmNzb3cxYkhoLVZXcmNVcGVQaHBnVnY1VEtLSzJFSmxJS2UwX2p0elpNVTU4UnZOUU5JZnZoeWx1Y2padDQ3R0JuTDRXdS0tQlhLaTk3cU4wcU9PSHdKcEp2ZVpLWEt5SmZtU2pPS2d0WkpjZy1jUFpKMTJ3VmZ3cF9KVFRXRF84aEFvTVZnaFBD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "silver",
+          "name": "Silver",
+          "slug": "silver",
+          "url": "/drugs/silver/"
+        },
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbec133da347",
+      "title": "Don’t Chase the Santa Claus Rally: These Two TSX Dividend Stocks Sidestep Year-End Volatility Traps",
+      "published": "2026-12-23T01:39:08+00:00",
+      "sources": [
+        {
+          "name": "NAI500",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc1NPdlVJWnRvZm9DZXdyY0U4cVpfZWs4Y3hYRlZuNUdTUTRfOFZ1VWxhek9ieXg3UXEzTWI2S0xxN0Y3bXNrdFVGUC1ZQy1LX3BRUVMyRF80SVZmUG03bTJjeHBtY1hIMzFrXzdkVFhqOFYwa0JWZjloTlB0T0Y2Z05udjBCeS1LWGlFYk5rYmVOalBLU01jMXJmdUhTcnpob2Uzb1pNRmhaQ1F4U3ZNWENHT3N5N0lpT2RQckN5blRsTzBLS3BHMmR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f165388d5341",
+      "title": "Snow traps nearly 100 cars in the San Bernardino Mountains - Toowoomba Chronicle",
+      "published": "2026-12-22T22:29:55+00:00",
+      "sources": [
+        {
+          "name": "Toowoomba Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWZkNlZiZm93U3o3X1ltUWt0a0RreTYyb2F2dThjTTJ3UEkwWFpKOGNPS2ZCVE1TYWM2WXRuNVF1akhJaS1NdHVzR3RSUUVtZG5WN0tjSkozaXp4OHdUWU5GMEVtYkVKczRRRXVfeVVIejBuTTFhRlRkVU9hV0FvVTh5UFFjeldiMlVrcktlX0E3Y2ZaZXhUVVJlTEVSaDBaZFlUTks0aHh3N2tudWszOUl6dkVzWEE5UVZpUC0zbHpMX1VoVzRQNmxJbkJ5ZlI5WEJKZGk3NA?oc=5"
+        },
+        {
+          "name": "The Cairns Post",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmxFbGNLanZLdDVzQnlsd1ZWYVVvd2YtelkyOXZJQmhRbnJncno0LUgtTDJ5el9xODZPVFZ4VDM5RXN5MVpkVVh1aDNmbW5XZXFjZEpFbkNVbDZOdDBOdVQ1WjUtTWFVWHJmX05FLXlvUDBlS0VXRFhVNWRLcE1UZkVCQzRkeEQ1bnRIMGVRcjVEMXlza2QzbGNjUnpQSC1zU1dxUDlkQUVLWW1YR1J5MjgxY1c5TFFXNGlDcDhvUjFEX2s5SURyTzRYTmY4U01VRkpRcg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "827e06dbd1cd",
+      "title": "Nanopore Flongle amplicon sequencing for allelic phasing of GAA variants associated with Pompe disease",
+      "published": "2026-12-22T20:19:00+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46505733a315",
+      "title": "Sundarbans forest officials recover 1,000 feet of active snare traps - The daily morning glory",
+      "published": "2026-12-22T20:11:37+00:00",
+      "sources": [
+        {
+          "name": "The daily morning glory",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2UwTWNNbTRhUmZST0lUUkh4SnozZzBGWnM1UDZHbS1hWkM3NFZPU0plZnJSRUVTMDh4bTBySkZlNXJmSy00WHFsa2lRVHBhbE9hOTBFeF80Y3NSRjR4VDBwM29VdzNIVmVDNTZhYjZSOUZPQlpfeXRvVGpyRXprZXlQU2ZOYm5ZaUFsckNaSkJLVS1UVS1TLTlxVm1GeUFqTEhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90dd209c4ead",
+      "title": "A constitutional Catch-22 traps two brothers in a legal battle to protect their family legacy - Pacific Legal Foundation",
+      "published": "2026-12-22T18:43:45+00:00",
+      "sources": [
+        {
+          "name": "Pacific Legal Foundation",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVQMDlRTjk5YXdvRXMyak9pNGgydzdNYlRpTHZIWVJlSmVBUElTMFJmN09qd0YtRWtROTVrR1pwODQ1Znp0X3RrZjE2TGtWYWtjSVh3OWdwSHpjUXN2RTNPVXhDQW5jaFNIbm1Jd2FqSnVMLXBpMGlQQTZ5QlhkMkI2ZVZzRHlpVmQ1QzlJVG1iNEFmRjRjZm9pZ3dIMDg1T3hTOGdoR05fYTJPZlFVbk9NaExJSmlEUG1J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70bfaeed320f",
+      "title": "Pompe Disease Clinical Trial Pipeline Analysis: 15+ Key",
+      "published": "2026-12-22T16:32:06+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb08zMEtJUXhUMlIxek9qNVRJeExHUVRCVlhIMkNYOXBsUUlQeG9yeHBfUEU4ZU93dHpSOENwVzIxc2cyLUpVVDFYZ0txNVk4Q1JWUExBOUJ5YjJxT1FJTHlPNGxSTDVmSjhtbFk3ZXVSM0RBdmlDRHFkbVBjS1FXa281V2ZvUlZ3TEpFNzI3LV9UTTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c433aff6db39",
+      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Columbus Dispatch",
+      "published": "2026-12-22T14:39:21+00:00",
+      "sources": [
+        {
+          "name": "The Columbus Dispatch",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmJvY2RXWHcyeGtzOWhkSk03a3MzMmhkTk82amM1RnhYNGZvRFUtbnR4a1o4QTUwUVFjU010T01RSUtHU2VMSzFRVFpVaTVNOWl0dEpzY3RBWGxmMjhROVN1Z1hvZWlRb2NsMWlST0FkQ0VfVXJubXVGblRoZ1hLeGl3b3pGeUktMDFrMEl5aXp3ZmpHWTlZcURjRlFySmNtS3pYSy0zVHRNa3dzQXl3N3ZLMFYyWWgtUjk1LTdGaTFkblBscXJYNUJwMXRGRWwzaHJR?oc=5"
+        },
+        {
+          "name": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVBXOVJpRTB4VDZlMXpmd3BkbkxyeG52SFIzemtVZG11dlBGNnRMeXNRS2M0VHE4dm5NbXpZZ054YkFJbE1WUEVUOWlQZzF0c0tLemRHQ1lyTm9HZnFTTDlNNjZnYU02b1ZkZkdtaWpoak1FUEExYTdhVmNMZ05ueUhwNVp5b1prelBVblNoMGpOZTAxem8xbUZQdTBhR3h0RklVQmJWQW9ja1kteUJDU0RWWl9PYXBCT2djN3FUNl9sX2xoT0g1U05qeV9QYmc?oc=5"
+        },
+        {
+          "name": "Bergen Record",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fd727064296",
+      "title": "A North Carolina fisherman turned crab traps into Christmas decorations",
+      "published": "2026-12-22T14:31:02+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3JMTmthQmY4dEgxN1o5SnJVZmM0Znl3aGtGclFkejNST0ZYSlJiQXgwYWFzNUNRV3F1WGtlZFh2bzdNSWk3bkFoOE5fTHBSYjUtUjV2SzNuSVJHWVlZR1N0YUxhenRURlVfVXAwWFZNR2prY3JPZGlPS2dfd25JaTc1cVFWVGlrQ0FMdHo3MXFacXBGdzItVENiT2VmeDd2OW1RWkFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a201dfee50ae",
+      "title": "‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL",
+      "published": "2026-12-22T14:04:15+00:00",
+      "sources": [
+        {
+          "name": "ARTS ATL",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e701bc5b9eaf",
+      "title": "Insect Traps In Colorado Accidentally Caught A New Mammal",
+      "published": "2026-12-22T13:30:57+00:00",
+      "sources": [
+        {
+          "name": "StudyFinds",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbmVOb1VidkN2Tmx5aWh5QW5TNHNaLWNSLUNoVWtoVmRpcVR6QUxtY0Y5cThZMVM0eU5iNEZvVHJNTkJUTXNVNDF0a19YUE1NY2JNcU00TVpIaGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "192453e207a0",
+      "title": "MGUS on Your Blood Test: 3 Questions to Ask Your Doctor",
+      "published": "2026-12-22T13:00:15+00:00",
+      "sources": [
+        {
+          "name": "YouTube",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monoclonal gammopathy",
+          "keyword": "MGUS",
+          "related_drugs": [
+            {
+              "slug": "amoxicillin",
+              "name": "Amoxicillin",
+              "url": "/drugs/amoxicillin/"
+            },
+            {
+              "slug": "azithromycin",
+              "name": "Azithromycin",
+              "url": "/drugs/azithromycin/"
+            },
+            {
+              "slug": "cefuroxime",
+              "name": "Cefuroxime",
+              "url": "/drugs/cefuroxime/"
+            },
+            {
+              "slug": "ciprofloxacin",
+              "name": "Ciprofloxacin",
+              "url": "/drugs/ciprofloxacin/"
+            },
+            {
+              "slug": "norfloxacin",
+              "name": "Norfloxacin",
+              "url": "/drugs/norfloxacin/"
+            },
+            {
+              "slug": "ofloxacin",
+              "name": "Ofloxacin",
+              "url": "/drugs/ofloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5c4fea30983",
+      "title": "Guest died of carbon monoxide poisoning after hotelier instructed chimney pots be covered - The Caterer",
+      "published": "2026-12-22T12:02:36+00:00",
+      "sources": [
+        {
+          "name": "The Caterer",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc979a82cdc3",
+      "title": "MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed",
+      "published": "2026-12-22T11:38:21+00:00",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "persistent fetal circulation syndrome",
+          "keyword": "PPHN",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            },
+            {
+              "slug": "cetrorelix",
+              "name": "Cetrorelix",
+              "url": "/drugs/cetrorelix/"
+            },
+            {
+              "slug": "ganirelix",
+              "name": "Ganirelix",
+              "url": "/drugs/ganirelix/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5a0280f3dd9",
+      "title": "Culina & Aldi support children’s breakfast clubs with donation of 10,000 porridge pots - Packaging News",
+      "published": "2026-12-22T11:05:05+00:00",
+      "sources": [
+        {
+          "name": "Packaging News",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d93b63775b71",
+      "title": "Hotel guest died after chimney pots covered with plastic bags",
+      "published": "2026-12-22T09:39:09+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5"
+        },
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1bUtNd3h5bUVrczRpa2xRaWc1LUN0MlJpWFZYbC1SRTlnZG5WcjV6c0JlaVo1TXFPWnlMUWpCb0dBZmpuLXRtbnJUdktwWmNqS2lxUU1sNW5vei1PcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c01078e55768",
+      "title": "Camera traps document the first known white giant panda to survive into adulthood",
+      "published": "2026-12-22T07:59:26+00:00",
+      "sources": [
+        {
+          "name": "PTTL.gr",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oTFRURk1acFJlbE1ablBJdU43VHUxSWxiX0V6eXB3NDdkUUdpU2ZWTUFMOU1VTk5JcnZuZWR6Y0xkcWtPS1h4a0VJbVJoajRibmVFN0NuR1ktWHdBVW9XZTFhTkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c817696512a1",
+      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
+      "published": "2026-12-22T00:46:26+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "macitentan",
+          "name": "Macitentan",
+          "slug": "macitentan",
+          "url": "/drugs/macitentan/"
+        },
+        {
+          "type": "drug",
+          "keyword": "tadalafil",
+          "name": "Tadalafil",
+          "slug": "tadalafil",
+          "url": "/drugs/tadalafil/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "chronic obstructive pulmonary disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea310bb21390",
+      "title": "A new exhibit at the Atlanta History Center pairs SCAD student designs with historical fashion - Atlanta Magazine",
+      "published": "2026-12-21T19:07:47+00:00",
+      "sources": [
+        {
+          "name": "Atlanta Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4a8dd296db7",
+      "title": "Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression",
+      "published": "2026-12-21T18:31:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ljRkVUYnd4UjJzUEw2TVcxS01PRXJtWXRSMV9MMzlnQVM1SmtyazZkZ0h4SjQzai1IYjJRU3VWb21kSFdMdFZTNEN5c0lycVB6dFJCaG1KRWhKWlJxVHZ2aE9jYTU0b0ZxZE9LRThLWGVpeDk4ZEFEZkVLUGZ4WFM2STFkVUI3U2tLOTNULTBlQm5KWVZqbHk2b0NKSUNqYVZxdHcwbWoxNjhBWDNINi02aXpHSmdkdXhnTXp1c3ljUW1QNy14N2IyMEE2RGVac2d3WkJQQUxnaHMxRlN4aXRSTmU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "hydroxychloroquine",
+          "name": "Hydroxychloroquine",
+          "slug": "hydroxychloroquine",
+          "url": "/drugs/hydroxychloroquine/"
+        }
+      ]
+    },
+    {
+      "id": "c59b84fc36c1",
+      "title": "FDA Expands Pombiliti + Opfolda to Adolescents With Late-Onset Pompe Disease - Neurology Advisor",
+      "published": "2026-12-21T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Neurology Advisor",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67f8411b72ea",
+      "title": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T01:01:47+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "372e642cfeef",
+      "title": "Children with NAXD deficiency survived after vitamin B3",
+      "published": "2026-12-19T11:37:50+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUk5Q0hCbmFIakFQRFY2Xzl1VWVtMk9FNW5kbzZzRHkwMDlGU1ZMYy1kSnA3Y0pXMUlwb1lUM3pRcl90X1ZfNk45VmdvQ01FaVY1cksyMktkWnN2cGdwWW9zamlGNTl3U2N0TGZrUHlnWGt0VFBWUDI4VUFUaWZ3WVR4SDR2TWtCb1BUaUNTZmttMDd6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nad(p)hx dehydratase deficiency",
+          "keyword": "NAXD deficiency",
+          "related_drugs": [
+            {
+              "slug": "phylloquinone",
+              "name": "Phylloquinone",
+              "url": "/drugs/phylloquinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c0884a99651",
+      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
+      "published": "2026-12-18T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9757b493ac7",
+      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+      "published": "2026-12-18T11:20:57+00:00",
+      "sources": [
+        {
+          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49ed1437c523",
+      "title": "FDA expands approval of late-onset Pompe therapy to ages 12 and older - Pompe Disease News",
+      "published": "2026-12-17T17:57:36+00:00",
+      "sources": [
+        {
+          "name": "Pompe Disease News",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe disease",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a997e1fb4a7f",
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
+      "published": "2026-12-17T16:49:33+00:00",
+      "sources": [
+        {
+          "name": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1b43ba3a661",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "benzatropine",
+              "name": "Benzatropine",
+              "url": "/drugs/benzatropine/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44797fbf0771",
+      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
+      "published": "2026-12-17T08:23:25+00:00",
+      "sources": [
+        {
+          "name": "JoBlo",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "ziprasidone",
+              "name": "Ziprasidone",
+              "url": "/drugs/ziprasidone/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5a3bff701a8",
+      "title": "Single Case Reports RMO Treatment for Isolated CNS Richter Transformation",
+      "published": "2026-12-17T06:11:24+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2dMNGZacUJVUTU1VVNkVEsyRkQxWlo3MUJLeEZyMDc2UUlBRkxlc2FYRkhsZlRhcGNETElyNjJHX1ota2tVZGdSS0RwWFR1UnVGN1E0RTctUlVEbzU3aHdYRXVubWxkeWdRLUo0c1o5VmNrc2wtOWdsZm5pSkU3cGVhY3p2Y3Utb0lkaVh2cVhQa09PMUpPeWVLNHJQV2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "richter syndrome",
+          "keyword": "Richter transformation",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c64e2ef7acb8",
+      "title": "Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern",
+      "published": "2026-12-16T06:16:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monosomy x",
+          "keyword": "Turner syndrome",
+          "related_drugs": [
+            {
+              "slug": "mecasermin",
+              "name": "Mecasermin",
+              "url": "/drugs/mecasermin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c1f7570dc3a7",
       "title": "Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine",
@@ -3284,48 +4444,6 @@
       ]
     },
     {
-      "id": "f9757b493ac7",
-      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
-      "published": "2026-12-18T11:20:57+00:00",
-      "sources": [
-        {
-          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "22a64511e85b",
       "title": "CSL licenses UWA peptides to tackle deadly 'big heart disease",
       "published": "2026-12-18T10:43:00+00:00",
@@ -5893,31 +7011,6 @@
       ]
     },
     {
-      "id": "372e642cfeef",
-      "title": "Children with NAXD deficiency survived after vitamin B3",
-      "published": "2026-12-19T11:37:50+00:00",
-      "sources": [
-        {
-          "name": "Denkstrom",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUk5Q0hCbmFIakFQRFY2Xzl1VWVtMk9FNW5kbzZzRHkwMDlGU1ZMYy1kSnA3Y0pXMUlwb1lUM3pRcl90X1ZfNk45VmdvQ01FaVY1cksyMktkWnN2cGdwWW9zamlGNTl3U2N0TGZrUHlnWGt0VFBWUDI4VUFUaWZ3WVR4SDR2TWtCb1BUaUNTZmttMDd6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nad(p)hx dehydratase deficiency",
-          "keyword": "NAXD deficiency",
-          "related_drugs": [
-            {
-              "slug": "phylloquinone",
-              "name": "Phylloquinone",
-              "url": "/drugs/phylloquinone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "62547f204dbb",
       "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
       "published": "2026-12-19T10:22:10+00:00",
@@ -6171,25 +7264,6 @@
               "url": "/drugs/pralatrexate/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "d5a3bff701a8",
-      "title": "Single Case Reports RMO Treatment for Isolated CNS Richter Transformation",
-      "published": "2026-12-17T06:11:24+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2dMNGZacUJVUTU1VVNkVEsyRkQxWlo3MUJLeEZyMDc2UUlBRkxlc2FYRkhsZlRhcGNETElyNjJHX1ota2tVZGdSS0RwWFR1UnVGN1E0RTctUlVEbzU3aHdYRXVubWxkeWdRLUo0c1o5VmNrc2wtOWdsZm5pSkU3cGVhY3p2Y3Utb0lkaVh2cVhQa09PMUpPeWVLNHJQV2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "richter syndrome",
-          "keyword": "Richter transformation",
-          "related_drugs": []
         }
       ]
     },
@@ -12494,96 +13568,6 @@
       ]
     },
     {
-      "id": "4c0884a99651",
-      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
-      "published": "2026-12-18T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4c0be46672d9",
       "title": "97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD",
       "published": "2026-12-18T13:15:00+00:00",
@@ -13134,96 +14118,6 @@
           "name": "Eltrombopag",
           "slug": "eltrombopag",
           "url": "/drugs/eltrombopag/"
-        }
-      ]
-    },
-    {
-      "id": "44797fbf0771",
-      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
-      "published": "2026-12-17T08:23:25+00:00",
-      "sources": [
-        {
-          "name": "JoBlo",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "ziprasidone",
-              "name": "Ziprasidone",
-              "url": "/drugs/ziprasidone/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
         }
       ]
     },

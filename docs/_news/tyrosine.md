@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (38)
+
+### [Cutter Gauthier pots a pair as Anaheim Ducks take down Vegas Golden Knights](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmlFanBHakgwd1Zvc1N0Wnp5dERuNkFyLXIyRDlwZEpCZFJRZkFfUmJwTmxHZzh3RV9uR3kyd0F4UzhoSTAtdHVxSEZ6c2Vnbk9LeGZ0Ylk5dVZCRndlbDhZcFFJcWhzcW81QVNzeVdlU2F2MFFjV3ktMGNiT2YwcHB0Z1BJMl95bEtvUVVVTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [TSN](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmlFanBHakgwd1Zvc1N0Wnp5dERuNkFyLXIyRDlwZEpCZFJRZkFfUmJwTmxHZzh3RV9uR3kyd0F4UzhoSTAtdHVxSEZ6c2Vnbk9LeGZ0Ylk5dVZCRndlbDhZcFFJcWhzcW81QVNzeVdlU2F2MFFjV3ktMGNiT2YwcHB0Z1BJMl95bEtvUVVVTQ?oc=5)
+
+---
+
+### [Kerala High Court Asks State To Investigate, Trace Out Two Silver Pots That Went Missing From Chittoor... - Live Law](https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlk0dWhfbjFNVEhmXzZVbFNNVHJRUjJtV1M1bllBczhiLUlhUktBZjhxMmVGd1BrOHJEQlR4TWJSVWpXOWk3N0pmakJrcENWRDltV0hib0dlWXlWN1RCT1NTS1U3ZDBrUzVqMjVIYWxnMVBFMzFjY3M1Q0VIendaS0RKdTVJNmxIRDBBeTMwRnF4bkZPRmkxaWUyX05qTTBOVF9QaFBzeV90YnVjemp6eWdqVUZvb3FNSFFiRmszONIBxAFBVV95cUxPMm8wZElxTmxmLW5oQm1yLU1Mb3V2U1o2MnNCSG92cEpWV2t3NXNWcWVBWVU1aUdXVnZJUmNzb3cxYkhoLVZXcmNVcGVQaHBnVnY1VEtLSzJFSmxJS2UwX2p0elpNVTU4UnZOUU5JZnZoeWx1Y2padDQ3R0JuTDRXdS0tQlhLaTk3cU4wcU9PSHdKcEp2ZVpLWEt5SmZtU2pPS2d0WkpjZy1jUFpKMTJ3VmZ3cF9KVFRXRF84aEFvTVZnaFBD?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Live Law](https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlk0dWhfbjFNVEhmXzZVbFNNVHJRUjJtV1M1bllBczhiLUlhUktBZjhxMmVGd1BrOHJEQlR4TWJSVWpXOWk3N0pmakJrcENWRDltV0hib0dlWXlWN1RCT1NTS1U3ZDBrUzVqMjVIYWxnMVBFMzFjY3M1Q0VIendaS0RKdTVJNmxIRDBBeTMwRnF4bkZPRmkxaWUyX05qTTBOVF9QaFBzeV90YnVjemp6eWdqVUZvb3FNSFFiRmszONIBxAFBVV95cUxPMm8wZElxTmxmLW5oQm1yLU1Mb3V2U1o2MnNCSG92cEpWV2t3NXNWcWVBWVU1aUdXVnZJUmNzb3cxYkhoLVZXcmNVcGVQaHBnVnY1VEtLSzJFSmxJS2UwX2p0elpNVTU4UnZOUU5JZnZoeWx1Y2padDQ3R0JuTDRXdS0tQlhLaTk3cU4wcU9PSHdKcEp2ZVpLWEt5SmZtU2pPS2d0WkpjZy1jUFpKMTJ3VmZ3cF9KVFRXRF84aEFvTVZnaFBD?oc=5)
+
+---
+
+### [RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Columbus Dispatch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmJvY2RXWHcyeGtzOWhkSk03a3MzMmhkTk82amM1RnhYNGZvRFUtbnR4a1o4QTUwUVFjU010T01RSUtHU2VMSzFRVFpVaTVNOWl0dEpzY3RBWGxmMjhROVN1Z1hvZWlRb2NsMWlST0FkQ0VfVXJubXVGblRoZ1hLeGl3b3pGeUktMDFrMEl5aXp3ZmpHWTlZcURjRlFySmNtS3pYSy0zVHRNa3dzQXl3N3ZLMFYyWWgtUjk1LTdGaTFkblBscXJYNUJwMXRGRWwzaHJR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Columbus Dispatch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmJvY2RXWHcyeGtzOWhkSk03a3MzMmhkTk82amM1RnhYNGZvRFUtbnR4a1o4QTUwUVFjU010T01RSUtHU2VMSzFRVFpVaTVNOWl0dEpzY3RBWGxmMjhROVN1Z1hvZWlRb2NsMWlST0FkQ0VfVXJubXVGblRoZ1hLeGl3b3pGeUktMDFrMEl5aXp3ZmpHWTlZcURjRlFySmNtS3pYSy0zVHRNa3dzQXl3N3ZLMFYyWWgtUjk1LTdGaTFkblBscXJYNUJwMXRGRWwzaHJR?oc=5) · [Detroit Free Press](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVBXOVJpRTB4VDZlMXpmd3BkbkxyeG52SFIzemtVZG11dlBGNnRMeXNRS2M0VHE4dm5NbXpZZ054YkFJbE1WUEVUOWlQZzF0c0tLemRHQ1lyTm9HZnFTTDlNNjZnYU02b1ZkZkdtaWpoak1FUEExYTdhVmNMZ05ueUhwNVp5b1prelBVblNoMGpOZTAxem8xbUZQdTBhR3h0RklVQmJWQW9ja1kteUJDU0RWWl9PYXBCT2djN3FUNl9sX2xoT0g1U05qeV9QYmc?oc=5) · [Bergen Record](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5)
+
+---
+
+### [Guest died of carbon monoxide poisoning after hotelier instructed chimney pots be covered - The Caterer](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Caterer](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5)
+
+---
+
+### [Culina & Aldi support children’s breakfast clubs with donation of 10,000 porridge pots - Packaging News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Packaging News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5)
+
+---
+
+### [Hotel guest died after chimney pots covered with plastic bags](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1bUtNd3h5bUVrczRpa2xRaWc1LUN0MlJpWFZYbC1SRTlnZG5WcjV6c0JlaVo1TXFPWnlMUWpCb0dBZmpuLXRtbnJUdktwWmNqS2lxUU1sNW5vei1PcFE?oc=5)
+
+---
 
 ### [Valsalva Responses Point to a POTS Subgroup With Greater Neurovascular Transduction](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmlUcWM3YnB3M2hxbGpyX2xvTDd2STZvN05mQ0ZQZ0JsaTdZdkIyZFpGR2h2eklCUnJDd2NsTkYzNXgyNXF4SjhxWEZBSFgyN0RTUmZCa00yOURFaF9ZaWdjcEZIeG5qRU5zNURiWk5PRlBsdnV6R092b0hxNTZRNjROVmoyTVVoRndGRWhPbUNVUmJ0TE5NNHc4UEg2SmtzcGRMemFJWmswOEl3?oc=5)
 
