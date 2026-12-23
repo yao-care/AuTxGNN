@@ -37,6 +37,12 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 ## Aluminium: Known uses and market status in Australia
 {: .text-alpha }
 
+<!-- review:begin au-moiety-20261223-aluminium-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (aluminium itself). The registration table below also lists products of its salts (aluminium acetate), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end au-moiety-20261223-aluminium-1 -->
+
 ## Summary
 The TxGNN model has no candidate with a score of 0.99 or higher for Aluminium, so there is currently no new predicted indication. No recorded uses are listed for this drug, so each group below is empty.
 
@@ -91,6 +97,18 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 - **Neurological signal:** An epidemiological study examined dementia mortality in gastroduodenal ulcer patients with high aluminium-antacid intake. This is a safety signal, not proof of harm.
 
 No drug interactions were identified in the data compiled for this report. Please refer to the TGA-approved Product Information (PI) for full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-23 | ## Aluminium: Known uses and market status in Australia | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 
