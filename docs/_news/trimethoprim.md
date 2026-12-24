@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trimethoprim. 1 predicted indications."
 permalink: /news/trimethoprim/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Trimethoprim News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Trimethoprim?">
-<strong>Trimethoprim</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Trimethoprim</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Trimethoprim with the latest
 <p><a href="{{ '/drugs/trimethoprim/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Man treated for ear infection after recent hospital visit, Apopka FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
+
+---
+
+### [Woman with ear infection refuses antibiotics near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbms0eUVtRmxnLWxjRmlaSU9wZkVRX1g2ZWlGa2tNaFJxYWc3R1VXTzdqYVh6RDdEZU9MVGVNVnpSY1AtdnV1dUFialBjTlFYODVMVXVlaWF0MGIzUktKZDVmTnFscl94RktiNmdjUUZuVWd2LXJMcjJTU0IwaEVkdHN0WUVwbGE5b0FwUlJ1U2RGenRLaU1GNlRPbnh0UlRxNEljZktscGprRFd2aVZhWXhNOC1kN25JOWlIOXZaUTVVT2RtczlLWWZQLU5XZ1UzU1BBag?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbms0eUVtRmxnLWxjRmlaSU9wZkVRX1g2ZWlGa2tNaFJxYWc3R1VXTzdqYVh6RDdEZU9MVGVNVnpSY1AtdnV1dUFialBjTlFYODVMVXVlaWF0MGIzUktKZDVmTnFscl94RktiNmdjUUZuVWd2LXJMcjJTU0IwaEVkdHN0WUVwbGE5b0FwUlJ1U2RGenRLaU1GNlRPbnh0UlRxNEljZktscGprRFd2aVZhWXhNOC1kN25JOWlIOXZaUTVVT2RtczlLWWZQLU5XZ1UzU1BBag?oc=5)
+
+---
+
+### [Infant with ear infection and fever taken to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1c5RElWLWNQbThkQWhWQ19hZDFER3NRNXlqZThXZGFKSTVRbVYyTUtxbFFlVFA3SHI0MTJyMGZxdTkybzE2blBIUkNXSS1fU2kxNS16d1JRSXo1UHJsLXVkc1E2Y3YxMU5CRlhoR0RDNDBSYlNEQzUxa0JzRzBBSEZmSWg5Y29neEhfMTlBcHpWNm1fZC1GT05HR3dmQWk5S2JVV19SWkJnLUMwb19OTDZOUUVZR0luS2VjOWZ5XzhYWG95anE2MWtn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1c5RElWLWNQbThkQWhWQ19hZDFER3NRNXlqZThXZGFKSTVRbVYyTUtxbFFlVFA3SHI0MTJyMGZxdTkybzE2blBIUkNXSS1fU2kxNS16d1JRSXo1UHJsLXVkc1E2Y3YxMU5CRlhoR0RDNDBSYlNEQzUxa0JzRzBBSEZmSWg5Y29neEhfMTlBcHpWNm1fZC1GT05HR3dmQWk5S2JVV19SWkJnLUMwb19OTDZOUUVZR0luS2VjOWZ5XzhYWG95anE2MWtn?oc=5)
+
+---
+
+### [101-year-old man with malaise and ear infection, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONG5XQzAzNFl6LTNPRk5nTExEMnczZE9DUllHOV9YUGtqOUFGLWRlak4zUmdsZjY3VUNDMlpkTUF1NEExcDJoUXFZQzJUZ2JtMlFtblNjQ2FWbnFmN2VtQkpxSVVSNk0xMVZmRGFVVnFsbkt4cHMyQlFoR1p1MkpicHNZYnZFVUpQQktwVVV4eU8zVVZrZFFjMGtJTTZ3RXg5YzJ4a281WXFrSUxJYnVGZXNVc0NyOXZJRW5NVFVUeUNFUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONG5XQzAzNFl6LTNPRk5nTExEMnczZE9DUllHOV9YUGtqOUFGLWRlak4zUmdsZjY3VUNDMlpkTUF1NEExcDJoUXFZQzJUZ2JtMlFtblNjQ2FWbnFmN2VtQkpxSVVSNk0xMVZmRGFVVnFsbkt4cHMyQlFoR1p1MkpicHNZYnZFVUpQQktwVVV4eU8zVVZrZFFjMGtJTTZ3RXg5YzJ4a281WXFrSUxJYnVGZXNVc0NyOXZJRW5NVFVUeUNFUQ?oc=5)
+
+---
 
 ### [Urinary Tract Infection Therapeutics Market Size & Share, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxPanN4R3RfQWtJXzc2SUhQVnJUbGY5YlVvNUtUaHpmc2tLX002X1VNUEpXZ3lfcGNBejJqdlA3ZkxRQXEyRHBoakNnLXYyVGhmcXcwT29RMU5rTGdxbHhWOEZiTDA5ZU5YR2duLTNhTE1nNlozVGZ3ZElIZkVWcnhNVHIxMA?oc=5)
 

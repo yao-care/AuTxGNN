@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
 
 ### [Navigating the Holidays with ADHD: Six Expert Tips for a Less Stressful Season - The Manila Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUQ2LU1ZMnNJWmpuTldhTjJKcVlMM2JIcGRVNnlGek5IMTlQWlA3VTBRazl4a1VYaWMydzVJRnRWbHZGQjdHYU05Z1hmV0NKblVKYWZycUNoV0JJQ1B5MUhVRWpBVGFOR1p2QVBYdTBNanZJeG1TVjVLdUVQQmlUNFkxV3dMVnpmVXcxdDJUVl9DOURNOGh0VHhOc3FEN0ZGWEd2a0RERGNiQUUzQTJMTjM1TmM3Q0FlXzBDclNGMzhLbWk3SzQ1ZlN1aHUzUkFWTjAwYTF5Qnl3anBLdkZuazBlN1lCQdIB6wFBVV95cUxNaHJISzVSMFQyU2k1VVRtcU9JT3NUNGV6dU9Ca1J2djVwYmlvWUhac2d5X2RHU1RKUVZLemxBYnhvN3pOeXBFVWNhT1l6SUhkT1MzRHphaU1CRWlJTTRBOWZudDNxZ1dkZFpqY3BtUnJRWi1UVGtCZVVaVXcyNHoyLUVCd01rVTdVTENHeW5aNjN2d0N3UXdlSTExaXVsQ3RFLU1JQzZkcURsdV9xdC1ZRl95c3JCQjdmZU95WGw5VTFkVmstYTY3S1NQTkgydUtEWjg2ZU9HNHY0SmJ2Q2dvOTUyLVlPY3oxU1FB?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJ
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zR05HV205RktOenBOeVN0S19mRHp5QkdQajZpdXJBUWxEaTRMY3U5R1YySHF0aThFM2I5SFFEZjVUWnA5d2NnSlZvNVhlT0VuVjdHMVB5RHNnYndqZHlBbnFuZy02LXlo?oc=5)
-
----
-
-### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
 
 ---
 
