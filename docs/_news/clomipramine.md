@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clomipramine News
@@ -272,6 +272,16 @@ Source: [WBUR](https://news.google.com/rss/articles/CBMib0FVX3lxTE9nc3ZUVFVfYWpf
 
 ---
 
+### [Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5)
+
+---
+
 ### [Canberra GPs Gain ADHD Diagnosis Powers - Oz Arab Media](https://news.google.com/rss/articles/CBMibkFVX3lxTE82LVNoN0d0X2hXQUswbHA4bk96SlBNalY5UE1KVmhHcGJqUkZHLXJaZ3JXRmFzOFNqbHR3OFN1X1pKVnNzcWZ6aS1tNjlaQnJGMnRIRG10MjA4THVqM29MNW9QYXV6djVSNGVOdVhn?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOS
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
 
 ---
 

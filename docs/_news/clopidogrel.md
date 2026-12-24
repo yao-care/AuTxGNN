@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clopidogrel News
@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+---
+
+### [South Korea Sees 15% More Knee Osteoarthritis Patients in Spring](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5)
+
+---
+
+### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+---
+
+### [Osteoarthritis: Why Exercise May Be the Best First Step](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5)
+
+---
 
 ### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
 
@@ -498,46 +538,6 @@ Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRP
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
-
----
-
-### [5-year-old arthritis patient to be honored at Jingle Bell Run - News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [News Channel 5 Nashville](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmFPdmZLMDl4VV95LUk5WnVVMVZweS01UEd0SmlCQUdXRTV1aklscUd3X0NWbV94LUk1ampROXM5UnpsakdBMFQzcDVfTThsMmh6cl9PMm1zTmVOejUyNjRRQ0trNUFIWWRSMTBJdlJLTE13SWdjSU00c0dyQkpsaWFoS0NfNFJPcjRIQmFYRUZyUHJ4QnBXaHY4X2ZxYTJsUThoQkZMR2VTZ1B1TWRkc1Jkb2plMy1YOHdESVQtXy1LajJWR0VXUkxvVkhmenc?oc=5)
-
----
-
-### [New thumb joint implant offers relief from painful thumb arthritis](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WKYC](https://news.google.com/rss/articles/CBMixgJBVV95cUxPYmxjdnNCSXBSU2VTbEJGTmFpZDdsaVJ6RDllU1o5OGE3S3REWTVWTHdEd2w1TkZPbDE2LUtQZXM2bklneDRvS0twVWJsb1lVYW5tb3B1R2dzZzdTODU4QlJLSnQtQzZVTWNCYmt6YVMxOUZKREtzM3Fwa045dWc0dmtEVUYtbV9CbU5CSFZ6Y0QtVnhVbDRqTks4NUFYZUI4Rmw1ZjdMV09iLTZ0dXRHalZXWmZSUlFkWUdwcHNobFM3UVp3TkFwZ3dCLUpjckR0Y1dYWVRHYV9CRU9xUzQwQzA1UHVRdlZVR3prNzdEcmRQUGJobTdScnpoSEl1bXNqVUttN0hZZlE1LVB3NzNNQ1BGQ01CeW5MVVFKVGRSNjVTSFBwazhmdmlRajl2SHRSWHNseVcwS0pFS2Z0NlBZRHRBeElHdw?oc=5)
-
----
-
-### [Arthritis Foundation to Honor Hazel Ross at Nashville Run](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
----
-
-### [Warriors' Gui Santos nearing return after left knee soreness, tendinitis - NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [NBC Sports Bay Area & California](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9BRGRBM3kzUWtFUWlCcURjWnpPOV9RQTJxYmVnek5SbVN6OTRxSmpVeEo5TEstaFZ6c2k1RF9sYTBqMHVDSkZIZkgySTVfeklzNkNzeEw2Ulkyemdjeng4RDFGVHFWVUFHV2tDVW5NVVZUeDJsRkpHcTB4cFp1Ulg0bjVjalFKdDR3aWZsUW5fS2Ntam9iMHduUFdEaFZBZGc3ckNGQWhEUlozSzFxWmh1R3pkUdIBvgFBVV95cUxNSTVrc3F3b0t5RWtDd3doS0NfODZyUER4dmZfVmZrcEdWcEcyTTBxZ1dIeE82QkREZzdkaGVkSUwzejQxUlc5WTJJdWFMckxsc1FmS2FGajRpNC0zeDBzOTJWOTBPNHlVUEZxcWgyeEVUOEtlSENtVlFrbGtYRVc4YWJYc19qalJjUDhjLU1GZTJ5a3VuQ1ROQzhtWG9VWUxsampxRTAyUDRkTjlpRi1rVTdNYmJ6MW1RM0lNYnZn?oc=5)
 
 ---
 

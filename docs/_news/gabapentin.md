@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gabapentin. 0 predicted indications."
 permalink: /news/gabapentin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Gabapentin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Gabapentin?">
-<strong>Gabapentin</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Gabapentin</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Gabapentin with the latest h
 <p><a href="{{ '/drugs/gabapentin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFJmR0ZKVGhsNi1CV0V3RWxKbDB5QjNiYWlGTkJDLWlvWlVpODVNTmNDeWk0VTY1Z2EwVEFfNzhOZEVmN05MMHFVbmdpZ3BQZ2tTWDA3RV92R0RJWnIzWEdBVTlCVW5TVkFjb3RHdFZ3bjFPYXlDLWNuQld6b29ESWZ4OGV4S0gxdnFYVVhDWkNzVVI3RkF5WVhUc2xIWHVINzZ4dFY2Mk5WRW54TXZyMUp3dUV5SXFhNWFlTlY3SDU3S3lMdi01VDRTSEZWR29hRG1aV0FidnFsdVRBRlNr?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Gabapentin with the latest h
 <span class="news-basis">Link: “gabapentin” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFJmR0ZKVGhsNi1CV0V3RWxKbDB5QjNiYWlGTkJDLWlvWlVpODVNTmNDeWk0VTY1Z2EwVEFfNzhOZEVmN05MMHFVbmdpZ3BQZ2tTWDA3RV92R0RJWnIzWEdBVTlCVW5TVkFjb3RHdFZ3bjFPYXlDLWNuQld6b29ESWZ4OGV4S0gxdnFYVVhDWkNzVVI3RkF5WVhUc2xIWHVINzZ4dFY2Mk5WRW54TXZyMUp3dUV5SXFhNWFlTlY3SDU3S3lMdi01VDRTSEZWR29hRG1aV0FidnFsdVRBRlNr?oc=5)
+
+---
+
+### [Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Gabapentin</span>
+
+<span class="news-basis">Link: “gabapentin” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5)
 
 ---
 

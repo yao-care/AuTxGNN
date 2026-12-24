@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Travoprost News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+---
+
+### [2026 glaucoma highlights: Top expert videos and stories - Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
 
 ### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQW
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxQUnlFU2g1eWo5bk5Oams2UU00elZYdExjcmlCdElOWGpsdktubzZaOXlvWkRoTGFTVXNFQlJ2WVl3LUJ2RENCS2tHNnBTLXlKMElNS2UzakRDYmMwYTZuS2ttVkFUc0JDOEVNSkp0VEZ5cXpSNnJ3UG5wcVlQZTczbUdkbklQbHpCcE84T2N6bC1ZWkNuSWVSZHB6X05INmtWSWlkNWZyTFJpUkZSQWNINlNkcnkxeEljUnNkd1podWFha2dJNjZUR1RaUWcyUjZBOVVPQnJubEhFTkgtR2xYV2dMUGdjakNKcDdzalNwUEdzYmhHd20zeWV3TEFQUG5EVGVLUWV2U3ZXNW5CUDVVSEJRems4YVdZakJQREZlRHdZVWZHcW9wc1c4WWRUMmF0eUJHYWhZVk9paEJiZjJKSGpQd25yWXVNNkJCUjdiMGRjMTBKX0FmZndpaEFDVm15TkNEblAtRUVjNk9WRVljTmhxWlNtTS1VbDV5Y2ZpTGRvMFJqNDZOUWtGQXVvYzZSNVBpR1lVT1dKSm1LTU81eUhRczR5aVo5S2tIb9IBsgNBVV95cUxOZFFrY25ULXNkQ0F4N1Qtc0tWWTlOWVhaXzB5R3piN3lpVVdyTFZUUEVPMGlmS2JkMzVUSTNLR19rcVo5RDVETWxwWmlqU3lLemdqQTdKTFE3cU96MWJuZE9oNER0RVdEMDQyS1BBRXVPc09HRU5LbDNDcGs0bElWTGpiSXNkNVQtejVRVHlSQUxfV29OUk9aaWNNa3B3RHFaUFJSZm5oaVpPcmxkZ1hXaDFCbFhxQThKcTVIVTUxczhWTjFoV3pWSXFJaGFaTWc1OEd1dTYwLTVPMF9HQXhCUlo5VEFOSE9VdmljQkFCeFRqZGpET1RHcUNoZ09JTW1rSkNzeUlzc21VTUF4V2IzNjZCQXpKU0UxTW1LZ3Y5a0hqVjFJSU5WTjMyTXJ0cEE5X2piT3prRFYyWDd3S2dEX1RRb2t2YU1tY2pyTGEyd1drYzJXa3d6dUdtdG14elVreFE1amNHUm55T1pVLUd6d0RLX0JiUVFFSExLa1RkSTRqZG1yTTVpcFZ2SktUNGwxYl9hcTdjQmd1Q1JYck81dGFuNWtXQmx4Y01tMUYxQkFTdw?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [New study challenges one-size-fits-all criteria for pulmonary hypertension](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHRmTEhpSndXVVpqVFRwQnh6dHFyODQ4QXQzUC1Id2VBMjRpSG1DZDBMSHhmb1ItcmxhXzVQdzB6UU5COEVOMzdHVVRhRWtHbU9WVlFpTzRiSkU4WXBXZnNsOGpIblBMaHVFX3hVck1pNUxoMENvd1lmSXRVM3pnTWdmdTZVUlJuM3JTaGhLZWRqeDFBWXdRc2V1QnRpQUQ5ejdmb0U0QXhwYndjOUVmWng2TXhSbFhGTGVzNzg1OA?oc=5)
 
 ---
 

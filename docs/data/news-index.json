@@ -1,7 +1,1039 @@
 {
-  "generated": "2026-12-24T06:16:31.048335+00:00",
-  "count": 1666,
+  "generated": "2026-12-24T14:01:22.158715+00:00",
+  "count": 1687,
   "news": [
+    {
+      "id": "bbf4417973fc",
+      "title": "Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP",
+      "published": "2026-12-24T10:01:10+00:00",
+      "sources": [
+        {
+          "name": "Новости GxP",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6ebc20739df",
+      "title": "South Korea Sees 15% More Knee Osteoarthritis Patients in Spring",
+      "published": "2026-12-24T08:54:43+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7f561210b11",
+      "title": "This is Debbie, 39, and her 13-year old daughter Ella. Tragically, Debbie has been given days to live just before Christmas 💔\n\nDebbie had been admitted to Royal Oldham in August after suffering with a chest infection.\n\nBut medics discovered the Bury hairdresser had pancreatitis. \n\nShe remained in hospital while her condition slowly deteriorated.\n\nDebbie was moved to intensive care last month, but last Thursday (December 17) her family were given the shattering news that there was nothing more that could be done to save her. \n\nShe has since been moved to a quieter ward to allow for visitors in her final days.\n\nDebbie's brother says the family are now doing whatever they can to support Ella. \n\nHe told the Manchester Evening News: \"She's going to lose her mum, and especially at Christmas time. It could not be any worse.\"\n\nA fundraising page has now been launched for Debbie and Ella. Truly awful news - our thoughts are with their entire family 💔",
+      "published": "2026-12-24T07:16:12+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRXZ4dVNOSUcwNGJiMzlPZFpwY19tV1d5aHlpaDBpbGUyQlJONVVjcjBfYTZuSk05RE9uNC12bVJnSzlfeGVBUFd2MkR0OUlsNVdDeVg3VkF4TVZBR0lPbG5SYzNzQy00enJfXzRrelZndnMzb0lRd1VudVRvRF82TUlsOGJpZ29HNHRvY2JhaXFURjN0Q2RnRjJRbVhYQllzbXd2WmJoYXJtNHpwSlMwV2U0aWNBQmdjc2pYRTlDYnkzMXZ1WEhWaFFVNnQzeDNJNXh3dDBGWWNwZHBZaDJ0VWg4RFdvZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a34eb7ef359",
+      "title": "Hydrogel System Releases Diclofenac in Lab Tests and Shifts Macrophage Markers",
+      "published": "2026-12-24T06:20:38+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1JvM3dCZU4wbUtQYW5sQTV4Y3ZkbGpDLUdMQnIzSzNCM25VSmZVQmFnc3FqMml6QmVza2R4TUZsbF9ETEt3d0dXM3hKWWRzNS0yOXZ2SnBqSnFmdmFvam9UbndXcjdNM2NuSW1LamRiNmpoT2xZMUpPQ0E4U1N0b3Y0bHRMdFNGUjRrNTcycUdTVHlaOUE0UkRVaFFCMGlfbTVCSmdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "diclofenac",
+          "name": "Diclofenac",
+          "slug": "diclofenac",
+          "url": "/drugs/diclofenac/"
+        }
+      ]
+    },
+    {
+      "id": "2cb55b2b967e",
+      "title": "IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization",
+      "published": "2026-12-24T01:34:00+00:00",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56fc1d39057d",
+      "title": "Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS",
+      "published": "2026-12-24T00:55:48+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "426250798bf5",
+      "title": "Accidental Pancreatic Duct Cannulation Increases Post-ERCP Pancreatitis Risk Nearly Six-Fold: Study - Medical Dialogues",
+      "published": "2026-12-24T00:30:06+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUU5VQVRGYVlWWDlOcllhR1BzRDVWYWwxNEFxN2pLRnIxRTYtejNJYXhJYjhnYmJjNlg4cFBvMEp1TU9uQnpjSWF5SjhWNzF3NWdKWVN3WkxwVmNpeDE1YlAzWTcyemRkeGpFRERxclhNUG5paG12X1V1ZUp6czE3WFRBR1lBdTdUM1NTYWRNQWtKaUZRd3JpWU1PZGw3SFFLS0NxZEdYaFo0NWhSSzlDazZRVDN1eGVJXzU2Xzllb1IxVmdZM3lSNmxiSXJaS1dKQUxHd1JnMEItRWF4Y2Q1RUY5anVWcWdiWmpJ0gHwAUFVX3lxTE1BSXY5UmlFbEFHV3JRaXdOS0RQdUVZNHY3aXk3c3VObW02MDI0SkN1QnpJUnFGNm5HN19UOHo4Y3ZIZm1wTWlnMXZ1S2VRbURIelIxSmttLWxZdVFTeFZ0ZDFaR3VJNnZ2b0FVUjlZVjR3bG00dGcxN3JxaWw1aF8xMWFNeTl4Y0xNeTE4Y2FCMlN6X3g3azd4TXR3YkRrdjI1YW4xbWNoc1AtaC1jWU5BaGpxaWQ0ZGVUN2pVRUVFMEdZVUFIbjhNOW5pWTgzSUdpem1EOE9Gd2ZYQS1kcWs5LWtmQWl4N042Sk1takFSZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3027652fbe6",
+      "title": "Christmas feasting: Could your pet’s festive treats cause pancreatitis?",
+      "published": "2026-12-23T22:14:23+00:00",
+      "sources": [
+        {
+          "name": "https://franklintimes.co.nz/",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbXZUTUdtM3YyMUc0M2FnVjBaX0RQUkJ4ZmMtVHVqREJOeEsyM0RpVUVCQ3I3NE5vMFRnSDVtV0FoY0JzclIyaHEwdmlSbkV2ZG5ySkNuWnRhRlBZSm9mQm56RnA0eDhxMkkwSjN0T0RsRHQ5ZlktMWF6Y0laTWtqcllqZ1U0dnFKcTU4MTcyUWpRemgya0xIR3ZQbUw0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff809d45fd9a",
+      "title": "Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say",
+      "published": "2026-12-23T19:30:16+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22e68ba7b2ac",
+      "title": "2026 glaucoma highlights: Top expert videos and stories - Optometry Times",
+      "published": "2026-12-23T19:04:15+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9c2cdaf8349",
+      "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
+      "published": "2026-12-23T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOTNrSktWS0RqVUFVa1Z3M3gxdnVpbjNqQW00X3hNZ1p2QzM4QnFxMzZhLU1QYmxBclcwMEo5OENjNk9XeDlOd3Ytb1JzNUI0Y2dKU3N6emRrWFQzQWJZb0JkX1haZWtxTnRCdG51akFxbHZ3TWIwT2FyLUl1Y1FzREY1cDNDb2ZZVkcxUnBuMGxBd21wU0lLNVFRNTBVTU1qSDdXanlfaTlJNjdkYzd3VGxSSURHLVEwVU14RVVVTXpJbjNCS1I1d3ZxanVGemV1ajM3ZmRvdGRiYTE2dnVDQ2JMTWttVzBFX1NJMGxvRGVtZmh6ZDktaERqaWVvOWcyRDFfeUNoekhaSmxqSGNnZVRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
+        }
+      ]
+    },
+    {
+      "id": "2432829974de",
+      "title": "Viatris wins FDA approval for KLADGLO, a twice-daily meloxicam tablet for acute pain - Mugglehead Investment Magazine",
+      "published": "2026-12-23T13:22:07+00:00",
+      "sources": [
+        {
+          "name": "Mugglehead Investment Magazine",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tY3RQTGNlRWg1LVI0VVV0cTVBUkllQXV3T3NJYXNvMF9ncWV0MzlLQ2twU0hKTlQtcVV5X1A5NkxmQklxbGt6azR2bXR0OFdBcnNyeTBuM0JNY2h1Z05iM25UTWJLeF9EcDZnMXl6aWd4dmxZaFctTTc4YWN1UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "meloxicam",
+          "name": "Meloxicam",
+          "slug": "meloxicam",
+          "url": "/drugs/meloxicam/"
+        }
+      ]
+    },
+    {
+      "id": "cc18dcba8ada",
+      "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
+      "published": "2026-12-23T11:06:48+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba2e560d02b9",
+      "title": "Osteoarthritis: Why Exercise May Be the Best First Step",
+      "published": "2026-12-23T10:15:27+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqR1JQRGRZZUh3UV9FRVBsaVNZXzZnelhsUnlfRXFQT1I5dzBMaTFGeVR6R1YwLUQ4Y2dhYl9POUlBS3F4cjd5MDlKdXoyTTZZbjFCWnNXdXMxWnYyaXU3SWJXWlNsRTZTSDNic2N3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69a62eda122f",
+      "title": "Etiology, radiological severity, and in-hospital outcomes of acute pancreatitis in two hospitals in the Aseer region of Saudi Arabia",
+      "published": "2026-12-23T02:56:26+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GaW5sTGZkOE9MU3UxMDVSaEFxUEJYZlNtS1ZSZmJsNmp4clp2TldlWUFmODNEVkNvRjdUaU1yeU5USm9jQjhHd1RQTmE5ZjBsZmlQOGtYc1hEeno4WUhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c51724c17340",
+      "title": "Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk",
+      "published": "2026-12-23T01:00:47+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "otitis externa",
+          "related_drugs": [
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcddffb11045",
+      "title": "Hemoadsorption in Severe Hypertriglyceridemia-Induced Acute Pancreatitis: An 87% Reduction in Serum Triglycerides After a Single Session",
+      "published": "2026-12-23T00:01:46+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUFE3MWtyajJmYUhQVFozWE1qODMxbDRmUTRnU1FkV2RCb2ZtcnNiOUY5NG9ZVENBQ0dqWVJSY1RCZWo4OUs1VDI3cFdVSVpuZkYyVjRSLUhsenMtQ25OUTFMX000R0k3d2IzZG5IbUdvSnNfTXJkT0VGdWloWnZNVzVzQXhpbkgyU1NGbEdzb1ktLUpiS0xDTHVRUWJNNnVvdlZBOXlBNUR6MWk4VFNlaVRPUlRGY3pPY1Y4MDhENXhJaTRIZ1djNk9ZWmx5dWwwSS0wakM5a1pKV05WMmQwcjhTM25vb3h6azcyZjBKV2x4Z0c3UVFBNVpJSk5oMDVXR2ZPUU9oMmFMeFRfRnBsMlRJWkhuS0dXQzgyZDR6em5KaVBSQlM4UkNNRHZ6dE1sLXpMTHRCVVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8df2a18c9f4f",
+      "title": "Machine learning predicts pancreatitis risk after extracorporeal shock wave lithotripsy",
+      "published": "2026-12-22T18:01:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "297f04983080",
+      "title": "Glaucoma Severity Linked to Eye-Movement Pressure Changes",
+      "published": "2026-12-22T15:37:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84bf4e0153f6",
+      "title": "Does Vaping Cause Lung Cancer? Research and Facts",
+      "published": "2026-12-22T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Healthline",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NsWmk2bVdnTEZ1Q1lOXzFXRlFCNTBxVVhTNVlmZDBwUW5fTmN1dXVfLUJiYUpSSzBhUG0xYWdrVmliRHVhazFOaFFna0pqaklXbzJwSVpmVFZEelVmQUt3S0taeHpBTENYV2tES3JWbU1ZRnJMZjJNMUQwTnQ0Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "lung cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9ddfdb98fb24",
+      "title": "Gabapentin for Refractory Hepatic Congestive Pain in Advanced Fontan-Associated Liver Disease: A Case Report",
+      "published": "2026-12-22T07:51:43+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTlJHTXZlSEFjU2dOZ3dGX0htTGNnZlc0Qkl0RE5ZNl92eXFPRHNRVHRBN05yZUtMVlpsZ19STmdVcmVzckhha204My16X04tS2lrM0hLUHZTNGJqcUdXbXJSRkRuYWEyT0tUaEdBZzZURmVhaWFTY2FIWHF6Ny1GYl9JU1R2cjJSeTFzUF9uWnBrMFlJTHFWUk5LLVNMclIySVpzUkpXUFFlQjhGNE9aOXV3V3poT3NUcURnTEIxM2ViX05yNWNTTzIzSFV6Tm8ySHJ3aDk4b0REcjBEcFAzTXpMX3RVcnB5T1QtZDg1bVN4ejlJMkljcg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "gabapentin",
+          "name": "Gabapentin",
+          "slug": "gabapentin",
+          "url": "/drugs/gabapentin/"
+        }
+      ]
+    },
+    {
+      "id": "9df75cba47fe",
+      "title": "Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention",
+      "published": "2026-12-22T01:52:30+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee78f406bfbb",
+      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
+      "published": "2026-12-21T12:51:40+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bc81ecba716",
+      "title": "Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fa55667f031",
+      "title": "Losartan Boosts Checkpoint Therapy in Schwannoma Mouse Models",
+      "published": "2026-12-20T06:40:11+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peripheral nerve schwannoma",
+          "keyword": "schwannoma",
+          "related_drugs": [
+            {
+              "slug": "selumetinib",
+              "name": "Selumetinib",
+              "url": "/drugs/selumetinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac2143d27617",
+      "title": "Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful",
+      "published": "2026-12-20T06:21:33+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f939945466e4",
+      "title": "Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express",
+      "published": "2026-12-19T13:30:54+00:00",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "candidiasis",
+          "keyword": "thrush",
+          "related_drugs": [
+            {
+              "slug": "cortisone",
+              "name": "Cortisone",
+              "url": "/drugs/cortisone/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "oral candidiasis",
+          "keyword": "oral thrush",
+          "related_drugs": [
+            {
+              "slug": "rifaximin",
+              "name": "Rifaximin",
+              "url": "/drugs/rifaximin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64fb8da942c4",
+      "title": "What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law",
+      "published": "2026-12-18T22:44:54+00:00",
+      "sources": [
+        {
+          "name": "Sokolove Law",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef5d2252b066",
+      "title": "Immunotherapy Gives Hope for Pericardial Mesothelioma",
+      "published": "2026-12-18T14:56:23+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma.net",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "pericardium cancer",
+          "keyword": "pericardial mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "pemetrexed",
+              "name": "Pemetrexed",
+              "url": "/drugs/pemetrexed/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "536fc2c3cd5a",
+      "title": "Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study",
+      "published": "2026-12-18T01:17:34+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chemotherapy-induced oral mucositis",
+          "keyword": "oral mucositis",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14621ffe5932",
+      "title": "Dad accused of breaking both baby's legs gets legal guardian because he has autism and ADHD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T16:46:37+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQU11OXFXbnhXZjVLVDZLVGptUXI3MlpqcEhDUmRNN2pjeUhpVkxPenVJUjlNV01ldE15MTlCdi1zWjBia1cxamJIUHV3RldzODl2UTdZVlphQkNaNzRNcGRFNzRFNU42NDVXZ0w2TGl5S3VsNUNUaVZzTDNOc2FNMzRoLXpZTUI4Njl6R2RRanQza3R6UXN0SDNDamN4THgxODlOV0lrbFlZR3AzYmRRbDR6Q3dZRmFITXgzWjJCWlNrbVBmU0p6LTdOdTdrWEswTjItVFFISXlSWUxNXzl6ekZQWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "benzatropine",
+              "name": "Benzatropine",
+              "url": "/drugs/benzatropine/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2971caea1a9a",
       "title": "Cambium Bio (ASX:CMB): What Is Planned for Elate Ocular in Dry Eye?",
@@ -776,25 +1808,6 @@
         {
           "name": "헤럴드경제",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f0691975c96f",
-      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
-      "published": "2026-12-21T23:56:25+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
         }
       ],
       "keywords": [
@@ -2229,41 +3242,6 @@
       ]
     },
     {
-      "id": "cc18dcba8ada",
-      "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
-      "published": "2026-12-23T11:06:48+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "608513a34be0",
       "title": "Blood Methylation Scores Track Heart Failure Outcomes and Inflammatory Pathways",
       "published": "2026-12-23T10:54:36+00:00",
@@ -2740,41 +3718,6 @@
         {
           "name": "Glance by Eyes On Eyecare",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "297f04983080",
-      "title": "Glaucoma Severity Linked to Eye-Movement Pressure Changes",
-      "published": "2026-12-22T15:37:18+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5"
         }
       ],
       "keywords": [
@@ -4854,31 +5797,6 @@
       ]
     },
     {
-      "id": "8df2a18c9f4f",
-      "title": "Machine learning predicts pancreatitis risk after extracorporeal shock wave lithotripsy",
-      "published": "2026-12-22T18:01:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTmdQaFRvMWVIeGd4VU5aRkxNVzBYWXdSQnhiYUNpaF9PSTNsOG96VnpVWS03M1J5WDNWaGVzVVEwZHduSHNGM2dXQnhqMldEWVZqbFNJR01ORWVFc19FMWdEQURFZjZFSWtxNVliLWpCNlF2TzNWQzNYZW5hMlVXaVhBbWJfWW9ZeEcyNXZJcFhxUDdGZ1hvdGZkYTRQSTRXZHNzNWhaVlQtTUEtSkFFT3dQaWJ0N1pmWjFtbGZiUU5zWEprb3YtbmVfQUwyUWJP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a904cc34ea29",
       "title": "Swedish Osteoarthritis Questionnaire Identifies First-Line Treatment Gaps",
       "published": "2026-12-22T17:08:20+00:00",
@@ -5324,41 +6242,6 @@
       ]
     },
     {
-      "id": "9df75cba47fe",
-      "title": "Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention",
-      "published": "2026-12-22T01:52:30+00:00",
-      "sources": [
-        {
-          "name": "Eyewire+",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "56497bc93404",
       "title": "Person with pancreatitis treated in parking lot, Westborough MA - NewsBreak: Local News & Alerts",
       "published": "2026-12-21T20:25:03+00:00",
@@ -5409,76 +6292,6 @@
       ]
     },
     {
-      "id": "ee78f406bfbb",
-      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
-      "published": "2026-12-21T12:51:40+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0bc81ecba716",
-      "title": "Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire",
-      "published": "2026-12-21T12:00:00+00:00",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d3f50ab75bfc",
       "title": "MC Fullstop’s Son Andy Deh Reveals Battle With Acute Pancreatitis After Heavy Drinking",
       "published": "2026-12-21T04:43:56+00:00",
@@ -5498,103 +6311,6 @@
               "slug": "lanadelumab",
               "name": "Lanadelumab",
               "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ac2143d27617",
-      "title": "Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful",
-      "published": "2026-12-20T06:21:33+00:00",
-      "sources": [
-        {
-          "name": "스포츠조선",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pelvic organ prolapse",
-          "keyword": "pelvic organ prolapse",
-          "related_drugs": [
-            {
-              "slug": "nafarelin",
-              "name": "Nafarelin",
-              "url": "/drugs/nafarelin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f939945466e4",
-      "title": "Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express",
-      "published": "2026-12-19T13:30:54+00:00",
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "candidiasis",
-          "keyword": "thrush",
-          "related_drugs": [
-            {
-              "slug": "cortisone",
-              "name": "Cortisone",
-              "url": "/drugs/cortisone/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "rifaximin",
-              "name": "Rifaximin",
-              "url": "/drugs/rifaximin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "oral candidiasis",
-          "keyword": "oral thrush",
-          "related_drugs": [
-            {
-              "slug": "rifaximin",
-              "name": "Rifaximin",
-              "url": "/drugs/rifaximin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "536fc2c3cd5a",
-      "title": "Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study",
-      "published": "2026-12-18T01:17:34+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chemotherapy-induced oral mucositis",
-          "keyword": "oral mucositis",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
             }
           ]
         }
@@ -14426,53 +15142,6 @@
           "name": "Sildenafil",
           "slug": "sildenafil",
           "url": "/drugs/sildenafil/"
-        }
-      ]
-    },
-    {
-      "id": "ef5d2252b066",
-      "title": "Immunotherapy Gives Hope for Pericardial Mesothelioma",
-      "published": "2026-12-18T14:56:23+00:00",
-      "sources": [
-        {
-          "name": "Mesothelioma.net",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pleural mesothelioma",
-          "keyword": "mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "eribulin",
-              "name": "Eribulin",
-              "url": "/drugs/eribulin/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "pericardium cancer",
-          "keyword": "pericardial mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "pemetrexed",
-              "name": "Pemetrexed",
-              "url": "/drugs/pemetrexed/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            }
-          ]
         }
       ]
     },

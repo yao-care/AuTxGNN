@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selumetinib. 10 predicted indications."
 permalink: /news/selumetinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Selumetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Selumetinib?">
-<strong>Selumetinib</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Selumetinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Selumetinib with the latest 
 <li>Moynahan syndrome</li>
 <li>leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome</li>
 <li>osteopathia striata-pigmentary dermopathy-white forelock syndrome</li>
-<li>peripheral nerve schwannoma</li>
+<li class="indication-matched">peripheral nerve schwannoma<span class="indication-tag">📰 schwannoma</span></li>
 <li>trigeminal schwannoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/selumetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Losartan Boosts Checkpoint Therapy in Schwannoma Mouse Models](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+---
 
 ### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
 

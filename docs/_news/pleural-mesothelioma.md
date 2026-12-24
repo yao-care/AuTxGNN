@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 9 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 10 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+2026-12-18
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+---
 
 ### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
 
