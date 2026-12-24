@@ -151,6 +151,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN
 
 ---
 
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
+
+---
+
 ### [Mike Evans Has Achilles Tendinitis, No Tear](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tendinitis</span>
@@ -528,16 +538,6 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pL
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
-
----
-
-### [Ronnie Wood gives update on Keith Richards' arthritis battle - Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
 
 ---
 

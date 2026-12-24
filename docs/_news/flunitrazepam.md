@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunitrazepam. 8 predicted indications."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Flunitrazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Flunitrazepam?">
-<strong>Flunitrazepam</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
+<strong>Flunitrazepam</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Flunitrazepam with the lates
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Home Tonometry Reduces Patient Anxiety and Boosts Ophthalmologist Confidence: Study Sheds Light - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
 
@@ -89,6 +89,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOY
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxOcTRyV3lZYmpIVmV5cS1BaWpkR0Zrd2I4VjFTRkJSOU1sc2xVamhMTFgtNGtXLUtNSWlVNUR6VGpuQnpiS1hYazBzSUJrR3NmcHV0dndVMGFKMDEzTVBlSjNPUVhiVXBUV1dyM2lkWV8xX1RuMUFlZ3Q5Yno1YTctM1dWZ250eWpJZEIwSEp5VGt4N1I1RGJPb2toaHMtQ1M5MXE5dlpNUFRyX1JTenI0M1YzYTNFaWlqZ29jSlhUZzYzaENpdTJiQV9VMTlwMl9md1phUWlNVmh1bUY3dXNKakZaTHVXRjNOZkVGdC04eDkxSHNkeU43OEdtMUZjN3AxZ3V1NkYxM0RXYU9tVDNqOEpUcS1TOUFqMUpHQnkzTmtJNWlnSnc?oc=5)
 
 ---
 
