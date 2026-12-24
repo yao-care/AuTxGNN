@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+---
 
 ### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
 

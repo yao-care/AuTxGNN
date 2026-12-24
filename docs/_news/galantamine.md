@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (40)
+
+### [CSF Tau Markers Track Faster Memory Decline in Two Dementia Groups](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
+
+---
+
+### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+2026-12-22 <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
+
+### [Could menopause-related changes offer clues about future dementia risk? A new UCSF-led study will track women with brain scans, blood tests and cognitive assessments. - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2MyRXZ5R0F5VkhPQjA2X3pQSHVSQlQzNm85MHJ0emQyWjgwOXA2Ym9HRW9LeExoWml4T3hiTGc4dV82eTZ3cHFtOGM0UnJZeUxfZmdBZ29Rd2ZlNlRPSWI4X0swMTdjMGxzdnp2VUNDbGdUU2VkUUtpS1BkM1pvZ1dHUmNZVEdnVFZZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2MyRXZ5R0F5VkhPQjA2X3pQSHVSQlQzNm85MHJ0emQyWjgwOXA2Ym9HRW9LeExoWml4T3hiTGc4dV82eTZ3cHFtOGM0UnJZeUxfZmdBZ29Rd2ZlNlRPSWI4X0swMTdjMGxzdnp2VUNDbGdUU2VkUUtpS1BkM1pvZ1dHUmNZVEdnVFZZ?oc=5)
+
+---
+
+### [Menopause, MHT and dementia risk: key questions and complexities.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+---
 
 ### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Clonidine News
@@ -44,6 +44,56 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+---
+
+### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+---
+
+### [2026 glaucoma highlights: Top expert videos and stories - Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+---
+
 ### [Orforglipron Reduces Sleep Apnea Severity in Adults With Obesity - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQamUtOFV2OE02YnRhY19xc3M3Znk1SmlqYmFyS1dTNFZvM0E0RHVzQmwxckZVc2QtM0trUm9KbXVwZWVLamdQc0dKVFNTWi1KMEVhVlloTmplRHctVTBVbWtWcWFXUWtZTDVTTFI1X015RFU0RWw2Y0gybU1QZk9nV2NOOVk3RDdMaDBXWlNzcVhZcWl1ZFZ4S2p4bDE5TDZm?oc=5)
 
 2026-12-22 <span class="news-indication-tag">obesity</span>
@@ -64,6 +114,16 @@ Source: [BioWorld News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3h
 
 ---
 
+### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+---
+
 ### [Glaucoma Severity Linked to Eye-Movement Pressure Changes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
 
 2026-12-22 <span class="news-indication-tag">glaucoma</span>
@@ -81,6 +141,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFd4UUFqdEhoaHFLZHo5bVFYcTEtWkxCbkxVdTZrVFRXaFFqTFNBRTg2YU1vanlEMFNfTGhlSmNrRklsT0t1SEt0MGlCMjhMclF6Z3hCQnU2aTNvd0J6YzRBMmpyNUx0VlM2S0ZyY3M1UWlJWlFoNjJDVmlfTHRzeEkxYi1rNnlCRGh0bXA5V2FtOGdodTBZRmV1eUYxMjVYYTVsMFRPWFZZalh3Wk50LXpDWDVvQlgtTHFDTA?oc=5)
+
+---
+
+### [An expanding therapeutic galaxy in glaucoma](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOFY0NG9SSDMxWmJoY0VweXhtWklsSEZJSFoxc28tOXh1Snp3SGVoaDNvaVhIV2FuVEpIZEMyWjNKUjUzX1RBMmRiR1BlZFpWZ0U4QnhadWdEc3RHUUxhU2kzd1FULUJQallqNmZ3OFROVkRTVkRpMnhWSFFKdGM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [EyeWorld](https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOFY0NG9SSDMxWmJoY0VweXhtWklsSEZJSFoxc28tOXh1Snp3SGVoaDNvaVhIV2FuVEpIZEMyWjNKUjUzX1RBMmRiR1BlZFpWZ0U4QnhadWdEc3RHUUxhU2kzd1FULUJQallqNmZ3OFROVkRTVkRpMnhWSFFKdGM?oc=5)
 
 ---
 
@@ -114,6 +184,16 @@ Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95c
 
 ---
 
+### [Press Record Episode 4: Navigating OCT challenges in glaucoma care - Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFB2Z1g1ZXpjWG5uMTV6bGhXNFBPTVJZNzZnTUhjZHpTeU91Ulp4V2tBWDBNcWxabHZOQ3c3RHlEMUJIa2hkN1N0b0pkN1ZzbEJaVVQxTmhoLXFrNWQ4NlhFV3FIYzlITlZwc202dFpyRU9zb3JFVWNyODdqRC1scjJyS0wwVjREWXFOX2MwSVg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFB2Z1g1ZXpjWG5uMTV6bGhXNFBPTVJZNzZnTUhjZHpTeU91Ulp4V2tBWDBNcWxabHZOQ3c3RHlEMUJIa2hkN1N0b0pkN1ZzbEJaVVQxTmhoLXFrNWQ4NlhFV3FIYzlITlZwc202dFpyRU9zb3JFVWNyODdqRC1scjJyS0wwVjREWXFOX2MwSVg?oc=5)
+
+---
+
 ### [NHS Must Act Earlier on Obesity to Prevent Heart Disease](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">obesity</span>
@@ -134,6 +214,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNe
 
 ---
 
+### [AI Chatbots Give Unreliable Glaucoma Advice, Including Unsupported Drinks for Lowering Eye Pressure](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZeEhPYlN1ZUcxV0xEVDNhRHJ0UkRWWFVmMExmUzNXVGFuMTJpbTBmM3RISUxPQVVkMlZrSUNuQlpfOEdodEMwMG9CTDJ3eHRoVURZZ3pUckRUZXNxMTVCeVRDMFk0RVVkMmZ5cU1mT0RiYUhHeHBmY3ZBOFBld1V3VkV1QktvVkE?oc=5)
+
+---
+
 ### [Celltrion to seek FDA clearance for obesity drug trial in January - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5)
 
 2026-12-22 <span class="news-indication-tag">obesity</span>
@@ -151,6 +241,16 @@ Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Macitentan</span> <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 
 ---
 
@@ -324,6 +424,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQa
 
 ---
 
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+---
+
 ### [Tynwald back plans for new ADHD and autism support service - Isle of Man Today](https://news.google.com/rss/articles/CBMingFBVV95cUxQbkJVdl9JUGFkc0FBYVgzUzBtd0lRTjBwbnh2d3paN3dETkZEZU40eDd3NGdYOHNrV2xKc1RHTzJIWHlYN1JPVmxwbThmRVhWSTVFa3pBelJ1amFRYlBTVkM5VC1tQTVXVWpnalFmakg0eFhtN04zZGdVenFWRk1aamlnOERVMC14Mkw3ZXZKZkI0X0VQVjFtcVdacW50QQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -431,116 +541,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFCQ1F4c2dkZWtrNFJ3R1JTRGw3eHZKTkFRNmV0clEwc3NMNkVjVUtaa01hMDFoUGxaOC1mdjBicGpTZFVZMG5od2ZNMm4wTHlYNnhva01MYXZHMm9Pa2tRRE0tSm9lN2E5WWFvYTk5dHpwSzZnWWVwVVRmdXpNLVBmd0ZvU1hlakFTOTVjUUxzMVRrMXJqem4zY05CbHVpTU5tSllZNlRQTDgwYmV5T0FnWHhJSGZm?oc=5)
-
----
-
-### [Alia Bhatt on ADHD after motherhood: Why symptoms can become harder to manage after childbirth - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzlYVlI5MlNtNnVKV0JSa0pHc3ZTTlJCdW4yWVlwa0d5LXpuQ0dzR3lqSkJ5U05WQmZCWUZ0MzVTUkZxcDFRb2dkZXhzdGVKWlhNaF9Xa2hFWGpDeGdyeERXbk4wRGFrODh1ZWZBVUIzdnZVbFlOTmkyTmJCeURzbkNoem42OUNIeEtBQlB0NnBXZ203a2VLY08ySnJqZTRwZGl5a3JSaG5lQmMycTExT3Eta0pHaUlCTU800gHCAUFVX3lxTFBoQ1NkZjl4REdQOHdQMy1LcW9IUEFJOGgyUnkzMDJGTEFCUmY5elYyV0Zmdm1yaWlOVGxfTjlnUjBEY0xiMEhwRDVMS1ZQOXIxUDdJSVllYVRfZTQwakVWLURkemtXMDBObDE2ZmJYZWRSNGNUZDVuME5YbnNES05zUkNWeVc1X1VUR0hVRWJUa0V2SWZMS2lCbHpiNTdtZ2g3MVlMdm1VaFlocGQwSF9HcmFnRzRjSWUzR2hNX0pyMFFn?oc=5)
-
----
-
-### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
-
----
-
-### [Patients rationing ADHD meds - Pharmacy Daily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBkVjZLeHBZWU5LeVl1RkUxa2hPRElrdV80TjdZQ0ZMNHc2R2RhZ1ZJaVRzQWlqeElrWmpRM2xtZlBYNUt5d2dFa0xMLXdkTVdoaU9SSFByOHhUUWJodmQxUlp2TC1lRWZGMFNnUjZzQjM4aU42MFJwVA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Pharmacy Daily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBkVjZLeHBZWU5LeVl1RkUxa2hPRElrdV80TjdZQ0ZMNHc2R2RhZ1ZJaVRzQWlqeElrWmpRM2xtZlBYNUt5d2dFa0xMLXdkTVdoaU9SSFByOHhUUWJodmQxUlp2TC1lRWZGMFNnUjZzQjM4aU42MFJwVA?oc=5)
-
----
-
-### [FDA Approves Glemway, First Amylin/GLP-1 Combo for Obesity](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1Ecy1fSUlrbjJ4UXRubmZ1M1p1VEczTUFpLUduV0gxZW5yTWNzNTdJVUpEYWpUaHQ0bXdjZlJZZURVVllYVmZERU05aTJBdUtOcnZUWlJIUF9yYURvNk5kZUx1SG9EUzk0eW9JaWRuT2ZVakczV2U2ck9KZlBpTXZJdnBXTnBXX1hTNWlFdUFRVDA4d3VZVW4xcEFWOVNqY2o3NGZn?oc=5)
-
----
-
-### [ACT Expands ADHD Diagnosis and Treatment Access Through Trained GPs to Reduce Costs - Desi Australia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkhlQWJmamo0ZnRMc1NWc1Yycm9BQ0RXQW5HUktmazc5eUxLeWJoazhOM0I4ZTJWNDF2a1hfcmtMM0hoeTl1aERlVWVMaExmNEY0RTdJUkV4Tzd2VWlZRHFxaUlJYmNYRmFxamw2VVotUUptd0pyOHRpN3laWGRNT2YxVEpSUDlHMWs4cGdCdjB3OExPX2lEdjYyS3VXTkNkaHdtZkJjY002SExucjVPQmt6dTBTNmEzRUpjSHpDWERWR3cxVnoxNXNUTXNwTnJBVTVzNg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Desi Australia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkhlQWJmamo0ZnRMc1NWc1Yycm9BQ0RXQW5HUktmazc5eUxLeWJoazhOM0I4ZTJWNDF2a1hfcmtMM0hoeTl1aERlVWVMaExmNEY0RTdJUkV4Tzd2VWlZRHFxaUlJYmNYRmFxamw2VVotUUptd0pyOHRpN3laWGRNT2YxVEpSUDlHMWs4cGdCdjB3OExPX2lEdjYyS3VXTkNkaHdtZkJjY002SExucjVPQmt6dTBTNmEzRUpjSHpDWERWR3cxVnoxNXNUTXNwTnJBVTVzNg?oc=5)
-
----
-
-### [Novo gets US approval for next-gen obesity drug in race with Lilly](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5)
-
----
-
-### [FDA Approves Glemway, First GLP-1 RA and Amylin Analog Combination for Obesity](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1BheFVPSUtNWVdMc1Y2a04wWVZmQmNram5WaWFud2t5eHpIR3k3ZDJYNklINGhJdVdsbDVINVhsU1UwWUd2VlhnVERYUEItc0JUa3IxdHFXaTZnLUpCZ2llTkVYY1J0SzkyTkFteTU3UFFuTGFFdVhyZWhaMnk4bS10aVY5ZXJXVUFBb29IenFfRkVaSFp1c2lLRHhuMUk?oc=5)
-
----
-
-### [NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPblM2dWt3S18ydXNFWUhzNWV6YWdybWJIY3I2NmhWNnZkX05FaUlZeGNMMV9BYW9tdVVOcHhoUFZfOHZPT2FaLVBwNTRGaWJxaExYeUpPZ2pkSjhJX0lxUFBXTUF2T1RkZWptQzJBYXFVV29nSTZUZGJ2Vko3NkRpak51c09wWVc0dlBsSnc4bF9MYzRndEY5My1YMDB4d25hM3BJUThNcDJlYi1Td2h3YnVUODFfM2otVlgzeHhIMnRJME9ReEFndkZjcUZFeU5jeEpPTUg5LUV0NUF5SEs4OGFhWm90ZjdRZzN6eXFQeWJXeFE?oc=5)
-
----
-
-### [Novo gets FDA approval for first GLP-1, amylin obesity combo - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CR3dQN1hELWY5MXdGZnZzT3lpZVdIWENiLVFWVEVyS3lSVVZBLWIyZDVZY2oxS1pGS3RfZWRxOVQzb1JOOHNKc1ZxNTRqY0hMeXJJ?oc=5)
-
----
-
-### [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNBWmF5S3VjRDR2Y2NGUWtXTGhGQ3RYM3dDRDFqX2ZYTEdTR3BRMF9ucXlqR3RKMXo3TTlPcTJrZThzbkNJdFVtNWdnLU1wQkpzM0szUGpxVy1rLWdvLUQ4c2VTRGQ1QVAxRnBsWVNHU24zcGljQVBCdHFYU3BvMk5waGM?oc=5)
-
----
-
-### [FDA approves Novo's next-generation obesity injection, Glemway](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5)
 
 ---
 

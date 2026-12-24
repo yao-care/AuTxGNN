@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactose. 10 predicted indications."
 permalink: /news/lactose/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Lactose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Lactose?">
-<strong>Lactose</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Lactose</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lactose with the latest heal
 <p><a href="{{ '/drugs/lactose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Advanced Vascular Centre proposes community talks on varicose veins - iHarare News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjV2UlBHY1lZMUM1WExSc3hvOWF3eklqekFZRE9HY21NSFpMNE1RZF9BTk9fVmpRaTh0aXJlOGUtUzgweXpoUkt2UkY0RXoxWGJudnYydTExS0JVall3VXZuanVxSHhHdU5PaVV5SGhjVE1XNTFUSzlyNlBvdEMxcTFkZWhPcGVxUlJ2c2FMX1pZMG5zNnhIY0lfSjlmRFRSVmxPc0UwcURqckhIX1VsYjBQU3pkZFRBdWdpYjRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">varicose veins</span>
+
+<span class="news-basis">Link: “varicose veins” → predicted indication “varicose disease” (L5)</span>
+
+Source: [iHarare News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjV2UlBHY1lZMUM1WExSc3hvOWF3eklqekFZRE9HY21NSFpMNE1RZF9BTk9fVmpRaTh0aXJlOGUtUzgweXpoUkt2UkY0RXoxWGJudnYydTExS0JVall3VXZuanVxSHhHdU5PaVV5SGhjVE1XNTFUSzlyNlBvdEMxcTFkZWhPcGVxUlJ2c2FMX1pZMG5zNnhIY0lfSjlmRFRSVmxPc0UwcURqckhIX1VsYjBQU3pkZFRBdWdpYjRB?oc=5)
+
+---
 
 ### [Malnutrition and Growth Failure: A Diagnostic Challenge in Nephropathic Cystinosis](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmdLZDh5bmdrS1ZCaXRiUWhpZWFHQzhKbGlkdl9WNHZ3aFFKNG9yNDZ5cFA4QlZkQzJVb29Jb1dJSTE3ZmlpRXZiMkF0V0Z3Wlc4QmVnaUNMWGJ6b3dOWm5lUlJjSnIzUUR3NWM1MGpHdXRsN3FQSlM4Q2RmN3o0ZlFFRmRoR0NPUWRuU0FnWEpEbFdaTUlpTkhHVW12M05GU0ZrV2pHbUJjc01MMElleS1XdlV5RVNMQmF5eXRmZkU4cnpHQXB4aHF5NG1XcmYtcWNONGp3?oc=5)
 

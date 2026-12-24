@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Fexofenadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
 
 ### [Common winter food combinations that often trigger allergies and discomfort silently - The Times of India](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXdHMXpFS1VGdW0wRFc1c09DcFF6b1VnUTd0UWR3U3V0SnBVVHJ5VkszaFdoZlA3UnlkM3A0NURRMjViNlZCWkh5eXJuLUZTcnJ6XzBhXzczUVJxY3JFRUc4NUVQc0puSUdwRmx2dTgzTDRTYUpEcWlCbldQZ2MydXhXM3RVRlY2dFJuQVlqRUhPTW1NUnBlSmxUb3hKSVlmeldLT0NNUWJEZHZzS1hMb3ByZFI0OTd6UjUxaUJhaWZEV3IyRW9qQ3JtMERST3JTZFpZbEc5OFcxU19LUnZqX2RjYnVBd1FTWkJJSjk0VWV6LXNW0gH6AUFVX3lxTFBrU25uY2xZOTBzVHhKdkduNngzUTJFYzU5YzVFS1EwVHl5dTJ5TUVRR0c3ejZZV0t0OXFNeTQ1NnZkZERGWHNsQjNDeFdHREFZTklxRHgzNmx1cDBNSXFScVI4TWRUb3lnVGZJWElOWEpBMEdSMXRBYzNaM2FiMlBxVGF1RVBqMjA2c052Y3dabDExR0wtcXNYVlV6VnBJV2hCR05sTThybjN6RVktVzJhZTBJRzRDdTF3c09yQ3F5U3NxM2F5TUw2RUNKT1dMVXJmXzlOQUpndE5pQlFuSmFIWksxTTBEQjJUd3RxODRhV29EdmVmb1dDa3c?oc=5)
 

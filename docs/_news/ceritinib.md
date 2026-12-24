@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Does Vaping Cause Lung Cancer? Research and Facts](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NsWmk2bVdnTEZ1Q1lOXzFXRlFCNTBxVVhTNVlmZDBwUW5fTmN1dXVfLUJiYUpSSzBhUG0xYWdrVmliRHVhazFOaFFna0pqaklXbzJwSVpmVFZEelVmQUt3S0taeHpBTENYV2tES3JWbU1ZRnJMZjJNMUQwTnQ0Zg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NsWmk2bVdnTEZ1Q1lOXzFXRlFCNTBxVVhTNVlmZDBwUW5fTmN1dXVfLUJiYUpSSzBhUG0xYWdrVmliRHVhazFOaFFna0pqaklXbzJwSVpmVFZEelVmQUt3S0taeHpBTENYV2tES3JWbU1ZRnJMZjJNMUQwTnQ0Zg?oc=5)
+
+---
 
 ### [Rockland County Legislature Issues Proclamation Reinforcing Importance of Lung Cancer Prevention - American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
 

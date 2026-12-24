@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Theophylline News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 
 ## Related News (50)
 
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
+
 ### [Real-World Data Show Heavier COPD Burden on Triple Therapy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">COPD</span>
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Macitentan</span> <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95c
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [American Football International](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYl9xWUtMSGgwQW5ncW9QQzdZN1JJWUozQm41cDJuSFFOSUNRLU4wRDNrSV85NFNsc2MtX3RHNzRfcWl6QkVKdlhvakZlbV8wMFJfM01WeTJOSG9VWUpoYkpuYnpWLUlqTDdib2ZsRVNIVWFSS1RKY0gzSTlpQ0t0YkFZRmsxbERGR0pGOWxybmVQdWRmaFZlSElqYl9Pel9BNmJrSy1KTHlhNjFhcENhbkd0aEQtandDSmVyb05oWlRfOWNGMjFHQkFxT2pab1nSAdQBQVVfeXFMTTRyTFRQWTJJT2FIUnM0a05uQmtjVU0xcU9XX3YyOGpUem43OGJmTDlkUzdfWm9PbFZRWXNfb2duclFWWG1RLXpUQ0JvSWNJb2xKeUpyTzZ5SWp1X2FtSkNQMXhsRlpRb3RuXzVsR1hJcmNzVnkzc0pTT2VWckVEMkR4aGtkWGxGWURIcmhtNXZVd3Z4c1Z2WVJrNFBhVFZHazRNVE04VHdtbWhJTjM0YS1fRGlwX2xvV1hEWVBVNXNjaXdaM1ZpX1BhZldWZ0JsT2Z2aWc?oc=5)
-
----
-
-### [NFL, union launch probe into Jalen Hurts’ blood clots diagnosis](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Breitbart](https://news.google.com/rss/articles/CBMimAFBVV95cUxNM25rTkdzOURWc012bjNiVlc5dVd3QTI2NVJIbkpLMWRDV1I0Sy1YRTNOQUUza1dvLTdBLXJ4Vjh4WmNWOXFwcWxpVm1yTWJDNlNfWGxKUm12RFVXaWxLVG5DaS12VGRJSktvWlE1QWU4UlVUdmlDSTVPZm11MjNjMW1LYnJ5OFh4OHVjbHA4VTJyTHJYbkdFXw?oc=5)
-
----
-
-### [Doctors weigh in as NFLPA, NFL launch review of Jalen Hurts' blood clots diagnosis - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjNpTlB2b3hFbUdiUVhNd3lWVWE4QVBMRmhscDlKQU0zcnRPcU1hM0ctaXhxaUFBV2JRdmlnMjdBYWN4aEZuaVlSTUdCRWF0OHNiRUxLYy00UXJhQlZ4UTlUYjk4MWE0QU5Jc2pqbWN1TGtOZVA4NEsxdkFuam94dER2OXVTUHl6TUxnODBjd2FrU2xoSTJZWnpUOF9ISGlkSG41anpn0gGrAUFVX3lxTFBvbVVOa2g0OUhKUFlsQUpOZ0JSMERiclllXzJUZ2NmdlNfUWdZU3gxUTZrdXR4NlFUZDBNNy1Pd2xDX0RGbWFaeUwxYkRmZnN5aWNQbk90NnEwb2tPZkQzdy1VbFZDZUs3c3RleUs0UVplbzNBelJhbUotYWliZmNpUER1SjF0Ql9KV2t6NVFMeVNLSVB0N1lKY1ZEeWV2UzNRajdIWWhSUk1vSQ?oc=5)
 
 ---
 

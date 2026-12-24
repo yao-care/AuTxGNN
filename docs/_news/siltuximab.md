@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-23
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (14)
+
+### [Don’t Chase the Santa Claus Rally: These Two TSX Dividend Stocks Sidestep Year-End Volatility Traps](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc1NPdlVJWnRvZm9DZXdyY0U4cVpfZWs4Y3hYRlZuNUdTUTRfOFZ1VWxhek9ieXg3UXEzTWI2S0xxN0Y3bXNrdFVGUC1ZQy1LX3BRUVMyRF80SVZmUG03bTJjeHBtY1hIMzFrXzdkVFhqOFYwa0JWZjloTlB0T0Y2Z05udjBCeS1LWGlFYk5rYmVOalBLU01jMXJmdUhTcnpob2Uzb1pNRmhaQ1F4U3ZNWENHT3N5N0lpT2RQckN5blRsTzBLS3BHMmR3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [NAI500](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc1NPdlVJWnRvZm9DZXdyY0U4cVpfZWs4Y3hYRlZuNUdTUTRfOFZ1VWxhek9ieXg3UXEzTWI2S0xxN0Y3bXNrdFVGUC1ZQy1LX3BRUVMyRF80SVZmUG03bTJjeHBtY1hIMzFrXzdkVFhqOFYwa0JWZjloTlB0T0Y2Z05udjBCeS1LWGlFYk5rYmVOalBLU01jMXJmdUhTcnpob2Uzb1pNRmhaQ1F4U3ZNWENHT3N5N0lpT2RQckN5blRsTzBLS3BHMmR3?oc=5)
+
+---
+
+### [Snow traps nearly 100 cars in the San Bernardino Mountains - Toowoomba Chronicle](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWZkNlZiZm93U3o3X1ltUWt0a0RreTYyb2F2dThjTTJ3UEkwWFpKOGNPS2ZCVE1TYWM2WXRuNVF1akhJaS1NdHVzR3RSUUVtZG5WN0tjSkozaXp4OHdUWU5GMEVtYkVKczRRRXVfeVVIejBuTTFhRlRkVU9hV0FvVTh5UFFjeldiMlVrcktlX0E3Y2ZaZXhUVVJlTEVSaDBaZFlUTks0aHh3N2tudWszOUl6dkVzWEE5UVZpUC0zbHpMX1VoVzRQNmxJbkJ5ZlI5WEJKZGk3NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Toowoomba Chronicle](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWZkNlZiZm93U3o3X1ltUWt0a0RreTYyb2F2dThjTTJ3UEkwWFpKOGNPS2ZCVE1TYWM2WXRuNVF1akhJaS1NdHVzR3RSUUVtZG5WN0tjSkozaXp4OHdUWU5GMEVtYkVKczRRRXVfeVVIejBuTTFhRlRkVU9hV0FvVTh5UFFjeldiMlVrcktlX0E3Y2ZaZXhUVVJlTEVSaDBaZFlUTks0aHh3N2tudWszOUl6dkVzWEE5UVZpUC0zbHpMX1VoVzRQNmxJbkJ5ZlI5WEJKZGk3NA?oc=5) · [The Cairns Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmxFbGNLanZLdDVzQnlsd1ZWYVVvd2YtelkyOXZJQmhRbnJncno0LUgtTDJ5el9xODZPVFZ4VDM5RXN5MVpkVVh1aDNmbW5XZXFjZEpFbkNVbDZOdDBOdVQ1WjUtTWFVWHJmX05FLXlvUDBlS0VXRFhVNWRLcE1UZkVCQzRkeEQ1bnRIMGVRcjVEMXlza2QzbGNjUnpQSC1zU1dxUDlkQUVLWW1YR1J5MjgxY1c5TFFXNGlDcDhvUjFEX2s5SURyTzRYTmY4U01VRkpRcg?oc=5)
+
+---
+
+### [Sundarbans forest officials recover 1,000 feet of active snare traps - The daily morning glory](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2UwTWNNbTRhUmZST0lUUkh4SnozZzBGWnM1UDZHbS1hWkM3NFZPU0plZnJSRUVTMDh4bTBySkZlNXJmSy00WHFsa2lRVHBhbE9hOTBFeF80Y3NSRjR4VDBwM29VdzNIVmVDNTZhYjZSOUZPQlpfeXRvVGpyRXprZXlQU2ZOYm5ZaUFsckNaSkJLVS1UVS1TLTlxVm1GeUFqTEhz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The daily morning glory](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2UwTWNNbTRhUmZST0lUUkh4SnozZzBGWnM1UDZHbS1hWkM3NFZPU0plZnJSRUVTMDh4bTBySkZlNXJmSy00WHFsa2lRVHBhbE9hOTBFeF80Y3NSRjR4VDBwM29VdzNIVmVDNTZhYjZSOUZPQlpfeXRvVGpyRXprZXlQU2ZOYm5ZaUFsckNaSkJLVS1UVS1TLTlxVm1GeUFqTEhz?oc=5)
+
+---
+
+### [A constitutional Catch-22 traps two brothers in a legal battle to protect their family legacy - Pacific Legal Foundation](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVQMDlRTjk5YXdvRXMyak9pNGgydzdNYlRpTHZIWVJlSmVBUElTMFJmN09qd0YtRWtROTVrR1pwODQ1Znp0X3RrZjE2TGtWYWtjSVh3OWdwSHpjUXN2RTNPVXhDQW5jaFNIbm1Jd2FqSnVMLXBpMGlQQTZ5QlhkMkI2ZVZzRHlpVmQ1QzlJVG1iNEFmRjRjZm9pZ3dIMDg1T3hTOGdoR05fYTJPZlFVbk9NaExJSmlEUG1J?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Pacific Legal Foundation](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVQMDlRTjk5YXdvRXMyak9pNGgydzdNYlRpTHZIWVJlSmVBUElTMFJmN09qd0YtRWtROTVrR1pwODQ1Znp0X3RrZjE2TGtWYWtjSVh3OWdwSHpjUXN2RTNPVXhDQW5jaFNIbm1Jd2FqSnVMLXBpMGlQQTZ5QlhkMkI2ZVZzRHlpVmQ1QzlJVG1iNEFmRjRjZm9pZ3dIMDg1T3hTOGdoR05fYTJPZlFVbk9NaExJSmlEUG1J?oc=5)
+
+---
+
+### [A North Carolina fisherman turned crab traps into Christmas decorations](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3JMTmthQmY4dEgxN1o5SnJVZmM0Znl3aGtGclFkejNST0ZYSlJiQXgwYWFzNUNRV3F1WGtlZFh2bzdNSWk3bkFoOE5fTHBSYjUtUjV2SzNuSVJHWVlZR1N0YUxhenRURlVfVXAwWFZNR2prY3JPZGlPS2dfd25JaTc1cVFWVGlrQ0FMdHo3MXFacXBGdzItVENiT2VmeDd2OW1RWkFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3JMTmthQmY4dEgxN1o5SnJVZmM0Znl3aGtGclFkejNST0ZYSlJiQXgwYWFzNUNRV3F1WGtlZFh2bzdNSWk3bkFoOE5fTHBSYjUtUjV2SzNuSVJHWVlZR1N0YUxhenRURlVfVXAwWFZNR2prY3JPZGlPS2dfd25JaTc1cVFWVGlrQ0FMdHo3MXFacXBGdzItVENiT2VmeDd2OW1RWkFn?oc=5)
+
+---
+
+### [Insect Traps In Colorado Accidentally Caught A New Mammal](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbmVOb1VidkN2Tmx5aWh5QW5TNHNaLWNSLUNoVWtoVmRpcVR6QUxtY0Y5cThZMVM0eU5iNEZvVHJNTkJUTXNVNDF0a19YUE1NY2JNcU00TVpIaGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbmVOb1VidkN2Tmx5aWh5QW5TNHNaLWNSLUNoVWtoVmRpcVR6QUxtY0Y5cThZMVM0eU5iNEZvVHJNTkJUTXNVNDF0a19YUE1NY2JNcU00TVpIaGc?oc=5)
+
+---
+
+### [Camera traps document the first known white giant panda to survive into adulthood](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oTFRURk1acFJlbE1ablBJdU43VHUxSWxiX0V6eXB3NDdkUUdpU2ZWTUFMOU1VTk5JcnZuZWR6Y0xkcWtPS1h4a0VJbVJoajRibmVFN0NuR1ktWHdBVW9XZTFhTkk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [PTTL.gr](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oTFRURk1acFJlbE1ablBJdU43VHUxSWxiX0V6eXB3NDdkUUdpU2ZWTUFMOU1VTk5JcnZuZWR6Y0xkcWtPS1h4a0VJbVJoajRibmVFN0NuR1ktWHdBVW9XZTFhTkk?oc=5)
+
+---
 
 ### [IsDB Institute and LSEG Launch New Report on Overcoming Debt Traps through Islamic Finance - وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiSkFVX3lxTE53cjlZSUlUdFhVbzZhQXVUZ2lsUnZ4QldCNDNhV09CNi1QOTJpa2piRXRISUNqRnIyY1p4azJyVGJQNWdRVEFiR2NR?oc=5)
 
