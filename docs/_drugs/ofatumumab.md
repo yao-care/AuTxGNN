@@ -93,6 +93,31 @@ Two further trials (NCT01397591, terminated with 3 patients; NCT01263418, withdr
 | [32933335](https://pubmed.ncbi.nlm.nih.gov/32933335/) | 2021 | Review | Expert Opin Biol Ther | Anti-CD20 treatment for B-cell malignancies |
 | [24443277](https://pubmed.ncbi.nlm.nih.gov/24443277/) | 2014 | Population PK analysis | J Clin Pharmacol | Pharmacokinetics across CLL, follicular lymphoma and rheumatoid arthritis (n=477) |
 
+<!-- review:begin au-lt-20261225-ofatumumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ofatumumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT03650114](https://clinicaltrials.gov/study/NCT03650114) | Long-term Safety, Tolerability and Effectiveness Study of Ofatumumab in Patients With Relapsing MS | Phase 3 | Active Not Recruiting | 1882 | Novartis Investigative Site | 2018-12-28 – 2028-09-30 |
+| [NCT02792231](https://clinicaltrials.gov/study/NCT02792231) | Efficacy and Safety of Ofatumumab Compared to Teriflunomide in Patients With Relapsing Multiple Sclerosis. | Phase 3 | Completed | 955 | Novartis Investigative Site | 2016-08-26 – 2020-10-22 |
+| [NCT02792218](https://clinicaltrials.gov/study/NCT02792218) | Efficacy and Safety of Ofatumumab Compared to Teriflunomide in Patients With Relapsing Multiple Sclerosis | Phase 3 | Completed | 930 | Novartis Investigative Site | 2016-09-20 – 2020-07-20 |
+| [NCT04353492](https://clinicaltrials.gov/study/NCT04353492) | An Open-label Study Evaluating Ofatumumab Treatment Effectiveness and PROs in Subjects With RMS Transitioning From Fumarate-based RMS Approved Therapi… | Phase 3 | Completed | 562 | Novartis Investigative Site | 2020-07-14 – 2025-03-11 |
+| [NCT01039376](https://clinicaltrials.gov/study/NCT01039376) | Ofatumumab Maintenance Treatment vs No Further Treatment in Relapsed CLL Responding to Induction Therapy | Phase 3 | Terminated | 480 | Novartis Investigative Site | 2010-05-06 – 2018-06-26 |
+| [NCT01578707](https://clinicaltrials.gov/study/NCT01578707) | A Phase 3 Study of Ibrutinib (PCI-32765) Versus Ofatumumab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia | Phase 3 | Completed | 391 | Site # 500 · Site # 503 · Site # 199 and 2 more site(s) | 2012-06 – 2018-10-25 |
+| [NCT02004522](https://clinicaltrials.gov/study/NCT02004522) | A Phase 3 Study of Duvelisib Versus Ofatumumab in Patients With Relapsed or Refractory CLL/SLL (DUO) | Phase 3 | Completed | 319 | Bedford Park · East Melbourne · Melbourne | 2013-11 – 2021-06 |
+| [NCT00611455](https://clinicaltrials.gov/study/NCT00611455) | Investigating Clinical Efficacy of Ofatumumab in Adult Rheumatoid Arthritis (RA) Patients Who Had an Inadequate Response to MTX Therapy | Phase 3 | Terminated | 265 | GSK Investigational Site | 2008-01-01 – 2013-07-15 |
+| [NCT01659021](https://clinicaltrials.gov/study/NCT01659021) | Efficacy and Safety of Idelalisib in Combination With Ofatumumab for Previously Treated Chronic Lymphocytic Leukemia | Phase 3 | Terminated | 261 | Saint George and Sutherland Hospitals · Prince of Wales Hospital · Westmead Hospital and 6 more site(s) | 2012-12-04 – 2018-08-15 |
+| [NCT04926818](https://clinicaltrials.gov/study/NCT04926818) | Efficacy and Safety of Ofatumumab and Siponimod Compared to Fingolimod in Pediatric Patients With Multiple Sclerosis | Phase 3 | Active Not Recruiting | 129 | Novartis Investigative Site | 2021-10-05 – 2031-02-28 |
+| [NCT02049515](https://clinicaltrials.gov/study/NCT02049515) | A Phase 3 Extension Study of Duvelisib and Ofatumumab in Participants With CLL/SLL Previously Enrolled in Study IPI-145-07 | Phase 3 | Completed | 99 | Bedford Park · East Melbourne · Melbourne | 2013-12 – 2020-06-12 |
+| [NCT01920477](https://clinicaltrials.gov/study/NCT01920477) | Efficacy and Safety of Ofatumumab in Treatment of Pemphigus Vulgaris | Phase 3 | Terminated | 35 | Novartis Investigational Site | 2013-08-13 – 2018-01-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 14 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-ofatumumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -113,6 +138,22 @@ The PBS items in the table above are pre-filled pen presentations (Kesimpta 20 m
 > **Review correction (2026-12-01)**: Originally stated: "This is the only entry, and it is a pre-filled pen presentation." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-ofatumumab-1 -->
+
+<!-- review:begin au-lf-20261225-ofatumumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Ofatumumab the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for injection 20 mg in 0.4 mL pre-filled pen | 2 |
+| Brand listed on the PBS | Kesimpta | 2 |
+| Ingredient(s) | Ofatumumab | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-ofatumumab-1 -->
 
 ## Cytotoxicity
 
@@ -171,6 +212,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

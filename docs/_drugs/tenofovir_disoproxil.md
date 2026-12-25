@@ -97,6 +97,31 @@ All studies below are preclinical (animal) work, reviews, or one human pharmacok
 
 ---
 
+<!-- review:begin au-lt-20261225-tenofovir_disoproxil-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tenofovir Disoproxil as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00192634](https://clinicaltrials.gov/study/NCT00192634) | A Randomised, Open-label Trial to Assess the Safety and Efficacy of Switching to Tenofovir-emtricitabine or Abacavir-lamivudine: The STEAL Study | Phase 4 | Completed | 357 | Holdsworth House General Practice - Byron Bay · Lismore Sexual Health Clinic - Northen Rivers Area Health Service · John Hunter Hospital and 28 more site(s) | 2005-12 – 2008-08 |
+| [NCT02206555](https://clinicaltrials.gov/study/NCT02206555) | PrEP Demonstration Project (PRELUDE Study) | Phase 4 | Completed | 327 | RPA Sexual Health · Holdsworth House Medical Practice · St Vincent's Hospital HIV, Immunology and Infectious Disease Unit and 2 more site(s) | 2014-11-14 – 2017-12-20 |
+| [NCT01715636](https://clinicaltrials.gov/study/NCT01715636) | Safety, Tolerability,and Adherence to Co-formulated Tenofovir-emtricitabine-rilpivirine Used as HIV Nonoccupational Post-exposure Prophylaxis in Men W… | Phase 4 | Completed | 100 | Sydney Sexual Heatlh Centre · St Vincents Hospital · The Alfred Hospital and 1 more site(s) | 2012-12 – 2014-07 |
+| [NCT02211690](https://clinicaltrials.gov/study/NCT02211690) | The Tolerability of, and Adherence to, Dolutegravir With Co-formulated Tenofovir-emtricitabine for HIV Non-occupational Post-exposure Prophylaxis | Phase 4 | Completed | 100 | St Vincent's Hospital Centre for Applied Medical Research · Sydney Sexual Health Centre · Clinic 16, Royal North Shore Hospital and 2 more site(s) | 2014-08 – 2016-02 |
+| [NCT00192660](https://clinicaltrials.gov/study/NCT00192660) | HIV Infection And Metabolic Abnormalities Protocol 1 (HAMA001) | Phase 4 | Completed | 80 | St. Vincent's Hospital | 2003-02 – 2007-12 |
+| [NCT00192595](https://clinicaltrials.gov/study/NCT00192595) | Tenofovir in HIV/HBV Coinfection | Phase 4 | Completed | 36 | St. Vincent's Hospital · The Alfred Hospital | 2004-01 – 2007-01 |
+| [NCT01258439](https://clinicaltrials.gov/study/NCT01258439) | Post-prandial Lipid Effects of Raltegravir (RAL) vs Ritonavir -Boosted Darunavir (DRV-r) in Anti-retroviral Therapy (ART)- Naive Adults or Adults Reco… | Phase 4 | Completed | 25 | Holdsworth House Medical Practice · St Vincent Hospital, Clinical Research Program | 2010-11 – 2014-07 |
+| [NCT03327155](https://clinicaltrials.gov/study/NCT03327155) | Western Australian Pre-exposure Prophylaxis for HIV Implementation Trial | Phase 3 | Completed | 900 | South Terrace Sexual Health Clinic · GP on Beaufort · Royal Perth Hospital Sexual Health Clinic and 1 more site(s) | 2017-11-16 – 2020-07-20 |
+| [NCT01345630](https://clinicaltrials.gov/study/NCT01345630) | Comparative Trial Of Maraviroc Versus Emtricitabine/Tenofovir Both With Darunavir/Ritonavir In Antiretroviral-Naive Patients Infected With CCR5 Tropic… | Phase 3 | Terminated | 813 | East Sydney Doctors · Holdsworth House General Practice · St Vincent's Hospital and 4 more site(s) | 2011-09 – 2014-01 |
+| [NCT02831764](https://clinicaltrials.gov/study/NCT02831764) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir (DTG) Plus Lamivudine (3TC) With Dolutegravir Plus Tenofovir/Emtricitabine in Treat… | Phase 3 | Completed | 722 | GSK Investigational Site | 2016-07-18 – 2022-06-29 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT00410072](https://clinicaltrials.gov/study/NCT00410072) | Entecavir Plus Tenofovir Combination Therapy Versus Entecavir Monotherapy in Naive Subjects With Chronic Hepatitis B | Phase 3 | Completed | 669 | Local Institution | 2007-04 – 2010-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 26 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-tenofovir_disoproxil-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -126,6 +151,36 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-tenofovir_disoproxil-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Tenofovir Disoproxil the data hold 17 PBS item(s): 17 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet containing tenofovir disoproxil fumarate 300 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing tenofovir disoproxil maleate 300 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing tenofovir disoproxil succinate 301 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing tenofovir disoproxil fumarate 300 mg | 2 |
+| Form and strength | Tablet containing tenofovir disoproxil phosphate 291 mg | 2 |
+| Form and strength | Tablet containing tenofovir disoproxil maleate 300 mg | 2 |
+| Form and strength | 2 further value(s) | 2 |
+| Brand listed on the PBS | CIPLA TENOFOVIR + EMTRICITABINE 300/200 | 3 |
+| Brand listed on the PBS | Tenofovir Disoproxil Emtricitabine Viatris 300/200 | 3 |
+| Brand listed on the PBS | Tenofovir/Emtricitabine Sandoz 301/200 | 3 |
+| Brand listed on the PBS | Tenofovir Sandoz | 2 |
+| Brand listed on the PBS | Tenofovir GH | 2 |
+| Brand listed on the PBS | Tenofovir Disoproxil Viatris | 2 |
+| Brand listed on the PBS | 2 further value(s) | 2 |
+| Ingredient(s) | tenofovir disoproxil + emtricitabine | 9 |
+| Ingredient(s) | tenofovir disoproxil | 6 |
+| Ingredient(s) | tenofovir disoproxil + emtricitabine + efavirenz | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 17 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-tenofovir_disoproxil-1 -->
 
 ## Safety Considerations
 
@@ -158,11 +213,13 @@ Please refer to the TGA-approved Product Information (PI) for authoritative warn
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 17 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

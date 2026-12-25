@@ -71,6 +71,31 @@ Currently no related clinical trials registered.
 
 The abstracts supplied are truncated, so outcomes cannot be summarised. The evidence level is set to L5 because the cohort study addresses paediatric myelodysplastic syndrome broadly, and the case report abstract excerpt does not confirm the diagnosis.
 
+<!-- review:begin au-lt-20261225-decitabine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Decitabine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00260832](https://clinicaltrials.gov/study/NCT00260832) | Trial of Decitabine in Patients With Acute Myeloid Leukemia | Phase 3 | Completed | 485 | Darlinghurst · St Leonards · South Brisbane and 4 more site(s) | 2005-11 – 2010-12 |
+| [NCT02472145](https://clinicaltrials.gov/study/NCT02472145) | An Efficacy and Safety Study of Decitabine (DACOGEN) Plus Talacotuzumab (JNJ-56022473; Anti CD123) Versus Decitabine (DACOGEN) Alone in Participants W… | Phase 2/3 | Completed | 326 | Herston · Melbourne · Perth and 2 more site(s) | 2015-08-04 – 2018-01-25 |
+| [NCT02785900](https://clinicaltrials.gov/study/NCT02785900) | Vadastuximab Talirine (SGN-CD33A; 33A) Combined With Azacitidine or Decitabine in Older Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Terminated | 240 | Royal Adelaide Hospital · Monash Medical Centre · St George Hospital and 2 more site(s) | 2016-05 – 2017-10-03 |
+| [NCT05883956](https://clinicaltrials.gov/study/NCT05883956) | A Study Comparing Treatment Preference Between Oral Decitabine/Cedazuridine and Azacitidine in Myelodysplastic Syndrome, Low-Blast Acute Myeloid Leuke… | Phase 3 | Active Not Recruiting | 13 | Calvary Mater Newcastle · Pindara Private Hospital · Townsville Hospital and 3 more site(s) | 2023-12-20 – 2025-05 |
+| [NCT07435636](https://clinicaltrials.gov/study/NCT07435636) | Modulation of Stem Cell Differentiation in Individuals With High Risk Clonal Haematopoiesis | Phase 2 | Not Yet Recruiting | 80 | Canberra Health Services · Prince of Wales Hospital · Westmead Hospital | 2026-12-01 – 2030-12 |
+| [NCT04113616](https://clinicaltrials.gov/study/NCT04113616) | An Open-Label, Multicenter, Phase 1b/2 Study of the Safety and Efficacy of KRT-232 When Administered Alone and in Combination With Low-Dose Cytarabine… | Phase 1/2 | Terminated | 70 | Monash Health · St. George Hospital · Royal Perth Hospital and 2 more site(s) | 2019-09-25 – 2023-09-27 |
+| [NCT05201066](https://clinicaltrials.gov/study/NCT05201066) | Roll-over Study for Patients Who Have Completed a Prior Novartis-sponsored Sabatolimab (MBG453) Study and Are Judged by the Investigator to Benefit Fr… | Phase 2 | Active Not Recruiting | 33 | Novartis Investigative Site | 2023-02-28 – 2028-02-14 |
+| [NCT01177540](https://clinicaltrials.gov/study/NCT01177540) | Efficacy and Safety of Decitabine as Epigenetic Priming With Induction Chemotherapy in Pediatric Acute Myelogenous Leukemia (AML) Subjects | Phase 2 | Terminated | 25 | New Lambton Heights · Westmead · Parkville and 1 more site(s) | 2011-03-03 – 2013-07-19 |
+| [NCT01483690](https://clinicaltrials.gov/study/NCT01483690) | A Pilot Study of Decitabine and Vorinostat With Chemotherapy for Relapsed ALL | Phase 1/2 | Terminated | 23 | Children's Hospital at Westmead · Royal Children's Hospital · Sydney Children's Hospital | 2011-12 – 2015-07-31 |
+| [NCT03066648](https://clinicaltrials.gov/study/NCT03066648) | Study of PDR001 and/or MBG453 in Combination With Decitabine in Patients With AML or High Risk MDS | Phase 1 | Completed | 241 | Novartis Investigative Site | 2017-07-06 – 2023-09-08 |
+| [NCT02203773](https://clinicaltrials.gov/study/NCT02203773) | Study of ABT-199 (GDC-0199) in Combination With Azacitidine or Decitabine (Chemo Combo) in Subjects With Acute Myelogenous Leukemia (AML) | Phase 1 | Terminated | 212 | St George Hospital /ID# 130356 · Peter MacCallum Cancer Ctr /ID# 130352 · Alfred Health /ID# 130353 | 2014-10-06 – 2022-06-16 |
+| [NCT03263936](https://clinicaltrials.gov/study/NCT03263936) | Epigenetic Reprogramming in Relapse/Refractory AML | Phase 1 | Completed | 37 | Sydney Children's Hospital · Children's Hospital at Westmead | 2017-07-11 – 2022-02-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 15 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-decitabine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -87,6 +112,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 Note: this product is a decitabine and cedazuridine combination, so it does not describe how single-ingredient decitabine is approved.
+
+<!-- review:begin au-lf-20261225-decitabine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Decitabine the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet containing decitabine 35 mg with cedazuridine 100 mg | 4 |
+| Brand listed on the PBS | Inqovi 35/100 | 4 |
+| Ingredient(s) | Decitabine + cedazuridine | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-decitabine-1 -->
 
 ## Cytotoxicity
 
@@ -121,11 +162,13 @@ The prediction rests on a high model score and a plausible class-based rationale
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: decitabine prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5975fa81-1e29-4d56-e063-6394a90a9cd5) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

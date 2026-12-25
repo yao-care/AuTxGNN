@@ -96,6 +96,31 @@ No ANZCTR entries were identified in the data compiled for this report.
 
 ---
 
+<!-- review:begin au-lt-20261225-risankizumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Risankizumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT06333860](https://clinicaltrials.gov/study/NCT06333860) | A Study to Learn How Safe and Effective Risankizumab is When Compared to Deucravacitinib to Treat Participants With Moderate Plaque Psoriasis and Who… | Phase 4 | Completed | 393 | Paratus Clinical Research Woden /ID# 263120 · Premier Dermatology /ID# 263119 · The Skin Hospital - Sydney /ID# 263634 and 3 more site(s) | 2024-05-10 – 2026-03-19 |
+| [NCT03047395](https://clinicaltrials.gov/study/NCT03047395) | A Study to Assess the Safety and Efficacy of Risankizumab for Maintenance in Moderate to Severe Plaque Type Psoriasis ( LIMMITLESS ) | Phase 3 | Completed | 2170 | Paratus Clinical Research Woden /ID# 154307 · St George Dermatology & Skin Cancer Centre /ID# 154308 · Specialist Connect Pty Ltd /ID# 154311 and 4 more site(s) | 2017-02-27 – 2023-11-29 |
+| [NCT03105102](https://clinicaltrials.gov/study/NCT03105102) | A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease | Phase 3 | Active Not Recruiting | 1336 | Mater Misericordiae Limited /ID# 167220 · Griffith University /ID# 212635 · Lyell McEwin Hospital /ID# 212215 and 1 more site(s) | 2018-04-09 – 2029-02 |
+| [NCT03675308](https://clinicaltrials.gov/study/NCT03675308) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intole… | Phase 3 | Active Not Recruiting | 964 | The Canberra Hospital /ID# 207592 · Royal Brisbane and Women's Hospital /ID# 212785 · Rheumatology Research Unit Sunshine Coast /ID# 207200 and 4 more site(s) | 2019-03-25 – 2026-09-28 |
+| [NCT03105128](https://clinicaltrials.gov/study/NCT03105128) | A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Completed | 931 | Duplicate_Mater Hospital /ID# 167990 · Griffith University /ID# 212627 · Lyell McEwin Hospital /ID# 211363 and 2 more site(s) | 2017-05-10 – 2021-04-14 |
+| [NCT03104413](https://clinicaltrials.gov/study/NCT03104413) | A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease Who Failed Prior Biologic… | Phase 3 | Completed | 618 | Mater Misericordiae Limited /ID# 167216 · Griffith University /ID# 212631 · Lyell McEwin Hospital /ID# 211364 and 2 more site(s) | 2017-12-18 – 2021-05-19 |
+| [NCT06624228](https://clinicaltrials.gov/study/NCT06624228) | A Study to Evaluate the Efficacy and Safety of Bimekizumab in Adult Study Participants With Active Psoriatic Arthritis | Phase 3 | Completed | 553 | Pa0016 30002 · Pa0016 30034 · Pa0016 30033 and 3 more site(s) | 2024-10-21 – 2026-06-03 |
+| [NCT04524611](https://clinicaltrials.gov/study/NCT04524611) | Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adul… | Phase 3 | Active Not Recruiting | 527 | Wollongong Hospital /ID# 224688 · Mater Misericordiae Limited /ID# 223642 · Griffith University /ID# 223641 and 2 more site(s) | 2020-09-30 – 2028-02 |
+| [NCT03671148](https://clinicaltrials.gov/study/NCT03671148) | A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or… | Phase 3 | Active Not Recruiting | 444 | The Canberra Hospital /ID# 207591 · Rheumatology Research Unit Sunshine Coast /ID# 207191 · Griffith University /ID# 207504 and 2 more site(s) | 2019-03-07 – 2029-01 |
+| [NCT04102007](https://clinicaltrials.gov/study/NCT04102007) | A Study of the Safety and Efficacy of Risankizumab in Adult Participants With Plaque Psoriasis Who Have Had a Suboptimal Response to Secukinumab or Ix… | Phase 3 | Completed | 244 | St George Dermatology & Skin Cancer Centre /ID# 213888 · Veracity Clinical Research /ID# 213889 · Skin Health Institute Inc /ID# 213886 and 1 more site(s) | 2019-11-12 – 2022-11-07 |
+| [NCT05995353](https://clinicaltrials.gov/study/NCT05995353) | A Study to Assess Adverse Events, Change in Disease Activity, and How Intravenous and Subcutaneous Risankizumab Moves Through the Body of Pediatric Pa… | Phase 3 | Recruiting | 110 | Australasian Leukaemia and Lymphoma Group /ID# 256762 | 2023-12-11 – 2029-04 |
+| [NCT06100744](https://clinicaltrials.gov/study/NCT06100744) | A Study to Assess Adverse Events, Change in Disease Activity, and How the Drug Moves Through the Body in Children With Juvenile Psoriatic Arthritis (j… | Phase 3 | Recruiting | 40 | Monash Health - Monash Medical Centre - Clayton /ID# 260255 | 2024-07-08 – 2028-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 15 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-risankizumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-risankizumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Risankizumab the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 150 mg in 1 mL pre-filled pen | 4 |
+| Brand listed on the PBS | Skyrizi | 4 |
+| Ingredient(s) | Risankizumab | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-risankizumab-1 -->
 
 ## Safety Considerations
 
@@ -140,11 +181,13 @@ A completed Phase 2 RCT exists in atopic dermatitis, but the mechanism (Th2-domi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description draws on published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

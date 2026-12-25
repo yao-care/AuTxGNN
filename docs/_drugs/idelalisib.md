@@ -93,6 +93,31 @@ No ANZCTR trial identifiers were available in the data compiled for this report.
 
 No randomised controlled trial publications were identified for this indication.
 
+<!-- review:begin au-lt-20261225-idelalisib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Idelalisib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT07218341](https://clinicaltrials.gov/study/NCT07218341) | A Study of Pirtobrutinib (LY3527727) in Participants With Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma | Phase 4 | Recruiting | 150 | The Alfred Hospital | 2026-03-09 – 2032-12 |
+| [NCT01732926](https://clinicaltrials.gov/study/NCT01732926) | Efficacy and Safety of Idelalisib (GS-1101) in Combination With Bendamustine and Rituximab for Previously Treated Indolent Non-Hodgkin Lymphomas | Phase 3 | Terminated | 475 | Prince of Wales Hospital · Haematology and Oncology Clinics of Australia Gold Coast · Royal Adelaide Hospital and 6 more site(s) | 2013-01-02 – 2016-05-17 |
+| [NCT01569295](https://clinicaltrials.gov/study/NCT01569295) | Study Evaluating the Efficacy and Safety of Idelalisib in Combination With Bendamustine and Rituximab for Previously Treated Chronic Lymphocytic Leuke… | Phase 3 | Completed | 416 | St Vincent's Hospital - Sydney · Gosford Hospital · Princess Alexandra Hospital and 3 more site(s) | 2012-06-15 – 2019-06-10 |
+| [NCT01980888](https://clinicaltrials.gov/study/NCT01980888) | Efficacy and Safety of Idelalisib in Combination With Bendamustine and Rituximab in Adults With Previously Untreated Chronic Lymphocytic Leukemia | Phase 3 | Terminated | 311 | St Vincent's Hospital, Sydney · Jarrett Street Specialist Centre · Calvary Mater Newcastle and 6 more site(s) | 2014-02-05 – 2016-06-16 |
+| [NCT02970318](https://clinicaltrials.gov/study/NCT02970318) | A Study of Acalabrutinib vs Investigator's Choice of Idelalisib Plus Rituximab or Bendamustine Plus Rituximab in R/R CLL | Phase 3 | Active Not Recruiting | 310 | Research Site | 2017-02-02 – 2027-10-01 |
+| [NCT01732913](https://clinicaltrials.gov/study/NCT01732913) | Efficacy and Safety of Idelalisib (GS-1101) in Combination With Rituximab for Previously Treated Indolent Non-Hodgkin Lymphomas | Phase 3 | Terminated | 295 | Haematology and Oncology Clinics of Australia at Chermside · Box Hill Hospital · Monash Medical Centre and 5 more site(s) | 2013-01-16 – 2016-05-18 |
+| [NCT01659021](https://clinicaltrials.gov/study/NCT01659021) | Efficacy and Safety of Idelalisib in Combination With Ofatumumab for Previously Treated Chronic Lymphocytic Leukemia | Phase 3 | Terminated | 261 | Saint George and Sutherland Hospitals · Prince of Wales Hospital · Westmead Hospital and 6 more site(s) | 2012-12-04 – 2018-08-15 |
+| [NCT06846671](https://clinicaltrials.gov/study/NCT06846671) | A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma… | Phase 3 | Recruiting | 250 | Campbelltown Hospital · Concord Repatriation General Hospital · Gosford Hospital and 6 more site(s) | 2025-04-10 – 2030-02-14 |
+| [NCT04666038](https://clinicaltrials.gov/study/NCT04666038) | Study of LOXO-305 (Pirtobrutinib) Versus Investigator's Choice (Idelalisib Plus Rituximab or Bendamustine Plus Rituximab) in Patients With Previously… | Phase 3 | Active Not Recruiting | 238 | Canberra Hospital · St Vincent's Hospital · The St. George Hospital and 4 more site(s) | 2021-03-09 – 2027-05 |
+| [NCT02536300](https://clinicaltrials.gov/study/NCT02536300) | Dose Optimization Study of Idelalisib in Follicular Lymphoma | Phase 3 | Terminated | 96 | Calvary Norht Adelaide Hosptial | 2016-01-14 – 2022-09-27 |
+| [NCT01980875](https://clinicaltrials.gov/study/NCT01980875) | Efficacy and Safety of Idelalisib in Combination With Obinutuzumab Compared to Chlorambucil in Combination With Obinutuzumab for Previously Untreated… | Phase 3 | Terminated | 57 | St Vincent Hospital, Sydney | 2015-04-21 – 2016-05-13 |
+| [NCT02044822](https://clinicaltrials.gov/study/NCT02044822) | Efficacy and Safety of Idelalisib in Combination With Rituximab in Patients With Previously Untreated Chronic Lymphocytic Leukemia With 17p Deletion | Phase 2 | Terminated | 102 | St Vincent's Hospital, Sydney · St George Hospital · Icon Cancer Foundation and 2 more site(s) | 2014-08-06 – 2016-05-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 12 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-idelalisib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -109,6 +134,23 @@ No randomised controlled trial publications were identified for this indication.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-idelalisib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Idelalisib the data hold 6 PBS item(s): 6 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 150 mg | 3 |
+| Form and strength | Tablet 100 mg | 3 |
+| Brand listed on the PBS | Zydelig | 6 |
+| Ingredient(s) | Idelalisib | 6 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 6 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-idelalisib-1 -->
 
 ## Cytotoxicity
 
@@ -158,11 +200,13 @@ The data compiled for this report also covers nine further predicted indications
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 6 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

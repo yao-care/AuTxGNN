@@ -93,6 +93,31 @@ No ANZCTR identifiers were found in the data compiled for this report.
 | [34659878](https://pubmed.ncbi.nlm.nih.gov/34659878/) | 2021 | Review | Am J Cancer Res | Systemic therapies for salivary gland adenoid cystic carcinoma |
 | [31324333](https://pubmed.ncbi.nlm.nih.gov/31324333/) | 2019 | Systematic review | Bull Cancer | Systemic treatments for recurrent/metastatic adenoid cystic carcinoma of the head and neck |
 
+<!-- review:begin au-lt-20261225-mitoxantrone-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Mitoxantrone as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01371981](https://clinicaltrials.gov/study/NCT01371981) | Bortezomib and Sorafenib Tosylate in Treating Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Completed | 1645 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2011-07-06 – 2026-03-31 |
+| [NCT04293562](https://clinicaltrials.gov/study/NCT04293562) | A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutati… | Phase 3 | Active Not Recruiting | 1400 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 1 more site(s) | 2020-07-21 – 2029-03-31 |
+| [NCT00372593](https://clinicaltrials.gov/study/NCT00372593) | Combination Chemotherapy With or Without Gemtuzumab in Treating Young Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Completed | 1070 | Westmead Institute for Cancer Research at Westmead Hospital · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2006-08 – 2020-09-30 |
+| [NCT02724163](https://clinicaltrials.gov/study/NCT02724163) | International Randomised Phase III Clinical Trial in Children With Acute Myeloid Leukaemia | Phase 3 | Active Not Recruiting | 700 | Women and Children's Hospital Adelaide · Queensland Children's Hospital · Monash Children's Hospital and 5 more site(s) | 2016-04 – 2032-12 |
+| [NCT02101853](https://clinicaltrials.gov/study/NCT02101853) | Blinatumomab in Treating Younger Patients With Relapsed B-cell Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 669 | Princess Margaret Hospital for Children · Perth Children's Hospital | 2014-12-17 – 2027-09-16 |
+| [NCT00967057](https://clinicaltrials.gov/study/NCT00967057) | Combination Chemotherapy in Treating Young Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 470 | Women's and Children's Hospital | 2002-10 – 2011-12 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | Royal Adelaide Hospital · Eastern Clinical Research Unit, Box Hill Hospital | 2012-08-02 – 2017-01-04 |
+| [NCT02521493](https://clinicaltrials.gov/study/NCT02521493) | Response-Based Chemotherapy in Treating Newly Diagnosed Acute Myeloid Leukemia or Myelodysplastic Syndrome in Younger Patients With Down Syndrome | Phase 3 | Active Not Recruiting | 280 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 3 more site(s) | 2015-12-23 – 2027-06-30 |
+| [NCT03504410](https://clinicaltrials.gov/study/NCT03504410) | Efficacy/Safety of CPI-613 in Combination With HD Cyt. and Mito. vs HD Cyt. and Mito. in Older Patients With R/R AML | Phase 3 | Terminated | 200 | Border Medical Oncology Research Unit · Gosford Hospital · Calvary Mater Newcastle Hospital and 1 more site(s) | 2018-11-12 – 2022-01-19 |
+| [NCT02339740](https://clinicaltrials.gov/study/NCT02339740) | Tretinoin and Arsenic Trioxide in Treating Patients With Untreated Acute Promyelocytic Leukemia | Phase 3 | Active Not Recruiting | 158 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2015-07-21 – 2029-06-30 |
+| [NCT01522443](https://clinicaltrials.gov/study/NCT01522443) | Study of Cabozantinib (XL184) Versus Mitoxantrone Plus Prednisone in Men With Previously Treated Symptomatic Castration-resistant Prostate Cancer | Phase 3 | Terminated | 119 | Concord · Darlinghurst · Kogarah and 9 more site(s) | 2012-03 – 2015-01-13 |
+| [NCT00070174](https://clinicaltrials.gov/study/NCT00070174) | Gemtuzumab Ozogamicin in Treating Young Patients With Newly Diagnosed Acute Myeloid Leukemia Undergoing Remission Induction and Intensification Therap… | Phase 2 | Completed | 350 | Westmead Hospital · Office of S. David Lang · Princess Margaret Hospital for Children | 2003-12 – 2013-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 20 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-mitoxantrone-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -107,6 +132,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 The available product is the conventional (non-liposomal) injection. The recent head and neck trials use a liposomal formulation, which is not among the ARTG entries listed here.
+
+<!-- review:begin au-lf-20261225-mitoxantrone-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Mitoxantrone the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 20 mg (as hydrochloride) in 10 mL | 2 |
+| Brand listed on the PBS | Mitozantrone Ebewe | 2 |
+| Ingredient(s) | Mitozantrone | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-mitoxantrone-1 -->
 
 ## Cytotoxicity
 
@@ -152,11 +193,13 @@ Please refer to the TGA-approved Product Information (PI) for full warnings and 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mitoxantrone prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -89,6 +89,31 @@ All entries are case reports on breast or nipple-related tumours. None evaluates
 
 ---
 
+<!-- review:begin au-lt-20261225-letrozole-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Letrozole as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02679755](https://clinicaltrials.gov/study/NCT02679755) | Palbociclib In Combination With Letrozole As Treatment Of Post-Menopausal Women With HR+, HER2- Advanced Breast Cancer | Phase 4 | Completed | 252 | Benjamin Carl Forster · Dr. Alexander Maxwell Menzies · HPS Pharmacies - North Sydney and 19 more site(s) | 2016-03-09 – 2019-07-25 |
+| [NCT00310180](https://clinicaltrials.gov/study/NCT00310180) | Hormone Therapy With or Without Combination Chemotherapy in Treating Women Who Have Undergone Surgery for Node-Negative Breast Cancer (The TAILORx Tri… | Phase 3 | Active Not Recruiting | 10273 | Border Medical Oncology · Coffs Harbour Health Campus-North Coast Cancer Institute · Concord Repatriation General Hospital and 11 more site(s) | 2006-04-07 – 2030-09-30 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Ballarat Health Services · Box Hill Hospital · Monash Health and 18 more site(s) | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT00553410](https://clinicaltrials.gov/study/NCT00553410) | Letrozole in Preventing Cancer in Postmenopausal Women Who Have Received 4-6 Years of Hormone Therapy for Hormone Receptor-Positive, Lymph Node-Positi… | Phase 3 | Completed | 4884 | Armidale Hospital · Bankstown - Lidcombe Hospital · Southern Highlands Cancer Center and 14 more site(s) | 2007-08 – 2019-05-15 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | St Vincent's Hospital Sydney · Lake Macquarie Private Hospital - Oncology · St George Hospital - Medical Oncology and 22 more site(s) | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00248170](https://clinicaltrials.gov/study/NCT00248170) | Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer | Phase 3 | Completed | 4172 | Novartis Investigative Site | 2005-12 – 2014-09 |
+| [NCT05827081](https://clinicaltrials.gov/study/NCT05827081) | Phase IIIb Study of Ribociclib + ET in Early Breast Cancer | Phase 3 | Active Not Recruiting | 1466 | Novartis Investigative Site | 2024-02-28 – 2030-09-20 |
+| [NCT00073528](https://clinicaltrials.gov/study/NCT00073528) | Study Comparing Lapatinib (GW572016) And Letrozole Versus Letrozole In Subjects With Advanced Or Metastatic Breast Cancer | Phase 3 | Completed | 1286 | Novartis Investigative Site | 2003-12-09 – 2018-03-22 |
+| [NCT07492641](https://clinicaltrials.gov/study/NCT07492641) | BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Tr… | Phase 3 | Recruiting | 1200 | Blacktown Cancer and Haematology Centre · Liverpool Hospital · Wollongong Hospital and 5 more site(s) | 2026-05-22 – 2035-01 |
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | Sunshine Coast University Private Hospital-Coastal Cancer Care · Austin Health · GenesisCare - St Andrews and 5 more site(s) | 2025-07-24 – 2033-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 43 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-letrozole-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -105,6 +130,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 This is a single-ingredient product, and it is currently valid.
 
 ---
+
+<!-- review:begin au-lf-20261225-letrozole-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Letrozole the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 2.5 mg | 2 |
+| Brand listed on the PBS | Femara 2.5 mg | 2 |
+| Ingredient(s) | Letrozole | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-letrozole-1 -->
 
 ## Cytotoxicity
 
@@ -145,11 +186,13 @@ The prediction score is high (0.9976), but no study, trial or publication tests 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for letrozole are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

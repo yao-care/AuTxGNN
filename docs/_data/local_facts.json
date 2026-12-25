@@ -21,13 +21,14 @@
   "items_current": 3470
  },
  "reviews": {
-  "records": 751,
-  "pages": 563,
-  "public_pages_with_records": 561,
+  "records": 2052,
+  "pages": 750,
+  "public_pages_with_records": 748,
   "by_action": {
    "annotate": 1,
    "correct": 208,
-   "mechanism": 542
+   "mechanism": 542,
+   "section": 1301
   }
  },
  "fhir": {
@@ -41,7 +42,7 @@
    "l": "N/A",
    "lt": 20,
    "lv": 20,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 3,
    "i": "trigeminal nerve neoplasm"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 3,
    "i": "leprosy"
   },
   {
@@ -68,7 +69,7 @@
    "l": "N/A",
    "lt": 20,
    "lv": 20,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -77,7 +78,7 @@
    "l": "N/A",
    "lt": 20,
    "lv": 20,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -86,7 +87,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 3,
    "i": "liposarcoma"
   },
   {
@@ -95,7 +96,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 3,
    "i": "agoraphobia"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 3,
    "i": "duodenal obstruction"
   }
  ],
@@ -133,7 +134,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "HIV infectious disease"
   }
  ],
@@ -145,7 +146,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 4,
+   "r": 6,
    "i": "atopic eczema"
   },
   {
@@ -154,7 +155,7 @@
    "l": "L1",
    "lt": 1,
    "lv": 1,
-   "r": 4,
+   "r": 6,
    "i": "myelodysplastic syndrome"
   },
   {
@@ -163,7 +164,7 @@
    "l": "L5",
    "lt": 6,
    "lv": 6,
-   "r": 4,
+   "r": 6,
    "i": "botryoid-type embryonal rhabdomyosarcoma of the vagina"
   },
   {
@@ -172,17 +173,8 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 6,
    "i": "papillary conjunctivitis"
-  },
-  {
-   "t": "Acetic Acid",
-   "u": "/drugs/acetic-acid/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 3,
-   "r": 3,
-   "i": "post-bacterial disorder"
   },
   {
    "t": "Acyclovir",
@@ -190,8 +182,17 @@
    "l": "L5",
    "lt": 6,
    "lv": 6,
-   "r": 3,
+   "r": 5,
    "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
+   "t": "Baclofen",
+   "u": "/drugs/baclofen/",
+   "l": "L5",
+   "lt": 10,
+   "lv": 10,
+   "r": 5,
+   "i": "attention deficit-hyperactivity disorder"
   }
  ],
  "example": {
@@ -200,205 +201,156 @@
   "l": "L1",
   "lt": 12,
   "lv": 12,
-  "r": 1,
+  "r": 3,
   "i": "hepatitis E virus infection"
  },
  "recent_reviews": [
   {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "„zolmitriptan is already marketed in Australia for migraine“ → „zolmitriptan is an established migraine…",
-   "d": "2026-12-01"
+   "t": "Zopiclone",
+   "u": "/drugs/zopiclone/",
+   "s": "Registered trials in Australia: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "„At least one valid single-ingredient licence is recorded, and no licences are cancelled.“ → „The PBS items…",
-   "d": "2026-12-01"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "Registered trials in Australia: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "„Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Austr…“ → „Thyrotropin…",
-   "d": "2026-12-01"
+   "t": "Zoledronic Acid",
+   "u": "/drugs/zoledronic-acid/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Temazepam",
-   "u": "/drugs/temazepam/",
-   "s": "„In Australia, Temazepam is listed as \"Marketed (valid licences: 1 of 1)\".“ → „The Quick Overview and the PBS…",
-   "d": "2026-12-01"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "Registered trials in Australia: 1 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sonidegib",
-   "u": "/drugs/sonidegib/",
-   "s": "„and the drug is already marketed in Australia“ → „and the drug appears in the PBS data compiled for this…",
-   "d": "2026-12-01"
+   "t": "Zinc",
+   "u": "/drugs/zinc/",
+   "s": "Registered trials in Australia: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sodium Citrate",
-   "u": "/drugs/sodium-citrate/",
-   "s": "„Only one valid single-ingredient licence is on record, and the product name, dosage form a…“ → „The PBS…",
-   "d": "2026-12-01"
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Registered trials in Australia: 6 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Selinexor",
-   "u": "/drugs/selinexor/",
-   "s": "„The licence is a valid single-ingredient product.“ → „The PBS items in the table above are single-ingredient…",
-   "d": "2026-12-01"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Potassium Citrate",
-   "u": "/drugs/potassium-citrate/",
-   "s": "„At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)…“ → „The table…",
-   "d": "2026-12-01"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Pimecrolimus",
-   "u": "/drugs/pimecrolimus/",
-   "s": "„and pimecrolimus is already marketed in Australia as a topical cream“ → „and a topical pimecrolimus cream…",
-   "d": "2026-12-01"
+   "t": "Vorinostat",
+   "u": "/drugs/vorinostat/",
+   "s": "Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Modafinil",
-   "u": "/drugs/modafinil/",
-   "s": "„Modafinil is a wake-promoting agent that is already marketed in Australia.“ → „Modafinil is a wake-promoting…",
-   "d": "2026-12-01"
+   "t": "Voriconazole",
+   "u": "/drugs/voriconazole/",
+   "s": "Registered trials in Australia: 8 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Mechlorethamine",
-   "u": "/drugs/mechlorethamine/",
-   "s": "„The only marketed Australian form is a topical gel. It is a single-ingredient product with…“ → „The…",
-   "d": "2026-12-01"
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Registered trials in Australia: 4 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Magnesium Sulfate",
-   "u": "/drugs/magnesium-sulfate/",
-   "s": "„Magnesium sulfate is a magnesium salt that has long been marketed in Australia.“ → „Magnesium sulfate is a…",
-   "d": "2026-12-01"
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Lanadelumab",
-   "u": "/drugs/lanadelumab/",
-   "s": "„Lanadelumab is a monoclonal antibody that inhibits plasma kallikrein and is marketed in Au…“ → „Lanadelumab…",
-   "d": "2026-12-01"
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Isosorbide Dinitrate",
-   "u": "/drugs/isosorbide-dinitrate/",
-   "s": "„ Number of approvals  1 licence record (single-ingredient product) “ → „(removed)“",
-   "d": "2026-12-01"
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Registered trials in Australia: 5 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Icatibant",
-   "u": "/drugs/icatibant/",
-   "s": "„One valid single-ingredient entry is recorded, and the product is currently marketed.“ → „The PBS items in…",
-   "d": "2026-12-01"
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "Registered trials in Australia: 5 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Glatiramer",
-   "u": "/drugs/glatiramer/",
-   "s": "„Glatiramer (glatiramer acetate) is an immunomodulator marketed in Australia as Copaxone.“ → „Glatiramer…",
-   "d": "2026-12-01"
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Registered trials in Australia: 2 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Fulvestrant",
-   "u": "/drugs/fulvestrant/",
-   "s": "„Fulvestrant is an estrogen receptor antagonist and degrader, marketed in Australia as an i…“ → „Fulvestrant…",
-   "d": "2026-12-01"
+   "t": "Venlafaxine",
+   "u": "/drugs/venlafaxine/",
+   "s": "Registered trials in Australia: 7 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Flunitrazepam",
-   "u": "/drugs/flunitrazepam/",
-   "s": "„It is marketed as a hypnotic in many countries, so this is not a new indication.“ → „It is used as a…",
-   "d": "2026-12-01"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Ferrous Sulfate Anhydrous",
-   "u": "/drugs/ferrous-sulfate-anhydrous/",
-   "s": "„Both listed licences are valid single-ingredient products.“ → „The PBS items in the table above are…",
-   "d": "2026-12-01"
+   "t": "Vemurafenib",
+   "u": "/drugs/vemurafenib/",
+   "s": "Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Fenfluramine",
-   "u": "/drugs/fenfluramine/",
-   "s": "„Fenfluramine was originally used to treat obesity, including monogenic obesity, and is now…“ → „Fenfluramine…",
-   "d": "2026-12-01"
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "Registered trials in Australia: 3 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Ethanol",
-   "u": "/drugs/ethanol/",
-   "s": "„The registration data list 2 valid single-ingredient entries.“ → „The PBS items in the table below are…",
-   "d": "2026-12-01"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Registered trials in Australia: 7 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Elvitegravir",
-   "u": "/drugs/elvitegravir/",
-   "s": "„Elvitegravir is an HIV-1 integrase inhibitor, marketed in Australia as part of the Genvoya…“ → „Elvitegravir…",
-   "d": "2026-12-01"
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Diroximel Fumarate",
-   "u": "/drugs/diroximel-fumarate/",
-   "s": "„Diroximel fumarate is an oral prodrug of monomethyl fumarate and is marketed in Australia …“ → „Diroximel…",
-   "d": "2026-12-01"
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Registered trials in Australia: 7 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Dienogest",
-   "u": "/drugs/dienogest/",
-   "s": "„Dienogest is an oral progestin marketed in Australia as a 2 mg tablet (Visanne).“ → „Dienogest is an oral…",
-   "d": "2026-12-01"
+   "t": "Valganciclovir",
+   "u": "/drugs/valganciclovir/",
+   "s": "Registered trials in Australia: 9 (selected from ClinicalTrials.gov by the country of the trial site)",
+   "d": "2026-12-25"
   }
  ],
- "recent_licence_reviews": [
-  {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "„zolmitriptan is already marketed in Australia for migraine“ → „zolmitriptan is an established migraine…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zinc Sulfate",
-   "u": "/drugs/zinc-sulfate/",
-   "s": "„At least one valid single-ingredient licence is recorded, and no licences are cancelled.“ → „The PBS items…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "„Thyrotropin alfa is recombinant human thyroid-stimulating hormone (TSH), marketed in Austr…“ → „Thyrotropin…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Temazepam",
-   "u": "/drugs/temazepam/",
-   "s": "„In Australia, Temazepam is listed as \"Marketed (valid licences: 1 of 1)\".“ → „The Quick Overview and the PBS…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sonidegib",
-   "u": "/drugs/sonidegib/",
-   "s": "„and the drug is already marketed in Australia“ → „and the drug appears in the PBS data compiled for this…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sodium Citrate",
-   "u": "/drugs/sodium-citrate/",
-   "s": "„Only one valid single-ingredient licence is on record, and the product name, dosage form a…“ → „The PBS…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Selinexor",
-   "u": "/drugs/selinexor/",
-   "s": "„The licence is a valid single-ingredient product.“ → „The PBS items in the table above are single-ingredient…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium Citrate",
-   "u": "/drugs/potassium-citrate/",
-   "s": "„At least one licence is valid in the local data (1 licence in total, 1 valid, 0 cancelled)…“ → „The table…",
-   "d": "2026-12-01"
-  }
- ],
+ "recent_licence_reviews": [],
  "files": {
   "search_index": 749,
   "drugs_json": 749

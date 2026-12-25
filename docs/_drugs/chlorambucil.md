@@ -75,6 +75,29 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [12577769](https://pubmed.ncbi.nlm.nih.gov/12577769/) | 2003 | Review | Nederlands tijdschrift voor geneeskunde | Describes two CLL subtypes (pre-germinal centre type with unmutated immunoglobulin genes) and argues for a risk-adapted approach. It does not test chlorambucil in this subtype. |
 
+<!-- review:begin au-lt-20261225-chlorambucil-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Chlorambucil as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01010061](https://clinicaltrials.gov/study/NCT01010061) | CLL11: A Study of Obinutuzumab (RO5072759 [GA101]) With Chlorambucil in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 1a) | Phase 3 | Completed | 787 | Adelaide · Gosford · Kogarah and 9 more site(s) | 2009-12-21 – 2017-08-23 |
+| [NCT01998880](https://clinicaltrials.gov/study/NCT01998880) | CLL11: A Study of Rituximab With Chlorambucil or Chlorambucil Alone in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 1b) | Phase 3 | Completed | 787 | Adelaide · Gosford · Kogarah and 9 more site(s) | 2009-12-22 – 2017-08-23 |
+| [NCT02053610](https://clinicaltrials.gov/study/NCT02053610) | CLL11: A Study of Obinutuzumab (RO5072759 [GA101]) With Chlorambucil in Patients With Previously Untreated Chronic Lymphocytic Leukemia (Stage 2) | Phase 3 | Completed | 787 | Adelaide · Gosford · Kogarah and 9 more site(s) | 2009-12-31 – 2017-08-23 |
+| [NCT02475681](https://clinicaltrials.gov/study/NCT02475681) | Acalabrutinib, Obinutuzumab and Chlorambucil in Treatment naïve CLL | Phase 3 | Completed | 535 | Research Site | 2015-06-26 – 2026-09-03 |
+| [NCT00910910](https://clinicaltrials.gov/study/NCT00910910) | Study Of The Effectiveness & Safety Of Lenalidomide Versus Chlorambucil As First Line Therapy For Elderly Patients With B-Cell CLL (The ORIGIN Trial) | Phase 3 | Completed | 450 | Princess Alexandra Hospital · IMVS · Western Hospital and 6 more site(s) | 2009-10-13 – 2018-05-09 |
+| [NCT02242942](https://clinicaltrials.gov/study/NCT02242942) | Comparison of the Treatments of Obinutuzumab + Venetoclax Versus Obinutuzumab + Chlorambucil in Patients With Chronic Lymphocytic Leukemia | Phase 3 | Completed | 445 | Liverpool Hospital · Tweed Hospital · The Townsville Hospital and 6 more site(s) | 2014-12-31 – 2025-08-27 |
+| [NCT00608374](https://clinicaltrials.gov/study/NCT00608374) | Chlorambucil or Fludarabine as First-Line Therapy in Treating Patients With Previously Untreated Waldenström Macroglobulinemia, Splenic Lymphoma, or L… | Phase 3 | Completed | 400 | Canberra Hospital · Newcastle Mater Misericordiae Hospital · Princess Alexandra Hospital and 2 more site(s) | 2006-06 – 2013-01 |
+| [NCT01722487](https://clinicaltrials.gov/study/NCT01722487) | Open-label Phase 3 BTK Inhibitor Ibrutinib vs Chlorambucil Patients 65 Years or Older With Treatment-naive CLL or SLL | Phase 3 | Completed | 269 | Site Reference ID/Investigator #654 · Site Reference ID/Investigator #503 · Site Reference ID/Investigator #163 and 7 more site(s) | 2013-03 – 2015-05 |
+| [NCT02264574](https://clinicaltrials.gov/study/NCT02264574) | A Multi-Center Study of Ibrutinib in Combination With Obinutuzumab Versus Chlorambucil in Combination With Obinutuzumab in Patients With Treatment naï… | Phase 3 | Completed | 229 | Site Reference ID/Investigator #0503 · Site Reference ID/Investigator# 0650 · Site Reference ID/Investigator# 0888 and 3 more site(s) | 2014-10-06 – 2019-09-03 |
+| [NCT01980875](https://clinicaltrials.gov/study/NCT01980875) | Efficacy and Safety of Idelalisib in Combination With Obinutuzumab Compared to Chlorambucil in Combination With Obinutuzumab for Previously Untreated… | Phase 3 | Terminated | 57 | St Vincent Hospital, Sydney | 2015-04-21 – 2016-05-13 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 10 record(s) found; 10 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-chlorambucil-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -86,6 +109,22 @@ Currently no related clinical trials registered.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-chlorambucil-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Chlorambucil the data hold 1 PBS item(s): 1 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 2 mg | 1 |
+| Brand listed on the PBS | Leukeran | 1 |
+| Ingredient(s) | Chlorambucil | 1 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 1 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-chlorambucil-1 -->
 
 ## Cytotoxicity
 
@@ -132,6 +171,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
 | 2026-12-01 | „Chlorambucil is an oral alkylating agent that is marketed in Australia as a 2 mg tablet.“ → „Chlorambucil is an oral alkylating agent that appears in the PBS data compiled for this re…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 1 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

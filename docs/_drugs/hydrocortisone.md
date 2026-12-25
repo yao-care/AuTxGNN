@@ -89,6 +89,31 @@ No ANZCTR identifiers were found in the data compiled for this report.
 
 ---
 
+<!-- review:begin au-lt-20261225-hydrocortisone-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Hydrocortisone as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01448109](https://clinicaltrials.gov/study/NCT01448109) | ADjunctive coRticosteroid trEatment iN criticAlly ilL Patients With Septic Shock | Phase 4 | Completed | 3800 | Blacktown Hospital · Royal Prince Alfred Hospital · St Vincent's Hospital and 43 more site(s) | 2012-06-13 – 2017-11-20 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Canberra Hospital · Bankstown-Lidcombe Hospital · Blacktown Hospital and 56 more site(s) | 2016-04-11 – 2029-02 |
+| [NCT02883049](https://clinicaltrials.gov/study/NCT02883049) | Combination Chemotherapy in Treating Young Patients With Newly Diagnosed High-Risk B Acute Lymphoblastic Leukemia and Ph-Like TKI Sensitive Mutations | Phase 3 | Completed | 5949 | John Hunter Children's Hospital · Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane and 6 more site(s) | 2012-02-29 – 2026-03-31 |
+| [NCT00002744](https://clinicaltrials.gov/study/NCT00002744) | Combination Chemotherapy in Treating Children With Newly Diagnosed Acute Lymphoblastic Leukemia | Phase 3 | Completed | 1970 | Princess Margaret Hospital for Children | 1996-05 – 2007-03 |
+| [NCT04293562](https://clinicaltrials.gov/study/NCT04293562) | A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutati… | Phase 3 | Active Not Recruiting | 1400 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 1 more site(s) | 2020-07-21 – 2029-03-31 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Macquarie University-MQ Health Clinical Trials Unit ( Site 0214) · Westmead Hospital ( Site 0212) · Royal Brisbane and Women's Hospital-Medical Oncology Clinical Trials Unit, Cancer Care Services ( Site 0211) and 2 more site(s) | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Dubbo Hospital ( Site 0235) · Macquarie University-MQ Health Clinical Trials Unit ( Site 0234) · Westmead Hospital ( Site 0232) and 2 more site(s) | 2023-12-31 – 2030-03-29 |
+| [NCT02112916](https://clinicaltrials.gov/study/NCT02112916) | Combination Chemotherapy With or Without Bortezomib in Treating Younger Patients With Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia or Stage II-… | Phase 3 | Active Not Recruiting | 847 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 5 more site(s) | 2014-10-04 – 2027-09-16 |
+| [NCT02101853](https://clinicaltrials.gov/study/NCT02101853) | Blinatumomab in Treating Younger Patients With Relapsed B-cell Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 669 | Princess Margaret Hospital for Children · Perth Children's Hospital | 2014-12-17 – 2027-09-16 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 3 more site(s) | 2017-08-08 – 2034-09-30 |
+| [NCT00003593](https://clinicaltrials.gov/study/NCT00003593) | Chemotherapy in Treating Children With Down Syndrome and Myeloproliferative Disorder, Acute Myelogenous Leukemia, or Myelodysplastic Syndrome | Phase 3 | Completed | 254 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1999-06 – 2012-04 |
+| [NCT00557193](https://clinicaltrials.gov/study/NCT00557193) | Combination Chemotherapy With or Without Lestaurtinib in Treating Younger Patients With Newly Diagnosed Acute Lymphoblastic Leukemia | Phase 3 | Completed | 218 | Princess Margaret Hospital for Children | 2008-01-15 – 2024-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 30 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-hydrocortisone-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,28 @@ The single-ingredient PBS items in the data compiled for this report are oral ta
 <!-- review:end au-lic-20261117-hydrocortisone-1 -->
 
 ---
+
+<!-- review:begin au-lf-20261225-hydrocortisone-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Hydrocortisone the data hold 12 PBS item(s): 12 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 100 mg (as sodium succinate) with 2 mL solvent | 4 |
+| Form and strength | Injection 250 mg (as sodium succinate) with 2 mL solvent | 4 |
+| Form and strength | Tablet 4 mg | 2 |
+| Form and strength | Tablet 20 mg | 2 |
+| Brand listed on the PBS | Solu-Cortef | 8 |
+| Brand listed on the PBS | Hydrocortisone Viatris 4 | 2 |
+| Brand listed on the PBS | Hydrocortisone Viatris 20 | 2 |
+| Ingredient(s) | hydrocortisone sodium succinate | 8 |
+| Ingredient(s) | Hydrocortisone | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 12 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-hydrocortisone-1 -->
 
 ## Safety Considerations
 
@@ -160,6 +207,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 12 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

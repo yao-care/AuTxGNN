@@ -70,6 +70,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-lapatinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lapatinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT00374322](https://clinicaltrials.gov/study/NCT00374322) | Tykerb Evaluation After Chemotherapy (TEACH): Lapatinib Versus Placebo In Women With Early-Stage Breast Cancer | Phase 3 | Completed | 3166 | GSK Investigational Site | 2006-08 – 2013-07 |
+| [NCT00073528](https://clinicaltrials.gov/study/NCT00073528) | Study Comparing Lapatinib (GW572016) And Letrozole Versus Letrozole In Subjects With Advanced Or Metastatic Breast Cancer | Phase 3 | Completed | 1286 | Novartis Investigative Site | 2003-12-09 – 2018-03-22 |
+| [NCT00667251](https://clinicaltrials.gov/study/NCT00667251) | Chemotherapy and Lapatinib or Trastuzumab in Treating Women With HER2/Neu-Positive Metastatic Breast Cancer | Phase 3 | Completed | 652 | Novartis Investigative Site | 2008-10-07 – 2022-07-27 |
+| [NCT01808573](https://clinicaltrials.gov/study/NCT01808573) | A Study of Neratinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+ Metastatic Breast Cancer Who Have Received Two or Mor… | Phase 3 | Completed | 621 | The Tweed Hospital · Sunshine Coast University Hospital · Bankstown-Lidcombe Hospital and 4 more site(s) | 2013-03-29 – 2019-12-09 |
+| [NCT03523585](https://clinicaltrials.gov/study/NCT03523585) | DS-8201a in Pre-treated HER2 Breast Cancer That Cannot be Surgically Removed or Has Spread [DESTINY-Breast02] | Phase 3 | Completed | 608 | St Vincent's Hospital Sydney · Liverpool Hospital · Macquarie University Hospital and 13 more site(s) | 2018-08-01 – 2025-12-23 |
+| [NCT00075270](https://clinicaltrials.gov/study/NCT00075270) | Paclitaxel With / Without GW572016 (Lapatinib) As First Line Therapy For Women With Advanced Or Metastatic Breast Cancer | Phase 3 | Completed | 580 | GSK Investigational Site | 2004-01 – 2012-03 |
+| [NCT01160211](https://clinicaltrials.gov/study/NCT01160211) | A Study to Compare the Safety and Efficacy of an Aromatase Inhibitor in Combination With Lapatinib, Trastuzumab or Both for the Treatment of Hormone R… | Phase 3 | Completed | 369 | Novartis Investigative Site | 2011-05-05 – 2022-06-06 |
+| [NCT00263588](https://clinicaltrials.gov/study/NCT00263588) | Lapatinib for Brain Metastases In ErbB2-Positive Breast Cancer | Phase 2 | Completed | 242 | Novartis Investigative Site | 2005-12-02 – 2018-03-15 |
+| [NCT00777101](https://clinicaltrials.gov/study/NCT00777101) | Study Evaluating Neratinib Versus Lapatinib Plus Capecitabine For ErbB2 Positive Advanced Breast Cancer | Phase 2 | Completed | 233 | Mater Private Centre for HOCA · Medical Oncology Royal Adelaide Hospital · Western Hospital and 1 more site(s) | 2009-02-04 – 2018-06-03 |
+| [NCT02338245](https://clinicaltrials.gov/study/NCT02338245) | Study of ASLAN001 in Combination With Capecitabine in MBC That Has Failed on Prior Trastuzumab | Phase 2 | Completed | 200 | Australia | 2014-12-29 – 2016-08-25 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 14 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-lapatinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -82,6 +107,22 @@ Currently no related literature available.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-lapatinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Lapatinib the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 250 mg (as ditosilate monohydrate) | 2 |
+| Brand listed on the PBS | Tykerb | 2 |
+| Ingredient(s) | Lapatinib | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-lapatinib-1 -->
 
 ## Cytotoxicity
 
@@ -134,11 +175,13 @@ The prediction for DFSP rests only on a model score (L5). There are no clinical 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

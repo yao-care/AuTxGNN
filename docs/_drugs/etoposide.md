@@ -106,6 +106,31 @@ Trial counts and details are drawn from the data compiled for this report; sever
 
 ---
 
+<!-- review:begin au-lt-20261225-etoposide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Etoposide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01117441](https://clinicaltrials.gov/study/NCT01117441) | International Collaborative Treatment Protocol For Children And Adolescents With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 6136 | The Sydney Children's Hospital, Centre for Children's Cancer and Blood Disorders · The Children's Hospital at Westmead, Department of Oncology | 2010-06 – 2021-12-31 |
+| [NCT02883049](https://clinicaltrials.gov/study/NCT02883049) | Combination Chemotherapy in Treating Young Patients With Newly Diagnosed High-Risk B Acute Lymphoblastic Leukemia and Ph-Like TKI Sensitive Mutations | Phase 3 | Completed | 5949 | John Hunter Children's Hospital · Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane and 6 more site(s) | 2012-02-29 – 2026-03-31 |
+| [NCT03643276](https://clinicaltrials.gov/study/NCT03643276) | Treatment Protocol for Children and Adolescents With Acute Lymphoblastic Leukemia - AIEOP-BFM ALL 2017 | Phase 3 | Recruiting | 5000 | Sydney Children's Hospital · The Children's Hospital at Westmead | 2018-07-15 – 2028-07-14 |
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | The John Hunter Children's Hospital · Sydney Children's Hospital | 2002-02-01 – 2025-01-30 |
+| [NCT00002823](https://clinicaltrials.gov/study/NCT00002823) | Combination Chemotherapy Compared With No Treatment Following Surgery in Treating Patients With Non-small Cell Lung Cancer | Phase 3 | Completed | 3300 | South Eastern Sydney Area Health Service · Royal Adelaide Hospital · Peter MacCallum Cancer Institute and 3 more site(s) | 1995-02 |
+| [NCT00002611](https://clinicaltrials.gov/study/NCT00002611) | Combination Chemotherapy Alone or With Radiation Therapy in Treating Children With Kidney Cancer | Phase 3 | Completed | 3031 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1995-07 – 2003-08 |
+| [NCT01949129](https://clinicaltrials.gov/study/NCT01949129) | Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia | Phase 2/3 | Active Not Recruiting | 1800 | Children's Cancer Centre The Royal Children's Hospital · Princess Margaret Hospital for Children · Sydney Children's Hospital and 2 more site(s) | 2013-04 – 2030-06-01 |
+| [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Active Surveillance, Bleomycin, Etoposide, Carboplatin or Cisplatin in Treating Pediatric and Adult Patients With Germ Cell Tumors | Phase 3 | Recruiting | 1780 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2017-05-25 – 2027-06-30 |
+| [NCT00025259](https://clinicaltrials.gov/study/NCT00025259) | Chemotherapy With or Without Additional Chemotherapy and/or Radiation Therapy in Treating Children With Newly Diagnosed Hodgkin's Disease | Phase 3 | Completed | 1734 | Royal Brisbane and Women's Hospital · Women's and Children's Hospital-Adelaide · Princess Margaret Hospital for Children | 2002-09 |
+| [NCT06401330](https://clinicaltrials.gov/study/NCT06401330) | A Study Using Risk Factors to Determine Treatment for Children With Favorable Histology Wilms Tumors (FHWT) | Phase 3 | Recruiting | 1656 | Queensland Children's Hospital | 2025-04-15 – 2031-02-13 |
+| [NCT01371981](https://clinicaltrials.gov/study/NCT01371981) | Bortezomib and Sorafenib Tosylate in Treating Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Completed | 1645 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2011-07-06 – 2026-03-31 |
+| [NCT04293562](https://clinicaltrials.gov/study/NCT04293562) | A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutati… | Phase 3 | Active Not Recruiting | 1400 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 1 more site(s) | 2020-07-21 – 2029-03-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 140 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-etoposide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +155,25 @@ The PBS items in the table above are oral capsules and injections; the table sho
 <!-- review:end au-lic-20261117-etoposide-1 -->
 
 ---
+
+<!-- review:begin au-lf-20261225-etoposide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Etoposide the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for I.V. infusion 100 mg in 5 mL | 2 |
+| Form and strength | Capsule 100 mg | 1 |
+| Form and strength | Capsule 50 mg | 1 |
+| Brand listed on the PBS | Vepesid | 2 |
+| Brand listed on the PBS | Etoposide Ebewe | 2 |
+| Ingredient(s) | Etoposide | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-etoposide-1 -->
 
 ## Cytotoxicity
 
@@ -188,6 +232,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-12-01 | Corrected: dosage forms updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

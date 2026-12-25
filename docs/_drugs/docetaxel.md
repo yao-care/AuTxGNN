@@ -92,6 +92,31 @@ Response rates in these studies appear modest, and the regimens are used in salv
 | [15117993](https://pubmed.ncbi.nlm.nih.gov/15117993/) | 2004 | Preclinical/clinical | J Clin Oncol | Synergy of sequential gemcitabine then docetaxel in cell culture and in sarcoma patients |
 | [26154614](https://pubmed.ncbi.nlm.nih.gov/26154614/) | 2015 | Preclinical | Pediatr Blood Cancer | Docetaxel and cabazitaxel tested against paediatric preclinical models |
 
+<!-- review:begin au-lt-20261225-docetaxel-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Docetaxel as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Lismore Base Hospital · Mater Misericordiae Hospital · Newcastle Mater Misericordiae Hospital and 10 more site(s) | 2011-11-08 – 2024-11-28 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Macarthur Cancer Center · St. George Hospital · Cancer Therapy Center and 11 more site(s) | 2008-04 – 2014-07 |
+| [NCT00312208](https://clinicaltrials.gov/study/NCT00312208) | Docetaxel in Breast Cancer | Phase 3 | Completed | 3299 | Sanofi-Aventis | 2001-11 – 2013-10 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT00174655](https://clinicaltrials.gov/study/NCT00174655) | BIG 02/98 Docetaxel - Breast Cancer | Phase 3 | Completed | 2887 | Sanofi-Aventis | 1998-06 – 2011-09 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Chris O'Brien Lifehouse · Calvary Mater Newcastle; Medical Oncology · Haematology & Oncology Clinics of Australia Research Centre and 5 more site(s) | 2014-01-31 – 2021-06-04 |
+| [NCT00617669](https://clinicaltrials.gov/study/NCT00617669) | A Phase III Trial of ZD4054 (Zibotentan) (Endothelin A Antagonist) and Docetaxel in Metastatic Hormone Resistant Prostate Cancer | Phase 3 | Completed | 1494 | Research Site | 2008-01 – 2011-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Blacktown Hospital ( Site 0154) · Macquarie University-MQ Health Clinical Trials Unit ( Site 0151) · Gallipoli Medical Research Ltd ( Site 0153) and 2 more site(s) | 2025-05-13 – 2031-01-06 |
+| [NCT01572038](https://clinicaltrials.gov/study/NCT01572038) | A Study of Pertuzumab in Combination With Trastuzumab (Herceptin) and a Taxane in First-Line Treatment in Participants With Human Epidermal Growth Fac… | Phase 3 | Completed | 1436 | Canberra Hospital; Medical Oncology · Royal Prince Alfred Hospital; Medical Oncology · HOCA Chermside and 3 more site(s) | 2012-06-01 – 2019-09-20 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | St George Hospital ( Site 2207) · Cairns and Hinterland Hospital and Health Service ( Site 2201) · Ballarat Health Services ( Site 2202) and 2 more site(s) | 2018-12-18 – 2026-06-16 |
+| [NCT02799602](https://clinicaltrials.gov/study/NCT02799602) | Darolutamide in Addition to Standard Androgen Deprivation Therapy and Docetaxel in Metastatic Hormone-Sensitive Prostate Cancer | Phase 3 | Completed | 1306 | Sydney · Adelaide · Kurralta Park and 1 more site(s) | 2016-11-30 – 2023-04-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 153 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-docetaxel-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,22 @@ Response rates in these studies appear modest, and the regimens are used in salv
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-docetaxel-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Docetaxel the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution concentrate for I.V. infusion 80 mg in 4 mL | 2 |
+| Brand listed on the PBS | Docetaxel Accord | 2 |
+| Ingredient(s) | Docetaxel | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-docetaxel-1 -->
 
 ## Cytotoxicity
 
@@ -144,11 +185,13 @@ Several Phase 2 trials and studies include docetaxel in relapsed or refractory E
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

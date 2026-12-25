@@ -70,6 +70,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-upadacitinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Upadacitinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT05507580](https://clinicaltrials.gov/study/NCT05507580) | A Study to Assess Treat-to-Target and Dosing Flexibility of Oral Upadacitinib Tablets in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 4 | Completed | 461 | Momentum Clinical Research /ID# 254028 · Premier Specialist /ID# 246150 · Veracity Clinical Research /ID# 246154 and 2 more site(s) | 2023-05-29 – 2024-08-15 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Emeritus Research Sydney /ID# 166780 · The Queen Elizabeth Hospital /ID# 169333 · Barwon Rheumatology /ID# 166782 and 1 more site(s) | 2017-04-27 – 2024-09-09 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Royal Prince Alfred Hospital /ID# 144857 · Emeritus Research /ID# 142848 | 2015-12-01 – 2027-09-30 |
+| [NCT03568318](https://clinicaltrials.gov/study/NCT03568318) | A Study to Evaluate Upadacitinib in Combination With Topical Corticosteroids in Adolescent and Adult Participants With Moderate to Severe Atopic Derma… | Phase 3 | Active Not Recruiting | 1533 | St George Dermatology & Skin Cancer Centre /ID# 204788 · Royal North Shore Hospital /ID# 204639 · Westmead Hospital /ID# 205682 and 2 more site(s) | 2018-08-09 – 2030-10-23 |
+| [NCT06012240](https://clinicaltrials.gov/study/NCT06012240) | A Study to Evaluate the Safety and Effectiveness of Upadacitinib Tablets in Adult and Adolescent Participants With Severe Alopecia Areata | Phase 3 | Recruiting | 1500 | Momentum Clinical Research /ID# 258571 · St George Dermatology & Skin Cancer Centre /ID# 258567 · Cornerstone Dermatology /ID# 258769 and 5 more site(s) | 2023-10-11 – 2030-04 |
+| [NCT05889182](https://clinicaltrials.gov/study/NCT05889182) | A Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib in Adult and Adolescent Participants With Moderate to Severe Hidr… | Phase 3 | Active Not Recruiting | 1328 | Paratus Clinical Research Woden /ID# 254670 · Momentum Clinical Research /ID# 254411 · Skin Health Institute Inc /ID# 254416 and 2 more site(s) | 2023-06-21 – 2028-08 |
+| [NCT02819635](https://clinicaltrials.gov/study/NCT02819635) | A Study to Evaluate the Safety and Efficacy of Upadacitinib (ABT-494) for Induction and Maintenance Therapy in Participants With Moderately to Severel… | Phase 2/3 | Completed | 1302 | Macquarie University Hospital /ID# 211951 · Mater Misericordiae Limited /ID# 212685 · Griffith University /ID# 211952 and 3 more site(s) | 2016-09-26 – 2021-12-13 |
+| [NCT05843643](https://clinicaltrials.gov/study/NCT05843643) | Program to Assess Adverse Events and Change in Disease Activity of Oral Upadacitinib in Adult Participants With Moderate to Severe Systemic Lupus Eryt… | Phase 3 | Active Not Recruiting | 1014 | Emeritus Research Sydney /ID# 256249 · Concord Repatriation General Hospital /ID# 257945 · Momentum Clinical Research /ID# 253542 and 5 more site(s) | 2023-07-25 – 2027-10 |
+| [NCT02706873](https://clinicaltrials.gov/study/NCT02706873) | A Study to Compare Upadacitinib (ABT-494) Monotherapy to Methotrexate (MTX) Monotherapy in Adults With Rheumatoid Arthritis (RA) Who Have Not Previous… | Phase 3 | Completed | 1002 | Royal Prince Alfred Hospital /ID# 143149 · Rheumatology Research Unit /ID# 143147 · The Queen Elizabeth Hospital /ID# 143148 and 2 more site(s) | 2016-02-23 – 2022-11-10 |
+| [NCT03006068](https://clinicaltrials.gov/study/NCT03006068) | A Study to Evaluate the Long-Term Safety and Efficacy of Upadacitinib (ABT-494) in Participants With Ulcerative Colitis (UC) | Phase 3 | Active Not Recruiting | 950 | Macquarie University Hospital /ID# 211953 · Mater Misericordiae Limited /ID# 212686 · Griffith University /ID# 211954 and 3 more site(s) | 2017-01-31 – 2027-07 |
+| [NCT05601882](https://clinicaltrials.gov/study/NCT05601882) | A Study to Evaluate Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Adolescent and Adult Partic… | Phase 3 | Completed | 920 | Premier Specialist /ID# 250572 · Veracity Clinical Research /ID# 249943 · Skin Health Institute Inc /ID# 249938 and 2 more site(s) | 2022-11-28 – 2024-08-08 |
+| [NCT03569293](https://clinicaltrials.gov/study/NCT03569293) | Evaluation of Upadacitinib in Adolescent and Adult Patients With Moderate to Severe Atopic Dermatitis (Eczema) | Phase 3 | Completed | 912 | Woden Dermatology /ID# 205799 · Holdsworth House Medical Practice /ID# 211236 · North Eastern Health Specialists /ID# 205802 and 2 more site(s) | 2018-08-13 – 2025-10-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 35 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-upadacitinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -103,6 +128,24 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
+<!-- review:begin au-lf-20261225-upadacitinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Upadacitinib the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 15 mg | 13 |
+| Form and strength | Tablet 30 mg | 6 |
+| Form and strength | Tablet 45 mg | 1 |
+| Brand listed on the PBS | Rinvoq | 20 |
+| Ingredient(s) | Upadacitinib | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-upadacitinib-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions identified; main examples shown):
@@ -130,11 +173,13 @@ The prediction rests solely on a model score, with no clinical trials, no litera
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

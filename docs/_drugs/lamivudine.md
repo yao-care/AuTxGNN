@@ -89,6 +89,31 @@ The evidence below comes from macaque and in vitro studies. No randomised contro
 | [14610172](https://pubmed.ncbi.nlm.nih.gov/14610172/) | 2003 | Preclinical (macaque) | J Virol | Early post-exposure HAART and lymphocyte proliferation kinetics in SIVmac251 infection (preliminary report) |
 | [31658118](https://pubmed.ncbi.nlm.nih.gov/31658118/) | 2020 | Review | Curr Opin HIV AIDS | Islatravir for HIV-1 treatment and prevention (not specific to lamivudine) |
 
+<!-- review:begin au-lt-20261225-lamivudine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lamivudine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00127972](https://clinicaltrials.gov/study/NCT00127972) | 2NN & CHARM Long-Term Follow-up Study | Phase 4 | Completed | 763 | Holdsworth House Medical Practice | 2004-02 – 2007-04 |
+| [NCT00192634](https://clinicaltrials.gov/study/NCT00192634) | A Randomised, Open-label Trial to Assess the Safety and Efficacy of Switching to Tenofovir-emtricitabine or Abacavir-lamivudine: The STEAL Study | Phase 4 | Completed | 357 | Holdsworth House General Practice - Byron Bay · Lismore Sexual Health Clinic - Northen Rivers Area Health Service · John Hunter Hospital and 28 more site(s) | 2005-12 – 2008-08 |
+| [NCT00192660](https://clinicaltrials.gov/study/NCT00192660) | HIV Infection And Metabolic Abnormalities Protocol 1 (HAMA001) | Phase 4 | Completed | 80 | St. Vincent's Hospital | 2003-02 – 2007-12 |
+| [NCT00192621](https://clinicaltrials.gov/study/NCT00192621) | Seronegatives and Metabolic Abnormalities Protocol 2 (SAMA002): Study to Compare the Effect of Kaletra and Combivir® in HIV-Negative Healthy Subjects | Phase 4 | Completed | 50 | St Vincents Hospital | 2004-11 – 2006-12 |
+| [NCT00192595](https://clinicaltrials.gov/study/NCT00192595) | Tenofovir in HIV/HBV Coinfection | Phase 4 | Completed | 36 | St. Vincent's Hospital · The Alfred Hospital | 2004-01 – 2007-01 |
+| [NCT00098293](https://clinicaltrials.gov/study/NCT00098293) | Trial of Maraviroc (UK-427,857) in Combination With Zidovudine/Lamivudine Versus Efavirenz in Combination With Zidovudine/Lamivudine | Phase 3 | Completed | 916 | Pfizer Investigational Site | 2004-11 – 2012-12 |
+| [NCT01263015](https://clinicaltrials.gov/study/NCT01263015) | A Trial Comparing GSK1349572 50mg Plus Abacavir/Lamivudine Once Daily to Atripla (Also Called The SINGLE Trial) | Phase 3 | Completed | 844 | GSK Investigational Site | 2011-02-01 – 2015-12-03 |
+| [NCT03446573](https://clinicaltrials.gov/study/NCT03446573) | Switch Study to Evaluate Dolutegravir Plus Lamivudine in Virologically Suppressed Human Immunodeficiency Virus Type 1 Positive Adults (TANGO) | Phase 3 | Completed | 743 | GSK Investigational Site | 2018-01-18 – 2022-05-03 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Hugo Ree MD · Prahran Market Clinic | 2000-06 – 2002-04 |
+| [NCT02831764](https://clinicaltrials.gov/study/NCT02831764) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir (DTG) Plus Lamivudine (3TC) With Dolutegravir Plus Tenofovir/Emtricitabine in Treat… | Phase 3 | Completed | 722 | GSK Investigational Site | 2016-07-18 – 2022-06-29 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Royal Brisbane Hosp · Royal Perth Hosp · Alfred Hosp | 1999-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 24 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-lamivudine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -107,6 +132,37 @@ The evidence below comes from macaque and in vitro studies. No randomised contro
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-lamivudine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Lamivudine the data hold 8 PBS item(s): 8 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 300 mg | 1 |
+| Form and strength | Tablet 100 mg | 1 |
+| Form and strength | Oral solution 10 mg per mL, 240 mL | 1 |
+| Form and strength | Tablet 150 mg | 1 |
+| Form and strength | Tablet 150 mg-300 mg | 1 |
+| Form and strength | Tablet containing abacavir 600 mg (as sulfate) with lamivudine 300 mg | 1 |
+| Form and strength | 2 further value(s) | 2 |
+| Brand listed on the PBS | 3TC | 3 |
+| Brand listed on the PBS | Zeffix | 1 |
+| Brand listed on the PBS | Combivir | 1 |
+| Brand listed on the PBS | Abacavir/Lamivudine Viatris | 1 |
+| Brand listed on the PBS | Dovato | 1 |
+| Brand listed on the PBS | Triumeq | 1 |
+| Ingredient(s) | Lamivudine | 4 |
+| Ingredient(s) | Lamivudine + zidovudine | 1 |
+| Ingredient(s) | Abacavir + lamivudine | 1 |
+| Ingredient(s) | Dolutegravir + lamivudine | 1 |
+| Ingredient(s) | 1 further value(s) | 1 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 8 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-lamivudine-1 -->
 
 ## Safety Considerations
 
@@ -145,11 +201,13 @@ The SIV prediction is supported only by macaque and in vitro studies, with no hu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 8 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -106,6 +106,31 @@ No randomised controlled trial publications specific to lenalidomide in myeloid 
 
 ---
 
+<!-- review:begin au-lt-20261225-lenalidomide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Lenalidomide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Royal Adelaide Hospital · Peter MacCallum Cancer Centre Divsion of Haematology Medical Oncology · Western Hospital and 14 more site(s) | 2008-08-21 – 2016-07-14 |
+| [NCT05243797](https://clinicaltrials.gov/study/NCT05243797) | Phase 3 Study of Teclistamab in Combination With Lenalidomide and Teclistamab Alone Versus Lenalidomide Alone in Participants With Newly Diagnosed Mul… | Phase 3 | Active Not Recruiting | 1594 | Flinders Medical Centre · Sunshine Coast Health · Townsville University Hospital and 6 more site(s) | 2022-09-08 – 2032-04 |
+| [NCT05552222](https://clinicaltrials.gov/study/NCT05552222) | A Study of Teclistamab in Combination With Daratumumab and Lenalidomide (Tec-DR) and Talquetamab in Combination With Daratumumab and Lenalidomide (Tal… | Phase 3 | Recruiting | 1590 | Royal Prince Alfred Hospital · Barwon Health - University Hospital Geelong · Liverpool Hospital and 4 more site(s) | 2022-10-25 – 2033-10-28 |
+| [NCT01208766](https://clinicaltrials.gov/study/NCT01208766) | Study to Compare VMP With HDM Followed by VRD Consolidation and Lenalidomide Maintenance in Patients With Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 1503 | AU-Brisbane-PAH · AU-Canberra-CANBERRAHOSPITAL · AU-Melbourne-ALFRED and 4 more site(s) | 2011-01 – 2025-01 |
+| [NCT05827016](https://clinicaltrials.gov/study/NCT05827016) | A Study to Compare Iberdomide Maintenance Versus Lenalidomide Maintenance Therapy Following Autologous Stem Cell Transplant in Participants With Newly… | Phase 3 | Active Not Recruiting | 1230 | Local Institution - 0088 · Local Institution - 0220 · Local Institution - 0078 and 1 more site(s) | 2023-06-22 – 2036-01-01 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Royal Prince Alfred Hospital /ID# 259320 · Liverpool Hospital /ID# 259321 · Peter MacCallum Cancer Center /ID# 260431 and 7 more site(s) | 2024-02-05 – 2037-11 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | Royal Prince Alfred Hospital · Liverpool Hospital · Calvary Mater Newcastle and 5 more site(s) | 2022-11-10 – 2033-10-03 |
+| [NCT00988208](https://clinicaltrials.gov/study/NCT00988208) | Study to Evaluate Safety and Effectiveness of Lenalidomide in Combination With Docetaxel and Prednisone for Patients With Castrate-Resistant Prostate… | Phase 3 | Completed | 1059 | Royal Adelaide Hospital · Royal Melbourne Hospital · Flinders Medical Centre and 10 more site(s) | 2009-11-11 – 2016-11-28 |
+| [NCT01650701](https://clinicaltrials.gov/study/NCT01650701) | A Phase 3 Open Label Randomized Study to Compare the Efficacy and Safety of Rituximab Plus Lenalidomide (CC-5013) Versus Rituximab Plus Chemotherapy F… | Phase 3 | Completed | 1030 | Concord Repatriation General Hospital · Nepean Hospital · Wollongong Hospital | 2012-02 – 2024-04-30 |
+| [NCT06932562](https://clinicaltrials.gov/study/NCT06932562) | A Study to Learn How Safe and How Well Linvoseltamab Works Compared to Standard Treatment in Adult Patients With Multiple Myeloma Who Are Not Eligible… | Phase 3 | Recruiting | 1000 | Flinders Medical Centre · Box Hill Hospital · Canberra Hospital and 5 more site(s) | 2025-12-23 – 2036-12 |
+| [NCT07665450](https://clinicaltrials.gov/study/NCT07665450) | A Study of Ramantamig Plus Daratumumab Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) or Daratumumab, Lenalidomide, and Dexame… | Phase 3 | Recruiting | 1000 | St Vincent s Hospital Sydney · St Vincents Hospital Melbourne · Macquarie University Hospital and 2 more site(s) | 2026-09-09 – 2035-02-02 |
+| [NCT07977190](https://clinicaltrials.gov/study/NCT07977190) | A Phase 3 Trial Comparing Ramantamig-D Versus DVRd + HDT + ASCT + DR in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible… | Phase 3 | Not Yet Recruiting | 1000 | Royal Adelaide Hospital · Austin Health · Fiona Stanley Hospital and 4 more site(s) | 2026-12-14 – 2037-01-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 79 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-lenalidomide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -140,6 +165,28 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-lenalidomide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Lenalidomide the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 15 mg | 7 |
+| Form and strength | Capsule 10 mg | 5 |
+| Form and strength | Capsule 5 mg | 4 |
+| Form and strength | Capsule 25 mg | 4 |
+| Brand listed on the PBS | Revlimid | 10 |
+| Brand listed on the PBS | Lenalide | 6 |
+| Brand listed on the PBS | Lenalidomide Sandoz | 3 |
+| Brand listed on the PBS | Lenalidomide Dr.Reddy''s | 1 |
+| Ingredient(s) | Lenalidomide | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-lenalidomide-1 -->
 
 ## Cytotoxicity
 
@@ -183,11 +230,13 @@ Please refer to the TGA-approved Product Information (PI) for full safety inform
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for the original indications is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

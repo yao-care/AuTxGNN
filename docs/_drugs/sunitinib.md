@@ -80,6 +80,31 @@ No ANZCTR identifiers were available in the data compiled.
 | [23482782](https://pubmed.ncbi.nlm.nih.gov/23482782/) | 2013 | Case report | Anticancer Res | Long-lasting clinical benefit of sunitinib in a heavily pre-treated metastatic liposarcoma |
 | [25884155](https://pubmed.ncbi.nlm.nih.gov/25884155/) | 2015 | Trial protocol | BMC Cancer | REGOSARC protocol (regorafenib, not sunitinib) in advanced soft tissue sarcoma |
 
+<!-- review:begin au-lt-20261225-sunitinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Sunitinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01525550](https://clinicaltrials.gov/study/NCT01525550) | A Study Of The Efficacy And Safety Of Sunitinib In Patients With Advanced Well-Differentiated Pancreatic Neuroendocrine Tumors | Phase 4 | Completed | 106 | Barwon Health - University Hospital Geelong | 2012-06-06 – 2018-07-26 |
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT02231749](https://clinicaltrials.gov/study/NCT02231749) | Nivolumab Combined With Ipilimumab Versus Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma (CheckMate 214) | Phase 3 | Completed | 1096 | Local Institution - 0073 · Local Institution - 0070 · Local Institution - 0076 and 6 more site(s) | 2014-10-16 – 2025-03-21 |
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT02811861](https://clinicaltrials.gov/study/NCT02811861) | Lenvatinib/Everolimus or Lenvatinib/Pembrolizumab Versus Sunitinib Alone as Treatment of Advanced Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 1069 | Box Hill Hospital · Austin Health · Royal Hobart Hospital and 3 more site(s) | 2016-10-13 – 2027-03-31 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | St Vincent'S Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | Lifehouse · Macquarie University Hospital · Calvary Mater Newcastle; Medical Oncology and 4 more site(s) | 2015-05-20 – 2021-12-13 |
+| [NCT02684006](https://clinicaltrials.gov/study/NCT02684006) | A Study of Avelumab With Axitinib Versus Sunitinib In Advanced Renal Cell Cancer (JAVELIN Renal 101) | Phase 3 | Completed | 886 | Macquarie University Hospital Pharmacy · Macquarie University · Nuclear Medicine Department and 20 more site(s) | 2016-03-23 – 2024-06-26 |
+| [NCT00676650](https://clinicaltrials.gov/study/NCT00676650) | Sunitinib Plus Prednisone In Patients With Metastatic Castration-Resistant Prostate Cancer After Failure Of Docetaxel Chemotherapy | Phase 3 | Terminated | 873 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT00083889](https://clinicaltrials.gov/study/NCT00083889) | SU011248 Versus Interferon-Alfa As First-Line Systemic Therapy For Patients With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 750 | Pfizer Investigational Site | 2004-08 – 2008-09 |
+| [NCT03141177](https://clinicaltrials.gov/study/NCT03141177) | A Study of Nivolumab Combined With Cabozantinib Compared to Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 701 | Local Institution - 0002 · Local Institution - 0008 · Local Institution - 0009 and 7 more site(s) | 2017-07-23 – 2026-04-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 34 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-sunitinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,26 @@ The table shows 20 of 24 PBS items for this ingredient in these data (items on t
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-sunitinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Sunitinib the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 37.5 mg | 6 |
+| Form and strength | Capsule 12.5 mg | 5 |
+| Form and strength | Capsule 25 mg | 5 |
+| Form and strength | Capsule 50 mg | 4 |
+| Brand listed on the PBS | Sunitinib Sandoz | 14 |
+| Brand listed on the PBS | Sutent | 6 |
+| Ingredient(s) | Sunitinib | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-sunitinib-1 -->
 
 ## Cytotoxicity
 
@@ -163,6 +208,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-01 | „The Australian licence is marketed, but …“ → „Sunitinib appears in the PBS data compiled for this report, but …“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

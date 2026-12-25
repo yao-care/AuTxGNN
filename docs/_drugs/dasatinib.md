@@ -96,6 +96,31 @@ The rationale is plausible but clinical benefit is not demonstrated. A review no
 
 ---
 
+<!-- review:begin au-lt-20261225-dasatinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Dasatinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02883049](https://clinicaltrials.gov/study/NCT02883049) | Combination Chemotherapy in Treating Young Patients With Newly Diagnosed High-Risk B Acute Lymphoblastic Leukemia and Ph-Like TKI Sensitive Mutations | Phase 3 | Completed | 5949 | John Hunter Children's Hospital · Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane and 6 more site(s) | 2012-02-29 – 2026-03-31 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT03117751](https://clinicaltrials.gov/study/NCT03117751) | Total Therapy XVII for Newly Diagnosed Patients With Acute Lymphoblastic Leukemia and Lymphoma | Phase 2/3 | Active Not Recruiting | 790 | The Royal Children's Hospital Melbourne | 2017-03-29 – 2028-09-30 |
+| [NCT00123474](https://clinicaltrials.gov/study/NCT00123474) | Chronic Myelogenous Leukemia (CML) - Follow on: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 724 | Local Institution | 2005-07 – 2014-07 |
+| [NCT00123487](https://clinicaltrials.gov/study/NCT00123487) | Advanced Chronic Myelogenous Leukemia (CML) - Follow On: Study of BMS-354825 in Subjects With CML | Phase 3 | Completed | 638 | Local Institution | 2005-06 – 2013-06 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT00720109](https://clinicaltrials.gov/study/NCT00720109) | Dasatinib and Combination Chemotherapy in Treating Young Patients With Newly Diagnosed Acute Lymphoblastic Leukemia | Phase 2/3 | Completed | 63 | Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane · Women's and Children's Hospital-Adelaide and 1 more site(s) | 2008-07-14 – 2020-03-31 |
+| [NCT00101660](https://clinicaltrials.gov/study/NCT00101660) | Study of BMS-354825 (Dasatinib) in Patients With Chronic Myeloid Leukemia Who Are Either Resistant or Intolerant to Imatinib | Phase 2 | Completed | 387 | Local Institution | 2005-02 – 2008-04 |
+| [NCT02750514](https://clinicaltrials.gov/study/NCT02750514) | An Investigational Immuno-therapy Study to Test Combination Treatments in Patients With Advanced Non-Small Cell Lung Cancer | Phase 2 | Terminated | 295 | Local Institution | 2016-05-09 – 2020-01-29 |
+| [NCT00982488](https://clinicaltrials.gov/study/NCT00982488) | Long-term Safety of Dasatinib in Patients With Chronic Myelogenous Leukemia or Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 2 | Completed | 238 | Local Institution | 2007-10 – 2014-12 |
+| [NCT06124157](https://clinicaltrials.gov/study/NCT06124157) | A Study Testing the Combination of Dasatinib or Imatinib to Chemotherapy Treatment With Blinatumomab for Children, Adolescents, and Young Adults With… | Phase 2 | Recruiting | 222 | John Hunter Children's Hospital · Queensland Children's Hospital · Royal Children's Hospital and 1 more site(s) | 2025-05-30 – 2030-12-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 24 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-dasatinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +155,25 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-dasatinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Dasatinib the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 100 mg | 5 |
+| Form and strength | Tablet 50 mg | 5 |
+| Form and strength | Tablet 20 mg | 5 |
+| Form and strength | Tablet 70 mg | 5 |
+| Brand listed on the PBS | DASATINIB-TEVA | 20 |
+| Ingredient(s) | Dasatinib | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-dasatinib-1 -->
 
 ## Cytotoxicity
 
@@ -178,11 +222,13 @@ The Src-based mechanism is plausible and preclinical data are supportive, but th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

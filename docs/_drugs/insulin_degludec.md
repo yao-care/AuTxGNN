@@ -102,6 +102,30 @@ Further trials include Phase 1 pharmacodynamic studies, real-world observational
 
 Of note, a 2025 study (PMID 40903851, *Diabetes Obes Metab*) examined early degludec with intravenous insulin infusion in diabetic ketoacidosis, which relates to the drug's other listed original indication.
 
+<!-- review:begin au-lt-20261225-insulin_degludec-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Insulin Degludec as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01336023](https://clinicaltrials.gov/study/NCT01336023) | Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin… | Phase 3 | Completed | 1663 | Novo Nordisk Investigational Site | 2011-05-23 – 2012-11-22 |
+| [NCT03214367](https://clinicaltrials.gov/study/NCT03214367) | A Study of LY900014 in Participants With Type 1 Diabetes | Phase 3 | Completed | 1392 | For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2017-07-17 – 2019-08-22 |
+| [NCT03214380](https://clinicaltrials.gov/study/NCT03214380) | A Study of LY900014 Compared to Insulin Lispro in Participants With Type 2 Diabetes | Phase 3 | Completed | 933 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. · For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2017-07-14 – 2019-03-13 |
+| [NCT01952145](https://clinicaltrials.gov/study/NCT01952145) | A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide Versus Insulin Glargine in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 557 | Novo Nordisk Investigational Site | 2013-09-20 – 2014-11-04 |
+| [NCT00978627](https://clinicaltrials.gov/study/NCT00978627) | Comparison of NN5401 Plus Insulin Aspart With Insulin Detemir Plus Insulin Aspart in Type 1 Diabetes | Phase 3 | Completed | 548 | Novo Nordisk Investigational Site | 2009-08 – 2010-05 |
+| [NCT01009580](https://clinicaltrials.gov/study/NCT01009580) | Comparison of NN5401 With Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 447 | Novo Nordisk Investigational Site | 2009-11-05 – 2010-08-23 |
+| [NCT01676116](https://clinicaltrials.gov/study/NCT01676116) | The Efficacy of Insulin Degludec/Liraglutide in Controlling Glycaemia in Adults With Type 2 Diabetes Inadequately Controlled on GLP-1 Receptor Agonist… | Phase 3 | Completed | 438 | Novo Nordisk Investigational Site | 2012-08-29 – 2014-03-11 |
+| [NCT03377699](https://clinicaltrials.gov/study/NCT03377699) | Research Study Comparing Insulin Degludec to Insulin Detemir, Together With Insulin Aspart, in Pregnant Women With Type 1 Diabetes | Phase 3 | Completed | 225 | Novo Nordisk Investigational Site | 2017-11-22 – 2020-12-17 |
+| [NCT02100475](https://clinicaltrials.gov/study/NCT02100475) | A Trial Comparing Sequential Addition of Insulin Aspart Versus Further Dose Increase With Insulin Degludec/Liraglutide in Subjects With Type 2 Diabete… | Phase 3 | Completed | 31 | Novo Nordisk Investigational Site | 2014-04 – 2015-04 |
+| [NCT04663282](https://clinicaltrials.gov/study/NCT04663282) | A Trial of INS068 in Patients With Type 2 Diabetes Not Adequately Controlled With One or Two Oral Antidiabetics | Phase 2 | Completed | 179 | Core Research Group Pty Ltd · The Royal Melbourne Hospital · Austin Health (Heidelberg Repatriation Hospital) | 2021-02-04 – 2022-05-28 |
+| [NCT00612040](https://clinicaltrials.gov/study/NCT00612040) | Comparison of Two NN1250 Formulations Versus Insulin Glargine, All in Combination With Insulin Aspart in Subjects With Type 1 Diabetes | Phase 2 | Completed | 178 | Novo Nordisk Investigational Site | 2008-01 – 2008-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-insulin_degludec-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -114,6 +138,25 @@ Of note, a 2025 study (PMID 40903851, *Diabetes Obes Metab*) examined early degl
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-insulin_degludec-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Insulin Degludec the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injections, cartridges, 70 units-30 units per mL, 3 mL, 5 | 1 |
+| Form and strength | Injections (human analogue), cartridges, 100 units per mL, 3 mL, 5 | 1 |
+| Brand listed on the PBS | Ryzodeg Penfill | 1 |
+| Brand listed on the PBS | Tresiba Penfill | 1 |
+| Ingredient(s) | Insulin degludec + insulin aspart | 1 |
+| Ingredient(s) | Insulin degludec | 1 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-insulin_degludec-1 -->
 
 ## Safety Considerations
 
@@ -164,6 +207,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-11-24 | Corrected: the single-ingredient product is now included | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

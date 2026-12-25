@@ -106,6 +106,31 @@ No publications were found for non-cutaneous melanoma itself. Literature for clo
 
 ---
 
+<!-- review:begin au-lt-20261225-trametinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Trametinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT03975829](https://clinicaltrials.gov/study/NCT03975829) | Pediatric Long-Term Follow-up and Rollover Study | Phase 4 | Active Not Recruiting | 163 | Novartis Investigative Site | 2019-11-04 – 2026-11-24 |
+| [NCT01682083](https://clinicaltrials.gov/study/NCT01682083) | Dabrafenib With Trametinib in the Adjuvant Treatment of High-risk BRAF V600 Mutation-positive Melanoma (COMBI-AD). | Phase 3 | Completed | 870 | Novartis Investigative Site | 2013-01-08 – 2023-07-31 |
+| [NCT01597908](https://clinicaltrials.gov/study/NCT01597908) | Dabrafenib Plus Trametinib vs Vemurafenib Alone in Unresectable or Metastatic BRAF V600E/K Cutaneous Melanoma | Phase 3 | Completed | 704 | Novartis Investigative Site | 2012-06-04 – 2019-04-25 |
+| [NCT02967692](https://clinicaltrials.gov/study/NCT02967692) | A Study of the Anti-PD1 Antibody PDR001, in Combination With Dabrafenib and Trametinib in Advanced Melanoma | Phase 3 | Terminated | 568 | Novartis Investigative Site | 2017-02-17 – 2024-08-21 |
+| [NCT03551626](https://clinicaltrials.gov/study/NCT03551626) | Study of Dabrafenib+Trametinib in the Adjuvant Treatment of Stage III BRAF V600+ Melanoma After Complete Resection to Evaluate the Impact on Pyrexia R… | Phase 3 | Completed | 552 | Novartis Investigative Site | 2018-08-29 – 2021-09-16 |
+| [NCT01584648](https://clinicaltrials.gov/study/NCT01584648) | A Study Comparing Trametinib and Dabrafenib Combination Therapy to Dabrafenib Monotherapy in Subjects With BRAF-mutant Melanoma | Phase 3 | Completed | 423 | Novartis Investigative Site | 2012-05-04 – 2019-02-28 |
+| [NCT06346067](https://clinicaltrials.gov/study/NCT06346067) | A Study to Assess Naporafenib (ERAS-254) Administered With Trametinib in Patients With NRAS-mutant Melanoma (SEACRAFT-2) | Phase 3 | Active Not Recruiting | 78 | Calvary Mater Newcastle · Tasman Health Care · Princess Alexandra Hospital and 3 more site(s) | 2024-04-29 – 2028-12 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Local Institution - 0045 · Melanoma Institute Australia · Local Institution - 0009 and 11 more site(s) | 2019-08-09 – 2029-08-25 |
+| [NCT05786924](https://clinicaltrials.gov/study/NCT05786924) | Phase 1/2 Trial of S241656 in Selected RAS/MAPK Mutation- Positive Malignancies | Phase 1/2 | Recruiting | 623 | Scientia Clinical Research · Peninsula & South Eastern Haematology and Oncology Group (PASO) · Peter MacCallum Cancer Centre and 1 more site(s) | 2023-04-18 – 2028-06 |
+| [NCT03377361](https://clinicaltrials.gov/study/NCT03377361) | An Investigational Immuno-therapy Study Of Nivolumab In Combination With Trametinib With Or Without Ipilimumab In Participants With Previously Treated… | Phase 1/2 | Completed | 325 | Local Institution - 0044 · Local Institution - 0043 · Local Institution - 0068 and 2 more site(s) | 2018-01-31 – 2024-11-04 |
+| [NCT02645149](https://clinicaltrials.gov/study/NCT02645149) | Molecular Profiling and Matched Targeted Therapy for Patients With Unresectable Advanced or Metastatic Melanoma | Phase 2 | Completed | 216 | Westmead Hospital · Melanoma Institute Australia | 2021-11-22 – 2026-03-06 |
+| [NCT02684058](https://clinicaltrials.gov/study/NCT02684058) | Study of Efficacy and Safety of Dabrafenib in Combination With Trametinib in Pediatric Patients With BRAF V600 Mutation Positive LGG or Relapsed or Re… | Phase 2 | Completed | 151 | Novartis Investigative Site | 2017-12-28 – 2023-04-28 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 28 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-trametinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -134,6 +159,24 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 Note: the licence number is reproduced as supplied and should be verified against the ARTG.
 
 ---
+
+<!-- review:begin au-lf-20261225-trametinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Trametinib the data hold 14 PBS item(s): 14 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 2 mg | 6 |
+| Form and strength | Tablet 500 micrograms | 6 |
+| Form and strength | Powder for oral solution 50 micrograms per mL (as dimethylsulfoxide), 90 mL | 2 |
+| Brand listed on the PBS | Mekinist | 14 |
+| Ingredient(s) | Trametinib | 14 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 14 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-trametinib-1 -->
 
 ## Cytotoxicity
 
@@ -174,11 +217,13 @@ The TxGNN score for choroideremia is high (0.9931), and trametinib is establishe
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mekinist (trametinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 14 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

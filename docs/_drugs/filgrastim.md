@@ -77,6 +77,31 @@ No trials were registered for the top-ranked prediction. The trials below were m
 | [NCT00080925](https://clinicaltrials.gov/study/NCT00080925) | Phase 1 | Completed | 20 | T-cell depleted, reduced-intensity haploidentical transplant for haematologic malignancies |
 | [NCT00004904](https://clinicaltrials.gov/study/NCT00004904) | Phase 1 | Completed | Not reported | T-cell depleted partially matched related donor transplant with CD34 "veto" cells |
 
+<!-- review:begin au-lt-20261225-filgrastim-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Filgrastim as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00002611](https://clinicaltrials.gov/study/NCT00002611) | Combination Chemotherapy Alone or With Radiation Therapy in Treating Children With Kidney Cancer | Phase 3 | Completed | 3031 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1995-07 – 2003-08 |
+| [NCT00025259](https://clinicaltrials.gov/study/NCT00025259) | Chemotherapy With or Without Additional Chemotherapy and/or Radiation Therapy in Treating Children With Newly Diagnosed Hodgkin's Disease | Phase 3 | Completed | 1734 | Royal Brisbane and Women's Hospital · Women's and Children's Hospital-Adelaide · Princess Margaret Hospital for Children | 2002-09 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Royal North Shore Hospital ( Site 2000) · Westmead Hospital ( Site 2002) · Royal Adelaide Hospital ( Site 2008) and 4 more site(s) | 2017-03-07 – 2025-10-14 |
+| [NCT00003119](https://clinicaltrials.gov/study/NCT00003119) | Surgery in Treating Children With Neuroblastoma | Phase 3 | Completed | 968 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1998-03 – 2006-03 |
+| [NCT00567567](https://clinicaltrials.gov/study/NCT00567567) | Comparing Two Different Myeloablation Therapies in Treating Young Patients Who Are Undergoing a Stem Cell Transplant for High-Risk Neuroblastoma | Phase 3 | Completed | 665 | The Children's Hospital at Westmead · Westmead Hospital · Royal Brisbane and Women's Hospital and 2 more site(s) | 2007-11-05 – 2022-03-31 |
+| [NCT00006734](https://clinicaltrials.gov/study/NCT00006734) | Comparison of Combination Chemotherapy Regimens in Treating Patients With Ewing's Sarcoma or Neuroectodermal Tumor | Phase 3 | Completed | 587 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 2001-05 – 2023-06-30 |
+| [NCT00003093](https://clinicaltrials.gov/study/NCT00003093) | Combination Chemotherapy in Treating Children With Neuroblastoma | Phase 3 | Completed | 573 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1988-03 – 2011-01 |
+| [NCT00049595](https://clinicaltrials.gov/study/NCT00049595) | Comparison of Two Combination Chemotherapy Regimens in Treating Patients With Stage III or Stage IV Hodgkin's Lymphoma | Phase 3 | Completed | 552 | Canberra Hospital · Nepean Cancer Care Centre at Nepean Hospital · Westmead Institute for Cancer Research at Westmead Hospital and 4 more site(s) | 2002-08 |
+| [NCT02582697](https://clinicaltrials.gov/study/NCT02582697) | Accelerated v's Standard BEP Chemotherapy for Patients With Intermediate and Poor-risk Metastatic Germ Cell Tumours | Phase 3 | Recruiting | 500 | Calvary Mater Newcastle · Royal North Shore Hospital · Prince of Wales Hospital and 17 more site(s) | 2014-02 – 2029-12-31 |
+| [NCT00002995](https://clinicaltrials.gov/study/NCT00002995) | Combination Chemotherapy With or Without Radiation Therapy in Treating Patients With Newly Diagnosed Rhabdomyosarcoma | Phase 3 | Completed | 483 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 1997-08 – 2011-01 |
+| [NCT01096368](https://clinicaltrials.gov/study/NCT01096368) | Maintenance Chemotherapy or Observation Following Induction Chemotherapy and Radiation Therapy in Treating Patients With Newly Diagnosed Ependymoma | Phase 3 | Completed | 479 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 8 more site(s) | 2010-05-07 – 2026-03-31 |
+| [NCT00499616](https://clinicaltrials.gov/study/NCT00499616) | Combination Chemotherapy and Surgery With or Without Isotretinoin in Treating Young Patients With Neuroblastoma | Phase 3 | Completed | 464 | Children's Hospital at Westmead · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2007-10-08 – 2021-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 75 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-filgrastim-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +122,25 @@ No trials were registered for the top-ranked prediction. The trials below were m
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-filgrastim-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Filgrastim the data hold 10 PBS item(s): 10 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 480 micrograms in 0.5 mL single-use pre-filled syringe | 4 |
+| Form and strength | Injection 300 micrograms in 0.5 mL single-use pre-filled syringe | 4 |
+| Form and strength | Injection 120 micrograms in 0.2 mL single-use pre-filled syringe | 2 |
+| Brand listed on the PBS | Nivestim | 6 |
+| Brand listed on the PBS | Zarzio | 4 |
+| Ingredient(s) | Filgrastim | 10 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 10 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-filgrastim-1 -->
 
 ## Safety Considerations
 
@@ -125,11 +169,13 @@ The prediction rests only on a model score (L5). No trials or publications addre
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 10 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

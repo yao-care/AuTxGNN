@@ -88,6 +88,31 @@ Clinical results in atopic dermatitis have been modest and inconsistent. Th2-tar
 | [32172523](https://pubmed.ncbi.nlm.nih.gov/32172523/) | 2020 | Review | Clin Drug Investig | Reviews atopic dermatitis therapies that failed clinical trials |
 | [32347968](https://pubmed.ncbi.nlm.nih.gov/32347968/) | 2020 | Review | Contact Dermatitis | Reviews biologics in allergic contact dermatitis |
 
+<!-- review:begin au-lt-20261225-ustekinumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ustekinumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT07116967](https://clinicaltrials.gov/study/NCT07116967) | Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK) | Phase 3 | Recruiting | 3040 | The Skin Hospital · St George Dermatology & Skin Cancer Centre · Westmead Hospital and 5 more site(s) | 2025-09-22 – 2031-01-16 |
+| [NCT01708629](https://clinicaltrials.gov/study/NCT01708629) | Efficacy and Safety of Brodalumab Compared With Placebo and Ustekinumab in Moderate to Severe Plaque Psoriasis Subjects | Phase 3 | Terminated | 1881 | Research Site | 2012-09 – 2015-10 |
+| [NCT01708603](https://clinicaltrials.gov/study/NCT01708603) | P3 Study Brodalumab in Treatment of Moderate to Severe Plaque Psoriasis | Phase 3 | Terminated | 1831 | Research Site | 2012-08 – 2015-10 |
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | The Queen Elizabeth Hospital · Monash Health, Monash Medical Centre · Concord Hospital and 8 more site(s) | 2018-04-13 – 2028-01-28 |
+| [NCT01369355](https://clinicaltrials.gov/study/NCT01369355) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Maintenance Therapy in Patients With Moderately to Severely Active Crohn's Disease (IM-UNIT… | Phase 3 | Completed | 1282 | Adelaide · Bedford Park · Box Hill and 6 more site(s) | 2011-09-13 – 2019-10-01 |
+| [NCT03926130](https://clinicaltrials.gov/study/NCT03926130) | A Study of Mirikizumab (LY3074828) in Participants With Crohn's Disease | Phase 3 | Completed | 1158 | Concord Repatriation General Hospital · St. Vincents Hospital Sydney · Nepean Hospital and 8 more site(s) | 2019-07-23 – 2023-10-02 |
+| [NCT02407236](https://clinicaltrials.gov/study/NCT02407236) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction and Maintenance Therapy in Participants With Moderately to Severely Active Ulcera… | Phase 3 | Completed | 961 | Bedford · Clayton · Concord and 7 more site(s) | 2015-07-10 – 2021-11-30 |
+| [NCT02203032](https://clinicaltrials.gov/study/NCT02203032) | A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab | Phase 3 | Completed | 872 | Fremantle · Victoria Park · Woden and 1 more site(s) | 2014-10-07 – 2016-05-24 |
+| [NCT01369329](https://clinicaltrials.gov/study/NCT01369329) | A Study to Evaluate the Safety and Efficacy of Ustekinumab in Patients With Moderately to Severely Active Crohn's Disease Who Have Failed or Are Intol… | Phase 3 | Completed | 769 | Bedford Park · Box Hill · Central Queensland M C and 5 more site(s) | 2011-07 – 2013-07 |
+| [NCT06934226](https://clinicaltrials.gov/study/NCT06934226) | A Study to Assess Efficacy and Safety of JNJ-77242113 Compared to Placebo and Ustekinumab in Participants With Moderate to Severe Plaque Psoriasis | Phase 3 | Active Not Recruiting | 752 | Monash Medical Centre · Cornerstone Dermatology · Veracity Clinical Research and 5 more site(s) | 2025-04-15 – 2027-08-20 |
+| [NCT02074982](https://clinicaltrials.gov/study/NCT02074982) | Efficacy of Secukinumab Compared to Ustekinumab in Patients With Plaque-type Psoriasis | Phase 3 | Completed | 676 | Novartis Investigative Site | 2014-02-26 – 2016-06-29 |
+| [NCT01369342](https://clinicaltrials.gov/study/NCT01369342) | A Study to Evaluate the Safety and Efficacy of Ustekinumab Induction Therapy in Patients With Moderately to Severely Active Crohn's Disease (UNITI-2) | Phase 3 | Completed | 640 | Adelaide · Cairns · Central Queensland M C and 6 more site(s) | 2011-07 – 2014-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 23 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-ustekinumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,27 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
+<!-- review:begin au-lf-20261225-ustekinumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Ustekinumab the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 45 mg in 0.5 mL | 6 |
+| Form and strength | Solution for I.V. infusion 130 mg in 26 mL | 6 |
+| Form and strength | Injection 90 mg in 1 mL single use pre-filled syringe | 5 |
+| Form and strength | Injection 45 mg in 0.5 mL single use pre-filled syringe | 3 |
+| Brand listed on the PBS | Stelara | 11 |
+| Brand listed on the PBS | Wezlana | 5 |
+| Brand listed on the PBS | Steqeyma | 4 |
+| Ingredient(s) | Ustekinumab | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-ustekinumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. The ones listed here are mostly moderate:
@@ -149,11 +195,13 @@ Two Phase 2 randomised trials and several systematic reviews have tested ustekin
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,31 @@ No ANZCTR trials were identified.
 | [12688316](https://pubmed.ncbi.nlm.nih.gov/12688316/) | 2003 | Cohort | Leukemia & Lymphoma | Liposomal daunorubicin within the PVABEC regimen in 35 elderly patients with aggressive non-Hodgkin lymphoma. |
 | [3855571](https://pubmed.ncbi.nlm.nih.gov/3855571/) | 1985 | Cohort | Scandinavian Journal of Haematology | Intermediate-dose cytarabine with m-AMSA or daunorubicin in 27 patients with relapsed acute leukaemia and lymphoblastic non-Hodgkin lymphoma. |
 
+<!-- review:begin au-lt-20261225-daunorubicin-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Daunorubicin as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01117441](https://clinicaltrials.gov/study/NCT01117441) | International Collaborative Treatment Protocol For Children And Adolescents With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 6136 | The Sydney Children's Hospital, Centre for Children's Cancer and Blood Disorders · The Children's Hospital at Westmead, Department of Oncology | 2010-06 – 2021-12-31 |
+| [NCT03959085](https://clinicaltrials.gov/study/NCT03959085) | Inotuzumab Ozogamicin and Post-Induction Chemotherapy in Treating Patients With High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and B-LLy | Phase 3 | Recruiting | 5951 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 5 more site(s) | 2019-10-31 – 2032-03-31 |
+| [NCT02883049](https://clinicaltrials.gov/study/NCT02883049) | Combination Chemotherapy in Treating Young Patients With Newly Diagnosed High-Risk B Acute Lymphoblastic Leukemia and Ph-Like TKI Sensitive Mutations | Phase 3 | Completed | 5949 | John Hunter Children's Hospital · Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane and 6 more site(s) | 2012-02-29 – 2026-03-31 |
+| [NCT03643276](https://clinicaltrials.gov/study/NCT03643276) | Treatment Protocol for Children and Adolescents With Acute Lymphoblastic Leukemia - AIEOP-BFM ALL 2017 | Phase 3 | Recruiting | 5000 | Sydney Children's Hospital · The Children's Hospital at Westmead | 2018-07-15 – 2028-07-14 |
+| [NCT00075725](https://clinicaltrials.gov/study/NCT00075725) | Dexamethasone Compared With Prednisone During Induction Therapy and Methotrexate With or Without Leucovorin During Maintenance Therapy in Treating Pat… | Phase 3 | Completed | 3154 | Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane · Women's and Children's Hospital-Adelaide and 2 more site(s) | 2003-12-29 – 2021-03-31 |
+| [NCT00005945](https://clinicaltrials.gov/study/NCT00005945) | Comparison of Different Combination Chemotherapy Regimens in Treating Children With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 3054 | Sydney Children's Hospital · Royal Children's Hospital · Princess Margaret Hospital for Children | 2000-06 – 2008-06 |
+| [NCT00002812](https://clinicaltrials.gov/study/NCT00002812) | Combination Chemotherapy in Treating Children With Acute Lymphocytic Leukemia | Phase 3 | Completed | 2078 | Princess Margaret Hospital for Children | 1996-09 |
+| [NCT00002744](https://clinicaltrials.gov/study/NCT00002744) | Combination Chemotherapy in Treating Children With Newly Diagnosed Acute Lymphoblastic Leukemia | Phase 3 | Completed | 1970 | Princess Margaret Hospital for Children | 1996-05 – 2007-03 |
+| [NCT00408005](https://clinicaltrials.gov/study/NCT00408005) | Combination Chemotherapy in Treating Young Patients With Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia or T-cell Lymphoblastic Lymphoma | Phase 3 | Completed | 1895 | Royal Brisbane and Women's Hospital · Royal Children's Hospital-Brisbane · Queensland Children's Hospital and 4 more site(s) | 2007-01-30 – 2025-03-31 |
+| [NCT01371981](https://clinicaltrials.gov/study/NCT01371981) | Bortezomib and Sorafenib Tosylate in Treating Patients With Newly Diagnosed Acute Myeloid Leukemia | Phase 3 | Completed | 1645 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2011-07-06 – 2026-03-31 |
+| [NCT04293562](https://clinicaltrials.gov/study/NCT04293562) | A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutati… | Phase 3 | Active Not Recruiting | 1400 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 1 more site(s) | 2020-07-21 – 2029-03-31 |
+| [NCT07007312](https://clinicaltrials.gov/study/NCT07007312) | Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML | Phase 3 | Recruiting | 1300 | Canberra Region Cancer Center · Calvary Mater Newcastle · Gold Coast Hospital and Health Service and 5 more site(s) | 2025-09-26 – 2031-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 44 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-daunorubicin-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -98,6 +123,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 This is a fixed-combination daunorubicin and cytarabine product. It should not be taken as describing the approval or marketing of daunorubicin as a single ingredient.
+
+<!-- review:begin au-lf-20261225-daunorubicin-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Daunorubicin the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Powder for I.V. infusion containing daunorubicin 44 mg (as hydrochloride) and cytarabine 100 mg | 4 |
+| Brand listed on the PBS | Vyxeos | 4 |
+| Ingredient(s) | Daunorubicin + cytarabine | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-daunorubicin-1 -->
 
 ## Cytotoxicity
 
@@ -135,11 +176,13 @@ The high TxGNN score (0.9981) is not backed by any study directly testing daunor
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description reflects general class knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: daunorubicin hydrochloride prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

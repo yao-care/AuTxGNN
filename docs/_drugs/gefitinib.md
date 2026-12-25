@@ -72,6 +72,31 @@ Currently no related clinical trials registered for gingival fibromatosis.
 
 Currently no related literature available for gingival fibromatosis.
 
+<!-- review:begin au-lt-20261225-gefitinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Gefitinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00242801](https://clinicaltrials.gov/study/NCT00242801) | Iressa vs Best Supportive Care - 2nd/3rd Line Survival Study | Phase 3 | Completed | 1692 | Research Site | 2003-07 – 2005-04 |
+| [NCT02296125](https://clinicaltrials.gov/study/NCT02296125) | AZD9291 Versus Gefitinib or Erlotinib in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer | Phase 3 | Completed | 674 | Research Site | 2014-12-03 – 2025-11-20 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site AU61003 · Site AU61007 · Site AU61005 and 3 more site(s) | 2016-02-11 – 2017-12-21 |
+| [NCT00080340](https://clinicaltrials.gov/study/NCT00080340) | Study of TLK286 (Telcyta) vs. Gefitinib in Locally Advanced or Metastatic Non-Small Cell Lung Cancer | Phase 3 | Completed | 520 | Albury Base Hospital · West Albury Barker's Pharmacy · Department of Medical Oncology-Newcastle Mater Misericordiae Hospital and 11 more site(s) | 2005-05 |
+| [NCT00206219](https://clinicaltrials.gov/study/NCT00206219) | Head and Neck Phase III Iressa Versus Methotrexate Refractory: Iressa Versus Methotrexate (IMEX) | Phase 3 | Completed | 477 | Research Site | 2003-11 – 2007-09 |
+| [NCT04248829](https://clinicaltrials.gov/study/NCT04248829) | Clinical Trial of YH25448(Lazertinib) as the First-line Treatment in Patients With EGFR Mutation Positive Locally Advanced or Metastatic NSCLC (LASER3… | Phase 3 | Completed | 393 | Princess Alexandra Hospital | 2020-02-13 – 2026-04-22 |
+| [NCT00259064](https://clinicaltrials.gov/study/NCT00259064) | Iressa v BSC (Best Supportive Care) in First Line NSCLC | Phase 2/3 | Completed | 216 | Research Site | 2004-09 – 2016-04 |
+| [NCT01466660](https://clinicaltrials.gov/study/NCT01466660) | LUX-Lung 7: A Phase IIb Trial of Afatinib(BIBW2992) Versus Gefitinib for the Treatment of 1st Line EGFR Mutation Positive Adenocarcinoma of the Lung | Phase 2 | Completed | 319 | Chris Obrien Lifehouse · St George Hospital · The Prince Charles Hospital and 4 more site(s) | 2011-12-13 – 2019-04-12 |
+| [NCT00229697](https://clinicaltrials.gov/study/NCT00229697) | Phase II Metastatic ER+/PgR+ Nolvadex +/- Iressa Study | Phase 2 | Completed | 317 | Research Site | 2003-10 – 2015-06 |
+| [NCT00256711](https://clinicaltrials.gov/study/NCT00256711) | Phase II Iressa Versus Vinorelbine (INVITE) | Phase 2 | Completed | 192 | Research Site | 2004-07 – 2006-02 |
+| [NCT01610336](https://clinicaltrials.gov/study/NCT01610336) | A Safety and Efficacy Study of INC280 and Gefitinib in Patients With EGFR Mutated, c-MET-amplified NSCLC Who Have Progressed After EGFRi Treatment | Phase 2 | Completed | 161 | Novartis Investigative Site | 2012-04-05 – 2020-05-27 |
+| [NCT00023699](https://clinicaltrials.gov/study/NCT00023699) | Gefitinib in Treating Patients With Recurrent or Persistent Ovarian Epithelial Cancer or Primary Peritoneal Cancer | Phase 2 | Completed | – | Australia New Zealand Gynaecological Oncology Trials Group | 2001-08 – 2006-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-gefitinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -84,6 +109,22 @@ Currently no related literature available for gingival fibromatosis.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-gefitinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Gefitinib the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 250 mg | 2 |
+| Brand listed on the PBS | Cipla Gefitinib | 2 |
+| Ingredient(s) | Gefitinib | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-gefitinib-1 -->
 
 ## Cytotoxicity
 
@@ -123,11 +164,13 @@ The prediction for gingival fibromatosis is supported only by a model score, wit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

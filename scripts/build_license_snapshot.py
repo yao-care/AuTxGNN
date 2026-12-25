@@ -28,6 +28,12 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "AuTxGNN"
 OUT = ROOT / "snapshots" / "au_licenses.json.gz"
 
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、怎麼判定「現行有效」都在那支薄殼。
+_lfs = importlib.util.spec_from_file_location("site_blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
 
 def _load(name, path):
     s = importlib.util.spec_from_file_location(name, path)
@@ -68,6 +74,7 @@ def build(ws, tag=""):
         e = {"bundle": key, "facts": fc, "own": own}
         if S is not None and hasattr(S, "program_rows"):
             e["rows"], e["show"] = S.program_rows(tf, fc)
+        e["local"] = BLFT.L.local_block(BLFT.prep((tf or {}).get("records") or []), BLFT.FIELDS, valid=BLFT.is_valid)
         drugs[page.stem] = e
     meta = {"built": dt.date.today().isoformat(), "release_tag": tag, "pages": len(drugs),
             "rule": "事實層：tools/txgnn/.claude/dump_license_facts_20261021.py；號碼正規化：check_drug_page mv2.norm_id"}
@@ -109,3 +116,11 @@ if __name__ == "__main__":
             if _r.returncode:
                 print(f"  ✗ 結尾自動改寫失敗：{_s}（exit {_r.returncode}）", file=sys.stderr)
                 _lf_fail.append(_s)
+
+    # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+    if "--no-rewrite" not in a:
+        import subprocess as _blft_sp
+        _blft_r = _blft_sp.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"])
+        if _blft_r.returncode:
+            print(f"  ✗ scripts/build_local_facts_table.py --refresh 失敗（exit {_blft_r.returncode}）", file=sys.stderr)
+            sys.exit(1)

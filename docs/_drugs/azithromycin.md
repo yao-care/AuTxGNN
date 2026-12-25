@@ -67,6 +67,30 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-azithromycin-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Azithromycin as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT04010539](https://clinicaltrials.gov/study/NCT04010539) | A Study Evaluating Efficacy and Safety of Gepotidacin Compared With Ceftriaxone Plus Azithromycin in the Treatment of Uncomplicated Urogenital Gonorrh… | Phase 3 | Completed | 628 | GSK Investigational Site | 2019-10-21 – 2023-10-10 |
+| [NCT04677569](https://clinicaltrials.gov/study/NCT04677569) | Study to Evaluate ALIS (Amikacin Liposome Inhalation Suspension) in Participants With Nontuberculous Mycobacterial Lung Infection Caused by Mycobacter… | Phase 3 | Completed | 425 | AUS006 · AUS004 · AUS002 and 13 more site(s) | 2021-04-01 – 2026-01-15 |
+| [NCT04310930](https://clinicaltrials.gov/study/NCT04310930) | Finding the Optimal Regimen for Mycobacterium Abscessus Treatment | Phase 2/3 | Recruiting | 300 | St George Hospital · Queensland Children's Hospital · Princess Alexandra Hospital and 19 more site(s) | 2020-03-02 – 2030-06-30 |
+| [NCT02210325](https://clinicaltrials.gov/study/NCT02210325) | Efficacy and Safety Study of Oral Solithromycin Compared to Intramuscular Ceftriaxone Plus Oral Azithromycin in the Treatment of Patients With Gonorrh… | Phase 3 | Completed | 264 | Sydney · Melbourne | 2014-08 – 2017-02-22 |
+| [NCT06082037](https://clinicaltrials.gov/study/NCT06082037) | A Study to Test How Effective Belumosudil Tablets Are for Treating Adult Participants With Chronic Lung Allograft Dysfunction | Phase 3 | Recruiting | 180 | Investigational Site Number : 0360003 · Investigational Site Number : 0360001 · Investigational Site Number : 0360002 | 2023-10-10 – 2030-10-01 |
+| [NCT01270074](https://clinicaltrials.gov/study/NCT01270074) | Prevention of Bronchiectasis in Infants With Cystic Fibrosis | Phase 3 | Completed | 130 | Sydney Children's Hospital · Westmead Children's Hospital · Queensland Children's Hospital and 5 more site(s) | 2012-04 – 2021-03 |
+| [NCT04677543](https://clinicaltrials.gov/study/NCT04677543) | Validation of Patient Reported Outcome Measures in Participants With Nontuberculous Mycobacterial Lung Infection Caused by Mycobacterium Avium Complex | Phase 3 | Completed | 99 | AUS010 · AUS011 · AUS008 | 2020-12-22 – 2023-05-09 |
+| [NCT04395768](https://clinicaltrials.gov/study/NCT04395768) | International ALLIANCE Study of Therapies to Prevent Progression of COVID-19 | Phase 2 | Unknown | 200 | National Institute of Integrative Medicine | 2020-09-09 – 2021-12-31 |
+| [NCT03618108](https://clinicaltrials.gov/study/NCT03618108) | Anti-chlamydophila Antibiotic Combination Therapy in the Treatment of Patients With Coronary Heart Disease | Phase 2 | Terminated | 20 | Liverpool hospital | 2018-04-04 – 2020-11-30 |
+| [NCT06461429](https://clinicaltrials.gov/study/NCT06461429) | PLatform for Adaptive Trials In Perinatal UnitS - [Core Protocol] | N/A | Recruiting | 100000 | Royal Brisbane and Women's Hospital · Women's and Children's Hospital · Flinders Medical Centre and 6 more site(s) | 2026-09-03 – 2050-12-31 |
+| [NCT06906757](https://clinicaltrials.gov/study/NCT06906757) | Preterm Rupture of Membranes Optimising Antibiotics Trial | N/A | Recruiting | 3900 | Royal Brisbane and Women's Hospital · Joan Kirner Women's and Children's Hospital (Sunshine Hospital) · The Royal Women's Hospital and 2 more site(s) | 2026-09-03 – 2031-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-azithromycin-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -82,6 +106,24 @@ Currently no related literature available.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-azithromycin-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Azithromycin the data hold 5 PBS item(s): 5 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 500 mg (as dihydrate) | 2 |
+| Form and strength | Tablet 600 mg (as dihydrate) | 2 |
+| Form and strength | Powder for oral suspension 200 mg (as dihydrate) per 5 mL, 15 mL | 1 |
+| Brand listed on the PBS | Zithromax | 5 |
+| Ingredient(s) | Azithromycin | 5 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 5 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-azithromycin-1 -->
 
 ## Safety Considerations
 
@@ -109,11 +151,13 @@ The prediction has no supporting clinical trials or publications and no plausibl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 5 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -75,6 +75,31 @@ Currently no related clinical trials registered.
 
 Note: The first case report concerns a spinal myxopapillary ependymoma, a tumour type that arises in the cauda equina region. It is a single case and does not directly study cauda equina neoplasm as a defined disease. The other two reports do not address this condition. For this reason the evidence level is capped at L5.
 
+<!-- review:begin au-lt-20261225-temozolomide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Temozolomide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT03970447](https://clinicaltrials.gov/study/NCT03970447) | A Trial to Evaluate Multiple Regimens in Newly Diagnosed and Recurrent Glioblastoma | Phase 2/3 | Recruiting | 2250 | Northern Sydney Cancer Centre/Royal North Shore Hospital · Calvary Mater Newcastle · Royal Brisbane and Women's Hospital and 3 more site(s) | 2019-07-30 – 2030-06 |
+| [NCT00943826](https://clinicaltrials.gov/study/NCT00943826) | A Study of Bevacizumab (Avastin®) in Combination With Temozolomide and Radiotherapy in Participants With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 921 | Prince of Wales Hospital; Department of Medical Oncology · North Shore Private Hospital; Northern Specialist Centre · Royal North Shore Hospital; Department of Medical Oncology and 4 more site(s) | 2009-06-29 – 2015-09-09 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Sydney children Hospital · Children's Cancer Centre, Monash Children's Hospital · Oncology/Haematology Department, Perth Children's Hospital and 3 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT00626990](https://clinicaltrials.gov/study/NCT00626990) | Phase III Trial of Anaplastic Glioma Without 1p/19q Loss of Heterozygosity (LOH) | Phase 3 | Active Not Recruiting | 751 | Royal North Shore Hospital · Royal Prince Alfred Hospital · Princess Alexandra Hospital and 7 more site(s) | 2007-12 – 2029-12 |
+| [NCT01480479](https://clinicaltrials.gov/study/NCT01480479) | Phase III Study of Rindopepimut/GM-CSF in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 745 | Prince of Wales Hospital · Royal North Shore Hospital · The Crown Princess Mary Cancer Centre, Westmead Hospital and 11 more site(s) | 2011-11 – 2016-11 |
+| [NCT02667587](https://clinicaltrials.gov/study/NCT02667587) | An Investigational Immuno-therapy Study of Temozolomide Plus Radiation Therapy With Nivolumab or Placebo, for Newly Diagnosed Patients With Glioblasto… | Phase 3 | Completed | 716 | Local Institution - 0049 · Local Institution - 0052 · Local Institution - 0050 and 2 more site(s) | 2016-05-09 – 2024-04-09 |
+| [NCT00182819](https://clinicaltrials.gov/study/NCT00182819) | Radiation Therapy or Temozolomide in Treating Patients With Gliomas | Phase 3 | Completed | 709 | Prince of Wales Private Hospital · Royal North Shore Hospital · Sydney Cancer Centre at Royal Prince Alfred Hospital and 9 more site(s) | 2005-07 – 2014-05 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | Liverpool Hospital /ID# 144392 · Duplicate_The Prince of Wales Hospital /ID# 144882 · Royal North Shore Hospital /ID# 143870 and 8 more site(s) | 2015-01-04 – 2022-04-04 |
+| [NCT00257205](https://clinicaltrials.gov/study/NCT00257205) | CP-675,206 Versus Either Dacarbazine Or Temozolomide In Patients Without Prior Therapy | Phase 3 | Completed | 655 | Research Site | 2006-03 – 2010-08 |
+| [NCT02617589](https://clinicaltrials.gov/study/NCT02617589) | An Investigational Immuno-therapy Study of Nivolumab Compared to Temozolomide, Each Given With Radiation Therapy, for Newly-diagnosed Patients With Gl… | Phase 3 | Completed | 560 | Royal North Shore Hospital · Local Institution - 0003 · Local Institution - 0004 and 2 more site(s) | 2016-03-01 – 2022-03-04 |
+| [NCT06172296](https://clinicaltrials.gov/study/NCT06172296) | Dinutuximab With Chemotherapy, Surgery and Stem Cell Transplantation for the Treatment of Children With Newly Diagnosed High Risk Neuroblastoma | Phase 3 | Recruiting | 478 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 2 more site(s) | 2024-04-19 – 2029-12-31 |
+| [NCT06388733](https://clinicaltrials.gov/study/NCT06388733) | A Study Comparing Niraparib With Temozolomide in Adult Participants With Newly-diagnosed, MGMT Unmethylated Glioblastoma | Phase 3 | Active Not Recruiting | 450 | St Vincent's Hospital Melbourne · Austin Health · Peter MacCallum Cancer Centre and 1 more site(s) | 2024-06-19 – 2028-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 51 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-temozolomide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,32 @@ The PBS items in the data compiled for this report are single-ingredient oral ca
 > **Review correction (2026-12-01)**: Originally stated: "The listing is a single-ingredient oral product (1 valid entry)." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-temozolomide-1 -->
+
+<!-- review:begin au-lf-20261225-temozolomide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Temozolomide the data hold 11 PBS item(s): 11 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 180 mg | 2 |
+| Form and strength | Capsule 5 mg | 2 |
+| Form and strength | Capsule 20 mg | 2 |
+| Form and strength | Capsule 100 mg | 2 |
+| Form and strength | Capsule 140 mg | 2 |
+| Form and strength | Capsule 250 mg | 1 |
+| Brand listed on the PBS | APO-Temozolomide | 2 |
+| Brand listed on the PBS | Temizole 5 | 2 |
+| Brand listed on the PBS | Temizole 20 | 2 |
+| Brand listed on the PBS | Temizole 100 | 2 |
+| Brand listed on the PBS | Temizole 140 | 2 |
+| Brand listed on the PBS | Temizole 250 | 1 |
+| Ingredient(s) | Temozolomide | 11 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 11 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-temozolomide-1 -->
 
 ## Cytotoxicity
 
@@ -146,6 +197,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 11 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

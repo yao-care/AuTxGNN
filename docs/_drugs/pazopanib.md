@@ -90,6 +90,31 @@ Overall, the mechanism is plausible but clinical efficacy is limited. Any use sh
 | [34356494](https://pubmed.ncbi.nlm.nih.gov/34356494/) | 2021 | Biomarker study | Biology | Molecular profiling of high-risk soft tissue sarcoma before and after neoadjuvant pazopanib |
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | Review | Ann Oncol | Histology-driven therapy for soft tissue sarcomas, including agents active in liposarcoma |
 
+<!-- review:begin au-lt-20261225-pazopanib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Pazopanib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00720941](https://clinicaltrials.gov/study/NCT00720941) | Pazopanib Versus Sunitinib in the Treatment of Locally Advanced and/or Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 1110 | Novartis Investigative Site | 2008-08-14 – 2021-03-24 |
+| [NCT00866697](https://clinicaltrials.gov/study/NCT00866697) | Efficacy and Safety of Pazopanib Monotherapy After First Line Chemotherapy in Ovarian, Fallopian Tube, or Primary Peritoneal Cancer | Phase 3 | Completed | 940 | Novartis Investigative Site | 2009-05-26 – 2017-08-24 |
+| [NCT00334282](https://clinicaltrials.gov/study/NCT00334282) | Safety and Efficacy of GW786034 (Pazopanib) In Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 435 | GSK Investigational Site | 2006-04 – 2014-12 |
+| [NCT02049905](https://clinicaltrials.gov/study/NCT02049905) | Phase 3 Study to Treat Patients With Soft Tissue Sarcomas | Phase 3 | Completed | 433 | Royal North Shore Hospital · Westmead Hospital | 2014-01 – 2017-05 |
+| [NCT00753688](https://clinicaltrials.gov/study/NCT00753688) | Pazopanib Versus Placebo in Patients With Soft Tissue Sarcoma Whose Disease Has Progressed During or Following Prior Therapy | Phase 3 | Completed | 369 | GSK Investigational Site | 2008-10 – 2012-12 |
+| [NCT03260894](https://clinicaltrials.gov/study/NCT03260894) | Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302) | Phase 3 | Completed | 129 | Canberra Hospital · Calvary Mater Newcastle · Westmead Hospital and 2 more site(s) | 2017-12-07 – 2025-06-04 |
+| [NCT00387764](https://clinicaltrials.gov/study/NCT00387764) | Extension Study to VEG105192 to Assess Pazopanib in Patients With Advanced/Metastatic Renal Cell Cancer | Phase 3 | Completed | 80 | GSK Investigational Site | 2006-09 – 2012-10 |
+| [NCT01134055](https://clinicaltrials.gov/study/NCT01134055) | Dose Ranging Study of Pazopanib to Treat Neovascular Age-Related Macular Degeneration | Phase 2 | Completed | 510 | GSK Investigational Site | 2010-06-01 – 2012-10-01 |
+| [NCT00558103](https://clinicaltrials.gov/study/NCT00558103) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Inflammatory Breast Cancer | Phase 2 | Completed | 163 | GSK Investigational Site | 2007-12 – 2011-12 |
+| [NCT00625846](https://clinicaltrials.gov/study/NCT00625846) | Pazopanib Hydrochloride in Treating Patients With Advanced Thyroid Cancer | Phase 2 | Completed | 152 | Sir Charles Gairdner Hospital | 2008-02-22 – 2019-08-13 |
+| [NCT00256880](https://clinicaltrials.gov/study/NCT00256880) | Pazopanib (GW786034) In Subjects With Relapsed Or Refractory Multiple Myeloma | Phase 2 | Completed | 100 | GSK Investigational Site | 2005-01 – 2005-12 |
+| [NCT01545817](https://clinicaltrials.gov/study/NCT01545817) | Everolimus Post Pazopanib Treatment in Metastatic or Advanced Renal Cell Carcinoma | Phase 2 | Terminated | 74 | Novartis Investigative Site | 2012-04-19 – 2016-11-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 14 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-pazopanib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,23 @@ Overall, the mechanism is plausible but clinical efficacy is limited. Any use sh
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-pazopanib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Pazopanib the data hold 12 PBS item(s): 12 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 400 mg (as hydrochloride) | 6 |
+| Form and strength | Tablet 200 mg (as hydrochloride) | 6 |
+| Brand listed on the PBS | Votrient | 12 |
+| Ingredient(s) | Pazopanib | 12 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 12 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-pazopanib-1 -->
 
 ## Cytotoxicity
 
@@ -151,11 +193,13 @@ The evidence level is L2. Two completed phase 2 trials of pazopanib in advanced 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 12 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

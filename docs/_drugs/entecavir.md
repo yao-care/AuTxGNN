@@ -84,6 +84,31 @@ Both trials were graded as not directly relevant to entecavir treating HCV. No A
 
 The literature concerns HBV/HCV co-infection management. None of it shows entecavir treating HCV.
 
+<!-- review:begin au-lt-20261225-entecavir-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Entecavir as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00410072](https://clinicaltrials.gov/study/NCT00410072) | Entecavir Plus Tenofovir Combination Therapy Versus Entecavir Monotherapy in Naive Subjects With Chronic Hepatitis B | Phase 3 | Completed | 669 | Local Institution | 2007-04 – 2010-10 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00395018](https://clinicaltrials.gov/study/NCT00395018) | Antiviral Activity of Entecavir in Patients Receiving Liver Transplant Due to Chronic Hepatitis B Virus Infection | Phase 3 | Completed | 109 | Local Institution | 2007-04 – 2011-03 |
+| [NCT02263079](https://clinicaltrials.gov/study/NCT02263079) | A Study of Pegylated Interferon Alfa-2A in Combination With Lamivudine or Entecavir Compared With Untreated Control Group in Children With Hepatitis B… | Phase 3 | Completed | 62 | Womens and Childrens Hospital; Department of Gastroenterology | 2014-06-16 – 2020-01-29 |
+| [NCT01204762](https://clinicaltrials.gov/study/NCT01204762) | Dose Ranging Study of Pegylated Interferon Lambda in Patients With Hepatitis B and Positive for the Hepatitis B e Antigen | Phase 2 | Completed | 197 | Local Institution | 2010-11 – 2013-12 |
+| [NCT04398134](https://clinicaltrials.gov/study/NCT04398134) | A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection | Phase 2 | Terminated | 88 | Royal Prince Alfred Hospital · St. Vincent's Hospital · John Hunter Hospital and 3 more site(s) | 2020-08-28 – 2021-12-28 |
+| [NCT02577029](https://clinicaltrials.gov/study/NCT02577029) | Study of ARC-520 With or Without Other Drugs Used in the Treatment of Chronic Chronic Hepatitis B Virus (HBV) | Phase 2 | Terminated | 79 | Research Site 3 · Research Site 8 · Research Site 5 and 6 more site(s) | 2015-12 – 2016-12 |
+| [NCT04535544](https://clinicaltrials.gov/study/NCT04535544) | A Study of JNJ-73763989 + Nucleos(t)Ide Analog in Participants Co-Infected With Hepatitis B and Hepatitis D Virus | Phase 2 | Completed | 52 | Royal Prince Alfred Hospital · Western Health · Westmead Hospital | 2020-09-17 – 2025-03-05 |
+| [NCT03109730](https://clinicaltrials.gov/study/NCT03109730) | Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B | Phase 1/2 | Completed | 38 | Monash University · St. Vincent's Hospital · The Alfred Hospital and 1 more site(s) | 2017-06-15 – 2018-06-12 |
+| [NCT04465916](https://clinicaltrials.gov/study/NCT04465916) | Study of EYP001a to Assess Its Safety and Anti-viral Effect in CHB Patients in Combination With NA (ETV or TD) | Phase 2 | Terminated | 26 | ENYO PHARMA Investigative site AU02 · ENYO PHARMA Investigative site AU01 · ENYO PHARMA Investigative site AU03 and 1 more site(s) | 2020-05-12 – 2021-11-25 |
+| [NCT04536337](https://clinicaltrials.gov/study/NCT04536337) | A Study of ALG-000184 Drug to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics After Single and Multiple Doses in Healthy Voluntee… | Phase 1 | Completed | 165 | Saint Vincent's Hospital Melbourne · Western Health | 2020-10-22 – 2025-06-16 |
+| [NCT03272009](https://clinicaltrials.gov/study/NCT03272009) | Evaluation of the Safety and Pharmacology of EYP001 in HBV Subjects | Phase 1 | Completed | 73 | Scientia Clinical Research Limited · Linear Clinical Research Limited | 2017-09-21 – 2018-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 15 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-entecavir-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,23 @@ The PBS items in the table above are single-ingredient oral products; the table 
 > **Review correction (2026-12-01)**: Originally stated: "The one entry is a valid, single-ingredient, oral product." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-entecavir-1 -->
+
+<!-- review:begin au-lf-20261225-entecavir-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Entecavir the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 0.5 mg (as monohydrate) | 1 |
+| Form and strength | Tablet 1 mg (as monohydrate) | 1 |
+| Brand listed on the PBS | ENTECAVIR RBX | 2 |
+| Ingredient(s) | Entecavir | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-entecavir-1 -->
 
 ## Safety Considerations
 
@@ -137,6 +179,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

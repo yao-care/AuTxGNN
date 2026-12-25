@@ -64,6 +64,31 @@ The single publication linked to this prediction reports survival after sibling 
 |------|-----|------|------|---------|
 | [22078471](https://pubmed.ncbi.nlm.nih.gov/22078471/) | 2012 | Cohort | The Journal of Allergy and Clinical Immunology | Reports survival after sibling or unrelated donor HSCT in CGD. Cyclosporine is not the studied intervention. |
 
+<!-- review:begin au-lt-20261225-cyclosporine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Cyclosporine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00371826](https://clinicaltrials.gov/study/NCT00371826) | SOCRATES: Steroid or Cyclosporine Removal After Transplantation Using Everolimus | Phase 4 | Completed | 126 | Royal Prince Alfred Hospital · Westmead Hospital · Princess Alexandra Hospital and 4 more site(s) | 2006-03 – 2012-06 |
+| [NCT00369382](https://clinicaltrials.gov/study/NCT00369382) | Study Of The Safety And Efficacy Of Conversion From A CNI To Sirolimus In Renally-Impaired Heart Transplant Recipients | Phase 4 | Completed | 121 | Pfizer Investigational Site | 2006-09 – 2010-05 |
+| [NCT00129961](https://clinicaltrials.gov/study/NCT00129961) | Study Evaluating the Effect of Sirolimus on Non-Melanoma Skin Cancer in Kidney Transplant Recipients | Phase 4 | Completed | 86 | Camperdown · Wooloongabba · Woodville and 6 more site(s) | 2005-08 – 2009-01 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT00256750](https://clinicaltrials.gov/study/NCT00256750) | Belatacept Evaluation of Nephroprotection and Efficacy as First-line Immunosuppression (BENEFIT) | Phase 3 | Completed | 738 | Local Institution | 2005-03 – 2015-04 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | St Vincents Hospital · Prince Charles Hospital · Royal Perth Hospital | 2006-01 – 2011-07 |
+| [NCT00048152](https://clinicaltrials.gov/study/NCT00048152) | A Study to Assess Use of Zenapax (Daclizumab) and CellCept (Mycophenolate Mofetil) to Improve Kidney Function in Kidney Transplant Patients | Phase 3 | Completed | 539 | Adelaide · Sydney | 2000-12 – 2006-03 |
+| [NCT01429844](https://clinicaltrials.gov/study/NCT01429844) | Tacrolimus Versus Cyclosporine for Immunosuppression After Lung Transplantation | Phase 3 | Completed | 274 | St. Vincent's Hospital | 2001-01 – 2010-08 |
+| [NCT00412360](https://clinicaltrials.gov/study/NCT00412360) | Single vs Double Umbilical Cord Blood Transplants in Children With High Risk Leukemia and Myelodysplasia (BMT CTN 0501) | Phase 3 | Completed | 224 | Children's Hospital at Westmead | 2006-12 – 2014-10 |
+| [NCT00884585](https://clinicaltrials.gov/study/NCT00884585) | Efficacy and Safety Study of Cyclosporine 0.010% to Treat Atopic Keratoconjunctivitis | Phase 3 | Completed | 176 | Randwick | 2009-05 – 2011-07 |
+| [NCT00003056](https://clinicaltrials.gov/study/NCT00003056) | Prevention of Graft-Versus-Host Disease in Patients With Advanced Leukemia or Lymphoma Who Are Eligible for Peripheral Stem Cell Transplantation | Phase 3 | Terminated | 105 | Adelaide | 1997-04-01 – 2003-06-01 |
+| [NCT00031824](https://clinicaltrials.gov/study/NCT00031824) | Hydroxychloroquine in Treating Patients With Newly Diagnosed Chronic Graft-Versus-Host Disease | Phase 3 | Completed | 82 | Children's Hospital at Westmead · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2002-04 – 2011-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 23 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-cyclosporine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -105,6 +130,34 @@ The listed PBS items include oral capsules and solution and an injection as well
 
 <!-- review:end au-lic-20261117-cyclosporine-1 -->
 
+<!-- review:begin au-lf-20261225-cyclosporine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Cyclosporine the data hold 20 PBS item(s): 19 currently listed and 1 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 10 mg | 4 |
+| Form and strength | Capsule 25 mg | 3 |
+| Form and strength | Capsule 50 mg | 3 |
+| Form and strength | Capsule 100 mg | 3 |
+| Form and strength | Oral liquid 100 mg per mL, 50 mL | 3 |
+| Form and strength | Eye drops 1 mg per mL, single dose units 0.3 mL, 30 | 1 |
+| Form and strength | 2 further value(s) | 2 |
+| Brand listed on the PBS | Neoral 10 | 4 |
+| Brand listed on the PBS | Neoral 25 | 3 |
+| Brand listed on the PBS | Neoral 50 | 3 |
+| Brand listed on the PBS | Neoral 100 | 3 |
+| Brand listed on the PBS | Neoral | 3 |
+| Brand listed on the PBS | Ikervis | 1 |
+| Brand listed on the PBS | 2 further value(s) | 2 |
+| Ingredient(s) | Ciclosporin | 19 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 19 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-cyclosporine-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications are not available in the data compiled for this report. Please refer to the TGA-approved Product Information (PI) for safety information.
@@ -144,6 +197,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-11-17 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 19 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

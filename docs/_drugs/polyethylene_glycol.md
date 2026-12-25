@@ -70,6 +70,28 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-polyethylene_glycol-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Polyethylene Glycol as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00773513](https://clinicaltrials.gov/study/NCT00773513) | A Study to Assess All-Cause Mortality and Cardiovascular Morbidity in Participants With Chronic Kidney Disease (CKD) on Dialysis and Those Not on Rena… | Phase 4 | Completed | 2825 | Gosford Hospital; Renal · Renal Research Dr Simon Roger · Cairns Hospital; Renal Services and 5 more site(s) | 2008-12-12 – 2017-07-27 |
+| [NCT00090753](https://clinicaltrials.gov/study/NCT00090753) | A Study of Intravenous or Subcutaneous Methoxy Polyethylene Glycol-Epoetin Beta (RO0503821, Mircera) in Chronic Kidney Disease Patients With Renal Ane… | Phase 3 | Completed | 1228 | Clayton · Gosford · Liverpool and 4 more site(s) | 2004-10 – 2009-12 |
+| [NCT00394953](https://clinicaltrials.gov/study/NCT00394953) | A Study of Mircera for the Maintenance Treatment of Anemia in Dialysis Patients | Phase 3 | Completed | 490 | Adelaide · Clayton · Gosford and 2 more site(s) | 2006-12 – 2008-11 |
+| [NCT00081471](https://clinicaltrials.gov/study/NCT00081471) | A Study of Mircera in the Treatment of Anemia in Patients With Chronic Kidney Disease Not on Dialysis | Phase 3 | Completed | 324 | Clayton · Liverpool · Parkville and 1 more site(s) | 2004-06 – 2006-07 |
+| [NCT00077766](https://clinicaltrials.gov/study/NCT00077766) | A Study of Intravenous Mircera for the Treatment of Anemia in Dialysis Patients. | Phase 3 | Completed | 313 | Blacktown · Brisbane · Clayton and 3 more site(s) | 2004-03 – 2005-08 |
+| [NCT00559273](https://clinicaltrials.gov/study/NCT00559273) | A Study of Subcutaneous Mircera Once Monthly in the Treatment of Anemia in Participants With Chronic Kidney Disease Not on Dialysis | Phase 3 | Completed | 307 | Adelaide · Clayton · Gosford and 2 more site(s) | 2007-12 – 2009-10 |
+| [NCT00403897](https://clinicaltrials.gov/study/NCT00403897) | An Open Single Centre Study To Assess Treatment of Chronic Constipation in Children | Phase 3 | Completed | 81 | Royal Children's Hospital | 2001-08 – 2003-01 |
+| [NCT00327535](https://clinicaltrials.gov/study/NCT00327535) | A Study of Mircera in Anemic Patients With Non-Small Cell Lung Cancer Receiving First Line Chemotherapy. | Phase 2 | Completed | 153 | East Bentleigh · Kurralta Park · Milton | 2006-05 – 2007-05 |
+| [NCT00717366](https://clinicaltrials.gov/study/NCT00717366) | Study to Determine Optimum Intravenous Starting Dose of MIRCERA for Treatment of Pediatric Participants With Anemia and Chronic Kidney Disease on Hemo… | Phase 2 | Completed | 64 | Royal Children'S Hospital; Department of Nephrology | 2008-07 – 2016-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 9 record(s) found; 9 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-polyethylene_glycol-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +119,24 @@ The PBS items in the table above are ophthalmic preparations (Systane, polyethyl
 > **Review correction (2026-12-01)**: Originally stated: "The only registered product is an ophthalmic preparation." Corrected: the earlier wording counted only the PBS items originally collected for this page. The data now include the current PBS items for this ingredient (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Updated 2026-12-01: fixed PBS item counts and statuses were removed; the Quick Overview and the PBS item table under Australia Market Information show the current state. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-polyethylene_glycol-1 -->
+
+<!-- review:begin au-lf-20261225-polyethylene_glycol-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Polyethylene Glycol the data hold 9 PBS item(s): 9 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Eye drops 4 mg-3 mg per mL, single dose units 0.8 mL, 30 | 3 |
+| Form and strength | Eye drops 4 mg-3 mg per mL, 15 mL | 3 |
+| Form and strength | Eye drops 4 mg-3 mg per mL, single dose units 0.8 mL, 28 | 3 |
+| Brand listed on the PBS | Systane | 9 |
+| Ingredient(s) | polyethylene glycol-400 + propylene glycol | 9 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 9 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-polyethylene_glycol-1 -->
 
 ## Safety Considerations
 
@@ -135,6 +175,8 @@ Below is the review log for this page: statements checked against official Austr
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 9 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

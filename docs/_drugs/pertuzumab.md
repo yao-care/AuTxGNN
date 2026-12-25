@@ -92,6 +92,31 @@ Hormone receptor-positive/HER2-positive breast cancer is a molecular subset of t
 
 ---
 
+<!-- review:begin au-lt-20261225-pertuzumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Pertuzumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Lismore Base Hospital · Mater Misericordiae Hospital · Newcastle Mater Misericordiae Hospital and 10 more site(s) | 2011-11-08 – 2024-11-28 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Chris O'Brien Lifehouse · Calvary Mater Newcastle; Medical Oncology · Haematology & Oncology Clinics of Australia Research Centre and 5 more site(s) | 2014-01-31 – 2021-06-04 |
+| [NCT01572038](https://clinicaltrials.gov/study/NCT01572038) | A Study of Pertuzumab in Combination With Trastuzumab (Herceptin) and a Taxane in First-Line Treatment in Participants With Human Epidermal Growth Fac… | Phase 3 | Completed | 1436 | Canberra Hospital; Medical Oncology · Royal Prince Alfred Hospital; Medical Oncology · HOCA Chermside and 3 more site(s) | 2012-06-01 – 2019-09-20 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Mater Misericordiae Hospital; Chemotherapy Cottage · Calvary Mater Newcastle; Medical Oncology · Wesley Medical Centre; Clinic For Haematology and Oncology and 2 more site(s) | 2010-07-31 – 2016-09-16 |
+| [NCT01774786](https://clinicaltrials.gov/study/NCT01774786) | A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive M… | Phase 3 | Completed | 780 | Royal Brisbane Womens Hosp; Division of Oncology · Monash Medical Centre; Oncology · Austin Health; Cancer Clinical Trial Centre and 1 more site(s) | 2013-06-10 – 2019-12-31 |
+| [NCT05132582](https://clinicaltrials.gov/study/NCT05132582) | A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer | Phase 3 | Active Not Recruiting | 654 | Chris O'Brien Lifehouse · Macquarie University Clinical Trials Unit. · Western Sydney Local Health District (WSLHD), Westmead Hospital and 6 more site(s) | 2022-03-07 – 2027-09-28 |
+| [NCT02947685](https://clinicaltrials.gov/study/NCT02947685) | Randomized, Open Label, Clinical Study of the Targeted Therapy, Palbociclib, to Treat Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 518 | Monash Health · St. Vincent's Hospital, Sydney Kinghorn Cancer Centre · The Canberra Hospital and 6 more site(s) | 2017-06-21 – 2030-12-31 |
+| [NCT02019277](https://clinicaltrials.gov/study/NCT02019277) | A Study of Pertuzumab and Trastuzumab Subcutaneous (SC) Treatment in Combination With a Taxane in Participants With Human Epidermal Growth Factor Rece… | Phase 3 | Completed | 50 | St George Hospital; Cancer Care Centre · Port Macquarie Base Hospital · Newcastle Mater Misericordiae Hospital; Oncology and 10 more site(s) | 2013-12-05 – 2016-11-04 |
+| [NCT05150691](https://clinicaltrials.gov/study/NCT05150691) | A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 796 | Scientia Clinical Research LTD · Macquarie Clinical Trials Unit · Integrated Clinical Oncology Network Pty Ltd (Icon) and 1 more site(s) | 2022-01-31 – 2027-10 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Blacktown Hospital · GenesisCare North Shore · Icon Cancer Foundation | 2018-07-10 – 2024-11-07 |
+| [NCT00545688](https://clinicaltrials.gov/study/NCT00545688) | A Study of Pertuzumab in Combination With Herceptin in Patients With HER2 Positive Breast Cancer. | Phase 2 | Completed | 417 | Geelong Hospital; Andrew Love Cancer Centre · Mount Medical Center | 2006-06-26 – 2014-09-22 |
+| [NCT00781612](https://clinicaltrials.gov/study/NCT00781612) | A Safety Extension Study of Trastuzumab Emtansine in Participants Previously Treated With Trastuzumab Emtansine Alone or in Combination With Other Ant… | Phase 2 | Active Not Recruiting | 378 | Peninsula and South Eastern Haematology and Oncology Group · Peter MacCallum Cancer Center | 2008-10-16 – 2027-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 18 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-pertuzumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-pertuzumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Pertuzumab the data hold 8 PBS item(s): 8 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for I.V. infusion 420 mg in 14 mL | 8 |
+| Brand listed on the PBS | Perjeta | 8 |
+| Ingredient(s) | Pertuzumab | 8 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 8 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-pertuzumab-1 -->
 
 ## Cytotoxicity
 
@@ -153,11 +194,13 @@ Pertuzumab is already registered in Australia, and randomised evidence supports 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 8 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

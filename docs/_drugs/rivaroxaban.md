@@ -73,6 +73,31 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 | [29621248](https://pubmed.ncbi.nlm.nih.gov/29621248/) | 2018 | Cohort | PLoS One | Adherence to rivaroxaban versus apixaban in non-valvular atrial fibrillation. Not RA-related. |
 | [41918541](https://pubmed.ncbi.nlm.nih.gov/41918541/) | 2026 | Case report | Cureus | Perioperative embolic cerebral infarction in an 88-year-old woman with atrial fibrillation, CKD and RA on oral steroids. RA is a comorbidity, not a treatment target. |
 
+<!-- review:begin au-lt-20261225-rivaroxaban-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Rivaroxaban as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT03266783](https://clinicaltrials.gov/study/NCT03266783) | Comparison of Bleeding Risk Between Rivaroxaban and Apixaban for the Treatment of Acute Venous Thromboembolism | Phase 4 | Completed | 2760 | The University of Sydney | 2017-12-13 – 2025-10-15 |
+| [NCT02168829](https://clinicaltrials.gov/study/NCT02168829) | Optimal Anticoagulation for Higher Risk Patients Post-Catheter Ablation for Atrial Fibrillation Trial | Phase 4 | Completed | 1284 | Canberra Hospital · Royal Adelaide Hospital · The Alfred Melbourne and 2 more site(s) | 2016-01 – 2025-08-14 |
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Bruce · Gosford · New Lambton Heights and 13 more site(s) | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Bedford Park · Chermside · Coffs Harbour South and 12 more site(s) | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Adelaide · Auchenflower · Bedford Park and 27 more site(s) | 2006-12 – 2010-09 |
+| [NCT02111564](https://clinicaltrials.gov/study/NCT02111564) | A Study of Rivaroxaban (JNJ-39039039) on the Venous Thromboembolic Risk in Post-Hospital Discharge Patients | Phase 3 | Completed | 12024 | Bedford Park · Box Hill · Caboolture and 15 more site(s) | 2014-01-07 – 2018-05-03 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Garran · Kogarah · Lismore and 12 more site(s) | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Camperdown · Waratah · Brisbane and 7 more site(s) | 2014-12-23 – 2018-02-15 |
+| [NCT01877915](https://clinicaltrials.gov/study/NCT01877915) | A Study to Assess the Effectiveness and Safety of Rivaroxaban in Reducing the Risk of Death, Myocardial Infarction or Stroke in Participants With Hear… | Phase 3 | Completed | 5081 | Bedford · Cairns · Concord and 7 more site(s) | 2013-09-10 – 2018-04-19 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Garran · Gosford · Kogarah and 16 more site(s) | 2007-03 – 2011-12 |
+| [NCT00329628](https://clinicaltrials.gov/study/NCT00329628) | Rivaroxaban (10mg) Given Once Daily in Patients Undergoing Total Hip Replacement Compared to Enoxaparin | Phase 3 | Completed | 4541 | Sydney · Adelaide · Melbourne and 1 more site(s) | 2006-02 – 2007-03 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Garran · Darlinghurst · Gosford and 16 more site(s) | 2007-03 – 2010-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 25 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-rivaroxaban-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -100,6 +125,30 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-rivaroxaban-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Rivaroxaban the data hold 17 PBS item(s): 17 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 10 mg | 5 |
+| Form and strength | Tablet 2.5 mg | 3 |
+| Form and strength | Tablet 15 mg | 3 |
+| Form and strength | Tablet 20 mg | 2 |
+| Form and strength | Capsule 15 mg | 2 |
+| Form and strength | Capsule 20 mg | 2 |
+| Brand listed on the PBS | Xarelto | 10 |
+| Brand listed on the PBS | Relaban | 4 |
+| Brand listed on the PBS | Rivaroxaban Dr.Reddy's | 2 |
+| Brand listed on the PBS | Rivaroxaban Dr.Reddy''s | 1 |
+| Ingredient(s) | Rivaroxaban | 17 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 17 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -132,11 +181,13 @@ The prediction rests only on a high model score. There are no registered trials,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report, so this description draws on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 17 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

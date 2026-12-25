@@ -86,6 +86,31 @@ No ANZCTR identifiers were available in the data compiled.
 | [11770914](https://pubmed.ncbi.nlm.nih.gov/11770914/) | 2001 | Review | Semin Cutan Med Surg | Topical immunomodulators in psoriasis, seborrheic dermatitis, lichen planus and other conditions. |
 | [20347654](https://pubmed.ncbi.nlm.nih.gov/20347654/) | 2010 | Review | Clin Dermatol | Tinea incognito can follow topical tacrolimus use and can mimic seborrheic dermatitis, so diagnosis may be delayed. |
 
+<!-- review:begin au-lt-20261225-tacrolimus-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tacrolimus as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00895583](https://clinicaltrials.gov/study/NCT00895583) | Study Evaluating A Planned Transition From Tacrolimus To Sirolimus In Kidney Transplant Recipients | Phase 4 | Completed | 254 | Pfizer Investigational Site | 2009-06 – 2013-08 |
+| [NCT00369382](https://clinicaltrials.gov/study/NCT00369382) | Study Of The Safety And Efficacy Of Conversion From A CNI To Sirolimus In Renally-Impaired Heart Transplant Recipients | Phase 4 | Completed | 121 | Pfizer Investigational Site | 2006-09 – 2010-05 |
+| [NCT00129961](https://clinicaltrials.gov/study/NCT00129961) | Study Evaluating the Effect of Sirolimus on Non-Melanoma Skin Cancer in Kidney Transplant Recipients | Phase 4 | Completed | 86 | Camperdown · Wooloongabba · Woodville and 6 more site(s) | 2005-08 – 2009-01 |
+| [NCT00492661](https://clinicaltrials.gov/study/NCT00492661) | A Pilot Trial to Evaluate the Effect of Diet and Exercise in Renal Transplant Recipients on Tacrolimus | Phase 4 | Completed | 55 | Camperdown · Clayton · Perth and 1 more site(s) | 2007-07 – 2010-06 |
+| [NCT06529536](https://clinicaltrials.gov/study/NCT06529536) | Utilising Genotype Informed Bayesian Dosing of Tacrolimus in Children Post Solid Organ Transplantation. | Phase 4 | Recruiting | 45 | Royal Children's Hospital | 2024-08-05 – 2027-08-02 |
+| [NCT01418131](https://clinicaltrials.gov/study/NCT01418131) | Rectal Tacrolimus in the Treatment of Resistant Ulcerative Proctitis | Phase 4 | Completed | 21 | Liverpool Hospital · Royal Brisbane and Women's Hospital · Royal Adelaide Hospital and 1 more site(s) | 2012-10 – 2016-11 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT00622869](https://clinicaltrials.gov/study/NCT00622869) | Efficacy and Safety of Concentration-controlled Everolimus to Eliminate or to Reduce Tacrolimus Compared to Tacrolimus in de Novo Liver Transplant Rec… | Phase 3 | Completed | 719 | Novartis Investigative Site | 2008-01 – 2012-04 |
+| [NCT00189839](https://clinicaltrials.gov/study/NCT00189839) | A Study to Evaluate the Safety and Efficacy of FK506E (MR4) in Patients Undergoing Primary Kidney Transplantation | Phase 3 | Completed | 699 | Melbourne · Sydney · Westmead and 1 more site(s) | 2004-08 – 2006-12 |
+| [NCT00296361](https://clinicaltrials.gov/study/NCT00296361) | To Compare the Efficacy and Safety of a Therapy of Tacrolimus With Sirolimus or MMF in Kidney Transplantation. | Phase 3 | Completed | 634 | Nedlands · Perth | 2004-10 – 2006-07 |
+| [NCT01187953](https://clinicaltrials.gov/study/NCT01187953) | Double-Blind,Double-Dummy,Efficacy/Safety,LCP-Tacro™ Vs Prograf®,Prevention Rejection,De Novo Adult Kidney Tx | Phase 3 | Completed | 543 | Clinical Site 61101 · Clinical Site 61105 · Clinical Site 61100 and 3 more site(s) | 2010-09 – 2014-03 |
+| [NCT07412470](https://clinicaltrials.gov/study/NCT07412470) | A Study to Investigate the Efficacy and Safety of Frexalimab Versus Tacrolimus in Adults Undergoing Kidney Transplantation | Phase 2/3 | Recruiting | 526 | Investigational Site Number : 0360003 · Investigational Site Number : 0360002 · Investigational Site Number : 0360004 and 1 more site(s) | 2026-03-13 – 2033-08-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 31 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-tacrolimus-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -127,6 +152,31 @@ Most PBS items in the data compiled are oral capsules, but a topical tacrolimus 
 
 <!-- review:end au-lic-20261117-tacrolimus-1 -->
 
+<!-- review:begin au-lf-20261225-tacrolimus-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Tacrolimus the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 0.75 mg | 4 |
+| Form and strength | Capsule 2 mg | 4 |
+| Form and strength | Capsule 3 mg (once daily prolonged release) | 4 |
+| Form and strength | Capsule 0.5 mg (once daily prolonged release) | 2 |
+| Form and strength | Capsule 0.5 mg | 1 |
+| Form and strength | Capsule 5 mg | 1 |
+| Form and strength | 4 further value(s) | 4 |
+| Brand listed on the PBS | Tacrolimus Sandoz | 8 |
+| Brand listed on the PBS | ADVAGRAF XL | 8 |
+| Brand listed on the PBS | Prograf | 3 |
+| Brand listed on the PBS | aZematop | 1 |
+| Ingredient(s) | Tacrolimus | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-tacrolimus-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (model-derived associations, not label text):** The TxGNN model (deep learning) associates tacrolimus with conditions including hypertension, long QT syndrome and torsades de pointes, liver failure, kidney disease, epilepsy, hyperglycaemia and diabetes mellitus, serious infections (including herpes simplex, herpes zoster, infectious mononucleosis and progressive multifocal leukoencephalopathy), and cancers (including lymphoma). These associations may reflect similarities the model learned between related diseases, not biological evidence. They relate mainly to systemic use and should be checked against the TGA-approved Product Information.
@@ -167,6 +217,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-11-17 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

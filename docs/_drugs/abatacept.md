@@ -81,6 +81,31 @@ There are important caveats. In ankylosing spondylitis, the TNF and IL-17 pathwa
 | [29278210](https://pubmed.ncbi.nlm.nih.gov/29278210/) | 2017 | Review | Curr Pharm Biotechnol | Biologics in inflammatory arthritis, including spondyloarthritis. |
 | [31852268](https://pubmed.ncbi.nlm.nih.gov/31852268/) | 2020 | Review | Expert Rev Clin Immunol | Infection risk with biologic versus non-biologic therapy in inflammatory arthritis. |
 
+<!-- review:begin au-lt-20261225-abatacept-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Abatacept as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT05822583](https://clinicaltrials.gov/study/NCT05822583) | Strategies and Treatments for Respiratory Infections &Amp; Viral Emergencies (STRIVE): Immune Modulation Strategy Trial | Phase 4 | Completed | 285 | St. Vincent's Hospital (Site 612-002) · Westmead Hospital (Site 612-058) · Royal Brisbane and Women's Hospital (612-055) and 3 more site(s) | 2023-07-06 – 2025-08-11 |
+| [NCT00559585](https://clinicaltrials.gov/study/NCT00559585) | Methotrexate-Inadequate Response Study | Phase 3 | Completed | 2492 | Local Institution | 2008-01 – 2014-09 |
+| [NCT00122382](https://clinicaltrials.gov/study/NCT00122382) | Remission and Joint Damage Progression in Early Rheumatoid Arthritis | Phase 3 | Completed | 1052 | Local Institution | 2005-07 – 2009-02 |
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Local Institution | 2015-09-03 – 2020-03-19 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT03086343](https://clinicaltrials.gov/study/NCT03086343) | A Phase 3 Study to Compare Upadacitinib to Abatacept in Subjects With Rheumatoid Arthritis on Stable Dose of Conventional Synthetic Disease- Modifying… | Phase 3 | Completed | 657 | Rheumatology Research Unit /ID# 159174 · The Queen Elizabeth Hospital /ID# 159175 · Western Health Footscray Hospi /ID# 157968 | 2017-05-09 – 2023-06-06 |
+| [NCT00410410](https://clinicaltrials.gov/study/NCT00410410) | A Study of Abatacept in Patients With Active Ulcerative Colitis | Phase 3 | Completed | 591 | Local Institution | 2006-12 – 2009-11 |
+| [NCT01142726](https://clinicaltrials.gov/study/NCT01142726) | Efficacy and Safety Study of Abatacept Subcutaneous Plus Methotrexate in Inducing Remission in Adults With Very Early Rheumatoid Arthritis | Phase 3 | Completed | 511 | Local Institution | 2010-12 – 2014-10 |
+| [NCT00406653](https://clinicaltrials.gov/study/NCT00406653) | A Study of Abatacept in Patients With Active Crohn's Disease | Phase 3 | Terminated | 451 | Local Institution | 2006-12 – 2009-11 |
+| [NCT00095147](https://clinicaltrials.gov/study/NCT00095147) | Abatacept and Infliximab in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 3 | Completed | 431 | Local Institution | 2005-02 – 2009-07 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT04909801](https://clinicaltrials.gov/study/NCT04909801) | A Study to Compare the Response to Treatment With Abatacept vs Adalimumab, on Background Methotrexate, in Adults With Early, Seropositive, and Shared… | Phase 3 | Active Not Recruiting | 338 | Local Institution - 0072 · Local Institution - 0062 · Local Institution - 0063 and 4 more site(s) | 2021-09-15 – 2027-09-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 22 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-abatacept-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -101,6 +126,25 @@ There are important caveats. In ankylosing spondylitis, the TNF and IL-17 pathwa
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-abatacept-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Abatacept the data hold 10 PBS item(s): 10 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Powder for I.V. infusion 250 mg | 4 |
+| Form and strength | Injection 125 mg in 1 mL single dose autoinjector | 3 |
+| Form and strength | Injection 125 mg in 1 mL single dose pre-filled syringe | 3 |
+| Brand listed on the PBS | Orencia | 7 |
+| Brand listed on the PBS | Orencia ClickJect | 3 |
+| Ingredient(s) | Abatacept | 10 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 10 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-abatacept-1 -->
 
 ## Safety Considerations
 
@@ -125,11 +169,13 @@ The only disease-specific data are two small, uncontrolled pilot studies, and pu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this reasoning relies on the known class biology of CTLA4-Ig" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 10 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

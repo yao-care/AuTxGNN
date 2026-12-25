@@ -85,6 +85,31 @@ Ten of the 20 publications are listed below, prioritising the most relevant. Stu
 | [22964889](https://pubmed.ncbi.nlm.nih.gov/22964889/) | 2012 | Review | Curr Opin HIV AIDS | Lessons from animal models of antiretroviral prophylaxis |
 | [22918448](https://pubmed.ncbi.nlm.nih.gov/22918448/) | 2012 | Review | Curr Opin HIV AIDS | Considerations for antiretroviral chemoprophylaxis in men who have sex with men |
 
+<!-- review:begin au-lt-20261225-emtricitabine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Emtricitabine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00192634](https://clinicaltrials.gov/study/NCT00192634) | A Randomised, Open-label Trial to Assess the Safety and Efficacy of Switching to Tenofovir-emtricitabine or Abacavir-lamivudine: The STEAL Study | Phase 4 | Completed | 357 | Holdsworth House General Practice - Byron Bay · Lismore Sexual Health Clinic - Northen Rivers Area Health Service · John Hunter Hospital and 28 more site(s) | 2005-12 – 2008-08 |
+| [NCT02206555](https://clinicaltrials.gov/study/NCT02206555) | PrEP Demonstration Project (PRELUDE Study) | Phase 4 | Completed | 327 | RPA Sexual Health · Holdsworth House Medical Practice · St Vincent's Hospital HIV, Immunology and Infectious Disease Unit and 2 more site(s) | 2014-11-14 – 2017-12-20 |
+| [NCT01715636](https://clinicaltrials.gov/study/NCT01715636) | Safety, Tolerability,and Adherence to Co-formulated Tenofovir-emtricitabine-rilpivirine Used as HIV Nonoccupational Post-exposure Prophylaxis in Men W… | Phase 4 | Completed | 100 | Sydney Sexual Heatlh Centre · St Vincents Hospital · The Alfred Hospital and 1 more site(s) | 2012-12 – 2014-07 |
+| [NCT02211690](https://clinicaltrials.gov/study/NCT02211690) | The Tolerability of, and Adherence to, Dolutegravir With Co-formulated Tenofovir-emtricitabine for HIV Non-occupational Post-exposure Prophylaxis | Phase 4 | Completed | 100 | St Vincent's Hospital Centre for Applied Medical Research · Sydney Sexual Health Centre · Clinic 16, Royal North Shore Hospital and 2 more site(s) | 2014-08 – 2016-02 |
+| [NCT01258439](https://clinicaltrials.gov/study/NCT01258439) | Post-prandial Lipid Effects of Raltegravir (RAL) vs Ritonavir -Boosted Darunavir (DRV-r) in Anti-retroviral Therapy (ART)- Naive Adults or Adults Reco… | Phase 4 | Completed | 25 | Holdsworth House Medical Practice · St Vincent Hospital, Clinical Research Program | 2010-11 – 2014-07 |
+| [NCT00272779](https://clinicaltrials.gov/study/NCT00272779) | BMS-Reyataz Study in Treatment in Naive Subjects to Compare the Efficacy and Safety Between Boosted Reyataz and Kaletra When in Combination With Fixed… | Phase 3 | Completed | 1057 | Local Institution | 2005-11 – 2008-10 |
+| [NCT03327155](https://clinicaltrials.gov/study/NCT03327155) | Western Australian Pre-exposure Prophylaxis for HIV Implementation Trial | Phase 3 | Completed | 900 | South Terrace Sexual Health Clinic · GP on Beaufort · Royal Perth Hospital Sexual Health Clinic and 1 more site(s) | 2017-11-16 – 2020-07-20 |
+| [NCT01345630](https://clinicaltrials.gov/study/NCT01345630) | Comparative Trial Of Maraviroc Versus Emtricitabine/Tenofovir Both With Darunavir/Ritonavir In Antiretroviral-Naive Patients Infected With CCR5 Tropic… | Phase 3 | Terminated | 813 | East Sydney Doctors · Holdsworth House General Practice · St Vincent's Hospital and 4 more site(s) | 2011-09 – 2014-01 |
+| [NCT02831764](https://clinicaltrials.gov/study/NCT02831764) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir (DTG) Plus Lamivudine (3TC) With Dolutegravir Plus Tenofovir/Emtricitabine in Treat… | Phase 3 | Completed | 722 | GSK Investigational Site | 2016-07-18 – 2022-06-29 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT00043966](https://clinicaltrials.gov/study/NCT00043966) | Study of Lopinavir, Ritonavir, Tenofovir and Emtricitabine in HIV-Infected Antiretroviral Naïve Subjects | Phase 3 | Completed | 200 | Ground Zero Medical Centre / AIDS Research Initiative · Holdsworth House General Practice | 2002-07 |
+| [NCT07202546](https://clinicaltrials.gov/study/NCT07202546) | A Phase 2b Study Evaluating Oral VH4524184 Regimens in Treatment Naïve Persons With HIV-1 (INNOVATE Study) | Phase 2 | Recruiting | 186 | GSK Investigational Site | 2026-02-11 – 2032-07-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 13 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-emtricitabine-1 -->
+
 ## Australia Market Information
 
 Emtricitabine is available in Australia only as fixed-dose combination tablets. No approved indication text was available in the data compiled for this report.
@@ -129,6 +154,38 @@ Genvoya (11114Y) and Symtuza (11955F) are also PBS items in these data. The PBS 
 
 <!-- review:end au-lic-20261124-emtricitabine-1 -->
 
+<!-- review:begin au-lf-20261225-emtricitabine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Emtricitabine the data hold 17 PBS item(s): 17 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet containing tenofovir disoproxil fumarate 300 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing tenofovir disoproxil maleate 300 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing tenofovir disoproxil succinate 301 mg with emtricitabine 200 mg | 3 |
+| Form and strength | Tablet containing emtricitabine 200 mg with tenofovir alafenamide 10 mg | 1 |
+| Form and strength | Tablet containing bictegravir 50 mg with emtricitabine 200 mg with tenofovir alafenamide 25 mg | 1 |
+| Form and strength | Tablet containing tenofovir disoproxil maleate 300 mg with emtricitabine 200 mg and efavirenz 600 mg | 1 |
+| Form and strength | 5 further value(s) | 5 |
+| Brand listed on the PBS | CIPLA TENOFOVIR + EMTRICITABINE 300/200 | 3 |
+| Brand listed on the PBS | Tenofovir Disoproxil Emtricitabine Viatris 300/200 | 3 |
+| Brand listed on the PBS | Tenofovir/Emtricitabine Sandoz 301/200 | 3 |
+| Brand listed on the PBS | Descovy | 2 |
+| Brand listed on the PBS | Biktarvy | 1 |
+| Brand listed on the PBS | Tenofovir Disoproxil Emtricitabine Efavirenz Viatris 300/200/600 | 1 |
+| Brand listed on the PBS | 4 further value(s) | 4 |
+| Ingredient(s) | tenofovir disoproxil + emtricitabine | 9 |
+| Ingredient(s) | emtricitabine + tenofovir alafenamide | 2 |
+| Ingredient(s) | tenofovir disoproxil + emtricitabine + efavirenz | 2 |
+| Ingredient(s) | bictegravir + emtricitabine + tenofovir alafenamide | 1 |
+| Ingredient(s) | 3 further value(s) | 3 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 17 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-emtricitabine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and warnings from the knowledge graph** (drug-disease associations from the TxGNN knowledge graph, not label text): liver disease and liver failure, kidney disease, chronic hepatitis B and C virus infection, lactic acidosis, Fanconi renotubular syndrome, hypophosphatemia, osteomalacia and rickets, fatty liver disease and non-alcoholic steatohepatitis, hypertriglyceridemia, long QT syndrome and torsades de pointes, epilepsy, and several psychiatric conditions (anxiety, dysthymic and delusional disorders, paranoid schizophrenia). Many of these likely reflect partner drugs in the combination products rather than emtricitabine alone, and they should be verified against the Product Information.
@@ -163,6 +220,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
 | 2026-12-01 | Corrected: Genvoya and Symtuza codes are PBS item codes; wording no longer refers to the old table | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 17 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

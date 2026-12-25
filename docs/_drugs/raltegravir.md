@@ -86,6 +86,29 @@ Currently no related clinical trials registered.
 | [25583721](https://pubmed.ncbi.nlm.nih.gov/25583721/) | 2015 | Preclinical (in vitro) | Antimicrob Agents Chemother | Simian-tropic HIV proposed as a model for integrase inhibitor resistance |
 | [32166319](https://pubmed.ncbi.nlm.nih.gov/32166319/) | 2020 | Preclinical (in vitro) | Clin Infect Dis | Dolutegravir and raltegravir showed proadipogenic and profibrotic effects and induced insulin resistance in human and simian adipose tissue |
 
+<!-- review:begin au-lt-20261225-raltegravir-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Raltegravir as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Liverpool Hospital · Albion Street Centre · St Vincent's Hospital and 2 more site(s) | 2009-09 – 2013-08 |
+| [NCT01087840](https://clinicaltrials.gov/study/NCT01087840) | Raltegravir Use as Nonoccupational Postexposure Prophylaxis (NPEP) in Men Who Have Sex With Men | Phase 4 | Completed | 120 | Sydney Sexual Health, Sydney Hospital · St. Vincent's Hospital, 390 Victoria Rd, Darlinghurst | 2010-07 – 2012-07 |
+| [NCT00939874](https://clinicaltrials.gov/study/NCT00939874) | Switch From Tenofovir to Raltegravir for Low Bone Mineral Density | Phase 4 | Completed | 52 | East Sydney Doctors · Holdsworth Medical Practice · St Vincents Hospital and 1 more site(s) | 2009-10 – 2014-04 |
+| [NCT01258439](https://clinicaltrials.gov/study/NCT01258439) | Post-prandial Lipid Effects of Raltegravir (RAL) vs Ritonavir -Boosted Darunavir (DRV-r) in Anti-retroviral Therapy (ART)- Naive Adults or Adults Reco… | Phase 4 | Completed | 25 | Holdsworth House Medical Practice · St Vincent Hospital, Clinical Research Program | 2010-11 – 2014-07 |
+| [NCT01448486](https://clinicaltrials.gov/study/NCT01448486) | A Study of the Neurological Effects of Adding Raltegravir to HAART Regimen in Patients With HIV | Phase 4 | Terminated | 6 | St. Vincent's Hospital · The Alfred Hospital | 2011-10 – 2013-10 |
+| [NCT01227824](https://clinicaltrials.gov/study/NCT01227824) | A Trial Comparing GSK1349572 50mg Once Daily to Raltegravir 400mg Twice Daily | Phase 3 | Completed | 828 | GSK Investigational Site | 2010-10-19 – 2016-12-27 |
+| [NCT00708162](https://clinicaltrials.gov/study/NCT00708162) | Multicenter, Randomized, Double-Blind, Double-Dummy, Phase 3 Study of the Safety and Efficacy of Elvitegravir Versus Raltegravir | Phase 3 | Completed | 724 | Royal Prince Alfred Hospital · Ground Zero Medical Centre · Holdsworth House Medical Practice and 5 more site(s) | 2008-07 – 2015-04 |
+| [NCT01231516](https://clinicaltrials.gov/study/NCT01231516) | A Study of GSK1349572 Versus Raltegravir (RAL) With Investigator Selected Background Regimen in Antiretroviral-Experienced, Integrase Inhibitor-Naive… | Phase 3 | Completed | 724 | GSK Investigational Site | 2010-10-26 – 2021-02-02 |
+| [NCT00874523](https://clinicaltrials.gov/study/NCT00874523) | Raltegravir and Atazanavir Dosing Strategy Study | Phase 3 | Completed | 26 | Holdsworth House Medical Practice · St Vincent's Hospital | 2009-07 – 2011-07 |
+| [NCT00641641](https://clinicaltrials.gov/study/NCT00641641) | The Effect of Raltegravir on HIV Decay During Primary and Chronic Infection | N/A | Completed | 16 | St Vincent's Hospital · 407 Doctors · Holdsworth House Medical Practice and 1 more site(s) | 2008-03 – 2011-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 10 record(s) found; 10 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-raltegravir-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -98,6 +121,24 @@ Currently no related clinical trials registered.
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-raltegravir-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Raltegravir the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 400 mg (as potassium) | 1 |
+| Form and strength | Tablet 600 mg (as potassium) | 1 |
+| Brand listed on the PBS | Isentress | 1 |
+| Brand listed on the PBS | Isentress HD | 1 |
+| Ingredient(s) | Raltegravir | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-raltegravir-1 -->
 
 ## Safety Considerations
 
@@ -128,11 +169,13 @@ Please also refer to the TGA-approved Product Information (PI) for full warnings
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -66,6 +66,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-certolizumab_pegol-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Certolizumab Pegol as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01500278](https://clinicaltrials.gov/study/NCT01500278) | Study to Assess the Short- and Long-term Efficacy of Certolizumab Pegol Plus Methotrexate Compared to Adalimumab Plus Methotrexate in Subjects With Mo… | Phase 4 | Completed | 915 | 6 · 5 · 2 and 5 more site(s) | 2011-12 – 2016-01 |
+| [NCT00152386](https://clinicaltrials.gov/study/NCT00152386) | A Placebo Controlled Study to Assess Efficacy and Safety of Certolizumab Pegol in the Treatment of Rheumatoid Arthritis | Phase 3 | Completed | 950 | Camperdown · Coffs Harbour · Cotton Tree and 5 more site(s) | 2005-02 – 2006-10 |
+| [NCT01519791](https://clinicaltrials.gov/study/NCT01519791) | A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Certolizumab Pegol in Combination With Metho… | Phase 3 | Completed | 880 | 6 · 2 · 1 and 5 more site(s) | 2012-01 – 2015-09 |
+| [NCT00175877](https://clinicaltrials.gov/study/NCT00175877) | A Study of the Safety and Effectiveness of Lyophilized Certolizumab Pegol in the Treatment of Signs and Symptoms of Rheumatoid Arthritis and in Preven… | Phase 3 | Completed | 857 | 18 · 21 · 23 | 2005-06 – 2012-02 |
+| [NCT00160524](https://clinicaltrials.gov/study/NCT00160524) | A follow-on Safety Study of CDP870 in Subjects With Crohn's Disease (CD) Who Have Completed a 26-week Double Blind Study CDP870-031 [NCT00152490] or C… | Phase 3 | Completed | 596 | 11001 · 11016 · 11011 and 11 more site(s) | 2004-07 – 2012-08 |
+| [NCT00552058](https://clinicaltrials.gov/study/NCT00552058) | Study to Evaluate Efficacy and Safety of Certolizumab Pegol for Induction of Remission in Patients With Crohn's Disease | Phase 3 | Completed | 439 | Concord · Box Hill · Footscray and 7 more site(s) | 2008-03 – 2009-11 |
+| [NCT00552344](https://clinicaltrials.gov/study/NCT00552344) | A Study to Evaluate Safety of Long Term Therapy of Certolizumab Pegol Patients With Crohn's Disease | Phase 3 | Completed | 403 | 15 · 20 · 12 and 5 more site(s) | 2008-05 – 2014-12 |
+| [NCT01521923](https://clinicaltrials.gov/study/NCT01521923) | A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Certolizumab Pegol in Combination With Metho… | Phase 3 | Completed | 359 | 6 · 2 · 1 and 5 more site(s) | 2012-01 – 2015-09 |
+| [NCT02552212](https://clinicaltrials.gov/study/NCT02552212) | Multicenter Study Evaluating Certolizumab Pegol Compared to Placebo in Subjects With axSpA Without X-ray Evidence of AS | Phase 3 | Completed | 317 | As0006 208 · As0006 210 · As0006 204 and 4 more site(s) | 2015-09 – 2020-05 |
+| [NCT00160706](https://clinicaltrials.gov/study/NCT00160706) | A follow-on Safety Study in Subjects With Crohn's Disease Who Have Previously Been Withdrawn From the Double-blind Study CDP870-031 [NCT00152490] or C… | Phase 3 | Completed | 310 | 11011 · 11005 · 11017 and 11 more site(s) | 2004-02 – 2012-05 |
+| [NCT00899678](https://clinicaltrials.gov/study/NCT00899678) | The Use of Certolizumab Pegol for Treatment of Active Crohn's Disease in Children and Adolescents | Phase 2 | Terminated | 99 | Randwick · Herston · Parkville | 2009-04 – 2012-07 |
+| [NCT01190410](https://clinicaltrials.gov/study/NCT01190410) | Extension Study to Assess Long Term Safety in Children and Adolescents With Crohn's Disease Receiving Certolizumab Pegol | Phase 2 | Completed | 16 | 301 | 2010-08 – 2017-11-27 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 12 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-certolizumab_pegol-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -107,6 +132,23 @@ The PBS items in the table above are single-ingredient injections (Cimzia pre-fi
 
 <!-- review:end au-lic-20261201p-certolizumab_pegol-1 -->
 
+<!-- review:begin au-lf-20261225-certolizumab_pegol-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Certolizumab Pegol the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for injection 200 mg in 1 mL pre-filled pen | 11 |
+| Form and strength | Injection 200 mg in 1 mL single use pre-filled syringe | 9 |
+| Brand listed on the PBS | Cimzia | 20 |
+| Ingredient(s) | Certolizumab pegol | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-certolizumab_pegol-1 -->
+
 ## Safety Considerations
 
 Product-specific warnings and contraindications were not available in the data compiled for this report. Please refer to the TGA-approved Product Information (PI) for these.
@@ -139,6 +181,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
 | 2026-12-01 | „The product … and the licence is currently valid“ → „The PBS items in the table above are single-ingredient Cimzia injections; status in the Quick Overview and table“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

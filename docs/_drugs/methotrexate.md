@@ -112,6 +112,31 @@ No literature was retrieved for pulmonary blastoma. The most relevant publicatio
 
 Note that some retrieved papers describe methotrexate as a *cause* of lymphoproliferative disorders rather than a treatment, and several concern CNS lymphoma rather than pulmonary disease.
 
+<!-- review:begin au-lt-20261225-methotrexate-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Methotrexate as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02187055](https://clinicaltrials.gov/study/NCT02187055) | An Efficacy And Safety Study Evaluating Tofacitinib With And Without Methotrexate Compared To Adalimumab With Methotrexate | Phase 4 | Completed | 1152 | Royal Prince Alfred Hospital · Pacific Private Clinic · QML Pathology and 3 more site(s) | 2014-08 – 2016-12 |
+| [NCT00420927](https://clinicaltrials.gov/study/NCT00420927) | Study of the Optimal Protocol for Methotrexate and Adalimumab Combination Therapy in Early Rheumatoid Arthritis | Phase 4 | Completed | 1032 | Site Reference ID/Investigator# 8380 · Site Reference ID/Investigator# 6954 · Site Reference ID/Investigator# 6940 | 2006-12 – 2010-07 |
+| [NCT01500278](https://clinicaltrials.gov/study/NCT01500278) | Study to Assess the Short- and Long-term Efficacy of Certolizumab Pegol Plus Methotrexate Compared to Adalimumab Plus Methotrexate in Subjects With Mo… | Phase 4 | Completed | 915 | 6 · 5 · 2 and 5 more site(s) | 2011-12 – 2016-01 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT02831855](https://clinicaltrials.gov/study/NCT02831855) | Methotrexate Withdrawal Study of Tofacitinib Modified Release Formulation in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 694 | Genesis Research Services Pty Ltd · Optimus Clinical Research Pty Ltd · Rheumatology Research Unit and 1 more site(s) | 2016-09-01 – 2018-12-17 |
+| [NCT02814175](https://clinicaltrials.gov/study/NCT02814175) | A Study of Subjects With Psoriatic Arthritis to Investigate the Effectiveness of Adalimumab Introduction Compared With Methotrexate Dose Escalation (C… | Phase 4 | Completed | 246 | Royal Prince Alfred Hospital /ID# 153144 · Optimus Clinical Research Pty. /ID# 153145 · Liverpool Hospital /ID# 153147 and 2 more site(s) | 2016-08-05 – 2020-03-19 |
+| [NCT02177071](https://clinicaltrials.gov/study/NCT02177071) | A proSpective Randomized Controlled Trial comParing infliximAb-antimetabolites Combination Therapy to Anti-metabolites monotheRapy and Infliximab mono… | Phase 4 | Completed | 211 | St Vincent Hospital | 2015-10-09 – 2021-10 |
+| [NCT03254589](https://clinicaltrials.gov/study/NCT03254589) | Methotrexate, Blood Pressure and Arterial Function in Rheumatoid Arthritis | Phase 4 | Completed | 124 | Southern Adelaide Local Health Network | 2017-10-01 – 2023-12-31 |
+| [NCT01190930](https://clinicaltrials.gov/study/NCT01190930) | Risk-Adapted Chemotherapy in Treating Younger Patients With Newly Diagnosed Standard-Risk Acute Lymphoblastic Leukemia or Localized B-Lineage Lymphobl… | Phase 3 | Completed | 9350 | John Hunter Children's Hospital · Sydney Children's Hospital · Royal Brisbane and Women's Hospital and 6 more site(s) | 2010-08-11 – 2026-03-31 |
+| [NCT03914625](https://clinicaltrials.gov/study/NCT03914625) | A Study to Investigate Blinatumomab in Combination With Chemotherapy in Patients With Newly Diagnosed B-Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 6720 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 4 more site(s) | 2019-07-03 – 2027-09-30 |
+| [NCT01117441](https://clinicaltrials.gov/study/NCT01117441) | International Collaborative Treatment Protocol For Children And Adolescents With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 6136 | The Sydney Children's Hospital, Centre for Children's Cancer and Blood Disorders · The Children's Hospital at Westmead, Department of Oncology | 2010-06 – 2021-12-31 |
+| [NCT03959085](https://clinicaltrials.gov/study/NCT03959085) | Inotuzumab Ozogamicin and Post-Induction Chemotherapy in Treating Patients With High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and B-LLy | Phase 3 | Recruiting | 5951 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 5 more site(s) | 2019-10-31 – 2032-03-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 113 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-methotrexate-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -152,6 +177,32 @@ The listed presentations include injections and oral tablets.
 > **Review correction (2026-11-24)**: Originally stated: "Only injectable presentations are listed in the data." Corrected: the earlier wording described the dosage forms of only the PBS items originally collected for this page. The current PBS items for this ingredient include other dosage forms (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261124b-methotrexate-1 -->
+
+<!-- review:begin au-lf-20261225-methotrexate-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Methotrexate the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 10 mg | 3 |
+| Form and strength | Solution concentrate for I.V. infusion 5000 mg in 50 mL vial | 3 |
+| Form and strength | Injection 15 mg in 0.3 mL pre-filled syringe | 2 |
+| Form and strength | Injection 7.5 mg in 0.15 mL pre-filled syringe | 2 |
+| Form and strength | Injection 10 mg in 0.2 mL pre-filled syringe | 2 |
+| Form and strength | Injection 20 mg in 0.4 mL pre-filled syringe | 2 |
+| Form and strength | 4 further value(s) | 6 |
+| Brand listed on the PBS | Trexject | 10 |
+| Brand listed on the PBS | DBL Methotrexate | 3 |
+| Brand listed on the PBS | Chexate | 3 |
+| Brand listed on the PBS | Methotrexate Ebewe | 3 |
+| Brand listed on the PBS | Methoblastin | 1 |
+| Ingredient(s) | Methotrexate | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-methotrexate-1 -->
 
 ## Cytotoxicity
 
@@ -202,6 +253,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

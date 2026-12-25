@@ -97,6 +97,31 @@ The most relevant publications retrieved for pneumocystosis are listed below. No
 
 ---
 
+<!-- review:begin au-lt-20261225-itraconazole-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Itraconazole as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02621905](https://clinicaltrials.gov/study/NCT02621905) | Steady-State Comparative Bioavailability Study in Prophylaxis Patients of Lozanoc® 50 mg With Sporanox® 100 mg | Phase 4 | Completed | 40 | St Vincent's Hospital | 2015-11 – 2016-12 |
+| [NCT07070232](https://clinicaltrials.gov/study/NCT07070232) | A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other… | Phase 1/2 | Recruiting | 1438 | Blacktown Hospital · St Vincent's Hospital Sydney · Melanoma Institute Australia and 6 more site(s) | 2025-08-12 – 2030-03 |
+| [NCT05914116](https://clinicaltrials.gov/study/NCT05914116) | A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 862 | Research Site 208 · Research Site 215 · Research Site 212 and 10 more site(s) | 2023-08-17 – 2028-05 |
+| [NCT05384626](https://clinicaltrials.gov/study/NCT05384626) | A Study of Neladalkib (NVL-655) in Patients With Advanced NSCLC and Other Solid Tumors Harboring ALK Rearrangement or Activating ALK Mutation (ALKOVE-… | Phase 1/2 | Recruiting | 840 | Royal North Shore Hospital · Princess Alexandra Hospital · Peter MacCallum Cancer Centre | 2022-06-09 – 2028-01 |
+| [NCT05150691](https://clinicaltrials.gov/study/NCT05150691) | A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 796 | Scientia Clinical Research LTD · Macquarie Clinical Trials Unit · Integrated Clinical Oncology Network Pty Ltd (Icon) and 1 more site(s) | 2022-01-31 – 2027-10 |
+| [NCT03513211](https://clinicaltrials.gov/study/NCT03513211) | Phase I/II Study of Hydroxychloroquine With Itraconazole With Biochemically Recurrent Prostate Cancer | Phase 1/2 | Completed | 12 | St Vincent's Hospital | 2018-08-23 – 2023-10-30 |
+| [NCT05667662](https://clinicaltrials.gov/study/NCT05667662) | Study to Evaluate Itraconazole Administered as Inhaled Dry Powder in Adults With Asthma and ABPA | Phase 2 | Terminated | 8 | Westmead Hospital · Mater Hospital Brisbane, Respiratory Research Group · Royal Perth Hospital | 2023-02-01 – 2024-02-27 |
+| [NCT00585195](https://clinicaltrials.gov/study/NCT00585195) | A Study Of Oral PF-02341066, A C-Met/Hepatocyte Growth Factor Tyrosine Kinase Inhibitor, In Patients With Advanced Cancer | Phase 1 | Completed | 596 | Peter MacCallum Cancer Centre | 2006-04-19 – 2022-01-19 |
+| [NCT06400472](https://clinicaltrials.gov/study/NCT06400472) | A Study of Sofe-M in Participants With Selected Advanced Solid Tumors | Phase 1 | Recruiting | 575 | Cancer Research SA · Icon Cancer Centre South Brisbane | 2024-05-20 – 2029-06 |
+| [NCT06084481](https://clinicaltrials.gov/study/NCT06084481) | Study to Assess Adverse Events and Change in Disease Activity in Adult Participants With Select Advanced Solid Tumor Indications Receiving Intravenous… | Phase 1 | Recruiting | 325 | Chris O'Brien Lifehouse /ID# 262765 · Austin Health /ID# 256635 | 2023-11-09 – 2027-09 |
+| [NCT02675452](https://clinicaltrials.gov/study/NCT02675452) | AMG 176 First in Human Trial in Participants With Relapsed or Refractory Multiple Myeloma and Participants With Relapsed or Refractory Acute Myeloid L… | Phase 1 | Terminated | 141 | Royal North Shore Hospital · The Alfred Hospital · The Royal Melbourne Hospital | 2016-06-13 – 2024-05-27 |
+| [NCT06399315](https://clinicaltrials.gov/study/NCT06399315) | Study of Single and Multiple Ascending Doses of ZE46-0134 in Healthy Volunteers | Phase 1 | Completed | 112 | Linear Clinical Research Ltd | 2023-07-28 – 2025-08-26 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 18 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-itraconazole-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -119,6 +144,24 @@ The identifiers of the PBS items in the table above are as recorded in the data 
 <!-- review:end au-lic-20261117-itraconazole-1 -->
 
 ---
+
+<!-- review:begin au-lf-20261225-itraconazole-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Itraconazole the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 50 mg | 1 |
+| Form and strength | Capsule 100 mg | 1 |
+| Brand listed on the PBS | Lozanoc | 1 |
+| Brand listed on the PBS | ITRANOX | 1 |
+| Ingredient(s) | Itraconazole | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-itraconazole-1 -->
 
 ## Safety Considerations
 
@@ -163,6 +206,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sporanox (itraconazole) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4d555fa-787c-40fb-bb7d-b0d4f7318fd0) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

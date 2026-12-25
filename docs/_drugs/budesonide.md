@@ -82,6 +82,29 @@ For context, the second-ranked prediction (bronchitis) has budesonide-relevant t
 
 No randomised controlled trial of budesonide in human atopic eczema was identified.
 
+<!-- review:begin au-lt-20261225-budesonide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Budesonide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00479739](https://clinicaltrials.gov/study/NCT00479739) | CONCEPT: A 1-Year Comparison Of A Stable Dose Of SERETIDE® Inhaler With An Adjustable Maintenance Dose Of SYMBICORT® Inhaler. SERETIDE® Inhaler is a T… | Phase 4 | Completed | 700 | GSK Investigational Site | 2002-11 – 2004-07 |
+| [NCT00496470](https://clinicaltrials.gov/study/NCT00496470) | Evaluation of Efficacy and Safety of Symbicort® as an add-on Treatment to Spiriva® in Patients With Severe COPD. | Phase 4 | Completed | 660 | Research Site | 2007-05 – 2008-06 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT02224157](https://clinicaltrials.gov/study/NCT02224157) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma | Phase 3 | Completed | 4215 | Research Site | 2014-11-28 – 2017-08-16 |
+| [NCT02149199](https://clinicaltrials.gov/study/NCT02149199) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma. | Phase 3 | Completed | 3850 | Research Site | 2014-07-07 – 2017-08-02 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT00679380](https://clinicaltrials.gov/study/NCT00679380) | (CB-01-02/02) Randomized Placebo Controlled Trial of Budesonide-multi-matrix System (MMX™) 6 mg and 9 mg in Patients With Ulcerative Colitis | Phase 3 | Completed | 514 | Centre for Digestive Diseases · Royal Adelaide Hospital · Box Hill Hospital, Department of Gastroenterology Clive Ward Centre, and 2 more site(s) | 2008-06 – 2010-04 |
+| [NCT02400476](https://clinicaltrials.gov/study/NCT02400476) | An Open-Label Study to Characterize the Incidence and Severity of Diarrhea in Patients With Early-Stage HER2+ Breast Cancer Treated With Neratinib and… | Phase 2 | Completed | 563 | Sydney Adventist Hospital · Ashford Cancer Centre Research · BCRC-WA, Hollywood Private Hospital | 2015-02 – 2021-04-22 |
+| [NCT00117182](https://clinicaltrials.gov/study/NCT00117182) | Aridol Challenge as a Tool to Predict Treatment Response to Inhaled Corticosteroids in COPD | Phase 2 | Completed | 140 | Respiratory Clinic · Peninsula Medical Centre · Wesley Medical Centre and 10 more site(s) | 2005-07 – 2006-08 |
+| [NCT00627679](https://clinicaltrials.gov/study/NCT00627679) | Safety and Blood Level Study of Unit Dose Budesonide | Phase 1 | Completed | 16 | Q-Pharm Pty Limited | 2005-12 – 2006-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 10 record(s) found; 10 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-budesonide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +145,35 @@ The listed Australian products are a rectal foam, oral capsules and orally disin
 > **Review correction (2026-11-17)**: Originally stated: "The only listed Australian product is a rectal foam, which is not a dermatological or topical skin formulation." Corrected: the earlier wording described the dosage forms of only the PBS items originally collected for this page. The current PBS items for this ingredient include other dosage forms (PBS public data API, Schedule effective 2026-11-01). PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/).
 
 <!-- review:end au-lic-20261117-budesonide-1 -->
+
+<!-- review:begin au-lf-20261225-budesonide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Budesonide the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 1 mg (orally disintegrating) | 3 |
+| Form and strength | Tablet 500 micrograms (orally disintegrating) | 2 |
+| Form and strength | Powder for oral inhalation in breath actuated device 100 micrograms per dose, 200 doses | 2 |
+| Form and strength | Nebuliser suspension 500 micrograms in 2 mL single dose units, 30 | 2 |
+| Form and strength | Nebuliser suspension 1 mg in 2 mL single dose units, 30 | 2 |
+| Form and strength | Powder for oral inhalation in breath actuated device 400 micrograms per dose, 200 doses | 2 |
+| Form and strength | 6 further value(s) | 7 |
+| Brand listed on the PBS | Pulmicort Turbuhaler | 6 |
+| Brand listed on the PBS | Jorveza | 5 |
+| Brand listed on the PBS | Pulmicort Respules | 4 |
+| Brand listed on the PBS | Budenofalk | 2 |
+| Brand listed on the PBS | Entocort | 1 |
+| Brand listed on the PBS | Symbicort Rapihaler 100/3 | 1 |
+| Brand listed on the PBS | 1 further value(s) | 1 |
+| Ingredient(s) | Budesonide | 18 |
+| Ingredient(s) | Budesonide + formoterol | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-budesonide-1 -->
 
 ## Safety Considerations
 
@@ -170,6 +222,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -102,6 +102,29 @@ Most trials test busulfan as part of multi-drug regimens, so busulfan's individu
 
 The two Phase 3 randomised trials in the literature compared treosulfan with reduced-intensity busulfan, so busulfan served as the reference arm rather than the investigational drug.
 
+<!-- review:begin au-lt-20261225-busulfan-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Busulfan as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | The John Hunter Children's Hospital · Sydney Children's Hospital | 2002-02-01 – 2025-01-30 |
+| [NCT01949129](https://clinicaltrials.gov/study/NCT01949129) | Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia | Phase 2/3 | Active Not Recruiting | 1800 | Children's Cancer Centre The Royal Children's Hospital · Princess Margaret Hospital for Children · Sydney Children's Hospital and 2 more site(s) | 2013-04 – 2030-06-01 |
+| [NCT00020566](https://clinicaltrials.gov/study/NCT00020566) | Combination Chemotherapy With or Without Peripheral Stem Cell Transplantation, Radiation Therapy, and/or Surgery in Treating Patients With Ewing's Sar… | Phase 3 | Unknown | 1200 | Children's Hospital at Westmead · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2001-02 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Sydney children Hospital · Children's Cancer Centre, Monash Children's Hospital · Oncology/Haematology Department, Perth Children's Hospital and 3 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT02724163](https://clinicaltrials.gov/study/NCT02724163) | International Randomised Phase III Clinical Trial in Children With Acute Myeloid Leukaemia | Phase 3 | Active Not Recruiting | 700 | Women and Children's Hospital Adelaide · Queensland Children's Hospital · Monash Children's Hospital and 5 more site(s) | 2016-04 – 2032-12 |
+| [NCT06079879](https://clinicaltrials.gov/study/NCT06079879) | A Study of Bomedemstat (IMG-7289/MK-3543) Compared to Best Available Therapy (BAT) in Participants With Essential Thrombocythemia and an Inadequate Re… | Phase 3 | Active Not Recruiting | 340 | Royal Prince Alfred Hospital ( Site 1100) · Liverpool Hospital-Haematology ( Site 0501) · Royal North Shore Hospital ( Site 0003) and 5 more site(s) | 2023-12-31 – 2028-08-18 |
+| [NCT05457556](https://clinicaltrials.gov/study/NCT05457556) | Mismatched Related Donor Versus Matched Unrelated Donor Stem Cell Transplantation for Children, Adolescents, and Young Adults With Acute Leukemia or M… | Phase 3 | Active Not Recruiting | 66 | The Children's Hospital at Westmead | 2023-03-15 – 2027-07-07 |
+| [NCT00070174](https://clinicaltrials.gov/study/NCT00070174) | Gemtuzumab Ozogamicin in Treating Young Patients With Newly Diagnosed Acute Myeloid Leukemia Undergoing Remission Induction and Intensification Therap… | Phase 2 | Completed | 350 | Westmead Hospital · Office of S. David Lang · Princess Margaret Hospital for Children | 2003-12 – 2013-12 |
+| [NCT01824693](https://clinicaltrials.gov/study/NCT01824693) | Busulfan, Cyclophosphamide, and Melphalan or Busulfan and Fludarabine Phosphate Before Donor Hematopoietic Cell Transplant in Treating Younger Patient… | Phase 2 | Completed | 30 | Princess Margaret Hospital for Children | 2013-06-24 – 2017-12-31 |
+| [NCT01798004](https://clinicaltrials.gov/study/NCT01798004) | Busulfan, Melphalan, and Stem Cell Transplant After Chemotherapy in Treating Patients With Newly Diagnosed High-Risk Neuroblastoma | Phase 1 | Completed | 150 | Princess Margaret Hospital for Children | 2013-04-09 – 2024-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 10 record(s) found; 10 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-busulfan-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +144,22 @@ The PBS items in the table above are single-ingredient busulfan tablets (Myleran
 > **Review correction (2026-12-01)**: Originally stated: "The data list one valid single-ingredient licence and no cancelled licences." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
 
 <!-- review:end au-lic-20261201s-busulfan-1 -->
+
+<!-- review:begin au-lf-20261225-busulfan-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Busulfan the data hold 1 PBS item(s): 1 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 2 mg | 1 |
+| Brand listed on the PBS | Myleran | 1 |
+| Ingredient(s) | Busulfan | 1 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 1 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-busulfan-1 -->
 
 ## Cytotoxicity
 
@@ -189,6 +228,8 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-12-01 | „The data list one valid single-ingredient licence and no cancelled licences.“ → „The PBS items in the table above are single-ingredient busulfan tablets (Myleran 2 mg); th…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 | 2026-12-01 | „Busulfan is an oral alkylating agent marketed in Australia as Myleran 2 mg tablets.“ → „Busulfan is an oral alkylating agent that appears in the PBS data compiled for this report…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
 | 2026-12-01 | „- Confirmation of the intravenous busulfan products and indications available in Australia…“ → „- Confirmation of the intravenous busulfan products and indications available in Australia…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 1 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 10 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

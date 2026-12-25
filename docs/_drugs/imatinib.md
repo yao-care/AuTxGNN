@@ -125,6 +125,31 @@ The literature is dominated by DFSP, which is already an approved indication, ra
 
 ---
 
+<!-- review:begin au-lt-20261225-imatinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Imatinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Canberra Hospital · Bankstown-Lidcombe Hospital · Blacktown Hospital and 56 more site(s) | 2016-04-11 – 2029-02 |
+| [NCT00333840](https://clinicaltrials.gov/study/NCT00333840) | Safety and Efficacy of Imatinib Versus Interferon-α Plus Cytarabine in Patients With Newly Diagnosed Philadelphia Chromosome Positive Chronic Myelogen… | Phase 3 | Completed | 1106 | Novartis Investigative Site | 2000-06 – 2012-03 |
+| [NCT00103168](https://clinicaltrials.gov/study/NCT00103168) | Imatinib Mesylate or Observation Only in Treating Patients Who Have Undergone Surgery for Localized Gastrointestinal Stromal Tumor | Phase 3 | Completed | 908 | Flinders Medical Centre | 2004-12 – 2017-09 |
+| [NCT07585266](https://clinicaltrials.gov/study/NCT07585266) | A Study to Investigate Velzatinib Compared With Imatinib in Adult Participants With Previously Untreated Metastatic and/or Unresectable Gastrointestin… | Phase 3 | Recruiting | 800 | GSK Investigational Site | 2026-07-27 – 2032-09-28 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT02130557](https://clinicaltrials.gov/study/NCT02130557) | A Multicenter Phase 3, Open-Label Study of Bosutinib Versus Imatinib in Adult Patients With Newly Diagnosed Chronic Phase Chronic Myelogenous Leukemia | Phase 3 | Completed | 536 | St George Hospital - Hematology Department · Eastern Clinical Research Unit, Level 2 | 2014-07-15 – 2020-04-17 |
+| [NCT00124748](https://clinicaltrials.gov/study/NCT00124748) | Efficacy of 400 Mg Versus 800 Mg Imatinib in Chronic Myeloid Leukemia in Chronic Phase Patients - TOPS (Tyrosine Kinase Inhibitor Optimization and Sel… | Phase 3 | Terminated | 476 | Novartis Investigative Site | 2005-06 – 2010-11 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 3 more site(s) | 2017-08-08 – 2034-09-30 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT01650805](https://clinicaltrials.gov/study/NCT01650805) | Ponatinib in Newly Diagnosed Chronic Myeloid Leukemia (CML) (EPIC) | Phase 3 | Terminated | 307 | Canberra Hospital, Site #971 · Royal North Shore Hospital, Site #941 · Royal Adelaide Hospital, Site #951 and 3 more site(s) | 2012-06 – 2013-10 |
+| [NCT00471328](https://clinicaltrials.gov/study/NCT00471328) | Efficacy and Safety of Nilotinib (AMN107) Compared With Current Treatment Options in Patients With GIST Who Have Failed Both Imatinib and Sunitinib | Phase 3 | Completed | 248 | Novartis Investigative Site | 2007-03 – 2011-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 29 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-imatinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -167,6 +192,26 @@ The PBS items shown in the table above are single-ingredient oral products; the 
 <!-- review:end au-lic-20261117-imatinib-1 -->
 
 ---
+
+<!-- review:begin au-lf-20261225-imatinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Imatinib the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 100 mg (as mesilate) | 8 |
+| Form and strength | Capsule 400 mg (as mesilate) | 8 |
+| Form and strength | Tablet 400 mg (as mesilate) | 2 |
+| Form and strength | Tablet 100 mg (as mesilate) | 2 |
+| Brand listed on the PBS | IMATINIB-DRLA | 16 |
+| Brand listed on the PBS | Glivec | 4 |
+| Ingredient(s) | Imatinib | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-imatinib-1 -->
 
 ## Cytotoxicity
 
@@ -218,6 +263,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

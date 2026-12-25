@@ -133,6 +133,31 @@ For polyarticular JIA:
 
 No literature was found for hypermobility of coccyx, Kummell disease or WHIM syndrome.
 
+<!-- review:begin au-lt-20261225-etanercept-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Etanercept as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | The Queen Elizabeth Hospital · St. Vincent's Hospital (Melbourne) · Austin Repatriation Hospital and 2 more site(s) | 2014-03-14 – 2020-07-22 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT00245960](https://clinicaltrials.gov/study/NCT00245960) | Study Evaluating Etanercept on Skin and Joint Disease in Psoriatic Arthritis | Phase 4 | Completed | 752 | Goulburn Street Medical Centre · St Vincent's Hospital VIC | 2005-12-27 – 2008-03-29 |
+| [NCT00247962](https://clinicaltrials.gov/study/NCT00247962) | Study Evaluating Etanercept and Sulphasalazine in Ankylosing Spondylitis | Phase 4 | Completed | 566 | Heidelberg West · Shenton Park | 2005-12 – 2008-02 |
+| [NCT02509026](https://clinicaltrials.gov/study/NCT02509026) | Etanercept Withdrawal And Retreament Study In Subjects With Nr-ax SpA | Phase 4 | Completed | 210 | Genesis Research Services Pty Ltd · Hunter Imaging Group · Pacific Radiology and 6 more site(s) | 2015-09-24 – 2019-09-06 |
+| [NCT01783015](https://clinicaltrials.gov/study/NCT01783015) | Study of Etanercept in Subjects With Rheumatoid Arthritis Who Have Had an Inadequate Response to Adalimumab or Infliximab Plus Methotrexate | Phase 4 | Terminated | 16 | RK Will Pty Ltd | 2013-09 – 2014-08 |
+| [NCT01358578](https://clinicaltrials.gov/study/NCT01358578) | Safety and Efficacy of Secukinumab Compared to Etanercept in Subjects With Moderate to Severe, Chronic Plaque-Type Psoriasis | Phase 3 | Completed | 1306 | Novartis Investigative Site | 2011-06 – 2013-07 |
+| [NCT01597245](https://clinicaltrials.gov/study/NCT01597245) | A Phase 3 Study in Participants With Moderate to Severe Psoriasis (UNCOVER-2) | Phase 3 | Completed | 1224 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-05-18 – 2019-06-18 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 036020 · Investigational Site Number 036004 · Investigational Site Number 036014 and 1 more site(s) | 2013-04 – 2015-01 |
+| [NCT00393471](https://clinicaltrials.gov/study/NCT00393471) | Study Comparing Etanercept Plus Methotrexate to Either Etanercept or Methotrexate Alone in Rheumatoid Arthritis. | Phase 3 | Completed | 615 | St Leonards · Adelaide · Southport | 2000-10 – 2001-10 |
+| [NCT02134210](https://clinicaltrials.gov/study/NCT02134210) | Comparison of CHS-0214 to Enbrel (Etanercept) in Patients With Chronic Plaque Psoriasis (PsO) | Phase 3 | Completed | 521 | Woden Dermatology Pty · Dr S P Shumack (St George Dermatology and Skin Cancer Center) · Dr S P Shumack (Central Sydney Dermatology) and 2 more site(s) | 2014-06-16 – 2016-05-12 |
+| [NCT01690299](https://clinicaltrials.gov/study/NCT01690299) | Phase 3b Safety and Efficacy Study of Apremilast to Treat Moderate to Severe Plaque-plaque Psoriasis | Phase 3 | Completed | 250 | The Skin Centre · Sinclair Dermatology · Fremantle Dermatology and 3 more site(s) | 2012-10-01 – 2016-04-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 17 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-etanercept-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -166,6 +191,26 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
+<!-- review:begin au-lf-20261225-etanercept-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Etanercept the data hold 20 PBS item(s): 19 currently listed and 1 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injection 50 mg in 1 mL single use auto-injector, 4 | 8 |
+| Form and strength | Injections 50 mg in 1 mL single use pre-filled syringes, 4 | 7 |
+| Form and strength | Injection set containing 4 vials powder for injection 25 mg and 4 pre-filled syringes solvent 1 mL | 4 |
+| Brand listed on the PBS | Brenzys | 10 |
+| Brand listed on the PBS | Erelzi | 5 |
+| Brand listed on the PBS | Enbrel | 4 |
+| Ingredient(s) | Etanercept | 19 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 19 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-etanercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions were identified in the interaction database, of which the main ones are listed here.
@@ -194,11 +239,13 @@ Please refer to the TGA-approved Product Information (PI) for warnings and contr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 19 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

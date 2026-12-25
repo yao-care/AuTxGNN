@@ -83,6 +83,31 @@ Ankylosing spondylitis is an inflammatory spondyloarthropathy, and spondyloarthr
 | [28413099](https://pubmed.ncbi.nlm.nih.gov/28413099/) | 2017 | Review | Semin Arthritis Rheum | Second-line biologic optimisation in RA, PsA and AS |
 | [29278210](https://pubmed.ncbi.nlm.nih.gov/29278210/) | 2017 | Review | Curr Pharm Biotechnol | Overview of biologics in inflammatory arthritis |
 
+<!-- review:begin au-lt-20261225-tocilizumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Tocilizumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01119859](https://clinicaltrials.gov/study/NCT01119859) | A Study of Tocilizumab (RoActemra/Actemra) Versus Adalimumab in Patients With Rheumatoid Arthritis | Phase 4 | Completed | 326 | Maroochydore · Sydney | 2010-05 – 2012-01 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Canberra Hospital · Bankstown-Lidcombe Hospital · Blacktown Hospital and 56 more site(s) | 2016-04-11 – 2029-02 |
+| [NCT00720798](https://clinicaltrials.gov/study/NCT00720798) | An Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients Completing Treatment in Tocilizumab Core Studies | Phase 3 | Completed | 2067 | Hobart · Malvern · Shenton Park and 2 more site(s) | 2005-09 – 2013-04 |
+| [NCT00750880](https://clinicaltrials.gov/study/NCT00750880) | An Exploratory Study of Tocilizumab in Patients With Active Rheumatoid Arthritis (RA) and an Inadequate Response to Current Non-Biologic DMARDs and/or… | Phase 3 | Completed | 1681 | Canberra · Coffs Harbour · Kogarah and 5 more site(s) | 2008-09 – 2011-07 |
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Adelaide · Clayton · Geelong and 4 more site(s) | 2010-09 – 2013-08 |
+| [NCT00106574](https://clinicaltrials.gov/study/NCT00106574) | A Study to Assess the Effect of Tocilizumab + DMARD Therapy on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 1220 | Parkville · Sydney | 2005-04 – 2007-12 |
+| [NCT00106535](https://clinicaltrials.gov/study/NCT00106535) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Prevention of Structural Joint Damage in Patients With Moderate to Severe Active Rheumat… | Phase 3 | Completed | 1196 | Adelaide · Malvern · Melbourne and 3 more site(s) | 2005-01 – 2012-07 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | Royal Prince Alfred Hospital; Rheumatology · Sunshine Coast Rheumatology Research Unit · Queen Elizabeth Hospital; Rheumatology and 3 more site(s) | 2009-10-31 – 2014-01-28 |
+| [NCT00883753](https://clinicaltrials.gov/study/NCT00883753) | An Extension to Study MA21573, Evaluating Tocilizumab in Patients With Active Rheumatoid Arthritis and an Inadequate Response to Current Non-Biologica… | Phase 3 | Completed | 934 | Canberra · Coffs Harbour · Kogarah and 5 more site(s) | 2009-03 – 2012-04 |
+| [NCT00109408](https://clinicaltrials.gov/study/NCT00109408) | A Study to Assess the Safety and Efficacy of Tocilizumab in Patients With Active Rheumatoid Arthritis | Phase 3 | Completed | 673 | Adelaide · Hobart · Shenton Park and 3 more site(s) | 2005-07 – 2007-12 |
+| [NCT01232569](https://clinicaltrials.gov/study/NCT01232569) | A Study of RoActemra/Actemra (Tocilizumab) Given Subcutaneously in Combination With Traditional DMARDs in Patients With Moderate to Severe Active Rheu… | Phase 3 | Completed | 656 | Cairns · Kogarah | 2011-03 – 2013-11 |
+| [NCT00106548](https://clinicaltrials.gov/study/NCT00106548) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 623 | Adelaide · Douglas · Maroochydore and 1 more site(s) | 2007-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 54 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-tocilizumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +140,29 @@ The table shows 20 of 132 PBS items for this ingredient in these data (items on 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-tocilizumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Tocilizumab the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Concentrate for injection 200 mg in 10 mL | 4 |
+| Form and strength | Concentrate for injection 400 mg in 20 mL | 4 |
+| Form and strength | Concentrate for injection 80 mg in 4 mL | 4 |
+| Form and strength | Injection 162 mg in 0.9 mL single use pre-filled syringe | 4 |
+| Form and strength | Injection 162 mg in 0.9 mL single use pre-filled pen | 4 |
+| Brand listed on the PBS | Avtozma | 11 |
+| Brand listed on the PBS | Actemra Subcutaneous Injection | 4 |
+| Brand listed on the PBS | Actemra ACTPen | 4 |
+| Brand listed on the PBS | Actemra | 1 |
+| Ingredient(s) | Tocilizumab | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-tocilizumab-1 -->
 
 ## Safety Considerations
 
@@ -155,11 +203,13 @@ Please refer to the TGA-approved Product Information (PI) for warnings and contr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

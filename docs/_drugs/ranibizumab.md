@@ -85,6 +85,31 @@ The RIDE/RISE trials (NCT00473382 / NCT00473330) are referenced in the literatur
 | [40969370](https://pubmed.ncbi.nlm.nih.gov/40969370/) | 2025 | Cohort | Front Endocrinol | Nomogram predicting response to anti-VEGF plus laser in severe nonproliferative diabetic retinopathy |
 | [30234859](https://pubmed.ncbi.nlm.nih.gov/30234859/) | 2018 | RCT secondary analysis | Retina | Five-year changes in retinopathy severity with ranibizumab in DRCR.net Protocol I |
 
+<!-- review:begin au-lt-20261225-ranibizumab-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ranibizumab as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01972789](https://clinicaltrials.gov/study/NCT01972789) | Comparison of Treatment Regimens Using Ranibizumab: Intensive (Resolution of Intra- and Sub-retinal Fluid) vs Relaxed (Resolution of Intra-retinal Flu… | Phase 4 | Completed | 349 | Novartis Investigative Site | 2013-10-31 – 2017-02-28 |
+| [NCT02130024](https://clinicaltrials.gov/study/NCT02130024) | A Comparison of Ranibizumab and Aflibercept for the Development of Geographic Atrophy in (Wet) AMD Patients | Phase 4 | Completed | 281 | Novartis Investigative Site | 2014-04-11 – 2017-11-15 |
+| [NCT00504959](https://clinicaltrials.gov/study/NCT00504959) | Safety and Tolerability of Ranibizumab in Patients With Subfoveal Choroidal Neovascularization Secondary to Age-related Macular Degeneration | Phase 4 | Completed | 234 | Novartis Investigational Site | 2007-07 – 2010-01 |
+| [NCT01628354](https://clinicaltrials.gov/study/NCT01628354) | Study to Investigate the Safety and Efficacy of Ranibizumab in Patients With Choroidal Neovascularisation Due to Causes Other Than Age Related Macular… | Phase 4 | Completed | 49 | Royal Victorian Eye and Ear Hospital | 2008-02 – 2010-04 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Chatswood · Sydney · Westmead and 4 more site(s) | 2008-04 – 2011-08 |
+| [NCT03683251](https://clinicaltrials.gov/study/NCT03683251) | Extension Study for the Port Delivery System With Ranibizumab (Portal) | Phase 3 | Recruiting | 1000 | Eyeclinic Albury Wodonga · Eye and Retina Consultants | 2018-09-20 – 2029-12-31 |
+| [NCT04757610](https://clinicaltrials.gov/study/NCT04757610) | OPT-302 With Ranibizumab in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 986 | ShORe Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT06571045](https://clinicaltrials.gov/study/NCT06571045) | A Study to Evaluate the Efficacy and Safety of 2 Doses of Remigromig (EYE103) Compared With Ranibizumab (0.5 mg) in Participants With DME | Phase 2/3 | Active Not Recruiting | 984 | Sydney Retina Clinic · Sydney, Australia · Albury, Australia and 1 more site(s) | 2024-08-07 – 2027-08-14 |
+| [NCT02462486](https://clinicaltrials.gov/study/NCT02462486) | Safety and Efficacy of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration | Phase 3 | Completed | 949 | Save Sight Institute, University of Sydney Eye Hospital · Sydney Retina Clinic and Day Surgery · Sydney West Retina and 3 more site(s) | 2015-06-25 – 2019-06-06 |
+| [NCT01940900](https://clinicaltrials.gov/study/NCT01940900) | A Phase 3 Safety and Efficacy Study of Fovista® (E10030) Intravitreous Administration in Combination With Lucentis® Compared to Lucentis® Monotherapy | Phase 3 | Terminated | 627 | East Melbourne · Malvern · Nedlands and 3 more site(s) | 2013-08 – 2016-12 |
+| [NCT01599650](https://clinicaltrials.gov/study/NCT01599650) | Efficacy and Safety of Ranibizumab With or Without Laser in Comparison to Laser in Branch Retinal Vein Occlusion | Phase 3 | Completed | 455 | Novartis Investigative Site | 2012-05 – 2015-05 |
+| [NCT04657289](https://clinicaltrials.gov/study/NCT04657289) | A Study of the Efficacy, Safety, and Pharmacokinetics of a 36-Week Refill Regimen for the Port Delivery System With Ranibizumab in Patients With Neova… | Phase 3 | Active Not Recruiting | 451 | Eyeclinic Albury Wodonga · Eye and Retina Consultants · Retina Associates Liverpool and 7 more site(s) | 2021-07-14 – 2027-02-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 29 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-ranibizumab-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,23 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 <!-- licenses:end -->
 
+<!-- review:begin au-lf-20261225-ranibizumab-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Ranibizumab the data hold 16 PBS item(s): 16 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for intravitreal injection 1.65 mg in 0.165 mL pre-filled syringe | 8 |
+| Form and strength | Solution for intravitreal injection 2.3 mg in 0.23 mL | 8 |
+| Brand listed on the PBS | Lucentis | 16 |
+| Ingredient(s) | Ranibizumab | 16 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 16 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-ranibizumab-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (not label text): eye infectious disease and conjunctivitis.
@@ -137,11 +179,13 @@ Severe nonproliferative diabetic retinopathy lies within the established retinal
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 16 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

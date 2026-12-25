@@ -105,6 +105,31 @@ Related but non-clopidogrel evidence includes a ticagrelor open-label pilot (PMI
 
 ---
 
+<!-- review:begin au-lt-20261225-clopidogrel-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Clopidogrel as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00977938](https://clinicaltrials.gov/study/NCT00977938) | The Dual Antiplatelet Therapy Study (DAPT Study) | Phase 4 | Completed | 25682 | St. Vincents Hospital Sydney · Prince of Wales Eastern Heart · Royal Adelaide Hospital and 6 more site(s) | 2009-10 – 2014-06 |
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2444 Boehringer Ingelheim Investigational Site · 9.159.2449 Boehringer Ingelheim Investigational Site · 9.159.2448 Boehringer Ingelheim Investigational Site and 7 more site(s) | 2003-08 |
+| [NCT02777580](https://clinicaltrials.gov/study/NCT02777580) | STrategic Reperfusion in Elderly Patients Early After Myocardial Infarction | Phase 4 | Completed | 609 | Liverpool Hospital - Cardiology Department | 2017-08-01 – 2023-09-30 |
+| [NCT00335452](https://clinicaltrials.gov/study/NCT00335452) | Clopidogrel Optimal Loading Dose Usage to Reduce Recurrent EveNTs/Optimal Antiplatelet Strategy for InterventionS | Phase 3 | Completed | 25086 | sanofi-aventis Australia & New Zealand administrative office | 2006-06 – 2009-09 |
+| [NCT06352632](https://clinicaltrials.gov/study/NCT06352632) | ACT-GLOBAL Adaptive Platform Trial for Stroke | Phase 3 | Recruiting | 20000 | The George Institute for Global Health | 2024-09-26 – 2034-09 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT01813435](https://clinicaltrials.gov/study/NCT01813435) | GLOBAL LEADERS: A Clinical Study Comparing Two Forms of Anti-platelet Therapy After Stent Implantation | Phase 3 | Completed | 15991 | Research centre Brisbane, 6101 · Research centre Melbourne, 6104 · Research centre Melbourne, 6105 | 2013-07-01 – 2018-04-26 |
+| [NCT00050817](https://clinicaltrials.gov/study/NCT00050817) | Clopidogrel for High Atherothrombotic Risk and Ischemic Stabilization, Management and Avoidance (CHARISMA) | Phase 3 | Completed | 15603 | Sanofi-aventis Administrative Office | 2002-10 – 2005-08 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT00249873](https://clinicaltrials.gov/study/NCT00249873) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE A) | Phase 3 | Completed | 7554 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-03 |
+| [NCT00243178](https://clinicaltrials.gov/study/NCT00243178) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE W) | Phase 3 | Terminated | 6706 | Sanofi-Aventis Administrative Office | 2003-07 – 2005-09 |
+| [NCT00557921](https://clinicaltrials.gov/study/NCT00557921) | Clopidogrel and the Optimization of Gastrointestinal Events (COGENT-1) | Phase 3 | Terminated | 5000 | The Canberra Hospital · Coffs Harbour Cardiology · Cardiac Research Institute and 9 more site(s) | 2007-12 – 2009-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 21 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-clopidogrel-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -131,6 +156,27 @@ The PBS items in the table above are oral tablets: single-ingredient clopidogrel
 <!-- review:end au-lic-20261117-clopidogrel-1 -->
 
 ---
+
+<!-- review:begin au-lf-20261225-clopidogrel-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Clopidogrel the data hold 6 PBS item(s): 6 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 75 mg (as besilate) | 2 |
+| Form and strength | Tablet 75 mg (as hydrogen sulfate) | 2 |
+| Form and strength | Tablet 75 mg (as hydrogen sulfate)-100 mg | 2 |
+| Brand listed on the PBS | Clovix 75 | 2 |
+| Brand listed on the PBS | Iscover | 2 |
+| Brand listed on the PBS | DuoPlidogrel | 2 |
+| Ingredient(s) | Clopidogrel | 4 |
+| Ingredient(s) | clopidogrel + aspirin | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 6 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-clopidogrel-1 -->
 
 ## Safety Considerations
 
@@ -176,6 +222,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-12-01 | Corrected: PBS item count updated to the current PBS Schedule | Corrected (revised 2026-12-01; earlier version kept in the record) | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 6 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

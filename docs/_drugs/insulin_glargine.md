@@ -83,6 +83,31 @@ For context, the only literature retrieved among the top 10 predictions relates 
 | [32871938](https://pubmed.ncbi.nlm.nih.gov/32871938/) | 2020 | Case report | Medicine | MODY5 case treated with a GLP-1 receptor agonist |
 | [25818213](https://pubmed.ncbi.nlm.nih.gov/25818213/) | 2015 | Cohort (veterinary) | J Vet Intern Med | Pancreatic enzymes and ultrasound findings in diabetic cats |
 
+<!-- review:begin au-lt-20261225-insulin_glargine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Insulin Glargine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00279201](https://clinicaltrials.gov/study/NCT00279201) | The DURABLE Trial: Evaluating the Durability of Starter Insulin Regimens in Patients With Type 2 Diabetes (IOOV) | Phase 4 | Completed | 2091 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-12 – 2009-11 |
+| [NCT00405418](https://clinicaltrials.gov/study/NCT00405418) | Lantus Versus Levemir Treat-To-Target | Phase 4 | Completed | 973 | Sanofi-Aventis | 2006-11 |
+| [NCT00377858](https://clinicaltrials.gov/study/NCT00377858) | Comparison of Two Approaches to Insulin Therapy in Patients With Type 2 Diabetes (IOOX) | Phase 4 | Completed | 484 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-09 |
+| [NCT00965549](https://clinicaltrials.gov/study/NCT00965549) | Comparison of a Basal Plus One Insulin Regimen With a Biphasic Insulin Regimen in Type 2 Diabetes Patients | Phase 4 | Completed | 463 | Investigational Site Number 204 · Investigational Site Number 205 · Investigational Site Number 201 and 11 more site(s) | 2009-07 – 2012-12 |
+| [NCT00548808](https://clinicaltrials.gov/study/NCT00548808) | A Study for Type 2 Diabetic Patients | Phase 4 | Completed | 426 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-11 – 2009-08 |
+| [NCT02453685](https://clinicaltrials.gov/study/NCT02453685) | A Study to Compare Insulin Intensification of Biphasic Insulin Aspart 30 and Insulin Analogues (Insulin Glargine and Insulin Aspart) in Insulin naïve… | Phase 4 | Completed | 335 | Novo Nordisk Investigational Site | 2015-08-31 – 2016-09-20 |
+| [NCT00191464](https://clinicaltrials.gov/study/NCT00191464) | Long-Term Effects of Insulin Plus Metformin Regimens on the Overall and Postprandial Glycemic Control of Patients With Type 2 Diabetes | Phase 4 | Completed | 320 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon-Fri from 9AM to 5PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-12 – 2005-09 |
+| [NCT00950534](https://clinicaltrials.gov/study/NCT00950534) | Effectiveness and Safety of Two Approaches to the Management of Type 2 Diabetes Mellitus in Australian Primary Care | Phase 4 | Terminated | 25 | Sanofi-Aventis Administrative Office | 2009-07 – 2010-08 |
+| [NCT00069784](https://clinicaltrials.gov/study/NCT00069784) | The ORIGIN Trial (Outcome Reduction With Initial Glargine Intervention) | Phase 3 | Completed | 12537 | Sanofi-Aventis Administrative Office | 2003-08 – 2011-12 |
+| [NCT03730662](https://clinicaltrials.gov/study/NCT03730662) | A Study of Tirzepatide (LY3298176) Once a Week Versus Insulin Glargine Once a Day in Participants With Type 2 Diabetes and Increased Cardiovascular Ri… | Phase 3 | Completed | 2002 | Paratus Clinical Blacktown Clinic · Campbelltown Medical & Dental Centre · Paratus Clinical Kanwal Clinic and 12 more site(s) | 2018-11-20 – 2021-04-22 |
+| [NCT01435616](https://clinicaltrials.gov/study/NCT01435616) | A Study in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 1538 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-11 – 2014-01 |
+| [NCT03214367](https://clinicaltrials.gov/study/NCT03214367) | A Study of LY900014 in Participants With Type 1 Diabetes | Phase 3 | Completed | 1392 | For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2017-07-17 – 2019-08-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 30 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-insulin_glargine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +122,26 @@ For context, the only literature retrieved among the top 10 predictions relates 
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-insulin_glargine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Insulin Glargine the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Injections (human analogue), cartridges, 100 units per mL, 3 mL, 5 | 2 |
+| Form and strength | Injections (human analogue), cartridges, 300 units per mL, 1.5 mL, 5 | 1 |
+| Form and strength | Injections (human analogue), cartridge, 300 units per mL, 1.5 mL, 3 | 1 |
+| Brand listed on the PBS | Toujeo Solostar | 2 |
+| Brand listed on the PBS | Optisulin SoloStar | 1 |
+| Brand listed on the PBS | Optisulin | 1 |
+| Ingredient(s) | Insulin glargine | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-insulin_glargine-1 -->
 
 ## Safety Considerations
 
@@ -129,11 +174,13 @@ The prediction for autoimmune oophoritis rests solely on a model score, with no 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

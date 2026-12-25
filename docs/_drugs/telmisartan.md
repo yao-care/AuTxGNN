@@ -102,6 +102,30 @@ For cerebral artery occlusion (L3), the literature is preclinical only, mainly r
 
 ---
 
+<!-- review:begin au-lt-20261225-telmisartan-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Telmisartan as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0534 The Canberra Hospital · 502.373.0536 Royal Prince Alfred Hospital · 502.373.0544 Coffs Harbour Cardiovascular Clinic and 30 more site(s) | 2001-11 |
+| [NCT00168857](https://clinicaltrials.gov/study/NCT00168857) | A Prospective, Randomised, Double-blind, Double-dummy, Forced-titration, Multicentre, Parallel Group, One Year Treatment Trial to Compare Telmisartan… | Phase 4 | Completed | 860 | Boehringer Ingelheim Investigational Site · Lyell McEwin Hospital Department of medicine · Geelong Clinical Research Centre | 2003-07-09 |
+| [NCT00239538](https://clinicaltrials.gov/study/NCT00239538) | SMOOTH - Blood Pressure Control in Diabetic/Obese Patients | Phase 4 | Completed | 840 | Boehringer Ingelheim Investigational Site · Emeritus Research | 2003-01 – 2004-12 |
+| [NCT02699645](https://clinicaltrials.gov/study/NCT02699645) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial | Phase 3 | Completed | 1671 | Liverpool Hospital · Port Macquarie Base Hospital · Royal Prince Alfred Hospital and 4 more site(s) | 2017-09-28 – 2025-08-27 |
+| [NCT04518293](https://clinicaltrials.gov/study/NCT04518293) | Efficacy and Safety of GMRx2 Compared to Dual Combinations for the Treatment of Hypertension | Phase 3 | Completed | 1385 | Castle Hill Medical Centre · Princess Alexandra Hospital - Hypertension Unit · Hudson Institute of Medical Research and 3 more site(s) | 2021-07-09 – 2023-09-01 |
+| [NCT00553267](https://clinicaltrials.gov/study/NCT00553267) | Telmisartan/Amlodipine (80/10) vs. Telmisartan/Amlodipine (40/10) vs. amlodipine10 in Resistant Hypertension | Phase 3 | Completed | 947 | 1235.6.61003 Boehringer Ingelheim Investigational Site · 1235.6.61004 Boehringer Ingelheim Investigational Site · 1235.6.61002 Boehringer Ingelheim Investigational Site and 2 more site(s) | 2007-11 |
+| [NCT00624052](https://clinicaltrials.gov/study/NCT00624052) | 26-week Open Study of telmisartan40mg+amlodipine10mg or telmisartan80mg+amlodipine10 mg in Hypertension | Phase 3 | Completed | 838 | 1235.8.61003 Boehringer Ingelheim Investigational Site · 1235.8.61004 Boehringer Ingelheim Investigational Site · 1235.8.61002 Boehringer Ingelheim Investigational Site and 2 more site(s) | 2008-03 |
+| [NCT04518306](https://clinicaltrials.gov/study/NCT04518306) | Efficacy and Safety of GMRx2 Compared to Placebo for the Treatment of Hypertension | Phase 3 | Completed | 755 | Castle Hill Medical Centre · Hudson Institute of Medical Research · Barwon Health, Geelong University Hospital and 2 more site(s) | 2021-06-14 – 2023-10-18 |
+| [NCT03785067](https://clinicaltrials.gov/study/NCT03785067) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial (TRIDENT) Cognitive Sub-Study | Phase 3 | Terminated | 1 | Liverpool Hospital · Royal Prince Alfred Hospital · Royal Melbourne Hospital | 2020-02-27 – 2021-02-03 |
+| [NCT06483789](https://clinicaltrials.gov/study/NCT06483789) | Efficacy and Safety of HB-1 for Panic Disorder | Phase 2 | Terminated | 170 | Paratus Clinical Research Canberra · Paratus Clinical Research Western Sydney · Novatrials and 16 more site(s) | 2024-10-29 – 2026-09-09 |
+| [NCT03783754](https://clinicaltrials.gov/study/NCT03783754) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial Magnetic Resonance Imaging Sub-study | N/A | Terminated | 4 | Liverpool Hospital · Sunshine Coast University Hospital · Royal Melbourne Hospital | 2018-08-09 – 2021-03-21 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-telmisartan-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -149,6 +173,34 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 
 ---
 
+<!-- review:begin au-lf-20261225-telmisartan-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Telmisartan the data hold 18 PBS item(s): 18 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 40 mg | 2 |
+| Form and strength | Tablet 80 mg | 2 |
+| Form and strength | Tablet 80 mg-5 mg (as besilate) | 2 |
+| Form and strength | Tablet 80 mg-10 mg (as besilate) | 2 |
+| Form and strength | Tablet 40 mg-5 mg (as besilate) | 2 |
+| Form and strength | Tablet 40 mg-10 mg (as besilate) | 2 |
+| Form and strength | 3 further value(s) | 6 |
+| Brand listed on the PBS | ARX-Telmisartan/Amlodipine | 8 |
+| Brand listed on the PBS | Micardis | 4 |
+| Brand listed on the PBS | Teltartan HCT 40/12.5 | 2 |
+| Brand listed on the PBS | Teltartan HCT 80/12.5 | 2 |
+| Brand listed on the PBS | Teltartan HCT 80/25 | 2 |
+| Ingredient(s) | Telmisartan + amlodipine | 8 |
+| Ingredient(s) | Telmisartan + hydrochlorothiazide | 6 |
+| Ingredient(s) | Telmisartan | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 18 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-telmisartan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** liver failure, hepatic coma/encephalopathy, cholestasis (including benign recurrent and familial intrahepatic forms), liver and gallbladder disease, kidney disease, anuria, renal artery obstruction, pancreatitis, diabetes mellitus and diabetic ketoacidosis, gout, hyperuricaemia, hypotensive disorders, systemic lupus erythematosus (including paediatric), potassium deficiency, hypercalcaemia, hyperparathyroidism, osteitis fibrosa, nephrocalcinosis, phosphorus metabolism disease, pyoureter and neonatal jaundice. These come from a model knowledge graph and should be verified against the TGA-approved Product Information.
@@ -178,11 +230,13 @@ Label warnings and contraindications from the Product Information were not avail
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 18 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

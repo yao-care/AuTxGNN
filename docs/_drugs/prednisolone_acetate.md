@@ -108,6 +108,31 @@ None of these publications is a randomised trial of prednisolone acetate in the 
 
 ---
 
+<!-- review:begin au-lt-20261225-prednisolone_acetate-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Prednisolone Acetate as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00493116](https://clinicaltrials.gov/study/NCT00493116) | Is IFN-beta Treatment in MS Useful After a Washout Period in Patients With Neutralizing Antibodies to Interferon Beta | Phase 4 | Completed | 20 | Coordinating Research Site | 2003-10 – 2009-12 |
+| [NCT02004782](https://clinicaltrials.gov/study/NCT02004782) | Barretts oEsophageal Resection With Steroid Therapy Trial | Phase 4 | Withdrawn | 0 | Westmead Hospital | 2020-03-09 – 2020-03-09 |
+| [NCT03914625](https://clinicaltrials.gov/study/NCT03914625) | A Study to Investigate Blinatumomab in Combination With Chemotherapy in Patients With Newly Diagnosed B-Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 6720 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 4 more site(s) | 2019-07-03 – 2027-09-30 |
+| [NCT03959085](https://clinicaltrials.gov/study/NCT03959085) | Inotuzumab Ozogamicin and Post-Induction Chemotherapy in Treating Patients With High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and B-LLy | Phase 3 | Recruiting | 5951 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 5 more site(s) | 2019-10-31 – 2032-03-31 |
+| [NCT03643276](https://clinicaltrials.gov/study/NCT03643276) | Treatment Protocol for Children and Adolescents With Acute Lymphoblastic Leukemia - AIEOP-BFM ALL 2017 | Phase 3 | Recruiting | 5000 | Sydney Children's Hospital · The Children's Hospital at Westmead | 2018-07-15 – 2028-07-14 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 036014 · Investigational Site Number 036013 · Investigational Site Number 036010 and 12 more site(s) | 2011-04 – 2015-08 |
+| [NCT00638690](https://clinicaltrials.gov/study/NCT00638690) | Abiraterone Acetate in Castration-Resistant Prostate Cancer Previously Treated With Docetaxel-Based Chemotherapy | Phase 3 | Completed | 1195 | Adelaide · Camperdown · Footscray and 14 more site(s) | 2008-05 – 2012-10 |
+| [NCT03072238](https://clinicaltrials.gov/study/NCT03072238) | Ipatasertib Plus Abiraterone Plus Prednisone/Prednisolone, Relative to Placebo Plus Abiraterone Plus Prednisone/Prednisolone in Adult Male Patients Wi… | Phase 3 | Completed | 1101 | Macquarie University Hospital · Adelaide Cancer Centre · Monash Medical Centre and 2 more site(s) | 2017-06-30 – 2024-04-24 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Townsville University Hospital ( Site 3006) · Royal Adelaide Hospital ( Site 3001) · Grampians Health ( Site 3003) and 2 more site(s) | 2025-01-27 – 2032-03-29 |
+| [NCT06764485](https://clinicaltrials.gov/study/NCT06764485) | A Study to Compare the Efficacy and Safety of BMS-986365 Versus the Investigator's Choice of Therapy in Participants With Metastatic Castration-resist… | Phase 3 | Active Not Recruiting | 960 | Local Institution - 0366 · Local Institution - 0359 · Local Institution - 0356 and 13 more site(s) | 2025-03-13 – 2029-01-19 |
+| [NCT07634471](https://clinicaltrials.gov/study/NCT07634471) | A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007) | Phase 2/3 | Recruiting | 960 | Concord Repatriation General Hospital ( Site 0202) · Box Hill Hospital ( Site 0201) | 2026-06-22 – 2035-07-23 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 65 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-prednisolone_acetate-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -125,6 +150,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 The product is a single-ingredient-class steroid combined with a vasoconstrictor (phenylephrine), administered by the ophthalmic route.
 
 ---
+
+<!-- review:begin au-lf-20261225-prednisolone_acetate-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Prednisolone Acetate the data hold 3 PBS item(s): 3 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Eye drops containing prednisolone acetate 10 mg with phenylephrine hydrochloride 1.2 mg per mL, 10 mL | 3 |
+| Brand listed on the PBS | Prednefrin Forte | 3 |
+| Ingredient(s) | prednisolone acetate + phenylephrine | 3 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 3 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-prednisolone_acetate-1 -->
 
 ## Safety Considerations
 
@@ -159,11 +200,13 @@ No drug interaction records were found. Please refer to the TGA-approved Product
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 3 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

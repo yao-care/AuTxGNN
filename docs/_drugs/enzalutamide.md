@@ -106,6 +106,31 @@ No ANZCTR identifiers were included in the data compiled for this report. ENZAME
 
 ---
 
+<!-- review:begin au-lt-20261225-enzalutamide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Enzalutamide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01995513](https://clinicaltrials.gov/study/NCT01995513) | Safety Study of Continued Enzalutamide Treatment In Prostate Cancer Patients | Phase 4 | Completed | 509 | Border Medical Oncology Research Unit · Ramsay Health Care Australia Pty Ltd · Regional Imaging Border and 31 more site(s) | 2013-10-22 – 2022-08-31 |
+| [NCT01977651](https://clinicaltrials.gov/study/NCT01977651) | A Study to Evaluate the Potential Increased Risk of Seizures Among Metastatic Castration-Resistant Prostate Cancer (mCRPC) Patients Treated With Enzal… | Phase 4 | Completed | 424 | Site AU61012 · Site AU61005 · Site AU61011 and 4 more site(s) | 2013-09-25 – 2019-01-11 |
+| [NCT06120491](https://clinicaltrials.gov/study/NCT06120491) | Saruparib (AZD5305) vs Placebo in Men With Metastatic Castration-Sensitive Prostate Cancer Receiving Physician's Choice New Hormonal Agents | Phase 3 | Active Not Recruiting | 1898 | Research Site | 2023-11-21 – 2031-04-30 |
+| [NCT01212991](https://clinicaltrials.gov/study/NCT01212991) | A Safety and Efficacy Study of Oral MDV3100 in Chemotherapy-Naive Patients With Progressive Metastatic Prostate Cancer | Phase 3 | Completed | 1717 | Concord Repatriation General Hospital · St George Private Hospital · Lismore Base Hospital, Lismore Cancer Care and Haematology Unit and 38 more site(s) | 2010-09-16 – 2019-02-14 |
+| [NCT02003924](https://clinicaltrials.gov/study/NCT02003924) | Safety and Efficacy Study of Enzalutamide in Patients With Nonmetastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1401 | The Canberra Hospital · Border Medical Oncology Research Unit · The Border Cancer Hospital Dispensary and 35 more site(s) | 2013-10-31 – 2025-11-28 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Macquarie University-MQ Health Clinical Trials Unit ( Site 0214) · Westmead Hospital ( Site 0212) · Royal Brisbane and Women's Hospital-Medical Oncology Clinical Trials Unit, Cancer Care Services ( Site 0211) and 2 more site(s) | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Dubbo Hospital ( Site 0235) · Macquarie University-MQ Health Clinical Trials Unit ( Site 0234) · Westmead Hospital ( Site 0232) and 2 more site(s) | 2023-12-31 – 2030-03-29 |
+| [NCT04191096](https://clinicaltrials.gov/study/NCT04191096) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus Enzalutamide Plus ADT in… | Phase 3 | Terminated | 1251 | Chris OBrien Lifehouse ( Site 0300) · Port Macquarie Base Hospital ( Site 0301) · Riverina Cancer Care Center ( Site 0302) and 6 more site(s) | 2020-02-12 – 2026-04-08 |
+| [NCT03834493](https://clinicaltrials.gov/study/NCT03834493) | Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Canc… | Phase 3 | Terminated | 1244 | St. Vincent's Hospital ( Site 0158) · St George Hospital ( Site 0157) · Macquarie University ( Site 0151) and 7 more site(s) | 2019-07-28 – 2026-06-08 |
+| [NCT00974311](https://clinicaltrials.gov/study/NCT00974311) | Safety and Efficacy Study of MDV3100 in Patients With Castration-Resistant Prostate Cancer Who Have Been Previously Treated With Docetaxel-based Chemo… | Phase 3 | Completed | 1199 | North Coast Cancer Institute · Sydney Cancer Centre · Mid North Coast Diagnostic Imaging and 26 more site(s) | 2009-09-30 – 2017-11-02 |
+| [NCT02677896](https://clinicaltrials.gov/study/NCT02677896) | A Study of Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus ADT in Patients With Metastatic Hormone Sensitive Prostate Cancer… | Phase 3 | Completed | 1150 | Site AU61016 · Site AU61007 · Site AU61006 and 7 more site(s) | 2016-03-09 – 2024-07-31 |
+| [NCT02446405](https://clinicaltrials.gov/study/NCT02446405) | Enzalutamide in First Line Androgen Deprivation Therapy for Metastatic Prostate Cancer | Phase 3 | Active Not Recruiting | 1125 | Chris O'Brien Lifehouse · Coffs Harbour Health Campus · Concord Cancer Centre - Concord Repatriation General Hospital and 35 more site(s) | 2014-03 – 2027-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 54 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-enzalutamide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-enzalutamide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Enzalutamide the data hold 3 PBS item(s): 3 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 40 mg | 3 |
+| Brand listed on the PBS | Xtandi | 3 |
+| Ingredient(s) | Enzalutamide | 3 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 3 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-enzalutamide-1 -->
 
 ## Cytotoxicity
 
@@ -180,6 +221,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-11-24 | Corrected: removed the assumption that only one entry was found | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 3 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

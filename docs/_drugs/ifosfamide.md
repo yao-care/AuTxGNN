@@ -86,6 +86,31 @@ Ifosfamide has long been known to have activity in breast cancer. Single-agent r
 | [9226029](https://pubmed.ncbi.nlm.nih.gov/9226029/) | 1997 | Clinical study | Tumori | Ifosfamide plus etoposide in previously treated advanced breast cancer |
 | [1720382](https://pubmed.ncbi.nlm.nih.gov/1720382/) | 1991 | Review | Drugs | Ifosfamide/mesna: antineoplastic activity, pharmacokinetics and efficacy across cancers |
 
+<!-- review:begin au-lt-20261225-ifosfamide-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Ifosfamide as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01117441](https://clinicaltrials.gov/study/NCT01117441) | International Collaborative Treatment Protocol For Children And Adolescents With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 6136 | The Sydney Children's Hospital, Centre for Children's Cancer and Blood Disorders · The Children's Hospital at Westmead, Department of Oncology | 2010-06 – 2021-12-31 |
+| [NCT03643276](https://clinicaltrials.gov/study/NCT03643276) | Treatment Protocol for Children and Adolescents With Acute Lymphoblastic Leukemia - AIEOP-BFM ALL 2017 | Phase 3 | Recruiting | 5000 | Sydney Children's Hospital · The Children's Hospital at Westmead | 2018-07-15 – 2028-07-14 |
+| [NCT00134030](https://clinicaltrials.gov/study/NCT00134030) | Combination Chemotherapy, PEG-Interferon Alfa-2b, and Surgery in Treating Patients With Osteosarcoma | Phase 3 | Completed | 1334 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Westmead Hospital and 6 more site(s) | 2005-11-14 – 2022-09-30 |
+| [NCT00020566](https://clinicaltrials.gov/study/NCT00020566) | Combination Chemotherapy With or Without Peripheral Stem Cell Transplantation, Radiation Therapy, and/or Surgery in Treating Patients With Ewing's Sar… | Phase 3 | Unknown | 1200 | Children's Hospital at Westmead · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2001-02 |
+| [NCT02112916](https://clinicaltrials.gov/study/NCT02112916) | Combination Chemotherapy With or Without Bortezomib in Treating Younger Patients With Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia or Stage II-… | Phase 3 | Active Not Recruiting | 847 | John Hunter Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 5 more site(s) | 2014-10-04 – 2027-09-16 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Sydney children Hospital · Children's Cancer Centre, Monash Children's Hospital · Oncology/Haematology Department, Perth Children's Hospital and 3 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT01231906](https://clinicaltrials.gov/study/NCT01231906) | Combination Chemotherapy in Treating Patients With Non-Metastatic Extracranial Ewing Sarcoma | Phase 3 | Completed | 642 | John Hunter Children's Hospital · Sydney Children's Hospital · The Children's Hospital at Westmead and 5 more site(s) | 2010-11-24 – 2025-12-31 |
+| [NCT00346164](https://clinicaltrials.gov/study/NCT00346164) | Observation, Radiation Therapy, Combination Chemotherapy, and/or Surgery in Treating Young Patients With Soft Tissue Sarcoma | Phase 3 | Completed | 588 | Sydney Children's Hospital · The Children's Hospital at Westmead · Royal Brisbane and Women's Hospital and 3 more site(s) | 2007-02-05 – 2022-03-31 |
+| [NCT00006734](https://clinicaltrials.gov/study/NCT00006734) | Comparison of Combination Chemotherapy Regimens in Treating Patients With Ewing's Sarcoma or Neuroectodermal Tumor | Phase 3 | Completed | 587 | Sydney Children's Hospital · Children's Hospital at Westmead · Royal Children's Hospital and 2 more site(s) | 2001-05 – 2023-06-30 |
+| [NCT00137995](https://clinicaltrials.gov/study/NCT00137995) | R-ICE Versus R-DHAP in Patients Aged 18-65 With Relapse Diffuse Large B-cell Lymphoma | Phase 3 | Completed | 481 | Australian leukemia and lymphoma group | 2003-06 – 2008-10 |
+| [NCT01168791](https://clinicaltrials.gov/study/NCT01168791) | Study of Palifosfamide-tris in Combination With Doxorubicin in Patients With Front-line Metastatic Soft Tissue Sarcoma | Phase 3 | Terminated | 447 | North Adelaide Oncology · Royal Adelaide Hospital · Camperdown and 7 more site(s) | 2010-08-16 – 2013-03-13 |
+| [NCT02049905](https://clinicaltrials.gov/study/NCT02049905) | Phase 3 Study to Treat Patients With Soft Tissue Sarcomas | Phase 3 | Completed | 433 | Royal North Shore Hospital · Westmead Hospital | 2014-01 – 2017-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 45 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-ifosfamide-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -98,6 +123,22 @@ Ifosfamide has long been known to have activity in breast cancer. Single-agent r
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-ifosfamide-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Ifosfamide the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Powder for I.V. injection 1 g | 2 |
+| Brand listed on the PBS | Holoxan | 2 |
+| Ingredient(s) | Ifosfamide | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-ifosfamide-1 -->
 
 ## Cytotoxicity
 
@@ -139,11 +180,13 @@ For breast cancer, the evidence consists of small, early-phase or terminated tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not recorded in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ifex (ifosfamide) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,30 @@ No ANZCTR trial identifiers were found in the data compiled for this report.
 
 ---
 
+<!-- review:begin au-lt-20261225-duloxetine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Duloxetine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00985504](https://clinicaltrials.gov/study/NCT00985504) | A Study of Patients With Major Depressive Disorder and Residual Apathy | Phase 4 | Completed | 483 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-09 – 2010-12 |
+| [NCT01089556](https://clinicaltrials.gov/study/NCT01089556) | A Study in Painful Diabetic Neuropathy | Phase 3 | Completed | 811 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-03 – 2011-11 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Adelaide · Caulfield · Frankston and 1 more site(s) | 2015-09-30 – 2017-10-28 |
+| [NCT00122837](https://clinicaltrials.gov/study/NCT00122837) | A Comparison of Duloxetine Hydrochloride, Marketed Comparator, and Placebo in the Treatment of Generalized Anxiety Disorder | Phase 3 | Completed | 560 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. test | 2005-04 – 2007-01 |
+| [NCT00351910](https://clinicaltrials.gov/study/NCT00351910) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 494 | Research Site | 2006-05 – 2007-04 |
+| [NCT00125892](https://clinicaltrials.gov/study/NCT00125892) | A Study of Duloxetine in the Treatment of Fibromyalgia | Phase 3 | Completed | 320 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday - Friday from 9:00 AM to 5:00PM Eastern Time (UTC/GMT - 5 hours , EST) or speak with your personal physician | 2005-07 – 2007-03 |
+| [NCT00191685](https://clinicaltrials.gov/study/NCT00191685) | Duloxetine in the Treatment of Melancholic Depression | Phase 3 | Completed | 200 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri 9 am - 5 pm Eastern Time(UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2004-05 – 2005-09 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+| [NCT00599911](https://clinicaltrials.gov/study/NCT00599911) | Dose-finding Study With Lu AA24530 in Major Depressive Disorder | Phase 2 | Completed | 652 | AU002 · AU001 · AU003 and 2 more site(s) | 2007-10 – 2009-04 |
+| [NCT00475696](https://clinicaltrials.gov/study/NCT00475696) | Urge Incontinence Bladder Overactivity Study | Phase 2 | Completed | 300 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2002-11 – 2005-03 |
+| [NCT02174822](https://clinicaltrials.gov/study/NCT02174822) | A Phase 1, Drug Interaction Study Between AVP-786 and Paroxetine and Between AVP-786 and Duloxetine in Healthy Subjects | Phase 1 | Completed | 56 | Nucleus Network | 2014-01 – 2014-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 11 record(s) found; 11 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-duloxetine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -118,6 +142,23 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-duloxetine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Duloxetine the data hold 3 PBS item(s): 3 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Capsule 60 mg (as hydrochloride) | 2 |
+| Form and strength | Capsule 30 mg (as hydrochloride) | 1 |
+| Brand listed on the PBS | APO-Duloxetine | 3 |
+| Ingredient(s) | Duloxetine | 3 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 3 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-duloxetine-1 -->
 
 ## Safety Considerations
 
@@ -156,11 +197,13 @@ OCD is the only prediction with direct duloxetine studies, including one small d
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 3 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 11 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

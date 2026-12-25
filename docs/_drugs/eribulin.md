@@ -93,6 +93,28 @@ No literature is available for the rank 1 indication. The following publications
 | [34383271](https://pubmed.ncbi.nlm.nih.gov/34383271/) | 2021 | Preclinical (cell line) | Human Cell | Establishment of another myxofibrosarcoma cell line; no direct eribulin evidence. |
 | [27434055](https://pubmed.ncbi.nlm.nih.gov/27434055/) | 2016 | Review | Cancer | General review of soft tissue sarcoma chemotherapy (dermatofibrosarcoma protuberans, rank 2); indirect support only. |
 
+<!-- review:begin au-lt-20261225-eribulin-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Eribulin as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00337103](https://clinicaltrials.gov/study/NCT00337103) | E7389 Versus Capecitabine in Patients With Locally Advanced or Metastatic Breast Cancer Previously Treated With Anthracyclines and Taxanes | Phase 3 | Completed | 1276 | Bankstown Hospital, Oncology Trials Unit · Hornsby · Liverpool Hospital, Cancer Therapy Centre and 7 more site(s) | 2006-09-20 – 2017-12-11 |
+| [NCT07173751](https://clinicaltrials.gov/study/NCT07173751) | ROSETTA Breast-01: The Effects and Safety of Pumitamig in Patients With Triple-Negative Breast Cancer | Phase 3 | Recruiting | 558 | St Vincent's Hospital - The Kinghorn Cancer Centre · GenesisCare St Andrew's Precinct · Peninsula & South Eastern Hematology and Oncology Group and 3 more site(s) | 2025-10-30 – 2030-09 |
+| [NCT06435429](https://clinicaltrials.gov/study/NCT06435429) | A Study Comparing the Efficacy and Safety of Zanidatamab to Trastuzumab, Each in Combination With Physician's Choice Chemotherapy, for the Treatment o… | Phase 3 | Recruiting | 550 | Sunshine Coast University Private Hospital · Box Hill Hospital · Peninsula and South Eastern Haematology and Oncology Group and 3 more site(s) | 2024-08-13 – 2030-10-18 |
+| [NCT01454934](https://clinicaltrials.gov/study/NCT01454934) | A Randomized, Open-label, Multicenter, Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Treatment of Physician's Choice in Subjects W… | Phase 3 | Completed | 540 | Herston · Frankston | 2011-12-09 – 2016-05-02 |
+| [NCT01327885](https://clinicaltrials.gov/study/NCT01327885) | Phase 3 Study to Compare the Efficacy and Safety of Eribulin With Dacarbazine in Subjects With Soft Tissue Sarcoma | Phase 3 | Completed | 452 | Camperdown · St Leonards · Woolloongabba and 2 more site(s) | 2011-03-10 – 2016-08-10 |
+| [NCT02915744](https://clinicaltrials.gov/study/NCT02915744) | A Study of Etirinotecan Pegol (NKTR-102) Versus Treatment of Physician's Choice (TPC) in Patients With Metastatic Breast Cancer Who Have Stable Brain… | Phase 3 | Completed | 178 | Investigatory Site - Albury · Investigator Site - Darlinghurst · Investigator Site - Wollongong and 3 more site(s) | 2016-11 – 2020-07 |
+| [NCT03424005](https://clinicaltrials.gov/study/NCT03424005) | A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Patients With Metastatic or Locally Advanced Breast Cancer | Phase 1/2 | Recruiting | 1132 | Peter MacCallum Cancer Centre-East Melbourne · Fiona Stanley Hospital - Medical Oncology | 2018-03-30 – 2030-09-30 |
+| [NCT06449222](https://clinicaltrials.gov/study/NCT06449222) | Safety and Preliminary Effectiveness of BNT327, an Investigational Therapy for Breast Cancer, When Given in Combination With Chemotherapy | Phase 2 | Active Not Recruiting | 83 | Peninsula Oncology Centre · Peter MacCallum Cancer Centre | 2024-08-26 – 2029-06 |
+| [NCT05619913](https://clinicaltrials.gov/study/NCT05619913) | EPOCH: Eribulin and Pembrolizumab in Ovarian/Uterine Carcinosarcoma | Phase 2 | Completed | 13 | Prince of Wales Hospital · Royal Brisbane and Women's Hospital · Monash Health and 1 more site(s) | 2023-05-22 – 2026-05-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 9 record(s) found; 9 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-eribulin-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -107,6 +129,22 @@ No literature is available for the rank 1 indication. The following publications
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-eribulin-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Eribulin the data hold 4 PBS item(s): 4 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for I.V. injection containing eribulin mesilate 1 mg in 2 mL | 4 |
+| Brand listed on the PBS | Halaven | 4 |
+| Ingredient(s) | Eribulin | 4 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 4 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-eribulin-1 -->
 
 ## Cytotoxicity
 
@@ -145,11 +183,13 @@ The top-ranked prediction (familial Mediterranean fever) has no trials or litera
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 4 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 9 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

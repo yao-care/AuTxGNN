@@ -86,6 +86,31 @@ No ANZCTR trial identifiers were available in the compiled data.
 
 For the related prediction of ovarian primitive germ cell tumour, the only publication is a single case report (PMID [9251739](https://pubmed.ncbi.nlm.nih.gov/9251739/), 1997) describing successful mega-dose chemotherapy with stem cell rescue in a 13-year-old with a metastatic ovarian primitive neuroectodermal tumour.
 
+<!-- review:begin au-lt-20261225-melphalan-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Melphalan as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01704716](https://clinicaltrials.gov/study/NCT01704716) | High Risk Neuroblastoma Study 1 of SIOP-Europe (SIOPEN) | Phase 3 | Completed | 3569 | The John Hunter Children's Hospital · Sydney Children's Hospital | 2002-02-01 – 2025-01-30 |
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | Royal Adelaide Hospital · Peter MacCallum Cancer Centre Divsion of Haematology Medical Oncology · Western Hospital and 14 more site(s) | 2008-08-21 – 2016-07-14 |
+| [NCT01208766](https://clinicaltrials.gov/study/NCT01208766) | Study to Compare VMP With HDM Followed by VRD Consolidation and Lenalidomide Maintenance in Patients With Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 1503 | AU-Brisbane-PAH · AU-Canberra-CANBERRAHOSPITAL · AU-Melbourne-ALFRED and 4 more site(s) | 2011-01 – 2025-01 |
+| [NCT00020566](https://clinicaltrials.gov/study/NCT00020566) | Combination Chemotherapy With or Without Peripheral Stem Cell Transplantation, Radiation Therapy, and/or Surgery in Treating Patients With Ewing's Sar… | Phase 3 | Unknown | 1200 | Children's Hospital at Westmead · Royal Children's Hospital · Women's and Children's Hospital and 1 more site(s) | 2001-02 |
+| [NCT01818752](https://clinicaltrials.gov/study/NCT01818752) | Phase 3 Study of Carfilzomib, Melphalan, Prednisone vs Bortezomib, Melphalan, Prednisone in Newly Diagnosed Multiple Myeloma | Phase 3 | Completed | 955 | Royal Prince Alfred Hospital · St. Vincent's Hospital Sydney · Central Coast Local Health District and 7 more site(s) | 2013-07-08 – 2016-11-04 |
+| [NCT04221035](https://clinicaltrials.gov/study/NCT04221035) | High-Risk Neuroblastoma Study 2 of SIOP-Europa-Neuroblastoma (SIOPEN) | Phase 3 | Recruiting | 800 | Sydney children Hospital · Children's Cancer Centre, Monash Children's Hospital · Oncology/Haematology Department, Perth Children's Hospital and 3 more site(s) | 2019-11-05 – 2032-11 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT02195479](https://clinicaltrials.gov/study/NCT02195479) | A Study of Combination of Daratumumab and Velcade (Bortezomib) Melphalan-Prednisone (DVMP) Compared to Velcade Melphalan-Prednisone (VMP) in Participa… | Phase 3 | Completed | 706 | Adelaide · Bendigo · Camperdown and 6 more site(s) | 2014-12-09 – 2024-08-07 |
+| [NCT00567567](https://clinicaltrials.gov/study/NCT00567567) | Comparing Two Different Myeloablation Therapies in Treating Young Patients Who Are Undergoing a Stem Cell Transplant for High-Risk Neuroblastoma | Phase 3 | Completed | 665 | The Children's Hospital at Westmead · Westmead Hospital · Royal Brisbane and Women's Hospital and 2 more site(s) | 2007-11-05 – 2022-03-31 |
+| [NCT00137995](https://clinicaltrials.gov/study/NCT00137995) | R-ICE Versus R-DHAP in Patients Aged 18-65 With Relapse Diffuse Large B-cell Lymphoma | Phase 3 | Completed | 481 | Australian leukemia and lymphoma group | 2003-06 – 2008-10 |
+| [NCT06172296](https://clinicaltrials.gov/study/NCT06172296) | Dinutuximab With Chemotherapy, Surgery and Stem Cell Transplantation for the Treatment of Children With Newly Diagnosed High Risk Neuroblastoma | Phase 3 | Recruiting | 478 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 2 more site(s) | 2024-04-19 – 2029-12-31 |
+| [NCT00005589](https://clinicaltrials.gov/study/NCT00005589) | Combination Chemotherapy Plus Peripheral Stem Cell Transplantation With or Without Rituximab in Treating Patients With Relapsed Non-Hodgkin's Lymphoma | Phase 3 | Completed | 460 | Sydney Cancer Centre at Royal Prince Alfred Hospital · Westmead Institute for Cancer Research at Westmead Hospital · Royal Brisbane and Women's Hospital and 5 more site(s) | 1999-10 – 2013-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 24 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-melphalan-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -99,6 +124,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 Only an oral tablet is registered. High-dose melphalan regimens with stem cell rescue, as used in the trials above, are typically given intravenously, so route compatibility with the registered product has not been established.
+
+<!-- review:begin au-lf-20261225-melphalan-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Melphalan the data hold 1 PBS item(s): 1 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 2 mg | 1 |
+| Brand listed on the PBS | Alkeran | 1 |
+| Ingredient(s) | Melphalan | 1 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 1 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-melphalan-1 -->
 
 ## Cytotoxicity
 
@@ -138,11 +179,13 @@ The mechanistic rationale is plausible and the prediction score is high, but the
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data were not available in the compiled data, so this description reflects the drug's general pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 1 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

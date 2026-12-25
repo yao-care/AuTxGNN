@@ -113,6 +113,31 @@ No ANZCTR identifiers were available in the data compiled for this report.
 
 ---
 
+<!-- review:begin au-lt-20261225-venetoclax-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Venetoclax as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT07007312](https://clinicaltrials.gov/study/NCT07007312) | Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML | Phase 3 | Recruiting | 1300 | Canberra Region Cancer Center · Calvary Mater Newcastle · Gold Coast Hospital and Health Service and 5 more site(s) | 2025-09-26 – 2031-11 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | St Vincent'S Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT03836261](https://clinicaltrials.gov/study/NCT03836261) | Study of Acalabrutinib (ACP-196) in Combination With Venetoclax (ABT-199), With and Without Obinutuzumab (GA101) Versus Chemoimmunotherapy for Previou… | Phase 3 | Active Not Recruiting | 984 | Research Site | 2019-02-25 – 2027-04-30 |
+| [NCT05947851](https://clinicaltrials.gov/study/NCT05947851) | A Study of Nemtabrutinib Plus Venetoclax vs Venetoclax + Rituximab (VR) in Second-line (2L) + Relapsed/Refractory (R/R) Chronic Lymphocytic Leukemia/S… | Phase 3 | Recruiting | 735 | Royal Adelaide Hospital ( Site 1104) · Box Hill Hospital ( Site 1106) · Western Health-Sunshine & Footscray Hospitals-Cancer Services-Cancer Research ( Site 1103) | 2023-08-08 – 2035-07-01 |
+| [NCT06073821](https://clinicaltrials.gov/study/NCT06073821) | Study of Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Obinutuzumab in Participants With Chronic Lymphocytic Leuk… | Phase 3 | Active Not Recruiting | 652 | Concord Repatriation General Hospital · Genesiscare North Shore · Pindara Private Hospital and 9 more site(s) | 2023-11-11 – 2032-12 |
+| [NCT06943872](https://clinicaltrials.gov/study/NCT06943872) | A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituxi… | Phase 3 | Recruiting | 630 | Blacktown Cancer and Haematology Centre · St George Hospital · Northern Nsw Health District and 10 more site(s) | 2025-06-11 – 2031-12 |
+| [NCT05057494](https://clinicaltrials.gov/study/NCT05057494) | A Study of Acalabrutinib Plus Venetoclax Versus Venetoclax Plus Obinutuzumab in Previously Untreated Chronic Lymphocytic Leukemia or Small Lymphocytic… | Phase 3 | Active Not Recruiting | 607 | Research Site | 2022-09-12 – 2029-04-10 |
+| [NCT04965493](https://clinicaltrials.gov/study/NCT04965493) | A Trial of Pirtobrutinib (LOXO-305) Plus Venetoclax and Rituximab (PVR) Versus Venetoclax and Rituximab (VR) in Previously Treated Chronic Lymphocytic… | Phase 3 | Active Not Recruiting | 600 | Royal Adelaide Hospital · Peninsula Private Hospital · Royal Hobart Hospital and 3 more site(s) | 2021-09-20 – 2027-10 |
+| [NCT06852222](https://clinicaltrials.gov/study/NCT06852222) | A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed Acute Myeloid Leukemia (AML) | Phase 3 | Recruiting | 600 | Flinders Medical Centre · Royal Prince Alfred Hospital · St Vincents Hospital Melbourne and 3 more site(s) | 2025-06-04 – 2029-08-15 |
+| [NCT03336333](https://clinicaltrials.gov/study/NCT03336333) | A Study Comparing Zanubrutinib With Bendamustine Plus Rituximab in Participants With Previously Untreated CLL or SLL | Phase 3 | Active Not Recruiting | 590 | Concord Repatriation General Hospital · The Tweed Valley Hospital · Calvary Mater Newcastle and 13 more site(s) | 2017-10-31 – 2027-10-31 |
+| [NCT04401748](https://clinicaltrials.gov/study/NCT04401748) | Study Of Venetoclax Tablet With Intravenous or Subcutaneous Azacitidine to Assess Change in Disease Activity In Adult Participants With Newly Diagnose… | Phase 3 | Active Not Recruiting | 531 | Duplicate_Blacktown Hospital /ID# 234079 · St George Hospital /ID# 221810 · Port Macquarie Base Hospital /ID# 234078 and 4 more site(s) | 2020-09-10 – 2027-07 |
+| [NCT07277231](https://clinicaltrials.gov/study/NCT07277231) | A Study to Investigate Sonrotoclax (BGB-11417) Plus Zanubrutinib (BGB-3111) Compared With Venetoclax Plus Acalabrutinib in Adults With Previously Untr… | Phase 3 | Recruiting | 500 | Blacktown Cancer and Haematology Centre · Concord Repatriation General Hospital · Princess Alexandra Hospital and 4 more site(s) | 2026-01-22 – 2031-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 88 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-venetoclax-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -142,6 +167,25 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-venetoclax-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Venetoclax the data hold 17 PBS item(s): 15 currently listed and 2 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 100 mg | 8 |
+| Form and strength | Pack containing 14 tablets venetoclax 10 mg and 7 tablets venetoclax 50 mg and 7 tablets venetoclax 100 mg and 14 tablets venetoclax 100 mg | 4 |
+| Form and strength | Tablet 50 mg | 2 |
+| Form and strength | Tablet 10 mg | 1 |
+| Brand listed on the PBS | Venclexta | 15 |
+| Ingredient(s) | Venetoclax | 15 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 15 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-venetoclax-1 -->
 
 ## Cytotoxicity
 
@@ -186,11 +230,13 @@ Warnings and contraindications from the product label were not available. Please
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for venetoclax are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 15 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

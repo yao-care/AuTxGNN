@@ -76,6 +76,31 @@ Currently no related literature available for neuroblastoma.
 
 ---
 
+<!-- review:begin au-lt-20261225-anastrozole-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Anastrozole as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00126360](https://clinicaltrials.gov/study/NCT00126360) | STARS Breast Trial (Study of Anastrozole and Radiotherapy Sequencing Pilot) | Phase 4 | Unknown | 100 | Liverpool Hospital · St George Hospital · Campbelltown Hospital and 1 more site(s) | 2005-08 – 2016-05 |
+| [NCT00310180](https://clinicaltrials.gov/study/NCT00310180) | Hormone Therapy With or Without Combination Chemotherapy in Treating Women Who Have Undergone Surgery for Node-Negative Breast Cancer (The TAILORx Tri… | Phase 3 | Active Not Recruiting | 10273 | Border Medical Oncology · Coffs Harbour Health Campus-North Coast Cancer Institute · Concord Repatriation General Hospital and 11 more site(s) | 2006-04-07 – 2030-09-30 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Ballarat Health Services · Box Hill Hospital · Monash Health and 18 more site(s) | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | St Vincent's Hospital Sydney · Lake Macquarie Private Hospital - Oncology · St George Hospital - Medical Oncology and 22 more site(s) | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00248170](https://clinicaltrials.gov/study/NCT00248170) | Comparison Trial of Letrozole to Anastrozole in the Adjuvant Treatment of Postmenopausal Women With Hormone Receptor and Node Positive Breast Cancer | Phase 3 | Completed | 4172 | Novartis Investigative Site | 2005-12 – 2014-09 |
+| [NCT00078832](https://clinicaltrials.gov/study/NCT00078832) | Anastrozole in Preventing Breast Cancer in Postmenopausal Women at Increased Risk of Breast Cancer | Phase 3 | Completed | 3864 | Newcastle Mater Hospital | 2003-09 – 2021-05-31 |
+| [NCT00072462](https://clinicaltrials.gov/study/NCT00072462) | Adjuvant Tamoxifen Compared With Anastrozole in Treating Postmenopausal Women With Ductal Carcinoma In Situ | Phase 3 | Completed | 2980 | Australia | 2003-09 – 2021-05-31 |
+| [NCT00887380](https://clinicaltrials.gov/study/NCT00887380) | STARS Breast Trial (Study of Anastrozole and Radiotherapy Sequencing) | Phase 3 | Unknown | 2023 | The Canberra Hospital · Campbelltown Hospital · Royal Prince Alfred Hospital and 26 more site(s) | 2009-09-16 – 2024-12 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Ballarat Health Services · The Prince Charles Hospital · St Vincent's Hospital and 7 more site(s) | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 25 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-anastrozole-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -92,6 +117,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 The licence is a single-ingredient product and is currently valid. The oral tablet is the only route available locally.
 
 ---
+
+<!-- review:begin au-lf-20261225-anastrozole-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Anastrozole the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 1 mg | 2 |
+| Brand listed on the PBS | APO-Anastrozole | 2 |
+| Ingredient(s) | Anastrozole | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-anastrozole-1 -->
 
 ## Cytotoxicity
 
@@ -124,11 +165,13 @@ The prediction for neuroblastoma is supported only by a high model score (0.9953
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,31 @@ Currently no related clinical trials registered.
 
 No literature specific to opsismodysplasia is available. The only publications retrieved were for rank 9 (pancreatic agenesis), and they concern type 2 diabetes rather than that disease, so they are not presented as supporting evidence.
 
+<!-- review:begin au-lt-20261225-pioglitazone-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Pioglitazone as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT00437970](https://clinicaltrials.gov/study/NCT00437970) | Medication in Early Diabetes (MED) Study | Phase 4 | Withdrawn | 0 | Menzies School of Health Research | 2008-04 – 2009-02 |
+| [NCT00091949](https://clinicaltrials.gov/study/NCT00091949) | Insulin Resistance Intervention After Stroke Trial | Phase 3 | Completed | 3876 | Flinders Medical Centre · Royal Prince Alfred · John Hunter Hospital (University of Newcastle) and 5 more site(s) | 2005-02 – 2015-11 |
+| [NCT01931566](https://clinicaltrials.gov/study/NCT01931566) | Biomarker Qualification for Risk of Mild Cognitive Impairment (MCI) Due to Alzheimer's Disease (AD) and Safety and Efficacy Evaluation of Pioglitazone… | Phase 3 | Terminated | 3494 | North Ryde · Southport · West Heidelberg and 1 more site(s) | 2013-08-01 – 2018-09-06 |
+| [NCT00328627](https://clinicaltrials.gov/study/NCT00328627) | Efficacy and Safety of Alogliptin Combined With Pioglitazone in Treating Subjects With Type 2 Diabetes Mellitus. | Phase 3 | Completed | 1554 | Multiple Cities | 2006-05 – 2008-03 |
+| [NCT00121667](https://clinicaltrials.gov/study/NCT00121667) | Study Assessing Saxagliptin Treatment In Type 2 Diabetic Subjects Who Are Not Controlled With Metformin Alone | Phase 3 | Completed | 1462 | Local Institution | 2005-08 – 2010-02 |
+| [NCT00106808](https://clinicaltrials.gov/study/NCT00106808) | Study of Muraglitazar Versus Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1440 | Local Institution | 2005-08 – 2006-08 |
+| [NCT00909597](https://clinicaltrials.gov/study/NCT00909597) | A Study of Taspoglutide Versus Pioglitazone in Patients With Type 2 Diabetes | Phase 3 | Completed | 756 | Camperdown · Wollongong | 2009-05 – 2010-11 |
+| [NCT00395512](https://clinicaltrials.gov/study/NCT00395512) | Efficacy of Alogliptin With Pioglitazone (Actos®) in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 655 | Kingswood · Fitzroy · Frankston | 2006-11 – 2008-02 |
+| [NCT00286494](https://clinicaltrials.gov/study/NCT00286494) | Study of Alogliptin Combined With Pioglitazone in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 493 | Multiple Cities | 2006-02 – 2007-08 |
+| [NCT00408850](https://clinicaltrials.gov/study/NCT00408850) | Effects of Pioglitazone Treatment on Sympathetic Nervous System Function in Metabolic Syndrome Obesity | Phase 3 | Unknown | 44 | Baker Heart Research Institute | 2008-11 – 2013-02 |
+| [NCT02284906](https://clinicaltrials.gov/study/NCT02284906) | AD-4833/TOMM40_303 Extension Study of the Safety and Efficacy of Pioglitazone to Slow Cognitive Decline in Participants With Mild Cognitive Impairment… | Phase 3 | Terminated | 40 | North Ryde · Southport · Heidelberg West and 1 more site(s) | 2015-02-12 – 2018-05-08 |
+| [NCT00196989](https://clinicaltrials.gov/study/NCT00196989) | Study In People With Type 2 Diabetes | Phase 2 | Completed | 448 | GSK Investigational Site | 2005-09 – 2007-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 15 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-pioglitazone-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -102,6 +127,28 @@ No literature specific to opsismodysplasia is available. The only publications r
 Source: PBS Schedule, PBS public data API (Department of Health, Disability and Ageing); product names, ingredients and dosage forms as recorded there. "Valid" means the item is on the current PBS Schedule; TGA (ARTG) registration status is not included in these data.
 
 <!-- licenses:end -->
+
+<!-- review:begin au-lf-20261225-pioglitazone-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Pioglitazone the data hold 12 PBS item(s): 12 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 15 mg (as hydrochloride) | 2 |
+| Form and strength | Tablet 30 mg (as hydrochloride) | 2 |
+| Form and strength | Tablet 45 mg (as hydrochloride) | 2 |
+| Form and strength | Tablet 45 mg (as hydrochloride), pack of 30 | 2 |
+| Form and strength | Tablet 30 mg (as hydrochloride), pack of 30 | 2 |
+| Form and strength | Tablet 15 mg (as hydrochloride), pack of 30 | 2 |
+| Brand listed on the PBS | ARX-PIOGLITAZONE | 6 |
+| Brand listed on the PBS | Actos | 6 |
+| Ingredient(s) | Pioglitazone | 12 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 12 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-pioglitazone-1 -->
 
 ## Safety Considerations
 
@@ -128,11 +175,13 @@ The prediction for opsismodysplasia is based solely on a score from the TxGNN mo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 12 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

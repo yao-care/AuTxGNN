@@ -117,6 +117,31 @@ No ANZCTR trial identifiers were available in the compiled data.
 
 ---
 
+<!-- review:begin au-lt-20261225-fludarabine-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Fludarabine as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT01117441](https://clinicaltrials.gov/study/NCT01117441) | International Collaborative Treatment Protocol For Children And Adolescents With Acute Lymphoblastic Leukemia | Phase 3 | Completed | 6136 | The Sydney Children's Hospital, Centre for Children's Cancer and Blood Disorders · The Children's Hospital at Westmead, Department of Oncology | 2010-06 – 2021-12-31 |
+| [NCT03643276](https://clinicaltrials.gov/study/NCT03643276) | Treatment Protocol for Children and Adolescents With Acute Lymphoblastic Leukemia - AIEOP-BFM ALL 2017 | Phase 3 | Recruiting | 5000 | Sydney Children's Hospital · The Children's Hospital at Westmead | 2018-07-15 – 2028-07-14 |
+| [NCT01949129](https://clinicaltrials.gov/study/NCT01949129) | Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia | Phase 2/3 | Active Not Recruiting | 1800 | Children's Cancer Centre The Royal Children's Hospital · Princess Margaret Hospital for Children · Sydney Children's Hospital and 2 more site(s) | 2013-04 – 2030-06-01 |
+| [NCT00281918](https://clinicaltrials.gov/study/NCT00281918) | Fludarabine and Cyclophosphamide With or Without Rituximab in Patients With Previously Untreated Chronic B-Cell Lymphocytic Leukemia | Phase 3 | Completed | 817 | Gosford Hospital · Westmead Institute for Cancer Research at Westmead Hospital · Royal Brisbane and Women's Hospital and 3 more site(s) | 2003-07 – 2011-10 |
+| [NCT05257083](https://clinicaltrials.gov/study/NCT05257083) | A Study of Daratumumab, Bortezomib, Lenalidomide and Dexamethasone (DVRd) Followed by Ciltacabtagene Autoleucel Versus Daratumumab, Bortezomib, Lenali… | Phase 3 | Active Not Recruiting | 759 | Princess Alexandra Hospital · Royal Prince Alfred Hospital · Royal Brisbane and Womens Hospital and 6 more site(s) | 2023-10-10 – 2040-08 |
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT07764978](https://clinicaltrials.gov/study/NCT07764978) | Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT | Phase 3 | Recruiting | 750 | Research Site | 2026-06-26 – 2034-05-12 |
+| [NCT04923893](https://clinicaltrials.gov/study/NCT04923893) | A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd) Followed by Cilta-cel, a CAR-T Therapy Directed Against BCMA Versus VRd Followed by Lenali… | Phase 3 | Active Not Recruiting | 743 | Royal Prince Alfred Hospital · Western Sydney Local Health District · St Vincents Hospital Melbourne and 6 more site(s) | 2021-08-19 – 2036-09-22 |
+| [NCT02724163](https://clinicaltrials.gov/study/NCT02724163) | International Randomised Phase III Clinical Trial in Children With Acute Myeloid Leukaemia | Phase 3 | Active Not Recruiting | 700 | Women and Children's Hospital Adelaide · Queensland Children's Hospital · Monash Children's Hospital and 5 more site(s) | 2016-04 – 2032-12 |
+| [NCT00090051](https://clinicaltrials.gov/study/NCT00090051) | FCR Versus FC Alone in the Treatment of Chronic Lymphocytic Leukemia (CLL) in Relapsed Patients | Phase 3 | Completed | 552 | Concord Repatriation General Hospital; Haematology · Mater Hospital; Division of Cancer Services · Frankston Hospital; Oncology/Haematology and 1 more site(s) | 2003-07-31 – 2012-05-31 |
+| [NCT07479797](https://clinicaltrials.gov/study/NCT07479797) | Study Evaluating the Efficacy of KITE-753 Versus Axicabtagene Ciloleucel in Participants With Relapsed or Refractory Large B-Cell Lymphoma After First… | Phase 3 | Active Not Recruiting | 550 | Royal Prince Alfred Hospital · Concord Repatriation General Hospital · Epworth Healthcare | 2026-05-22 – 2031-05 |
+| [NCT06413498](https://clinicaltrials.gov/study/NCT06413498) | A Study Comparing Anitocabtagene Autoleucel to Standard of Care Therapy in Participants With Relapsed/ Refractory Multiple Myeloma | Phase 3 | Active Not Recruiting | 452 | Royal Prince Alfred Hospital · Royal North Shore Hospital · Royal Adelaide Hospital and 2 more site(s) | 2024-08-23 – 2031-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 53 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-fludarabine-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -135,6 +160,24 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 The product is supplied under Section 19A, so it is imported and not a standard fully registered product.
 
 ---
+
+<!-- review:begin au-lf-20261225-fludarabine-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Fludarabine the data hold 4 PBS item(s): 3 currently listed and 1 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for I.V. injection 50 mg fludarabine phosphate in 2 mL | 2 |
+| Form and strength | Tablet containing fludarabine phosphate 10 mg | 1 |
+| Brand listed on the PBS | Fludarabine Ebewe | 2 |
+| Brand listed on the PBS | Fludara | 1 |
+| Ingredient(s) | Fludarabine | 3 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 3 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-fludarabine-1 -->
 
 ## Cytotoxicity
 
@@ -187,6 +230,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-11-24 | Corrected: dosage forms updated to the current PBS Schedule | Corrected | [PBS public data API – items, Schedule 4753 (effective 2026-11-01) (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items); [PBS Schedule](https://www.pbs.gov.au/) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 3 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

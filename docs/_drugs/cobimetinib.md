@@ -81,6 +81,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin au-lt-20261225-cobimetinib-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Cobimetinib as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Royal North Shore Hospital · The Prince Charles Hospital · Ashford Cancer Center Research | 2017-09-22 – 2027-06-30 |
+| [NCT03768063](https://clinicaltrials.gov/study/NCT03768063) | A Study in Patients Previously Enrolled in a Genentech and/or F. Hoffmann-La Roche Ltd Sponsored Atezolizumab Study | Phase 3 | Active Not Recruiting | 1000 | St Vincent'S Hospital | 2019-02-28 – 2028-07-05 |
+| [NCT02908672](https://clinicaltrials.gov/study/NCT02908672) | A Study of Atezolizumab Plus Cobimetinib and Vemurafenib Versus Placebo Plus Cobimetinib and Vemurafenib in Previously Untreated BRAFv600 Mutation-Pos… | Phase 3 | Completed | 514 | Princess Alexandra Hospital · Royal Adelaide Hospital · Peter Maccallum Cancer Centre and 1 more site(s) | 2017-01-13 – 2024-07-01 |
+| [NCT01689519](https://clinicaltrials.gov/study/NCT01689519) | A Study Comparing Vemurafenib Versus Vemurafenib Plus Cobimetinib in Participants With Metastatic Melanoma | Phase 3 | Completed | 495 | Chris O'Brien Lifehouse · Lake Macquarie Private Hospital · Lismore Base Hospital; Cancer Care & Haematology Unit and 14 more site(s) | 2013-01-08 – 2019-07-21 |
+| [NCT03273153](https://clinicaltrials.gov/study/NCT03273153) | A Study of Cobimetinib Plus Atezolizumab Versus Pembrolizumab in Participants With Previously Untreated Advanced BRAFv600 Wild-Type Melanoma | Phase 3 | Terminated | 446 | Cairns Base Hospital · Townsville General Hospital · Princess Alexandra Hospital and 2 more site(s) | 2017-12-11 – 2021-02-19 |
+| [NCT02788279](https://clinicaltrials.gov/study/NCT02788279) | A Study to Investigate Efficacy and Safety of Cobimetinib Plus Atezolizumab and Atezolizumab Monotherapy Versus Regorafenib in Participants With Metas… | Phase 3 | Completed | 363 | Port Macquarie Base Hospital;North Coast Cancer Institute · Northern Cancer Institute · Sydney Adventist Hospital; Clinical Trial Unit and 3 more site(s) | 2016-07-05 – 2018-12-26 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Blacktown Hospital · GenesisCare North Shore · Icon Cancer Foundation | 2018-07-10 – 2024-11-07 |
+| [NCT02060188](https://clinicaltrials.gov/study/NCT02060188) | A Study of Nivolumab Alone or Nivolumab Combination Therapy in Colon Cancer That Has Come Back or Has Spread | Phase 2 | Completed | 385 | Local Institution - 0040 · Local Institution - 0039 · Local Institution - 0037 | 2014-03-12 – 2024-10-22 |
+| [NCT03337698](https://clinicaltrials.gov/study/NCT03337698) | A Study Of Multiple Immunotherapy-Based Treatment Combinations In Participants With Metastatic Non-Small Cell Lung Cancer (Morpheus- Non-Small Cell Lu… | Phase 1/2 | Terminated | 314 | Blacktown Hospital · Peter Mac Callum Cancer Center | 2017-12-27 – 2025-11-25 |
+| [NCT03281369](https://clinicaltrials.gov/study/NCT03281369) | A Study of Multiple Immunotherapy-Based Treatment Combinations in Patients With Locally Advanced Unresectable or Metastatic Gastric or Gastroesophagea… | Phase 1/2 | Terminated | 219 | Blacktown Hospital · Monash Medical Centre-Moorabbin Campus · Peter MacCallum Cancer Centre | 2017-10-13 – 2025-10-09 |
+| [NCT04931342](https://clinicaltrials.gov/study/NCT04931342) | A Study Evaluating the Efficacy and Safety of Biomarker-Driven Therapies in Patients With Persistent or Recurrent Rare Epithelial Ovarian Tumors | Phase 2 | Active Not Recruiting | 176 | Cabrini Hospital | 2021-10-07 – 2028-05-30 |
+| [NCT02322814](https://clinicaltrials.gov/study/NCT02322814) | A Study of Cobimetinib Plus Paclitaxel, Cobimetinib Plus Atezolizumab Plus Paclitaxel, or Cobimetinib Plus Atezolizumab Plus Nab-Paclitaxel as Initial… | Phase 2 | Terminated | 169 | Calvary Mater Newcastle · Mater Adult Hospital · Peter MacCallum Cancer Centre; Medical Oncology and 1 more site(s) | 2015-03-12 – 2021-09-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 19 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-cobimetinib-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -95,6 +120,22 @@ Source: PBS Schedule, PBS public data API (Department of Health, Disability and 
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin au-lf-20261225-cobimetinib-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Cobimetinib the data hold 2 PBS item(s): 2 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 20 mg | 2 |
+| Brand listed on the PBS | Cotellic | 2 |
+| Ingredient(s) | Cobimetinib | 2 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 2 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-cobimetinib-1 -->
 
 ## Cytotoxicity
 
@@ -137,11 +178,13 @@ The predictions rest entirely on a computational model. There are no clinical tr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Australian data (the PBS Schedule of the Department of Health and Aged Care, and the TGA's ARTG). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cotellic (cobimetinib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 2 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

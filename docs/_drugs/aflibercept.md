@@ -67,6 +67,31 @@ Currently no related clinical trials registered for esotropia.
 
 Currently no related literature available.
 
+<!-- review:begin au-lt-20261225-aflibercept-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Aflibercept as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT02120950](https://clinicaltrials.gov/study/NCT02120950) | Aflibercept in Polypoidal Choroidal Vasculopathy | Phase 4 | Completed | 333 | Liverpool · Strathfield · Westmead and 2 more site(s) | 2014-05-29 – 2017-07-07 |
+| [NCT02581891](https://clinicaltrials.gov/study/NCT02581891) | Managing Neovascular (Known as "Wet") Age-related Macular Degeneration Over 2 Years Using Different Treatment Schedules of 2 mg Intravitreal Afliberce… | Phase 4 | Completed | 287 | Strathfield · Sydney · Westmead and 2 more site(s) | 2015-11-19 – 2019-04-26 |
+| [NCT02130024](https://clinicaltrials.gov/study/NCT02130024) | A Comparison of Ranibizumab and Aflibercept for the Development of Geographic Atrophy in (Wet) AMD Patients | Phase 4 | Completed | 281 | Novartis Investigative Site | 2014-04-11 – 2017-11-15 |
+| [NCT02800642](https://clinicaltrials.gov/study/NCT02800642) | Evaluation of a Treat and Extend Regimen of Intravitreal Aflibercept for Macular Edema Secondary to CRVO | Phase 4 | Completed | 162 | Albury · Sydney · Parramatta | 2016-06-10 – 2019-07-31 |
+| [NCT02432547](https://clinicaltrials.gov/study/NCT02432547) | Laser Therapy Combined With Intravitreal Aflibercept vs Intravitreal Aflibercept Monotherapy (LADAMO) | Phase 4 | Completed | 48 | Save Sight Institute · Centre for Eye Research Australia | 2017-06-15 – 2022-05-24 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Chatswood · Sydney · Westmead and 4 more site(s) | 2008-04 – 2011-08 |
+| [NCT00561470](https://clinicaltrials.gov/study/NCT00561470) | Aflibercept Versus Placebo in Combination With Irinotecan and 5-FU in the Treatment of Patients With Metastatic Colorectal Cancer After Failure of an… | Phase 3 | Completed | 1226 | Sanofi-Aventis Investigational Site Number 036004 · Sanofi-Aventis Investigational Site Number 036001 · Sanofi-Aventis Investigational Site Number 036002 and 4 more site(s) | 2007-11 – 2012-06 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT03577899](https://clinicaltrials.gov/study/NCT03577899) | Efficacy and Safety Trial of Conbercept Intravitreal Injection for Neovascular AMD (PANDA-1) | Phase 3 | Terminated | 1157 | Kanghong Investigative Site | 2018-09-25 – 2021-05-19 |
+| [NCT04423718](https://clinicaltrials.gov/study/NCT04423718) | Study of the Effects of High Dose Aflibercept Injected Into the Eye of Patients With an Age-related Disorder That Causes Loss of Vision Due to Growth… | Phase 3 | Completed | 1011 | Eyeclinic Albury Wodonga · Marsden Eye Surgery Center · Sydney Retina Clinic and 2 more site(s) | 2020-08-11 – 2024-08-07 |
+| [NCT04757636](https://clinicaltrials.gov/study/NCT04757636) | OPT-302 With Aflibercept in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 998 | COAST Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT07440225](https://clinicaltrials.gov/study/NCT07440225) | A Clinical Trial of EYE201/MK-8748 in People With Macular Degeneration (MK-8748-002) | Phase 2/3 | Recruiting | 960 | Eye Clinic Albury Wodonga (Site 425) · Retina and Eye Consultants · Retina and Macula Specialists and 6 more site(s) | 2026-03-27 – 2028-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 34 record(s) found; 12 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-aflibercept-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -108,6 +133,26 @@ The PBS items in the table above are intravitreal injections; the Quick Overview
 
 <!-- review:end au-lic-20261201p-aflibercept-1 -->
 
+<!-- review:begin au-lf-20261225-aflibercept-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Aflibercept the data hold 20 PBS item(s): 20 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Solution for intravitreal injection 3.6 mg in 90 microlitres (40 mg per mL) pre-filled syringe | 8 |
+| Form and strength | Solution for intravitreal injection 4 mg in 100 microlitres (40 mg per mL) | 7 |
+| Form and strength | Solution for intravitreal injection 11.43 mg in 100 microlitres (114.3 mg per mL) | 4 |
+| Form and strength | Solution for intravitreal injection 6.6 mg in 165 microlitres (40 mg per mL) pre-filled syringe | 1 |
+| Brand listed on the PBS | Eylea | 19 |
+| Brand listed on the PBS | Afqlir | 1 |
+| Ingredient(s) | Aflibercept | 20 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 20 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-aflibercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 78 potential interactions were identified. Major-level examples include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate-level examples include strontium chloride Sr-89, roflumilast, chloramphenicol, zidovudine, alefacept, alemtuzumab, anakinra, azathioprine and canakinumab. Only the first 20 entries were provided, so the list is incomplete. These interactions are most relevant to systemic exposure.
@@ -139,6 +184,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-01 | „The only registered form is an intravitreal injection“ → „The PBS items in the table above are intravitreal injections; see Quick Overview and table for status“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 20 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 12 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

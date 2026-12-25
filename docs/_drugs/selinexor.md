@@ -68,6 +68,27 @@ Currently no related clinical trials registered for drug-induced osteoporosis.
 
 Currently no related literature available for drug-induced osteoporosis.
 
+<!-- review:begin au-lt-20261225-selinexor-1 -->
+
+## Registered Clinical Trials in Australia
+
+This table lists the interventional clinical trials registered on ClinicalTrials.gov that name Selinexor as an intervention and have at least one trial site in Australia. It differs from the «Clinical Trial Evidence» section on this page, which covers trials of the indications predicted by the model and is not filtered by country; this table answers a different question: whether this medicine has registered trials in Australia. Trial titles and site names are copied from the registry and are not rewritten. A trial registration is not evidence that the medicine works for that indication, and it does not change the evidence level or the recommendation on this page.
+
+| Registry number | Trial title | Phase | Status | Enrolment | Trial sites in Australia | Period |
+|------|------|------|------|------|------|------|
+| [NCT04534725](https://clinicaltrials.gov/study/NCT04534725) | COVID-19 Prevention and Treatment in Cancer; a Sequential Multiple Assignment Randomised Trial; | Phase 3 | Completed | 441 | Westmead Hospital · St Vincent's Hospital · Peter MacCallum Cancer Centre and 2 more site(s) | 2020-12-17 – 2023-04-19 |
+| [NCT06158841](https://clinicaltrials.gov/study/NCT06158841) | Study Assessing Activity of Intravenous (IV) Etentamig Monotherapy Versus Standard Available Therapies in Adult Participants With Relapsed or Refracto… | Phase 3 | Active Not Recruiting | 421 | St George Hospital - Kogarah /ID# 261806 · Liverpool Hospital /ID# 262159 · Calvary Mater Newcastle /ID# 261804 and 4 more site(s) | 2024-05-19 – 2027-12 |
+| [NCT03110562](https://clinicaltrials.gov/study/NCT03110562) | Bortezomib, Selinexor, and Dexamethasone in Patients With Multiple Myeloma | Phase 3 | Completed | 402 | Calvary Mater Newcastle · Royal Brisbane and Women's Hospital · Mater Misericordiae Limited and Mater Medical Research and 5 more site(s) | 2017-05-24 – 2022-05-12 |
+| [NCT04562389](https://clinicaltrials.gov/study/NCT04562389) | Study of Selinexor in Combination With Ruxolitinib in Myelofibrosis | Phase 3 | Active Not Recruiting | 353 | Bankstown-Lidcombe Hospital · Campbelltown Hospital · Liverpool Hospital and 3 more site(s) | 2021-03-11 – 2028-03 |
+| [NCT05611931](https://clinicaltrials.gov/study/NCT05611931) | Selinexor in Maintenance Therapy After Systemic Therapy for Participants With p53 Wild-Type, Advanced or Recurrent Endometrial Carcinoma | Phase 3 | Active Not Recruiting | 257 | Border Medical Oncology & Haematology · Macarthur Cancer Therapy Centre · Central Coast LHD - Gosford & Wyong Hospitals and 11 more site(s) | 2023-04-18 – 2028-01 |
+| [NCT02227251](https://clinicaltrials.gov/study/NCT02227251) | Selinexor (KPT-330) in Patients With Relapsed/Refractory Diffuse Large B-Cell Lymphoma (DLBCL) | Phase 2 | Terminated | 279 | St. Vincent's Hospital Sydney · Liverpool Hospital, Ingham Institute of Medical Research · Calvary Mater Newcastle Hospital and 8 more site(s) | 2014-11 – 2026-08-25 |
+| [NCT05099003](https://clinicaltrials.gov/study/NCT05099003) | A Study of the Drug Selinexor With Radiation Therapy in Patients With Newly-Diagnosed Diffuse Intrinsic Pontine (DIPG) Glioma and High-Grade Glioma (H… | Phase 1/2 | Active Not Recruiting | 132 | Sydney Children's Hospital · The Children's Hospital at Westmead · Queensland Children's Hospital and 2 more site(s) | 2022-05-31 – 2027-09-30 |
+| [NCT02314247](https://clinicaltrials.gov/study/NCT02314247) | Efficacy and Safety Study of Selinexor in Relapsed or Refractory Peripheral T-cell Lymphoma or Cutaneous T-cell Lymphoma | Phase 2 | Terminated | 16 | Concord Repatriation General Hospital (CRGH) · Royal North Shore Hospital · Westmead Hospital and 1 more site(s) | 2015-02 – 2016-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]Australia AND AREA[StudyType]INTERVENTIONAL). 8 record(s) found; 8 shown, ordered by phase and enrolment. Accessed 2026-12-25
+
+<!-- review:end au-lt-20261225-selinexor-1 -->
+
 ## Australia Market Information
 
 <!-- licenses:begin -->
@@ -92,6 +113,22 @@ The PBS items in the table above are single-ingredient selinexor tablets (Xpovio
 > **Review correction (2026-12-01)**: Originally stated: "The licence is a valid single-ingredient product." Fixed PBS item counts and statuses were removed (review 2026-12-01) because they change with the weekly PBS Schedule data; the Quick Overview and the PBS item table under Australia Market Information show the current number and status of PBS items. PBS listing does not show TGA (ARTG) registration status. Source: [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items).
 
 <!-- review:end au-lic-20261201s-selinexor-1 -->
+
+<!-- review:begin au-lf-20261225-selinexor-1 -->
+
+## PBS Listing Facts for Australia
+
+This table is generated by a program from the PBS listing data used in this report. For Selinexor the data hold 6 PBS item(s): 6 currently listed and 0 no longer on the PBS Schedule. The counts below cover only the items currently listed, and the values in the «Value» column are copied from the PBS wording. These are Pharmaceutical Benefits Scheme listings, not TGA (ARTG) registrations; the ARTG registration status is not part of this data.
+
+| Category | Value (PBS wording) | Items currently listed |
+|------|------|------|
+| Form and strength | Tablet 20 mg | 6 |
+| Brand listed on the PBS | Xpovio | 6 |
+| Ingredient(s) | Selinexor | 6 |
+
+Source: PBS Schedule items as held in the data used for this report; counted over 6 item(s) currently listed in Australia. The program recalculates the table whenever the PBS data change. Accessed 2026-12-25
+
+<!-- review:end au-lf-20261225-selinexor-1 -->
 
 ## Cytotoxicity
 
@@ -137,6 +174,8 @@ Below is the review log for this page: statements checked against official Austr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
 | 2026-12-01 | „The licence is a valid single-ingredient product.“ → „The PBS items in the table above are single-ingredient selinexor tablets (Xpovio); the tab…“ | Corrected | [PBS public data API – items (Department of Health, Disability and Ageing)](https://data-api.health.gov.au/pbs/api/v3/items) |
+| 2026-12-25 | PBS listing facts for Australia (counted over 6 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
+| 2026-12-25 | Registered trials in Australia: 8 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
