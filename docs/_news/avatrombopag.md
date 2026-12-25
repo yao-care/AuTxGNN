@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Avatrombopag. 9 predicted indications."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Avatrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Avatrombopag?">
-<strong>Avatrombopag</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Avatrombopag</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Avatrombopag with the latest
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Kevin Sinfield Knighted for Lifelong Motor Neurone Disease Fundraising](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+---
 
 ### [Small Kuwaiti Cohort Reports Platelet Responses After Avatrombopag](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm92N2NUdjFvVVBjN3d5SGhSZG0yTWtDemdjZ3pGQ3RHVjlSd01HUXYwNUk3Q0ZGaXlTRl9naHVXVkpwRzQ1ZzZuUGFXaUFzTlFSMUMwYkprN2N6Vm1sQmpRZjBlc1p5OVBMQ3ZCbFAweGVuMnNzNmdmS0djMVdKbFJwWExYQll3UnVmcDhhQ3FDbElhTEE?oc=5)
 

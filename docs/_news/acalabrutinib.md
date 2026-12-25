@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acalabrutinib. 0 predicted indications."
 permalink: /news/acalabrutinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-25
 ---
 
 # Acalabrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Acalabrutinib?">
-<strong>Acalabrutinib</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Acalabrutinib</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Acalabrutinib with the lates
 <p><a href="{{ '/drugs/acalabrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “acalabrutinib” → the news mentions this drug</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+---
 
 ### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
 

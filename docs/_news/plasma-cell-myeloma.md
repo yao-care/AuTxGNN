@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 26 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 38 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,103 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (26)
+## Related News (38)
+
+### [FDA Approves Next-Generation CAR-T Therapy for Multiple Myeloma - Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+2026-12-25
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+---
+
+### [Myeloma Treatment Is Moving Past Fixed Sequences: Nikhil C. Munshi, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEoyelNXa1RfRkkzZ1FzSHpBRzkyQkhIdlRYa3hTaVdvei1xTU9lSFItUGFRTGFQX0dxT3FIdDVnMmNKM2NpSjE4cEFsVU5CdWNQbzdqMDRFTzJyeUtndTl4TFhLUUpqblpXRDRieFRXZEstWUs0VXFWcm45RS02OHJYb1cwaUpiZ19oa3Nka0hjQnJBeWRfWQ?oc=5)
+
+2026-12-24
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEoyelNXa1RfRkkzZ1FzSHpBRzkyQkhIdlRYa3hTaVdvei1xTU9lSFItUGFRTGFQX0dxT3FIdDVnMmNKM2NpSjE4cEFsVU5CdWNQbzdqMDRFTzJyeUtndTl4TFhLUUpqblpXRDRieFRXZEstWUs0VXFWcm45RS02OHJYb1cwaUpiZ19oa3Nka0hjQnJBeWRfWQ?oc=5)
+
+---
+
+### [Rafat Abonour: Raising the Bar for Drug Approvals and Clinical Trials in Multiple Myeloma](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+2026-12-24
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+---
+
+### [Bispecifics Deliver Durable Benefit in Myeloma Subtype: ASH 2026](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWVGRjhqQXlLbGE0LTRnT2RtRmxBU0JaTkdlQ2hZRXJ0MmljQVpsYktBRmNtUVdxWUtndmpoYzJXWW1FRThxVmVPZWxMLUlFRzhQZFBycndBdGQ1WWJQX196SVhVT2VFN2VyVk5jdTRXeTZpLXFCMTJtUENNU0EtUGo5cXp3Ym9USm1lZUxuNE1RdEIzWXBwTE5kUzlyYjNjSzZYdkVkTVk?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWVGRjhqQXlLbGE0LTRnT2RtRmxBU0JaTkdlQ2hZRXJ0MmljQVpsYktBRmNtUVdxWUtndmpoYzJXWW1FRThxVmVPZWxMLUlFRzhQZFBycndBdGQ1WWJQX196SVhVT2VFN2VyVk5jdTRXeTZpLXFCMTJtUENNU0EtUGo5cXp3Ym9USm1lZUxuNE1RdEIzWXBwTE5kUzlyYjNjSzZYdkVkTVk?oc=5)
+
+---
+
+### [Post-ASH Perspective: How Should Clinicians Manage Iron Deficiency in Multiple Myeloma?](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVRwVlRqdTZXd2dIV1FwdzhpZ1A4N29XV284WkxscEVWMzQzSUdISy1iaXJReFBWYkN2dEJyZVRaLVd6UTNFSkwweFVzSVRsUWphMzNvekpZYjdqUUFuczd6My0zTlpmZFU4VTF6QXplSS1paTgwQ2diT3MwWG5yT1dMMUczTWJIZ0RGVjAyQTBCVTVoWjFNYU5EOGRTOUdk?oc=5)
+
+2026-12-23
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVRwVlRqdTZXd2dIV1FwdzhpZ1A4N29XV284WkxscEVWMzQzSUdISy1iaXJReFBWYkN2dEJyZVRaLVd6UTNFSkwweFVzSVRsUWphMzNvekpZYjdqUUFuczd6My0zTlpmZFU4VTF6QXplSS1paTgwQ2diT3MwWG5yT1dMMUczTWJIZ0RGVjAyQTBCVTVoWjFNYU5EOGRTOUdk?oc=5)
+
+---
+
+### [Northside helps advance CAR T-cell therapy for myeloma - Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+2026-12-23
+
+Source: [Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+---
+
+### [Top 5 Multiple Myeloma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdEQ4U2NuOHd1VHNiVU9wZ1pzX0JrdmIwY25MNXBwU1g5V0tTOUdtTHlKbmtjOWFXQ3J4Q0MwcEJuMHN3WWV2amRZb3FKWklXRXlfdGt2LU1rdWxBeDl2TUlTRGRlWlpGMFFaNFFBUlN4NDNNWE12OE53?oc=5)
+
+2026-12-23
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdEQ4U2NuOHd1VHNiVU9wZ1pzX0JrdmIwY25MNXBwU1g5V0tTOUdtTHlKbmtjOWFXQ3J4Q0MwcEJuMHN3WWV2amRZb3FKWklXRXlfdGt2LU1rdWxBeDl2TUlTRGRlWlpGMFFaNFFBUlN4NDNNWE12OE53?oc=5)
+
+---
+
+### [C. Ola Landgren։ FDA Grants Accelerated Approval to ZENDDMYA for Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMlJUUXFFQVRqOVpIUEJQMVBaUWhhUUZDejR6ZDV6N3I3a3NvbWlxdGZ6RnVOSUVMNDk4b1g5SXZQU3FPT2VoVjRFQW40T3F1cjhybGdfR1RIalN3T2prc1l3TFNBWllUeFpyNDNUNkJ1RzVFMDRv?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMlJUUXFFQVRqOVpIUEJQMVBaUWhhUUZDejR6ZDV6N3I3a3NvbWlxdGZ6RnVOSUVMNDk4b1g5SXZQU3FPT2VoVjRFQW40T3F1cjhybGdfR1RIalN3T2prc1l3TFNBWllUeFpyNDNUNkJ1RzVFMDRv?oc=5)
+
+---
+
+### [Frontline Anti-CD38 Therapy in Transplant-Ineligible Multiple Myeloma](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+2026-12-23
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+---
+
+### [FDA approves new CAR T-cell therapy for hard-to-treat multiple myeloma - Rare Cancer News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0VQVF9FM1g1OFAtYk9zYmRHN3VqVzJYN0s1b3dGZFU0LWpQSGhHelB3b2hSdVByMi1nX21jUFdub1MtVEdaU3NvQm04T0tSZGxFSXNZcWlGTGEzUzJRY2NoMFhCS2ZmM3FvbHlaaDRmYWlCU2hqUEo5MGNIN0I2QzdQWWR2NUdPT0lFb0hR?oc=5)
+
+2026-12-23
+
+Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0VQVF9FM1g1OFAtYk9zYmRHN3VqVzJYN0s1b3dGZFU0LWpQSGhHelB3b2hSdVByMi1nX21jUFdub1MtVEdaU3NvQm04T0tSZGxFSXNZcWlGTGEzUzJRY2NoMFhCS2ZmM3FvbHlaaDRmYWlCU2hqUEo5MGNIN0I2QzdQWWR2NUdPT0lFb0hR?oc=5)
+
+---
+
+### [Could Legend Biotech (NASDAQ:LEGN) Hold Its Ground After the FDA Clears a Competing Myeloma Treatment?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbllqZ0hvU1pqcER3a2RSQXNJcVBNdVc0TktlejhBM1hHYV9VeHRza0hjSnBpeUF3TUhFSklBa04tNWlUNlJnSUJTYmZVNGtLczdTdzFBamFYSUg0UGVnMjZWcEM0Q1BoMFhtQ0k4aUM4enBqMTd1aW92MzhvTldmTWdoRmdKQTZfR1F5ZGlMZy1LMlRJRzJ5WkM3YzduSUFsdGFGVWJkMXd1a2Q5dGdSQmZnQVcxeGFCbmFESFBNT2pYRTJrYUluRmV5Qm5zakozUG44?oc=5)
+
+2026-12-23
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbllqZ0hvU1pqcER3a2RSQXNJcVBNdVc0TktlejhBM1hHYV9VeHRza0hjSnBpeUF3TUhFSklBa04tNWlUNlJnSUJTYmZVNGtLczdTdzFBamFYSUg0UGVnMjZWcEM0Q1BoMFhtQ0k4aUM4enBqMTd1aW92MzhvTldmTWdoRmdKQTZfR1F5ZGlMZy1LMlRJRzJ5WkM3YzduSUFsdGFGVWJkMXd1a2Q5dGdSQmZnQVcxeGFCbmFESFBNT2pYRTJrYUluRmV5Qm5zakozUG44?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 22nd, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+---
 
 ### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
 

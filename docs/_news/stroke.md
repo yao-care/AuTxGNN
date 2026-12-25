@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # stroke News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
+
+---
+
+### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
+
+---
 
 ### [Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery - PR Newswire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkZiSWQyTzhFcHRxamgyY2lOMEVUcXdvbE5YeVM1TGRlN2dQSmRFZ0FhYmFrNHpfNkpxdEdpOE0zbzZ0TTUzSzJBY0FiTXNlc3MtN0VHSHdXLXc1RG1qMVVjWW9vVUF4NnU5QWV6MThydHhqVEZ0cWVYTUt1MG1vV0dBdmQyNl90WTZsM2JfVElwTlBYaFlibE5fOU8wTUVVX25ndkVCV28wblE5Y1NpcV81dHgzRE9Kb2NURWVlM3l1Q2k0Q0R2VDlWQzdRM2JDTlk5TzQ0U0FQYloycTlyT3lFMHJ6R2JsVXJ0VWtqaXI?oc=5)
 
@@ -419,22 +435,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWt5QkpW
 2026-12-04
 
 Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWExS3l5TDFBYnVadXZZOFhJWTFhc25PVE5FTFVvdm9WdElKVUNIWE9hQjVMeC0tUGlQMW5TQktsX1l3Nm0yaDQxRmFYWVdESmt4WTNVdGRGaEpMNXBHdmhRdDBpcmIxRU1uMy1rM21PeVdMUzJ5bkR1OTlfb0hkMGNEWU4ybjF2QjlUTFBhQ0p3WHRrSlJxbWRmVnFZTVphSDYyQTlWd3BibVVrWnFv?oc=5)
-
----
-
-### [Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists. - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
-
-2026-12-04
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
-
----
-
-### [Dementia risk was more than twice as high one year after a first stroke—even as rates declined over time - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
-
-2026-12-04
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3luNGtqT19lRzlXOXNBaWtWcUpEQjN5czA4enpkcG9MaDVlV2xPaHZMVE5pdG10Z3FsU0pXZ002RmVHelBxcGNCM01SUno5X3Z5RFB2anM3LVZUNTlSWWU4eGFQZ3F0QWlHSHJoYzkyRXIxSlljZlpBNG94d1BBbkdoWEl0ZW5iZEVLV2J6aDYwdw?oc=5)
 
 ---
 

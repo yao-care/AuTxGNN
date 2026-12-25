@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenfluramine. 4 predicted indications."
 permalink: /news/fenfluramine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Fenfluramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fenfluramine?">
-<strong>Fenfluramine</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
+<strong>Fenfluramine</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Fenfluramine with the latest
 <p><a href="{{ '/drugs/fenfluramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
 
@@ -125,6 +125,16 @@ Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5)
+
+---
+
+### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 
 ---
 

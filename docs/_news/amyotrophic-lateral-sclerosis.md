@@ -3,9 +3,9 @@ layout: default
 title: "motor neurone disease (amyotrophic lateral sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 3 articles, 5 related drugs."
+description: "Health news about motor neurone disease (amyotrophic lateral sclerosis). 4 articles, 5 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 ---
 
 # motor neurone disease (amyotrophic lateral sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about motor neurone disease (amyotrophic lateral sclerosis)?">
-<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>motor neurone disease (amyotrophic lateral sclerosis)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about â€œmotor neurone diseaseâ
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Kevin Sinfield Knighted for Lifelong Motor Neurone Disease Fundraising](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+2026-12-24
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+---
 
 ### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Irish Sun](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWduRDVPaWhveGdVRmZSMkRYcG1IUGtKd2VhUlNiMWdCTFJtdndaak5OY1pHZm5ES0p0VlFsUTNlZVpVM3EwWGgzYjl2aUJnbzF6NzRUTHdGNWpxVHQ4Uzg3azY3X01WbFU4alZOUW12akRiMHgxQ2k1anpRNDQ5aWZmMGFMdlVrdm5naDdwOVFWbDg?oc=5)
 

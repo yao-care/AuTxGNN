@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Theophylline News
@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Theophylline with the latest
 </div>
 
 ## Related News (50)
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tXy1kRmFWZmIwOFc2bl9WOTkwa2V1djBYTnJ4UmhUQlhCb2ZNVTRLLWxQUGNsMVFCYUVZeWMxemtvMEpvUXlCS2oxaW50bWd5SVJIMTdlRzJDZUoyWHBZX3pB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tXy1kRmFWZmIwOFc2bl9WOTkwa2V1djBYTnJ4UmhUQlhCb2ZNVTRLLWxQUGNsMVFCYUVZeWMxemtvMEpvUXlCS2oxaW50bWd5SVJIMTdlRzJDZUoyWHBZX3pB?oc=5) · [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxOald5dWFKdFJFUENjT3BCb2IyWWlJdUFUU0RlVE43OWxBREdwcTlEbnkwS1dfV0xZclhFMklBNjduaU43ekF3cTFLOGo0ZHBSUGJYaTRma2ZzTE1ZaUNQa29pV3FrSzlVWlBuR2QtTnFOcjRvcDhNdnRfMkVRZjFWUzRoYUJZVThURE9MbFB0VExnQTJHbUx1QzdOQXlyZzVOQjlqY1FVRnd1VWxHN0l3dC1yc2MyQk9ad1MtQ0YtbFZaNzhSR0xpNFhsUzZxREpKekxCa2dPRk55eDJMemgzcF9uTS1MOFRYWDE5ampmeFMzZ1NqNDlsTjBxSzJDZFRzRHdJ0gGIAkFVX3lxTFBVTGFhNUoyZUp0VDBxTXVEQy12YnpxNmN3MFY1TXRzbS1SWThuT2xFclFlcF9hNUJldEpZcFZqZkdIQzFVUmFPTGNoLVZjSGlVNVdWMDhRV1B1S19CU2NVNHN4SWRhRUZRQ1FRR093ZHlqbHN1U0hZaXNnZHUyZXN3cF9fTnBhRDRpcGJHR3gtNmtic3RpNTBQdHQ1WXFpMGxodWl5b0JrX2ZNaFc3NWRES1pOaTZBZmFMc3h3aG1wR1JCaGF4ZDM3NjNaRVdHaTBmVV8wdkdlOTVueGN6bVNTdzFUWGJucDZUMGpxTEpjTmpsLWNsTWt5bGM0U28ydmpwd2xoMU5kaQ?oc=5)
+
+---
+
+### [CDC, FDA recommend pause of Johnson and Johnson vaccine after six people develop blood clots - Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
 
 ### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
 
@@ -517,26 +537,6 @@ Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZ
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
-
----
-
-### [Circumstances of Jalen Hurts’s blood clots diagnosis to be reviewed by NFL, NFLPA - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWdsZ3dOVUEwaW10M2JVU0lMNUFCUmpHOGduVDJpWm1FbUxkQjFmdW5hZFpHSVBUZDFycU8yczBtNWpHR0piTTVDTnllUUVvZk5Ec25wWThaR2RhUTBKTWRQeWpUVF9YM2dGaFBkUmp5dHdzN0dQRHVQWHQ2LXRDSHNzRzNEeWJUdUVCZGZxYnZQT1A1RnlqLW5pTXhhNko2R3dFd3d4TkFPS2xSdWgtWWVkaVF4QUtvbl9FWWNQSQ?oc=5)
-
----
-
-### [NFL and NFLPA launch independent investigation into handling of Jalen Hurts’ blood clots - American Football International](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYl9xWUtMSGgwQW5ncW9QQzdZN1JJWUozQm41cDJuSFFOSUNRLU4wRDNrSV85NFNsc2MtX3RHNzRfcWl6QkVKdlhvakZlbV8wMFJfM01WeTJOSG9VWUpoYkpuYnpWLUlqTDdib2ZsRVNIVWFSS1RKY0gzSTlpQ0t0YkFZRmsxbERGR0pGOWxybmVQdWRmaFZlSElqYl9Pel9BNmJrSy1KTHlhNjFhcENhbkd0aEQtandDSmVyb05oWlRfOWNGMjFHQkFxT2pab1nSAdQBQVVfeXFMTTRyTFRQWTJJT2FIUnM0a05uQmtjVU0xcU9XX3YyOGpUem43OGJmTDlkUzdfWm9PbFZRWXNfb2duclFWWG1RLXpUQ0JvSWNJb2xKeUpyTzZ5SWp1X2FtSkNQMXhsRlpRb3RuXzVsR1hJcmNzVnkzc0pTT2VWckVEMkR4aGtkWGxGWURIcmhtNXZVd3Z4c1Z2WVJrNFBhVFZHazRNVE04VHdtbWhJTjM0YS1fRGlwX2xvV1hEWVBVNXNjaXdaM1ZpX1BhZldWZ0JsT2Z2aWc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [American Football International](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYl9xWUtMSGgwQW5ncW9QQzdZN1JJWUozQm41cDJuSFFOSUNRLU4wRDNrSV85NFNsc2MtX3RHNzRfcWl6QkVKdlhvakZlbV8wMFJfM01WeTJOSG9VWUpoYkpuYnpWLUlqTDdib2ZsRVNIVWFSS1RKY0gzSTlpQ0t0YkFZRmsxbERGR0pGOWxybmVQdWRmaFZlSElqYl9Pel9BNmJrSy1KTHlhNjFhcENhbkd0aEQtandDSmVyb05oWlRfOWNGMjFHQkFxT2pab1nSAdQBQVVfeXFMTTRyTFRQWTJJT2FIUnM0a05uQmtjVU0xcU9XX3YyOGpUem43OGJmTDlkUzdfWm9PbFZRWXNfb2duclFWWG1RLXpUQ0JvSWNJb2xKeUpyTzZ5SWp1X2FtSkNQMXhsRlpRb3RuXzVsR1hJcmNzVnkzc0pTT2VWckVEMkR4aGtkWGxGWURIcmhtNXZVd3Z4c1Z2WVJrNFBhVFZHazRNVE04VHdtbWhJTjM0YS1fRGlwX2xvV1hEWVBVNXNjaXdaM1ZpX1BhZldWZ0JsT2Z2aWc?oc=5)
 
 ---
 

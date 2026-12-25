@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Fludarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <li class="indication-matched">indolent plasma cell myeloma<span class="indication-tag">📰 smoldering multiple myeloma</span></li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>myelodysplastic syndrome</li>
+<li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
@@ -42,7 +42,127 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (50)
+
+### [FDA Approves Next-Generation CAR-T Therapy for Multiple Myeloma - Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxOV18tQ09oMnZ4VmlFTzEzc2lTSUwzeGltWExFalcwVUFhNVEyTEU0dkE2M0FvbTh1TVMxQ2thSy1zaEtXQnY2U19sLTlVYkdyb2VQeThtaHJEU29SOTl4OVJNUzJkVkRZN1lXV3FkTENBOEQ0UzBpd3hLUWFGSE9HRzlic2lzM2Q2MFk4THI2VG5sSHNJVkhOTzdn?oc=5)
+
+---
+
+### [Myeloma Treatment Is Moving Past Fixed Sequences: Nikhil C. Munshi, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEoyelNXa1RfRkkzZ1FzSHpBRzkyQkhIdlRYa3hTaVdvei1xTU9lSFItUGFRTGFQX0dxT3FIdDVnMmNKM2NpSjE4cEFsVU5CdWNQbzdqMDRFTzJyeUtndTl4TFhLUUpqblpXRDRieFRXZEstWUs0VXFWcm45RS02OHJYb1cwaUpiZ19oa3Nka0hjQnJBeWRfWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEoyelNXa1RfRkkzZ1FzSHpBRzkyQkhIdlRYa3hTaVdvei1xTU9lSFItUGFRTGFQX0dxT3FIdDVnMmNKM2NpSjE4cEFsVU5CdWNQbzdqMDRFTzJyeUtndTl4TFhLUUpqblpXRDRieFRXZEstWUs0VXFWcm45RS02OHJYb1cwaUpiZ19oa3Nka0hjQnJBeWRfWQ?oc=5)
+
+---
+
+### [Rafat Abonour: Raising the Bar for Drug Approvals and Clinical Trials in Multiple Myeloma](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE40MlpDbEwwNXo4c2l3dkVicDh2b1MtUGZNM2psb0lNS0drZEdlYWVrQlNnUEViWTV2aVFqaW9pV2tFS0hYaW9LN1BqZkhWTGdLYzJFMWFUNnI3MHIzaEt1aDNQLXVZSmJEVE5kUHM0MHQtTHh1?oc=5)
+
+---
+
+### [Bispecifics Deliver Durable Benefit in Myeloma Subtype: ASH 2026](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWVGRjhqQXlLbGE0LTRnT2RtRmxBU0JaTkdlQ2hZRXJ0MmljQVpsYktBRmNtUVdxWUtndmpoYzJXWW1FRThxVmVPZWxMLUlFRzhQZFBycndBdGQ1WWJQX196SVhVT2VFN2VyVk5jdTRXeTZpLXFCMTJtUENNU0EtUGo5cXp3Ym9USm1lZUxuNE1RdEIzWXBwTE5kUzlyYjNjSzZYdkVkTVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWVGRjhqQXlLbGE0LTRnT2RtRmxBU0JaTkdlQ2hZRXJ0MmljQVpsYktBRmNtUVdxWUtndmpoYzJXWW1FRThxVmVPZWxMLUlFRzhQZFBycndBdGQ1WWJQX196SVhVT2VFN2VyVk5jdTRXeTZpLXFCMTJtUENNU0EtUGo5cXp3Ym9USm1lZUxuNE1RdEIzWXBwTE5kUzlyYjNjSzZYdkVkTVk?oc=5)
+
+---
+
+### [Post-ASH Perspective: How Should Clinicians Manage Iron Deficiency in Multiple Myeloma?](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVRwVlRqdTZXd2dIV1FwdzhpZ1A4N29XV284WkxscEVWMzQzSUdISy1iaXJReFBWYkN2dEJyZVRaLVd6UTNFSkwweFVzSVRsUWphMzNvekpZYjdqUUFuczd6My0zTlpmZFU4VTF6QXplSS1paTgwQ2diT3MwWG5yT1dMMUczTWJIZ0RGVjAyQTBCVTVoWjFNYU5EOGRTOUdk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVRwVlRqdTZXd2dIV1FwdzhpZ1A4N29XV284WkxscEVWMzQzSUdISy1iaXJReFBWYkN2dEJyZVRaLVd6UTNFSkwweFVzSVRsUWphMzNvekpZYjdqUUFuczd6My0zTlpmZFU4VTF6QXplSS1paTgwQ2diT3MwWG5yT1dMMUczTWJIZ0RGVjAyQTBCVTVoWjFNYU5EOGRTOUdk?oc=5)
+
+---
+
+### [Northside helps advance CAR T-cell therapy for myeloma - Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+---
+
+### [Top 5 Multiple Myeloma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdEQ4U2NuOHd1VHNiVU9wZ1pzX0JrdmIwY25MNXBwU1g5V0tTOUdtTHlKbmtjOWFXQ3J4Q0MwcEJuMHN3WWV2amRZb3FKWklXRXlfdGt2LU1rdWxBeDl2TUlTRGRlWlpGMFFaNFFBUlN4NDNNWE12OE53?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdEQ4U2NuOHd1VHNiVU9wZ1pzX0JrdmIwY25MNXBwU1g5V0tTOUdtTHlKbmtjOWFXQ3J4Q0MwcEJuMHN3WWV2amRZb3FKWklXRXlfdGt2LU1rdWxBeDl2TUlTRGRlWlpGMFFaNFFBUlN4NDNNWE12OE53?oc=5)
+
+---
+
+### [C. Ola Landgren։ FDA Grants Accelerated Approval to ZENDDMYA for Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMlJUUXFFQVRqOVpIUEJQMVBaUWhhUUZDejR6ZDV6N3I3a3NvbWlxdGZ6RnVOSUVMNDk4b1g5SXZQU3FPT2VoVjRFQW40T3F1cjhybGdfR1RIalN3T2prc1l3TFNBWllUeFpyNDNUNkJ1RzVFMDRv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMlJUUXFFQVRqOVpIUEJQMVBaUWhhUUZDejR6ZDV6N3I3a3NvbWlxdGZ6RnVOSUVMNDk4b1g5SXZQU3FPT2VoVjRFQW40T3F1cjhybGdfR1RIalN3T2prc1l3TFNBWllUeFpyNDNUNkJ1RzVFMDRv?oc=5)
+
+---
+
+### [Frontline Anti-CD38 Therapy in Transplant-Ineligible Multiple Myeloma](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+---
+
+### [FDA approves new CAR T-cell therapy for hard-to-treat multiple myeloma - Rare Cancer News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0VQVF9FM1g1OFAtYk9zYmRHN3VqVzJYN0s1b3dGZFU0LWpQSGhHelB3b2hSdVByMi1nX21jUFdub1MtVEdaU3NvQm04T0tSZGxFSXNZcWlGTGEzUzJRY2NoMFhCS2ZmM3FvbHlaaDRmYWlCU2hqUEo5MGNIN0I2QzdQWWR2NUdPT0lFb0hR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0VQVF9FM1g1OFAtYk9zYmRHN3VqVzJYN0s1b3dGZFU0LWpQSGhHelB3b2hSdVByMi1nX21jUFdub1MtVEdaU3NvQm04T0tSZGxFSXNZcWlGTGEzUzJRY2NoMFhCS2ZmM3FvbHlaaDRmYWlCU2hqUEo5MGNIN0I2QzdQWWR2NUdPT0lFb0hR?oc=5)
+
+---
+
+### [Could Legend Biotech (NASDAQ:LEGN) Hold Its Ground After the FDA Clears a Competing Myeloma Treatment?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbllqZ0hvU1pqcER3a2RSQXNJcVBNdVc0TktlejhBM1hHYV9VeHRza0hjSnBpeUF3TUhFSklBa04tNWlUNlJnSUJTYmZVNGtLczdTdzFBamFYSUg0UGVnMjZWcEM0Q1BoMFhtQ0k4aUM4enBqMTd1aW92MzhvTldmTWdoRmdKQTZfR1F5ZGlMZy1LMlRJRzJ5WkM3YzduSUFsdGFGVWJkMXd1a2Q5dGdSQmZnQVcxeGFCbmFESFBNT2pYRTJrYUluRmV5Qm5zakozUG44?oc=5)
+
+2026-12-23 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbllqZ0hvU1pqcER3a2RSQXNJcVBNdVc0TktlejhBM1hHYV9VeHRza0hjSnBpeUF3TUhFSklBa04tNWlUNlJnSUJTYmZVNGtLczdTdzFBamFYSUg0UGVnMjZWcEM0Q1BoMFhtQ0k4aUM4enBqMTd1aW92MzhvTldmTWdoRmdKQTZfR1F5ZGlMZy1LMlRJRzJ5WkM3YzduSUFsdGFGVWJkMXd1a2Q5dGdSQmZnQVcxeGFCbmFESFBNT2pYRTJrYUluRmV5Qm5zakozUG44?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 22nd, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+---
 
 ### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
 
@@ -91,6 +211,16 @@ Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2ww
 <span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
 ---
 
@@ -411,46 +541,6 @@ Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU
 <span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
----
-
-### [Linvoseltamab Produces Durable Responses in R/R Multiple Myeloma: Updated LINKER-MM1 Results](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
-
----
-
-### [Exploring the Significance of MajesTEC-9 Data in R/R Myeloma](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
-
----
-
-### [Maintenance Hemodialysis Linked to Improved Survival in Advanced Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
 
 ---
 
