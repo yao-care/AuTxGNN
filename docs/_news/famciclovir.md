@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (18)
+
+### [Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5)
+
+2026-12-24 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5) · [CTV News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5)
+
+---
+
+### [Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+---
+
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida as state pushes to remove vaccine requirement - Tampa Bay Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1iUjVKU0tDckxEa05mYm1fWFBrcFNJQjhzd0doWFcxYjl4cWlZdHA0a1ZOTXJEd0hOaDVWZHdlcUF5QmlvWWdmaVBmM2F5dWwyN3FLbHo5eFJBT3M4MzdKcHFWeC15dFFreHgwa2hacGpoeFdabUZBYWN2STk4NEtSb3oxNHFUa0JLN0U4Z1BxREtqWEFmR0g5UG0tZXZ4R0tMbEtXMmgwbExt?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Tampa Bay Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1iUjVKU0tDckxEa05mYm1fWFBrcFNJQjhzd0doWFcxYjl4cWlZdHA0a1ZOTXJEd0hOaDVWZHdlcUF5QmlvWWdmaVBmM2F5dWwyN3FLbHo5eFJBT3M4MzdKcHFWeC15dFFreHgwa2hacGpoeFdabUZBYWN2STk4NEtSb3oxNHFUa0JLN0U4Z1BxREtqWEFmR0g5UG0tZXZ4R0tMbEtXMmgwbExt?oc=5)
+
+---
+
+### [Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+---
 
 ### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
 

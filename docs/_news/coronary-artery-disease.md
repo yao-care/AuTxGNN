@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # heart disease (coronary artery disease) News
@@ -85,6 +85,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYm
 2026-12-22
 
 Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
+
+---
+
+### [A PharmD Explains Whether Taking Vitamin D Can Actually Lower Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
+
+2026-12-22
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaX
 2026-12-09
 
 Source: [WION](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZjdhYmc5eVBkSlppV2xkYmtrdzFuZE01VTV3RUc4SmxjMTJsV2NhV0NiYS1ERDdpa0ZiWHJPeFdGdURZTU1YcmFvN0piYXg0cEVUcW03T2xJN1M5WDlnSEtTSjR0TDJuQmo2SXk0WldvRGRyM1pGVzNlZ0NhZFdLYjhRcWJQVXRkWGtUbWRSS2g4YlA5WWhLV19SUVF2MmhlX2wyRXVxWDFRem02Q3JhRUNXMXNBRjZUMDRnVmxTYVZsZ3FmX1RHTkxha3IwcFQ4aVlSUDBEVE11Wk1NbUNiZTNCc1BzeVhtSFFyVDI1QlrSAfYBQVVfeXFMT0JReTBYM0lBQXlycFYzR2JxX3ZMVkVJVTVZZW5GR3BvbnZPUDdzbkVNekhVNlRQZmd3bzZPYkFrWlo3ZmlsczdzaVNaS0Zjai1mNzJmX2tZQXhqai1jakdKODlGcmRuaDBSU1NDUGFXeThiRzhkeVBMWnBPVkxGRW9HTF9ZR3p5X0loNjZGaFdmWXFsOU0yMWhxZGF1bU14Vm9nNFBjV0FIV1NqX1NIbW5NT0F3NXNuWjEwWVJMbkVuSnhGamxpazdxQzhoX3lkTG9YVWN1NXJhY2dBOWVmYzNVQWdJRC1EclNtamhva0E4OHVnRHFR?oc=5)
-
----
-
-### [Why is heart disease still America's No. 1 killer? The bigger picture behind Frank Miller's death](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
-
-2026-12-08
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTlsVVlsZ0NWQ3FHQ2NickxFYWpNaUJIaDhkNGUzcnNCbGs1VTRMcmFjTHZwVzZkN2RKNFhwaU9BYTFNQ0QtN0tZYkozVzZBU0kwU0F5NXV2VnBDaE9fX3N5cHd0Mmpmc3NXQXVMMFFyMG04bmNCZEhCV0N4NTVyS01OZVJoSTROLVBnU0ozT2hTVmpubkVYcTEtX2F5OURqdTR2T0d3WnV5TnYtM1ZRXzFhNWVJSHhDblkw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nicorandil News
@@ -270,6 +270,16 @@ Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX
 
 ---
 
+### [A PharmD Explains Whether Taking Vitamin D Can Actually Lower Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJtbldfTktBZU9TOTRtRzNHNzFXUDBLZVhUcGlmTmVOelhzRW1SV2gtUXFqenNCLXRBY19DbWVoZUVmakdOZDBaZlFTZHU3XzZpZWdGbEtnb2JiVWExQ25pN083cVZJb2JTRGh2UFg4aWpiSklGeDFvUUZHWXRrNThNN2lyZGF2MTZ2dDZHVmcwbDZRUS1SdTEzdw?oc=5)
+
+---
+
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -527,16 +537,6 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
-
----
-
-### [Should Patients with Diabetes and Coronary Artery Disease Take Dual Antiplatelet Therapy? - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
-
-Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUZRekdMSHZiTnZnRVAwZExSN2RGNWl4WXBlSkpxRGR5c3hzWDNaMGNVNUZONzhHdDhmMW9ZSmU1UzhzQ0JPUkhjd0lxN3pHLVdfa0xYdjh4OGRKNVNsbzNQX3BMVXA5UWJPYmU5dzAwNnBHdG9rTjdXU2tqNVA3bA?oc=5)
 
 ---
 

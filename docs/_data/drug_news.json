@@ -73,12 +73,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/common-wart/",
-      "title": "wart (common wart) News",
-      "count": 17
+      "title": "warts (common wart) News",
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -775,12 +775,17 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "inflammatory bowel disease News",
       "count": 2
+    },
+    {
+      "url": "/news/polyp-of-vocal-cord/",
+      "title": "vocal cord polyp (polyp of vocal cord) News",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -2062,12 +2067,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -5374,14 +5379,14 @@
       "count": 32
     },
     {
+      "url": "/news/vascular-disease/",
+      "title": "vascular disease News",
+      "count": 5
+    },
+    {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
       "count": 4
-    },
-    {
-      "url": "/news/vascular-disease/",
-      "title": "vascular disease News",
-      "count": 3
     },
     {
       "url": "/news/blue-toe-syndrome/",
