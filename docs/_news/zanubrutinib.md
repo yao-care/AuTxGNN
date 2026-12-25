@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Zanubrutinib News
@@ -40,6 +40,76 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 
 ## Related News (50)
 
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">malt lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+---
+
+### [Mantle Cell Lymphoma Market to Reach USD 4.53 Billion by 2035 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+---
+
+### [Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR T-Cell Therapy - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+---
+
+### [Yucai Wang, MD, PhD, on Previously Untreated Mantle Cell Lymphoma: Pirtobrutinib, Venetoclax, and Rituximab - The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Rituximab</span> <span class="news-drug-tag">Venetoclax</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+---
+
+### [Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+---
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
+
 ### [BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">lymphoma</span>
@@ -60,6 +130,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2V
 
 ---
 
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
 ### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">lymphoma</span>
@@ -67,6 +147,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2V
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
 ---
 
@@ -447,96 +537,6 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigwFBVV95cUx
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
-
----
-
-### [Phase II ROSEWOOD trial final analysis: Zanubrutinib + obinutuzumab in R/R FL - Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Obinutuzumab</span> <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “zanubrutinib” → the news mentions this drug; “lymphoma” → original (approved) indication</span>
-
-Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
-
----
-
-### [CAR T Shows Durable Real-World Effectiveness in Follicular Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0wybDZXeU02Vm9aNVhZbWRHNnR1UWRVaFVOaTIwbXRHbXFlV192NGVqSTl3Z2JzSGNqQ0Z4WFNEOU1LSG1qUGRidDhhWWRQUHZpZDhqVTA4emVFQ1F3RUpRLVJETFczUWNWX1YzejAxOURfdDc2U3dPdGFFSkI3azl6ZFF4dU1FdlJpeUUxRDRQS3h0LXVLUmxHMTlIX1VHeFBHU0tjS1lXUE0wVjJUTGFlQ2dZSVVUdUVDaldXUVBzNk5jcnc?oc=5)
-
----
-
-### [M. Bilal Abid: Top 5 Indolent Lymphoma Abstracts at ASH 2026](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
----
-
-### [Bispecific Combos and Cytotoxic-Free Regimens Headline Lymphoma at ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
-
-2026-12-08 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
-
----
-
-### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
----
-
-### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
----
-
-### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
----
-
-### [AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
 
 ---
 

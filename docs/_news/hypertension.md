@@ -3,9 +3,9 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 48 articles, 7 related drugs."
+description: "Health news about blood pressure (hypertension). 49 articles, 7 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>48 news articles</strong> and 7 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>49 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
+
+---
 
 ### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Resorcinol. 6 predicted indications."
 permalink: /news/resorcinol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Resorcinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Resorcinol?">
-<strong>Resorcinol</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
+<strong>Resorcinol</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Resorcinol with the latest h
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Eczema Pathophysiology: Skin Barrier and Type 2 Inflammation Explained - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlfSDg4ZmtNZG9ORGpwTlc4Z3pTdXZRX09SNTkyNEc0eThydlZYZ2RtZU1yVWoyZGkyQ2dYSDJlZzg2NHZZYV92azRGaFNVb003NkVnWVYzWmZ2dHNTSFhOU0JXVnVWMVI1eXlYNWJKekRuVFd5RmRGOGwwaGlreV9ZblY4V2NJSU9kcERUY2hPRXNiU0FJXzlHekxONmlBaDVCOWU0bnNhRl9J?oc=5)
 
@@ -127,6 +127,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOL
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+---
+
+### [Skill Checkup: Eczema and Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
 
 ---
 

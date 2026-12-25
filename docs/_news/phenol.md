@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Phenol News
@@ -149,6 +149,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
+
+### [Skill Checkup: Eczema and Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirAFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Q&A: What JNJ-7528's Phase 2b Data Mean for Atopic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOZGpzLWNzaHhrVFNMYVAzbmw0dFVVTjkxMXJkYkY3emtraWZLa2plN0p0WFZ0QXJVYm1NVWJLSWdJWXkxdkkyYUpkcHlaM2dpQ2ZsZWMxSWdhRGNpWW9PR0E2RTIzbmNGTmVVXzhfazRQZnNyaXgxWHBZTTF0UUd1YkQ4ckZXSFUyY2tHb3BKV2JNMmJKTWJHU1ZXMjBTdw?oc=5)
 
 ---
 

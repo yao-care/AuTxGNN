@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ribociclib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
+
+---
+
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
 
 ---
 
@@ -135,6 +145,16 @@ Source: [Technology Org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVC
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnBabHNoRmJRSU1pellycUNMT0hPYjlZY0NGRGRfSHNncmtxU0NqUFU4SlB2emg0UUpoZjczN1RoOVRKQkpDOXNpRk9Idy1HejFtTmkwcVd0Um9YMVJDUnlfU2RFV2gzeDRRRlNKaXNzc0lGYVlncEEzSkN3eEhOYVpMV193NzJNcE84MWdmM3p4WUhPdFFuSTV4bm03QXV4aWNORVc2RUJ4M1BELVQyYm13T3p3UQ?oc=5)
+
+---
+
+### [Stage 4 breast cancer survivor turns personal battle into a mission to advocate for patients](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [IOL](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
 
 ---
 
@@ -328,6 +348,16 @@ Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/a
 
 ---
 
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
 ### [Radio City Rockettes Talk Fitness Routines And Breast Cancer Screening](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eTNxNk9wZzRsQ3pLZ2VVVnYtRw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">breast cancer</span>
@@ -448,6 +478,16 @@ Source: [Bol News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFRqeXUt
 
 ---
 
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
 ### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
 
 2026-12-18 <span class="news-indication-tag">breast cancer</span>
@@ -495,46 +535,6 @@ Source: [SurvivorNet](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [SurvivorNet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcXJqbUxjMFNVUUU1b3p6NjI2R2ZGN1NUN2pqRHVQWTF2ZDlUcDhlcHpFTFVvS3VlTXpiZnBEV0k4LTR3Rkt3cWJOZFBMTXU3TWd4M3JaVGRBVkhlNmJDUklUcWJ3RHBxVXA3R3BuLTEtY3pGMGNpbjlYMk9ZR0ItRTYtak9UZE0yU2RwNU9Ra0plWEdzVW1BVUt2cnlIQVdDNTB3UTR2QkFhN3JGLXhGMEVabGJFX2lnVXVfNFU3YWVQWDFELWxSeEpuUGNRdlE?oc=5)
-
----
-
-### [SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
----
-
-### [When HER2-Positive Breast Cancer Stops Behaving Like HER2-Positive Disease: A New Mechanism of Treatment Resistance](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
-2026-12-17 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Hospital Clínic Announces the Launch of IDIBAPS’ CAR-T Trial for HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
-
----
-
-### [STOP-HER2 Treatment Discontinuation in Exceptional Responders With HER2-Positive Metastatic Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
 
 ---
 

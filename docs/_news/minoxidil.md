@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Minoxidil News
@@ -111,6 +111,16 @@ Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043W
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
+
+---
+
+### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">parkinsonism</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
 
 ---
 

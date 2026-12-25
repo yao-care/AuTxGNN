@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Kevin Sinfield Knighted for Lifelong Motor Neurone Disease Fundraising](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → original (approved) indication</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
+
+---
 
 ### [mNUTRIC Score Linked to Feeding Failure and Infection After Massive Cerebral Infarction](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWVRVlJRbUFLRTFnYzB1Nnd5bTUzYUNDSWNoanVfTzR5aEx6QURxelp0S3dIa3FjRmNHMFhuZnJsdVNXX3lqYkF0Z1hldHUzOXZ2RDN0VEZ3ajhDTmpaSWpNQW5HT09hZXJzUHJJbXNUYlNwR3JDbHpaZXVxUWE4VEYyX2tyNG05cFc4ck0tbVZrWjhqM1FLZXg3YXBjUGxZYjExLWJJMFM1TDZQNTBuWWhR?oc=5)
 

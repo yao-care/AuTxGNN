@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cytarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cytarabine?">
-<strong>Cytarabine</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Cytarabine</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [Two Leukemia Cell Lines Share Proteome Changes Under Ferroptotic Stress](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGFZODJZekt1U0dRb1R2dGR5MmhCYi1QZmZPSW9DeF9zeXBGZ3Ezb1JiMVV1SFdZUGVDNHdNbi1WMjg1MHpjeG5KUUwzbUlFbmp1SjV2aU85dmlHenc0ekstTG1EdVF6R1JrWGp5UmhZZng5U2ZfLTU3dU9XNnNpal9USXp5UlBPRDRYdm9fRWo2SHBCMmI4R2hKclA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGFZODJZekt1U0dRb1R2dGR5MmhCYi1QZmZPSW9DeF9zeXBGZ3Ezb1JiMVV1SFdZUGVDNHdNbi1WMjg1MHpjeG5KUUwzbUlFbmp1SjV2aU85dmlHenc0ekstTG1EdVF6R1JrWGp5UmhZZng5U2ZfLTU3dU9XNnNpal9USXp5UlBPRDRYdm9fRWo2SHBCMmI4R2hKclA?oc=5)
+
+---
+
+### [‘We are asking for prayers’: Calcutta fire chief diagnosed with leukemia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjdfa2JsUjJHNS1nRHh1a2o0NUhrOF9OaWExUThieVJmWGtoZ25MSERIRmFnY1FmblZ3QXllTVUxOVlOUmhtNWprVXBMUi1xMG56RDFfdjd1WVEwWm5uYzVraFZBaU9QM1dWalNyVTl1UXdGX0lRTFVWajRvXzVSYzczTkJHUUlGam9uTGNRMVJzckctdW91SlBkbDB3UHY4d3hibEUtdEpnZE9XQmVNcjlLRnRvQ3RRWTU3TnJfRDd5T29DcEJoUG5FbVYtWGdCVm5hcHpoMUlkN0UyQTZETHNCYzd1bzRmcFhSZA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [WFMJ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjdfa2JsUjJHNS1nRHh1a2o0NUhrOF9OaWExUThieVJmWGtoZ25MSERIRmFnY1FmblZ3QXllTVUxOVlOUmhtNWprVXBMUi1xMG56RDFfdjd1WVEwWm5uYzVraFZBaU9QM1dWalNyVTl1UXdGX0lRTFVWajRvXzVSYzczTkJHUUlGam9uTGNRMVJzckctdW91SlBkbDB3UHY4d3hibEUtdEpnZE9XQmVNcjlLRnRvQ3RRWTU3TnJfRDd5T29DcEJoUG5FbVYtWGdCVm5hcHpoMUlkN0UyQTZETHNCYzd1bzRmcFhSZA?oc=5)
+
+---
+
+### [Parents of girl with leukaemia warn common symptoms made doctors think it was virus - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEVNWEswTVdjWFYxZTF3U2dzX24xdjdkcW0yY3RjejlfUzJBSjJVbjFsZDJYVks2cHVmSGx5bndqUFM4eFdaN2diWDJtSGQ5ZUdKS3M4ek15YUYydk9QOFotZWVGZjJLbTRKOWM1ZnhKR1F3ano2TEhsNXpLZndNRTVFNzVramdz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEVNWEswTVdjWFYxZTF3U2dzX24xdjdkcW0yY3RjejlfUzJBSjJVbjFsZDJYVks2cHVmSGx5bndqUFM4eFdaN2diWDJtSGQ5ZUdKS3M4ek15YUYydk9QOFotZWVGZjJLbTRKOWM1ZnhKR1F3ano2TEhsNXpLZndNRTVFNzVramdz?oc=5)
+
+---
+
+### [Review Maps Long Noncoding RNA Evidence in Childhood Leukemia](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJkZUxsc3BUUTV5djJ2OG94THk3QTlxcnZsZDFfd2pCZFQwWGlZLThnUlNINXh4YW9qeVRXSzlzbjdFNnJRVnI0V1ZSSlNIOHU5cFJHcXRmYWs4NVpiM0VmaDFyTGFlOTN1R0tKNFp6SWwwdURRRGt4bkI2a0VkXzZza1gtTFRFY1RCTTA3VQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJkZUxsc3BUUTV5djJ2OG94THk3QTlxcnZsZDFfd2pCZFQwWGlZLThnUlNINXh4YW9qeVRXSzlzbjdFNnJRVnI0V1ZSSlNIOHU5cFJHcXRmYWs4NVpiM0VmaDFyTGFlOTN1R0tKNFp6SWwwdURRRGt4bkI2a0VkXzZza1gtTFRFY1RCTTA3VQ?oc=5)
+
+---
 
 ### [Vietnamese fashion designer, 25, reveals two-year battle with leukemia - VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
 
@@ -53,6 +103,16 @@ Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBV
 
 ---
 
+### [Clinicians and basic scientists join forces at the Josep Carreras Institute to rethink how leukemia is treated](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rNDE3aC1iRHBEZ3dwR3FRb2lUemVwc05ZQ1czTU4zR0M3dEhiNzgySnNoZl9rUGJkckxkQUpsdmowU1AwQ0xnNEhOeFVzaTliVWl5cWJyaW55?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rNDE3aC1iRHBEZ3dwR3FRb2lUemVwc05ZQ1czTU4zR0M3dEhiNzgySnNoZl9rUGJkckxkQUpsdmowU1AwQ0xnNEhOeFVzaTliVWl5cWJyaW55?oc=5)
+
+---
+
 ### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">blood cancer</span>
@@ -60,6 +120,16 @@ Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBV
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
+### [Thalia Therapeutics hails transformational year as leukaemia drug reaches the clinic - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMU5IWTdtZzhuZTdpMTNXQVd3UlhZN2VUaVFGd2JmMUlkY0ZUbUZLYTRGcVRENV8zSjRUNU9OX041NkU4VjJCaHNIMkpPd1lta3ZJY2QwVjBnRnlvRklWR0ZjV0w0bVVxenZOOEFmWV9zNHVOTTNCVmgwaVRZWkExa3JYYWY0dmw4V2RydTNsNzJfbUVGaEpHa0JjUUk1NXBkRnN3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMU5IWTdtZzhuZTdpMTNXQVd3UlhZN2VUaVFGd2JmMUlkY0ZUbUZLYTRGcVRENV8zSjRUNU9OX041NkU4VjJCaHNIMkpPd1lta3ZJY2QwVjBnRnlvRklWR0ZjV0w0bVVxenZOOEFmWV9zNHVOTTNCVmgwaVRZWkExa3JYYWY0dmw4V2RydTNsNzJfbUVGaEpHa0JjUUk1NXBkRnN3?oc=5)
 
 ---
 
@@ -83,6 +153,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcD
 
 ---
 
+### [Ester in 't Groen - Damen։ Reflecting on Challenges and Advances in Acute Myeloid Leukemia Beyond ASH 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXgtaGxUOWZvSjUxU3FxZFdLaGZnUEpHNTZQVVgtY21RcVA5d01sdW5EeHktaTdvUGxpVTVEc1ExcjhpRVJIcDZZN2h5akpVTzlDY1dmdU43OWFZQ1FmLWxsaGtvSnptUHVkME9NVmk0UWg1eHF2MVEwWWVSX1c0emNSUEdzVjZxb3c?oc=5)
+
+---
+
 ### [Abnormalities during blood cancer chemotherapy that need to be immediately reported to the doctor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
 
 2026-12-19 <span class="news-indication-tag">blood cancer</span>
@@ -90,6 +170,36 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcD
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW5zYU9SMGlzeUxkUUxTbGpkUER4MHZTWXJ5S01YZ1NldVBwTktxbFpRTEZQRXVlOWxjeGRBRWxTMXhESDl6ei1VSVhBMnM3YUZFZ2FWSGVYX1NUWDR2YS1aQ3hQM1FscjRRbDRzNzZyVTkxMUFrMXhJdUxXWWp1aXB5YWtTMFppeWtuZjNycGpkMy11RjR4QkxVN2RyU1h5ZEVYU0Y?oc=5)
+
+---
+
+### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
+
+---
+
+### [What Does the Next Trial Phase for Bexmarilimab Mean for Faron Pharmaceuticals Oy (LSE:FARN) and Blood Cancer Treatment?](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1RjUG5JVDVUTlQydnlkcUR6WmdIY2NXdWFjSTUwbFJtc0t3Zm5BTDFMTWt3WnA1bUt3SjVNNTUzeHBUVGVsRml4M04yOWcxcG9fSXQwRFVxWEhhTzFqVm9nbC1XVDZCNnRmQm4tM1R4WXh6QUdDSTl0Mk1wMzRlNjQ1MmlIa21aaUpyazlsd281SmJmSERtOENMajdXSjl3Q1h6MjRUUGJiOTlKWk1UVFh4NzNERkw0WHlQN3I2SnNwZEkyRDU4bFZ4TndERkE5b1pPZjJDQ2RFSlVXODFxYThzMTNJbUNsUFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [kalkine.co.uk](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1RjUG5JVDVUTlQydnlkcUR6WmdIY2NXdWFjSTUwbFJtc0t3Zm5BTDFMTWt3WnA1bUt3SjVNNTUzeHBUVGVsRml4M04yOWcxcG9fSXQwRFVxWEhhTzFqVm9nbC1XVDZCNnRmQm4tM1R4WXh6QUdDSTl0Mk1wMzRlNjQ1MmlIa21aaUpyazlsd281SmJmSERtOENMajdXSjl3Q1h6MjRUUGJiOTlKWk1UVFh4NzNERkw0WHlQN3I2SnNwZEkyRDU4bFZ4TndERkE5b1pPZjJDQ2RFSlVXODFxYThzMTNJbUNsUFE?oc=5)
+
+---
+
+### [Mum with leukaemia raising £100,000 for stem cell transplant](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWMyRE5ubDh0eld2WHRUb2EzNWdEOTYxTHdGSUh6RTN0czIwSHVSYklHeC0xOURxaUlSbDlRZTNMZ1ExQlJpTnJJQWY5TF90M0p6RFctZlFsQU0?oc=5)
 
 ---
 
@@ -430,66 +540,6 @@ Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVt
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW0tQ2JDMjdUZnVmNjNZdHNqd2QtYmpTcE1ORUw1U3VFV1VpNWVkdURZaEd5RlRwclRiWGdvQkRMR1lJWkJIcU9nMDhEbVNRQm9hcUFzU3JuOHdMbnc0Z1VWOElzeVJNSlZPOHFFeGR0ZG9WWURNeHdtMWR2WmhKNWk1Ny1Yalg1UkEyWUdkMG1udGk5ZU03SElrbWlPN3A1cEg3RzF4QWxMLU5FMGF2MHFFZUVFaXoweUMw?oc=5)
-
----
-
-### [Will Shipley gave $10,000 in 2022 to the hospital that treated his fellow Charlotte native Isabella Santos, who died of neuroblastoma at 7; he's now raising $250,000 more for CHOP - Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
-
----
-
-### [Enlarged lymph nodes turned out to be a symptom of advanced cancer. 2-year-old Leon is fighting stage IV neuroblastoma - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
-
----
-
-### [Carter’s Climb for Neuroblastoma Research - Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
-
----
-
-### [Drug Combination Shows Promise Against Neuroblastoma](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
-
----
-
-### [A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
-
----
-
-### [50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
 
 ---
 

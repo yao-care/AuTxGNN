@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (45)
+
+### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+---
 
 ### [CSF Tau Markers Track Faster Memory Decline in Two Dementia Groups](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
 
@@ -53,6 +63,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPe
 
 ---
 
+### [Luye Pharma rises on US FDA's nod on trial of movement disorder drug](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUNJZXJfd1JaSWxGQ1ZoOTdRVUd0bjFtUzZoVHVuQzZQTXRSU0RTR3NpUHZlS0ZEWTR5eXpnZWdQMF8xbjZnMVhRMlBGZG1zMHdSRE0ya3Nwallnd3FRNW1yeGJyTVpDbk5NWEFNMGtna0lrSE03Vm1IdUxCamJWWl93bzZoN3d4T040azVJZXRzVHFDUlphNTAycXlTVElLcENmbFlBTmdHNWJzY2ZaQUVVWHhIMTNsaTh1Wk1lMk44MU9zUHJuZjU0N0xsNnFSU2t0MQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUNJZXJfd1JaSWxGQ1ZoOTdRVUd0bjFtUzZoVHVuQzZQTXRSU0RTR3NpUHZlS0ZEWTR5eXpnZWdQMF8xbjZnMVhRMlBGZG1zMHdSRE0ya3Nwallnd3FRNW1yeGJyTVpDbk5NWEFNMGtna0lrSE03Vm1IdUxCamJWWl93bzZoN3d4T040azVJZXRzVHFDUlphNTAycXlTVElLcENmbFlBTmdHNWJzY2ZaQUVVWHhIMTNsaTh1Wk1lMk44MU9zUHJuZjU0N0xsNnFSU2t0MQ?oc=5)
+
+---
+
 ### [TMS Research in Functional Movement Disorders Has Shifted Toward Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
 
 2026-12-22 <span class="news-indication-tag">movement disorders</span>
@@ -60,6 +80,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPe
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb09rRHVwT0sxMkZhUlctcVI4ZGJSQ2hJZUJEUHc2UERJXy15MUVOOEFWSjdIcjNNc0dQRWh3cnhUSXF2YnJ3QnhyalFPRlpiNFJKS05sank3OWF5bG92cnJOVE9peHNsYm1NSzBXOU51bTN5bkZIczVQNFR0YmViUHcwTy1iTGlkd2ppYkhUYVZiZkpBV1VyMlJnMUg3V09Q?oc=5)
+
+---
+
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
+
+### [Optimizing Treatment Options with Single-Day Movement Disorder Evaluations at Hackensack University Medical Center - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Hackensack Meridian Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5)
+
+---
+
+### [Advancing the Future of Parkinson's Research and Care Through The Michael J. Fox Foundation's Edmond J. Safra Fellowship in Movement Disorders - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">movement disorders</span>
+
+<span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ252aWV6R3RHeU9KbllTQmxXaFJ2d3VGeVVUaTRUSURpRnFyYks4WFZ6TzdQSWwzekNXRHlRRjYyYWZFZDhQeDgxa1RPTW9jTjVfV2dWT1llV2tYUVFUZGlnLTBmdk5rNDRUX2tZb0ZzYXRHdHZ4M2FMZDI5UC1ITWFLVzNJWXZLWmMyYzU1cmwzZkt2bU9BcUtuMXVib09VWjdLdDJ2U0NUeXpSc1ZndFFoSjZ1eF9kenBRRE1vc1pjTHI0TEo0TXdVQ1JJTXpvY0lmdDFnZzRvMmU0Qm9VV2JVR0ktcjZNbzNEdHJpZklfNzh6Mk4xTHlQLXZ3TFBRdGlITUpQanVZZENsTnJoMU5JWFl5WHU1dVBvTnZUQQ?oc=5)
 
 ---
 

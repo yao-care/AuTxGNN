@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Vildagliptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (38)
 
 ### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
 
@@ -70,6 +70,26 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY3I
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [High-Dose Ozempic Pill Approved for Diabetes - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOExtOFVHaUMyQW1MMUljaDA3Vk1OdjV5cEJmbUlhT1ZSeUxDV0Z0QzhPYl9QS2xueTNYbkNUeXpBU1poSnlkcXpzc3Vad3FlTm1OZ1FPT0lYeUI3TjJIZ3ZpRlk4aHJpZ0YxOUg5aVY5THFlMDNHQmw2YUN0Y1IwX2VYdGt6eDBnOGJ3TkhPa0V0dnVGS2NMTGctMC1kRk05WTBaWlg2RWd6X0RO?oc=5)
+
+---
+
+### [GLP-1 and SGLT-2 Diabetes Drugs Linked to Lower…](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTHFtV2huZ3Z2VmFZWHpFS2loNEM0TUppRGlvbkdLekhRZHVGdkJ6aWRGQXZfeGVHQzQySmRlbmV3V1hISGMzQ0ZYRHVTNlJRaWU5VU9jcjZSWHozdTJ3Rm5JWldjZ0J3alNhQjIxWS1tYzhGNXg3blhmZnlZd2VINl9GSnFSWHhORkVhYjVfNUR5aUZMVHhKRDJ0RG9lN1N5bnlzNlhqTUJQSjRuaEVmdjIxa0VrUUtRY0YtUkNWVXhyaFl3ZFdna3RqQUpHbmtNcU00MnBzaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTHFtV2huZ3Z2VmFZWHpFS2loNEM0TUppRGlvbkdLekhRZHVGdkJ6aWRGQXZfeGVHQzQySmRlbmV3V1hISGMzQ0ZYRHVTNlJRaWU5VU9jcjZSWHozdTJ3Rm5JWldjZ0J3alNhQjIxWS1tYzhGNXg3blhmZnlZd2VINl9GSnFSWHhORkVhYjVfNUR5aUZMVHhKRDJ0RG9lN1N5bnlzNlhqTUJQSjRuaEVmdjIxa0VrUUtRY0YtUkNWVXhyaFl3ZFdna3RqQUpHbmtNcU00MnBzaTA?oc=5)
 
 ---
 
@@ -110,6 +130,16 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
+
+---
+
+### [FDA approves Foundayo, new pill for treatment of type 2 diabetes](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [voz.us](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVhyT0p1dUlsb2ZtSGRiTlFIOXg4eVlyX1c3enRzeFVPTWVHdW5JNU1OOFJlTU1haU1wNTJMcG9QdTdaRk1rSmNrMkJSaHQySG1pNU9oYzZVaHJhaTVQN21YZlkwSGFCclJQUjZLX2pWN0tmZTRuUmhGMGs4VnRIdURqY19vVTIybnZrYWo0bF9LUy1EZ185d01QSTBwY0hwLWVjOG1sX0hubWxJbEw3UkJibVV3cGxOR0E?oc=5)
 
 ---
 

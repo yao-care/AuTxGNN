@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 18 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 19 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>19 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
@@ -53,6 +53,14 @@ Source: [머니투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TS
 2026-12-23
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEQwVW94WlNWSE5TLUs1S0NNYUFoOHJudmdNLTB0cmEzYVhqVW5WRWM5Z2pNeEtzMGVGZGFBWTlLRXZlNHRZVkl3bFN5V2VOdk9DaWtEamxFeDhSUnRiemNIVlFoRzZSNnE0T1lNUldCZ08tZ1JVTUNVZTJfUklzcmRKZUtrOXY3cVE?oc=5)
+
+---
+
+### [Patient with mouth ulcer pain en route to hospital, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFJXTjZ5cVk5a3RlMGRnbjZ2VGwtY0stTzIxc2NUY01kRWxDSDlmazRUM3VuQXJkZUlnemxPa2dZakFJeDdWMDNkQWlNOU1jMTI0X29fMkZCX3JvSGo5bDI0a3U5QjFaX0cyMXEtZnNYVVh6WURXN1A5cnJkRnowNGVGS0JEZWdsdndLVHVUV0pST0VCdmh5N0VtRlBMZ3lGN3FNaURDTEJUSHVReG5kaDNvcDZkNkVrYzFucDZNOHA?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFJXTjZ5cVk5a3RlMGRnbjZ2VGwtY0stTzIxc2NUY01kRWxDSDlmazRUM3VuQXJkZUlnemxPa2dZakFJeDdWMDNkQWlNOU1jMTI0X29fMkZCX3JvSGo5bDI0a3U5QjFaX0cyMXEtZnNYVVh6WURXN1A5cnJkRnowNGVGS0JEZWdsdndLVHVUV0pST0VCdmh5N0VtRlBMZ3lGN3FNaURDTEJUSHVReG5kaDNvcDZkNkVrYzFucDZNOHA?oc=5)
 
 ---
 

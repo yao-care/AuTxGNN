@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Patient with mouth ulcer pain en route to hospital, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFJXTjZ5cVk5a3RlMGRnbjZ2VGwtY0stTzIxc2NUY01kRWxDSDlmazRUM3VuQXJkZUlnemxPa2dZakFJeDdWMDNkQWlNOU1jMTI0X29fMkZCX3JvSGo5bDI0a3U5QjFaX0cyMXEtZnNYVVh6WURXN1A5cnJkRnowNGVGS0JEZWdsdndLVHVUV0pST0VCdmh5N0VtRlBMZ3lGN3FNaURDTEJUSHVReG5kaDNvcDZkNkVrYzFucDZNOHA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ulcer</span> <span class="news-indication-tag">mouth ulcer</span>
+
+<span class="news-basis">Link: “mouth ulcer” → predicted indication “canker sore” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFJXTjZ5cVk5a3RlMGRnbjZ2VGwtY0stTzIxc2NUY01kRWxDSDlmazRUM3VuQXJkZUlnemxPa2dZakFJeDdWMDNkQWlNOU1jMTI0X29fMkZCX3JvSGo5bDI0a3U5QjFaX0cyMXEtZnNYVVh6WURXN1A5cnJkRnowNGVGS0JEZWdsdndLVHVUV0pST0VCdmh5N0VtRlBMZ3lGN3FNaURDTEJUSHVReG5kaDNvcDZkNkVrYzFucDZNOHA?oc=5)
+
+---
 
 ### [Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "mycosis fungoides (primary cutaneous t-cell lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mycosis fungoides (primary cutaneous t-cell lymphoma). 3 articles, 6 related drugs."
+description: "Health news about mycosis fungoides (primary cutaneous t-cell lymphoma). 4 articles, 6 related drugs."
 permalink: /news/primary-cutaneous-t-cell-lymphoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 ---
 
 # mycosis fungoides (primary cutaneous t-cell lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about mycosis fungoides (primary cutaneous t-cell lymphoma)?">
-<strong>mycosis fungoides (primary cutaneous t-cell lymphoma)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
+<strong>mycosis fungoides (primary cutaneous t-cell lymphoma)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “mycosis fungoides” a
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
 
 ### [Evaluating New Tumors in Advanced Mycosis Fungoides - Targeted Oncology](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXFmMFRXS0U5a1VQMG5hZnF2aldaMVNKTTl1VmZoX3FSY3NEZEdXRUg3X0pVSWdpMFFDRS1kLTJSaHpNX3NtTkozQnp6X3BZM1lGRkRRRE1Qc0VsWGpJTUNWMTQzX29GU1V0eXdLcEp4ZGZIUDRsSEJmOG9kWGZ1N1V2M1JiRlQ1cmJxWA?oc=5)
 
