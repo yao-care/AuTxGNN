@@ -32,6 +32,14 @@ This page brings together the latest health news about “breast cancer” and l
 
 ## Related News (50)
 
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-25
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+---
+
 ### [Kefah Mokbel: ADC Sequencing in Metastatic Breast Cancer and the Challenge of Resistance](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
 
 2026-12-24
@@ -112,11 +120,35 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnBabHNoR
 
 ---
 
+### [GLP-1s and Breast Cancer: What Does the Research Say? - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
+
+2026-12-23
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNGtkLV92LTdaZHUyemF6TFNpN2diUHZLUUpvanB2R1RyLWdBX1A2RVY1Y2Z6c3N5NW5kcGdZdmdKSThhcnFnanBaQ2xXdHRYb3hCOXIwNDR3SnN6M1FKUGlmSm1qdw?oc=5)
+
+---
+
 ### [Stage 4 breast cancer survivor turns personal battle into a mission to advocate for patients](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
 
 2026-12-23
 
 Source: [IOL](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
+
+---
+
+### [T-DXd Across the HER2 Spectrum: Sequencing ADCs in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHl6Z3BOQTB0YnhLb1BpTGpXXzVPd3didmdBdTJlc21VR2g1Z3NzVXdHTDVIVkVBTVFyWmZuT1BsTUtneEpJN3MxZkZ3ckUwZnlqQ1RQR3RuRnBHcXZScWhRbV8tR0ZfY3RUSmtjRHRFUlRrSHBBajNTeEpKc0o2M19WZFZQRllKWWl0RDE1a0owZDljWXBsclBQV2pncHJTLVdiUk82cWtpWld1OEE?oc=5)
+
+2026-12-22
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHl6Z3BOQTB0YnhLb1BpTGpXXzVPd3didmdBdTJlc21VR2g1Z3NzVXdHTDVIVkVBTVFyWmZuT1BsTUtneEpJN3MxZkZ3ckUwZnlqQ1RQR3RuRnBHcXZScWhRbV8tR0ZfY3RUSmtjRHRFUlRrSHBBajNTeEpKc0o2M19WZFZQRllKWWl0RDE1a0owZDljWXBsclBQV2pncHJTLVdiUk82cWtpWld1OEE?oc=5)
+
+---
+
+### [ESR1 -Mutated Advanced Breast Cancer: A Transforming Treatment Landscape](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTZJMkMtWmpNOVR5ZEEydlR1R0JMczRhRkFmd1J5TFhGQzlEYjZfRVlmQWRtYzZtaHBiRmN0akVFTHgxZHEyV2tRbHBVOXRhTUd5T204MHNucC1mYnJKemJ2emdpWnJlWExIZ0FTNl9lYVhtRU9CaG1COE9CS0c1WlA5UnJWQThReGVFaWZSTmRjTldPZllwZlFvVERHQjBrSXJsMURVd0k2R3VLNDdhdHVWWkk1LW9CbXZsVU91OExwQQ?oc=5)
+
+2026-12-22
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTZJMkMtWmpNOVR5ZEEydlR1R0JMczRhRkFmd1J5TFhGQzlEYjZfRVlmQWRtYzZtaHBiRmN0akVFTHgxZHEyV2tRbHBVOXRhTUd5T204MHNucC1mYnJKemJ2emdpWnJlWExIZ0FTNl9lYVhtRU9CaG1COE9CS0c1WlA5UnJWQThReGVFaWZSTmRjTldPZllwZlFvVERHQjBrSXJsMURVd0k2R3VLNDdhdHVWWkk1LW9CbXZsVU91OExwQQ?oc=5)
 
 ---
 
@@ -160,11 +192,27 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMixAFBVV
 
 ---
 
+### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMlpSRW8yWnZMZVozTGZCZ2xSeVI4cHk5czJPa2N4cjk0MUIxZFM4ZXNJdGljVXpiazNNbnA2dHNmWENTUGQzTGNIQmFtcHBud2dJYjhmWWtmVnBUdzRHVjc0REd4Q3ktWEZnbGNn?oc=5)
+
+2026-12-22
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMlpSRW8yWnZMZVozTGZCZ2xSeVI4cHk5czJPa2N4cjk0MUIxZFM4ZXNJdGljVXpiazNNbnA2dHNmWENTUGQzTGNIQmFtcHBud2dJYjhmWWtmVnBUdzRHVjc0REd4Q3ktWEZnbGNn?oc=5)
+
+---
+
 ### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
 
 2026-12-22
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
+
+---
+
+### [Vepdegestrant (Veppanu): What to Expect, Side Effects, and More - Breast Cancer.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5)
+
+2026-12-22
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE84ZnlSM3ZrbEhyU3I5a3doWDl6TU1kQmhMUTFjWUhjbUgzYk9WRVU3U0RJVV9zOVlzVTNaWUN1bTlwdWE3NFJ3RzhleVBoN2UwQmlSeWhJQVhSSU0tWXBGV1ZiMUVCNWtRdkJxQkZBRTlLRFFlbmhlQg?oc=5)
 
 ---
 
@@ -381,54 +429,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdE
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
----
-
-### [Can I Still Have a Baby After Breast Cancer? A San Antonio Expert on Fertility, Treatment and Timing](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z3V0eFlROW4zOVpwUkFkSmY4YmtzNlFETUZqTTY3OVpwR1Q4RTQ4TWhBYWcyUzAwMm40LVNVWW1iZHJzM0dyQnowQjIwVWJwVDBlSEMteU16bTR1dzNaVDBmNFBGMHRZNVJockwwbGpvSlJic09IZWtyRWtQLV84b3poZWV3M3RsSUhjeHV6Tm0tYVNFRnRvR0VxS1FOTlR1dkFrcnQyUG9UUUh1MVBzb2Vkc3ZjUDNRRnZ5dUlrSEdtUVFlV3ZsNVRzLXlmc0E?oc=5)
-
-2026-12-18
-
-Source: [SurvivorNet](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3J4Z3V0eFlROW4zOVpwUkFkSmY4YmtzNlFETUZqTTY3OVpwR1Q4RTQ4TWhBYWcyUzAwMm40LVNVWW1iZHJzM0dyQnowQjIwVWJwVDBlSEMteU16bTR1dzNaVDBmNFBGMHRZNVJockwwbGpvSlJic09IZWtyRWtQLV84b3poZWV3M3RsSUhjeHV6Tm0tYVNFRnRvR0VxS1FOTlR1dkFrcnQyUG9UUUh1MVBzb2Vkc3ZjUDNRRnZ5dUlrSEdtUVFlV3ZsNVRzLXlmc0E?oc=5)
-
----
-
-### [I Have HR-Positive Breast Cancer. How Do I Choose My Treatment?](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcXJqbUxjMFNVUUU1b3p6NjI2R2ZGN1NUN2pqRHVQWTF2ZDlUcDhlcHpFTFVvS3VlTXpiZnBEV0k4LTR3Rkt3cWJOZFBMTXU3TWd4M3JaVGRBVkhlNmJDUklUcWJ3RHBxVXA3R3BuLTEtY3pGMGNpbjlYMk9ZR0ItRTYtak9UZE0yU2RwNU9Ra0plWEdzVW1BVUt2cnlIQVdDNTB3UTR2QkFhN3JGLXhGMEVabGJFX2lnVXVfNFU3YWVQWDFELWxSeEpuUGNRdlE?oc=5)
-
-2026-12-18
-
-Source: [SurvivorNet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcXJqbUxjMFNVUUU1b3p6NjI2R2ZGN1NUN2pqRHVQWTF2ZDlUcDhlcHpFTFVvS3VlTXpiZnBEV0k4LTR3Rkt3cWJOZFBMTXU3TWd4M3JaVGRBVkhlNmJDUklUcWJ3RHBxVXA3R3BuLTEtY3pGMGNpbjlYMk9ZR0ItRTYtak9UZE0yU2RwNU9Ra0plWEdzVW1BVUt2cnlIQVdDNTB3UTR2QkFhN3JGLXhGMEVabGJFX2lnVXVfNFU3YWVQWDFELWxSeEpuUGNRdlE?oc=5)
-
----
-
-### [SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
-2026-12-17
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5)
-
----
-
-### [When HER2-Positive Breast Cancer Stops Behaving Like HER2-Positive Disease: A New Mechanism of Treatment Resistance](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
-2026-12-17
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Hospital Clínic Announces the Launch of IDIBAPS’ CAR-T Trial for HER2-Positive Breast Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
-
-2026-12-17
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2hDRWw1S0h1TnlCeGZza05pWkxwU1FVTHFxOFRjZ0EtUGdGT3BmdGxRRmptVHIxT3ZaRTU1V3ktam1IdkxwNWNUOE1XNmNObklQdVlwZVRaZFFGcEZSczc4eXBnd1RMaDVWbTBQMUxFaVA0?oc=5)
-
----
-
-### [STOP-HER2 Treatment Discontinuation in Exceptional Responders With HER2-Positive Metastatic Breast Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
-
-2026-12-17
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmdsSkR6dGdfOGFJTXRWSTMwcnRya056bUdQY3daNGlZZ2dKbVpuQkZYQWgtSE0wcGFHRXFIWmp6SjlJVGxEMk5SRUltNV9RbzJEOXlRWVhKS25NeHljTFJBdjhCbnJrdTFSV2xHUGhSNHhIRnBpZHZzR2daSWpadk9QWFV2MEZndWt3Y212aHV6NWVMTGV5cHRyMUJsU1VjMjd6ckNnS04zVmhqM2psRUFPR3drOXY3UUJhUlc5YjFMdnJhQm5ya3pSeUFFcVpUWFA1WVpub3N4SEN1UDQwU3VHSHhhVVpkUGVGOFZBMzJWeWJuMndKbg?oc=5)
 
 ---
 

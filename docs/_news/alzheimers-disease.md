@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 27 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 28 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # dementia (Alzheimer's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+2026-12-25
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+---
 
 ### [CSF Tau Markers Track Faster Memory Decline in Two Dementia Groups](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
 

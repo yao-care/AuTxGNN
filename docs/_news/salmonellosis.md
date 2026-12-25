@@ -3,9 +3,9 @@ layout: default
 title: "salmonella (salmonellosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella (salmonellosis). 10 articles, 2 related drugs."
+description: "Health news about salmonella (salmonellosis). 11 articles, 2 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-25
 ---
 
 # salmonella (salmonellosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>salmonella (salmonellosis)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “salmonella” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Raw Flour, E. coli and Salmonella: The Outbreak Record, the Science, and What Bakers and Industry Can Do - Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
+
+2026-12-24
+
+Source: [Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
+
+---
 
 ### [An Unusual Case of Salmonella Sternoclavicular Joint Infection Associated With Concurrent Gastroenteritis in an Immunocompromised Patient](https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjluakg4QUQybS1xS2JVNzJQc1dHTmNTcHpxajVGc09lWlpIdHJlcVJRRDhWRWNEbGQ4RVdVU3hJUmcwUkZSeUNmZmsycklFeU5rbV9MWV9ZcEUza2JnRklWbnZNSUdQYmc4cEJWWGVyNFJsWVRubTZic2FKeTdCcTZqMHRTamhnYmYwUEpuMzBvYjZSUVEyT2NLdFoxWGNoYmc5eDhOOHhjTzlHSXZnN2ZPVndmM0F3bEpJbnFpY3RwenBGV0lpTUtOSnkxSy1FUjJJYXZGbWpBb056M2ZoX0RiMnlRaldFN1lVM0tta2hwZldRQU1nWXlMUldzOHJWbmFJVmlFRThnTktXOVc3T3hiaHRnVk9udGdQeWhxSXg?oc=5)
 

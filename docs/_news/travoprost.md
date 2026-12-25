@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Heart risk in young adults who run: What fitness tells us and why family history, blood pressure and chol - The Times of India](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUnFLaVE1TEd4MFp0d1pWZl9NY0NlU0UyQzlGZUVXcGd1Zk9vYjBNaEJHbzBVcmdwWi1ybm84YjlWSmVxNDVTelltRmdoVTNLLVAzcGlIbDVyN0V6SHFZM3JQV19QcmhFMjdKbGhwUnBsNXNqclA3SUY5NXB5MFA4MzVSdHJndkViMzhXYU9VWGk4NlhnUEVBMTFqOEYtb205eDhWWXk5N0t5VW0yNjh2UHNHQVc2VDFpZDkzZnlhNHAxR0N2Vnl6UHozSjgxVWZNRnk3a2NXWmFUalczSHFJV0tTTjZNVExFZ1pPM2NQM1ZFejBmY1p4dGNYeGFYRE5mWWdnQVJfWHVrQVA4YkJjNEU3R2RnaHR2M2dNOENGUk1pUkFBMVNpQdIBrgJBVV95cUxNc1hYVi1abGxSbFpkN1JGX0hTZWdrNGdjZVdnekVVY3VUOHk1WFE1RFJhMmtBZFBOVlU1TVVJQ00tQl9PUEZ5S3J1N0E5UjFCZnh0TUZMMmZMa2pFMTVNVHdoTkpiUmtaUjhjMHVDc2YwN3h3OTZ1dWQyZXFzcTV0S2doWnltMkVRaG5sbUd6QlVMaWx1alQtRFFXcEh1aTFpMXF5MUh4dFpOVlhXTE5NTlNfUDBIT2NjMkRQcDM1MHdhRC1OODk5Q0ZiZzB5OUpCX3dxZWtXSFJOaFhpamJXUUNZbDI0dEI4cGVCQ2F0OGx5RDd4dkxaZ2xLUkt0V19nbWhwc2hTTzJtbXJLRUxscDZickx2ZG4yN25oTXRNTkpkTmhEMzJZcGczMVAwQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUnFLaVE1TEd4MFp0d1pWZl9NY0NlU0UyQzlGZUVXcGd1Zk9vYjBNaEJHbzBVcmdwWi1ybm84YjlWSmVxNDVTelltRmdoVTNLLVAzcGlIbDVyN0V6SHFZM3JQV19QcmhFMjdKbGhwUnBsNXNqclA3SUY5NXB5MFA4MzVSdHJndkViMzhXYU9VWGk4NlhnUEVBMTFqOEYtb205eDhWWXk5N0t5VW0yNjh2UHNHQVc2VDFpZDkzZnlhNHAxR0N2Vnl6UHozSjgxVWZNRnk3a2NXWmFUalczSHFJV0tTTjZNVExFZ1pPM2NQM1ZFejBmY1p4dGNYeGFYRE5mWWdnQVJfWHVrQVA4YkJjNEU3R2RnaHR2M2dNOENGUk1pUkFBMVNpQdIBrgJBVV95cUxNc1hYVi1abGxSbFpkN1JGX0hTZWdrNGdjZVdnekVVY3VUOHk1WFE1RFJhMmtBZFBOVlU1TVVJQ00tQl9PUEZ5S3J1N0E5UjFCZnh0TUZMMmZMa2pFMTVNVHdoTkpiUmtaUjhjMHVDc2YwN3h3OTZ1dWQyZXFzcTV0S2doWnltMkVRaG5sbUd6QlVMaWx1alQtRFFXcEh1aTFpMXF5MUh4dFpOVlhXTE5NTlNfUDBIT2NjMkRQcDM1MHdhRC1OODk5Q0ZiZzB5OUpCX3dxZWtXSFJOaFhpamJXUUNZbDI0dEI4cGVCQ2F0OGx5RDd4dkxaZ2xLUkt0V19nbWhwc2hTTzJtbXJLRUxscDZickx2ZG4yN25oTXRNTkpkTmhEMzJZcGczMVAwQQ?oc=5)
+
+---
+
 ### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Fayetteville Observer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">vascular disease</span>
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [The Fayetteville Observer](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5)
+
+---
+
+### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+---
+
+### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
----
-
-### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
-
-2026-12-15 <span class="news-drug-tag">Bupropion</span> <span class="news-drug-tag">Topiramate</span> <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
-
----
-
-### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirAFBVV95cUxOODNQSTI1emlJaThnT2E0M2FDaUtjUWl5Uk5LdHM2Y0ZDV3ZzazZJUzA0ZEJ3UFFVR21qaTlYMnFDUW5wcWhfeVBNYzNhUS1ENXZYT2Y4MXRCZkdxSHBISXVpdkczMjRpRFBhS3AzSVFlai1aYVZXeGQtT05wV2o3azY2NUp5QTdYdEt4NV9Eb0R2OC1UQWRPSGhkV1E3aEZPbWNOYjI4YzBrdHAw?oc=5)
-
----
-
-### [Blood Pressure Medication May Miss Hidden Heart Risk](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMibEFVX3lxTE5COE5tOUdkcGVnamFOanNPZkYwbkUxSXhVdEZNRjF6aVJPSEVhMjVYbG1yZVo4cVBSVEFBd05rS1JnS0FpUElaaUU0VDhSWVhRNngxdWVVckg3ZVlLd1NEM3djT2ptYWNzYVBpcw?oc=5)
 
 ---
 

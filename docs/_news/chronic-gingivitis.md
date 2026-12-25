@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (chronic gingivitis). 11 articles, 1 related drugs."
+description: "Health news about gum disease (chronic gingivitis). 12 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # gum disease (chronic gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (chronic gingivitis)?">
-<strong>gum disease (chronic gingivitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>gum disease (chronic gingivitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [gum disease erectile dysfunction reddit: What the Community Actually Says vs. Medical Reality - View 5mcDGT1xH](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
+
+---
 
 ### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Yahoo News Singapore](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYkprM0xkVm5rTDhHMWt1bXEzTUxDUnJ1bUR6U0FPY2gyR29WUEJBcHV4WjRFSENOTVlUNEJ3V1VCUEhnTjVQcG1nQTZQcnlSNkw3QWV4cV8zaHhpdXVHZ1RTZkF2Mk9LTDk1SlZHZEJIZlU3eHpsVUtmQno2OE0?oc=5)
 
