@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 10 articles, 1 related drugs."
+description: "Health news about seizures (epilepsy). 11 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
+
+2026-12-25
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
+
+---
 
 ### [Where Sonrotoclax Fits After BTK Inhibitor Progression](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
 

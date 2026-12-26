@@ -3,9 +3,9 @@ layout: default
 title: "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 2 articles, 3 related drugs."
+description: "Health news about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive). 4 articles, 3 related drugs."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-26
 ---
 
 # chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “chronic myeloid leukem
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+---
+
+### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+2026-12-22
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+---
 
 ### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
 

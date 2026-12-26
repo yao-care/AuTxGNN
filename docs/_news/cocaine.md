@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anaphylactic reaction</span> <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
+
+---
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 

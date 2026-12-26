@@ -283,6 +283,16 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXdFbTVhOW
 
 ---
 
+### [With blood pressure of 200/100 mmHg, the 56-year-old man suffered a critical brain hemorrhage.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0IxNUtjVzNoUTc4ekVmc1hjenhpOWg1Z2FZS2doV21fcFZRWnhFc1p6TGFNclhLdUc3NjJvaXlISFp5eFJwYWtMdlFxX2pHTV9MM05tR0ZETGI3c2JBemQwZHB4cDJ0VTZJQW9rd3ZzMjBadTBSTng3LU8yX3FGSmtZbktoSjNuaHdQRjN5eENPVENDVHZteDFB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0IxNUtjVzNoUTc4ekVmc1hjenhpOWg1Z2FZS2doV21fcFZRWnhFc1p6TGFNclhLdUc3NjJvaXlISFp5eFJwYWtMdlFxX2pHTV9MM05tR0ZETGI3c2JBemQwZHB4cDJ0VTZJQW9rd3ZzMjBadTBSTng3LU8yX3FGSmtZbktoSjNuaHdQRjN5eENPVENDVHZteDFB?oc=5)
+
+---
+
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hypertension</span>
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
-
----
-
-### [Supply warning over 23 common medications as two blood pressure pills discontinued - Chronicle Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYmlSa21mMUowQzVTRVlXRXJ1RkxHZkxjQ1lQdDV4VjlqVkdVQW9HVkc5YXlwM2hkWjN4a3JxMnpHS1F4OHllNzRFdTZNaWMyMnB4N3ZxajhEZy1FdWxuenAwZmNZS0VtWXBUSWRmN3Vva3FLa3FxXzBiQjlfdE1IaTBaVGhFOHZ1RUxF0gGQAUFVX3lxTE52aTVNMjdvU0NvcjlLOFl1OFRQOXdCZExtZjZvREx4Z2ppeHBwbER3VVdwU2FabE1UUUZRRkNOeDlXNVQzSGxYT2JWSDY5YmlWd1ZqMlUyNXBJbl8zb0EyQm11LWFxb2p5ZjVXUExzb2VRYlUzanZNSWJKWFFlWVoxT0VhLTFIanhwWWlRQm5VdQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYmlSa21mMUowQzVTRVlXRXJ1RkxHZkxjQ1lQdDV4VjlqVkdVQW9HVkc5YXlwM2hkWjN4a3JxMnpHS1F4OHllNzRFdTZNaWMyMnB4N3ZxajhEZy1FdWxuenAwZmNZS0VtWXBUSWRmN3Vva3FLa3FxXzBiQjlfdE1IaTBaVGhFOHZ1RUxF0gGQAUFVX3lxTE52aTVNMjdvU0NvcjlLOFl1OFRQOXdCZExtZjZvREx4Z2ppeHBwbER3VVdwU2FabE1UUUZRRkNOeDlXNVQzSGxYT2JWSDY5YmlWd1ZqMlUyNXBJbl8zb0EyQm11LWFxb2p5ZjVXUExzb2VRYlUzanZNSWJKWFFlWVoxT0VhLTFIanhwWWlRQm5VdQ?oc=5)
 
 ---
 

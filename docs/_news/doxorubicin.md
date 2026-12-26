@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Doxorubicin News
@@ -149,6 +149,26 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
+
+### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Nilotinib</span> <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+---
+
+### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi6wFBVV95cU
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJmQlpVMFMwQm9EMkxwRXdmTVBzMVZlaDBwa1libkFNZExUTUw1WnlaMzE5aUxtTlYwbkY0UnhnWHB1bnVhbzFPY2RnbmtZYk5LTWhDU0Vrd3RaeXIwX2dZNkpfdE5fa0tFaHFqb0R0MENiaUN0R1lhY29WUmxKMDNsMW5SMGdrYWVMaExIaWRPbE1WRlZTbVJqUnphYmFPWmY5U1ZPYzJxOU9NdDJ3T3dSY2I4NzQ?oc=5)
-
----
-
-### [Natera’s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0tLVV8xQ2plbW9JNU9MeVo3MjdLLWp2X2ZkSjN0QWd2TkpCaEhDNHhiMFdkQU4xOTV6Zm5PRWUySWZaNkRzc0xkU1VqdUFONkxTZWRCd01saUtJSE84LXE2dnhoVUpldWpEendkYUpNeVlWZUdzdVRCU1ktbHFQUm0ybDV3ZEk4TXpHdDFzSlJBYUZGRUNQS3FVZ1FtVk42eFpLUmY2UWE0VmIyckN0MA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0tLVV8xQ2plbW9JNU9MeVo3MjdLLWp2X2ZkSjN0QWd2TkpCaEhDNHhiMFdkQU4xOTV6Zm5PRWUySWZaNkRzc0xkU1VqdUFONkxTZWRCd01saUtJSE84LXE2dnhoVUpldWpEendkYUpNeVlWZUdzdVRCU1ktbHFQUm0ybDV3ZEk4TXpHdDFzSlJBYUZGRUNQS3FVZ1FtVk42eFpLUmY2UWE0VmIyckN0MA?oc=5)
-
----
-
-### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
 
 ---
 

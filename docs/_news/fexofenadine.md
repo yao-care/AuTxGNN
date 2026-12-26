@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Severe cold weather, people with chronic allergies need to proactively prevent the disease](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
+
+---
 
 ### [Winter Allergies: Causes, Symptoms And Prevention - BW Healthcare World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmhRSnJEbkVuVHFFRXFMRFhVdE5VeWJKZlVfRlppd3R1N3JYeEtSdWROREU1WkhJYVhpNWtPaV8xblFsS1ZTcFJsR2RQWGd2czhUR0dmSW4tZlFjZklmdkQ3QWtYTDRhYVRycl9OcFI2LXRsYldVMG5VVktaTTh3N2pPVXNvMEh4QlJ2SW5CYkt1MURUendXQjhTNDc?oc=5)
 

@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Nattokinase SHRANK PLAQUE in clogged arteries by 36% in TWO human studies. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG54aXdkSnplQkVsaUZiYlBVTV9Va3ktMlhjMTVBcFRTUlBoWWFhV1BJNS1YV04tbm4tV0ZESTdvdlpnbldHR1pHVmtkQTFRd1BneUJKOHF5cDZhTmlCM3JpeFR3SkxTemtfc2ZFWXN4MW5hTGFsVE1JNUNrM0hHTmxNcVNpVEJYQXl1WWdvRnVqMGlKQ0tHbkNGUnM0MzR3UTZnUzBZVHVzTm5VTHM5ZG5oR29zbzNXc196S3hKUkpjOVVjb2lmaEJ2d2tMV2NQMm9OMw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">clogged arteries</span>
+
+<span class="news-basis">Link: “clogged arteries” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG54aXdkSnplQkVsaUZiYlBVTV9Va3ktMlhjMTVBcFRTUlBoWWFhV1BJNS1YV04tbm4tV0ZESTdvdlpnbldHR1pHVmtkQTFRd1BneUJKOHF5cDZhTmlCM3JpeFR3SkxTemtfc2ZFWXN4MW5hTGFsVE1JNUNrM0hHTmxNcVNpVEJYQXl1WWdvRnVqMGlKQ0tHbkNGUnM0MzR3UTZnUzBZVHVzTm5VTHM5ZG5oR29zbzNXc196S3hKUkpjOVVjb2lmaEJ2d2tMV2NQMm9OMw?oc=5)
+
+---
 
 ### [Kim Kwang-kyu Laments Hair Loss on Whatever You Ask, Secretary Jin](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmZmcTZ0dGRCcFROMWlJSFJxRWg5WnJmYU9hdmlHNFVSbGg5S21GWFd3ekN3cV95STQxV2NJV0U3ZXo3QzBjQjI4RU9DLXp5cTdrVVEzZjJNTDRDMTFFbV90MXkyMTkzb3N1cFVYQzFzRTNmY3JFN29Tc3VSTUtWR05MWXNrRGVtTHc0bUFR?oc=5)
 
@@ -147,6 +157,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkZwRFI3bDJyZnVyQkZBQi1jTHNhSGZlOGlyR2lyRUZZbFNfalBaTXhla1lRMTlia2xUUFhRdmNnOHkzbUFySnFZOGM1NTlxVUtkaWpvVll1SDZMS1JkT180UzhVaE1GOEJPelVFaGgyQUpBbWtIZDdnY2o5MTR1Q3ZsdkZPZjI5TW5NY0xlRTdhRkRTWi1YejkwWTBjamF4ZC0wMldnclhRQQ?oc=5)
+
+---
+
+### [Shingles vaccine linked to lower risk of heart disease and stroke, study finds - The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [MassLive.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
-
----
-
-### [A Black man fell in love with a girl and proposed to her. On their engagement day, he tried to kiss her, but she was disgusted by his baldness and the shape of his head. So he decided to go to a hair transplant clinic, and the result was shocking.. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
-
-2026-12-18 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
-
----
-
-### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 
 ---
 

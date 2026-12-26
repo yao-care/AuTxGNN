@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">ischaemic stroke</span>
+
+<span class="news-basis">Link: “ischaemic stroke” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
 
 ### [Kevin Sinfield Knighted for Lifelong Motor Neurone Disease Fundraising](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXctbC1yV0RQZThLcjhVdlJvVW8tLUtCeFpWMFRoWjF2b01uNi1aYlJIM3FjQV9hR0tyY2NjbUdzb2RLcGxiN1NCQUJWQUVCSWNEVHM3c1psNGptZ21BVGdEcVE2cHFLai1OUE40c2MtRWtUOTcwSkg5Z0FtQjl6Sg?oc=5)
 

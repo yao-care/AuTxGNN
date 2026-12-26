@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Methotrexate News
@@ -88,6 +88,26 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEVNWE
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJkZUxsc3BUUTV5djJ2OG94THk3QTlxcnZsZDFfd2pCZFQwWGlZLThnUlNINXh4YW9qeVRXSzlzbjdFNnJRVnI0V1ZSSlNIOHU5cFJHcXRmYWs4NVpiM0VmaDFyTGFlOTN1R0tKNFp6SWwwdURRRGt4bkI2a0VkXzZza1gtTFRFY1RCTTA3VQ?oc=5)
+
+---
+
+### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Nilotinib</span> <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
+
+---
+
+### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUj
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Teen Who Survived Leukemia Undergoes Pediatric Robotic Double Lung Transplant (Exclusive)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGFWSmo3enhEVV9obkN4TlhwWEwwaFM2OERHU0ZvaGZOV1h2QS1rTWhuc0NaRFBwNWcwZHpEaHBUQ05QLUNBM3VVNUFJSFVvbkZGMkxpWXl3MGtZV3BDa0UyS0tlWVVkdHJpV1JsMnNkdDV2ejg4N1lXeFpDUG12MEk0WVdkQ3F2LVFrV3pfTHN2UEs5cTkwZHlBRHEyY0RNd1BTTTFBZUZFZHR4Y2JYY19zRkVraEJTUDdBaVRIbmxPTkUtS1dqWWVSYXU0ZnRvbW9INQ?oc=5)
-
----
-
-### [50-Year-Old's “Menopause Symptoms” Turned Out To Be Aggressive Blood Cancer: Which Signs May Overlap? - Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU05SVFBwYy1UMm5HdXEtLVdKRVJyZkFPT0hGSlctVVYyNFVIbkp5RUZiUGpQS1dVU2ZYdHk4aFJSalpiVVNpazgtcXo5NHpHSWJLSllEaV9Ld3hLWkFMd3lrcFNxWGd0UzRnTkc5TnZYcE9Ra2ludi1RZ0VwUXUyNUwyQnQ5dndmSzJIVk5KRTE1OEJCLW9DdjBRTGF6UkN6TGFEWHd2TmFjWkVwLW5JX25Pdk1oaldZaWl2dFp5aGZGblZGS2U3OWVJc1FIZzRWNVNIblR4TXZiR2ZDVmoyTm1rQjhZd1lxSXNObTJtYw?oc=5)
 
 ---
 

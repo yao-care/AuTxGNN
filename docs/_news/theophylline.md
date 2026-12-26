@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Theophylline with the latest
 
 ## Related News (50)
 
+### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
+
+---
+
+### [GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5)
+
+---
+
+### [88-year-old man with COPD has shortness of breath, Westborough MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzFCRDJLd2pXTnJad2xjSldYM2hNeWhueUZMZEFwWmVlUWNXdkpXVm1LOVJ2NG9USVRNTUtxbG9jSEd5RldacDItWjlJOEJxMEp2S2E5ZHVHSjIyVkcyTDJlS3dKNjZYX2lJQy1FNTJFZUdReXJNS2laUUpyNHR1VzhCU0lQaERrV2NXTXNFZ3d1MGlZaWRRLVhYc0N0VVpfZHo5YThjdklOazEtMERSMjYyaURXd1RpMGdVeDAzQVEzRUk?oc=5)
+
+---
+
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tXy1kRmFWZmIwOFc2bl9WOTkwa2V1djBYTnJ4UmhUQlhCb2ZNVTRLLWxQUGNsMVFCYUVZeWMxemtvMEpvUXlCS2oxaW50bWd5SVJIMTdlRzJDZUoyWHBZX3pB?oc=5)
 
 2026-12-24 <span class="news-indication-tag">blood clots</span>
@@ -507,36 +537,6 @@ Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFB
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
----
-
-### [What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA4NEFtVTM1cVhPamFpTUEtWW9JSzJEMzdqbEprV09QU0RyV2RTbmlDYXdPaXY0d1NmVmU3MW5wSTNuV3hkSGRFSk5qU2J2M1VPYWpIUm51R3FYX3ZsSmFuX0RUM2tpR0g5SVJMSk1ILTRlZ2tJaGhXZlUtNzZEcjhka0EtMzItREtfQl9KRy1BSzZ4OXAydEpaTnZaUWUzdE9lLXM3NWV3Ump0OTBKUlE4aDEwLTN4VjVB?oc=5)
-
----
-
-### [Scientists spent 14 years asking why hibernating bears don't get deadly blood clots. Then the answer showed up in people too - A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
 
 ---
 

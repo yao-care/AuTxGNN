@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <li>multiple endocrine neoplasia</li>
 <li>acne (disease)</li>
 <li>primary cutaneous T-cell lymphoma</li>
-<li>pediatric systemic lupus erythematosus</li>
+<li class="indication-matched">pediatric systemic lupus erythematosus<span class="indication-tag">📰 pediatric systemic lupus erythematosus</span></li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
 <li>primary cutaneous B-cell lymphoma</li>
 <li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
 
 ### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
+
+### [Pediatric Systemic Lupus Erythematosus: Background, Etiology, Pathophysiology - Medscape eMedicine](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pediatric systemic lupus erythematosus</span>
+
+<span class="news-basis">Link: “pediatric systemic lupus erythematosus” → predicted indication “pediatric systemic lupus erythematosus” (L5)</span>
+
+Source: [Medscape eMedicine](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
 
 ---
 

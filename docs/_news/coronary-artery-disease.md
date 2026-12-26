@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart disease (coronary artery disease) News"
+title: "clogged arteries (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
+description: "Health news about clogged arteries (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# heart disease (coronary artery disease) News
+# clogged arteries (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
-<strong>heart disease (coronary artery disease)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about clogged arteries (coronary artery disease)?">
+<strong>clogged arteries (coronary artery disease)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “clogged arteries” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Nattokinase SHRANK PLAQUE in clogged arteries by 36% in TWO human studies. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG54aXdkSnplQkVsaUZiYlBVTV9Va3ktMlhjMTVBcFRTUlBoWWFhV1BJNS1YV04tbm4tV0ZESTdvdlpnbldHR1pHVmtkQTFRd1BneUJKOHF5cDZhTmlCM3JpeFR3SkxTemtfc2ZFWXN4MW5hTGFsVE1JNUNrM0hHTmxNcVNpVEJYQXl1WWdvRnVqMGlKQ0tHbkNGUnM0MzR3UTZnUzBZVHVzTm5VTHM5ZG5oR29zbzNXc196S3hKUkpjOVVjb2lmaEJ2d2tMV2NQMm9OMw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG54aXdkSnplQkVsaUZiYlBVTV9Va3ktMlhjMTVBcFRTUlBoWWFhV1BJNS1YV04tbm4tV0ZESTdvdlpnbldHR1pHVmtkQTFRd1BneUJKOHF5cDZhTmlCM3JpeFR3SkxTemtfc2ZFWXN4MW5hTGFsVE1JNUNrM0hHTmxNcVNpVEJYQXl1WWdvRnVqMGlKQ0tHbkNGUnM0MzR3UTZnUzBZVHVzTm5VTHM5ZG5oR29zbzNXc196S3hKUkpjOVVjb2lmaEJ2d2tMV2NQMm9OMw?oc=5)
+
+---
+
 ### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
 
 2026-12-25
 
 Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
+
+---
+
+### [Shingles vaccine linked to lower risk of heart disease and stroke, study finds - The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
+
+2026-12-24
+
+Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Lb
 2026-12-10
 
 Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
-
----
-
-### [Study: Food colouring linked to high blood pressure, heart disease - TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
-2026-12-10
-
-Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Recognize the Symptoms and Treatment, Modern Technology Helps Treat Heart Disease](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaXplWUxBcUcyeHdBNUk1bDY2d0o2NU0xVldsMkUwT3k1SGI5UG5ndXROQW9oNmF3QkpKcWd5RFluSS1Vdw?oc=5)
-
-2026-12-10
-
-Source: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zdzR5T1pXaXplWUxBcUcyeHdBNUk1bDY2d0o2NU0xVldsMkUwT3k1SGI5UG5ndXROQW9oNmF3QkpKcWd5RFluSS1Vdw?oc=5)
 
 ---
 

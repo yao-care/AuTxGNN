@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aflibercept. 1 predicted indications."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Aflibercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Aflibercept?">
-<strong>Aflibercept</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Aflibercept</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Aflibercept with the latest 
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Recurrent Skin Disorder Preceded Diagnosis of Sigmoid Colon Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5)
+
+---
+
+### [Iron chelation lowered viability in a 3D colon cancer cell model](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
+
+---
 
 ### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’](https://news.google.com/rss/articles/CBMiggFBVV95cUxObEFNdXV5VGV4TFo3TTNfaG1hZDlSMEtYbFY2bXNoSnhjNW1hNnJxYWVkYUNxd3BtZWhybTlDSGNWd0xjUlU0ejJ3MzJzSE5HYmwwaEUwVG5LTFJ5cFRYcV8yeUhXcVVXa2M5UzZBeVRrUEdZTjEwX05xNHNOcmdCM2RR?oc=5)
 

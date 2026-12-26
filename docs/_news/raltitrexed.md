@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
 
 ### [West Virginia Widow Wins Mesothelioma Benefits Appeal](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmxaVTkzc0RjN19WalZqZFRfODFUX3EtU0V4MmYwczg0MUliMUZJdUVwM3l1dUlTUFJ4dFJ4a1JISE40S1lrMWNQZ3NOZkEtQS1RajNEWWZQdmFpeThJTWdvN2RiT0ZxSU03Q18wZ2hYUkI2NFVLaHRNQllDSi1Sb01HLVpLRTBFV3BRdUFEYTJxUXZmX014SFF1OS1VZw?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Ely Standard](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlp1
 <span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
 
 Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y3JMRU5ObTdBc0xDQlU5bUVzM1hTcDlGRDRNVEpzcjJ5dVQyaGRKbXRpSC0wZDY2TllTU1dmRV9LYnRfOGNJXzVHUHI2UDM5V3RNS2JSR3hsVG9hc2dTUVNlSE5zcVVHbW1KTTc4M1pvMkpyQktPQzlldw?oc=5)
+
+---
+
+### [Recurrent Skin Disorder Preceded Diagnosis of Sigmoid Colon Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5)
 
 ---
 
@@ -141,6 +151,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGF
 <span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHA2dmxTS25paXJ0UlBteFdKR2stYldkODhmMTV1bXlwYk42QVAxdmxxMENsaWxYMGFXclFvX1hVdlc4WmwyUjRXSXhtVXAtN0s4b3lQVXNtMk42eDVnSGc0akpFdno0RVk2RnEzSnl3OHp0M01jcGlvQTY3MF9RcS1yZURBeVI4UGZnaWgtNy1xbG82aFVOU3huUlAtY2s?oc=5)
+
+---
+
+### [Iron chelation lowered viability in a 3D colon cancer cell model](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
+
+2026-12-22 <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ20yU29mVWZuTjhDblNadXRHRXBFRlhwbnhQY3BzbUt5RG9hWk82dTF2cFRNdTdjRUxTQW4yd0ZaRlVZYnZKclhLVFN4WHNpckpaNUhVaEdSY2xSZml1TXlNVFF2bnVldERVRWlWM2VZSGFONWszT3I3S0dJRXpWcWJYWUlTcGd5cWdvNUpXUHVVdWs?oc=5)
 
 ---
 
