@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>36 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
 
@@ -133,6 +133,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVZ
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
+
+### [FDA clears ELIOS, Bausch + Lomb's excimer laser for glaucoma - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
 
 ---
 

@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 
 ## Related News (50)
 
+### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+---
+
 ### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
@@ -127,6 +137,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
+
+---
+
+### [Sonny’s Story - Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQ
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
-
----
-
-### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
-
----
-
-### [Small Study Finds Short-Term Responses After All-Site Ewing Sarcoma Radiation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng0RU1kbjhPN0N4enVZNmFfY2tMYl9LdV9wOEZMVmJaQldteHFCRGNNSkxfTHIxa0ZWX28xMC05cWc2Sk8xODZJbTkyaTc1ZUNXbXZBbEdEX1BUaU1mY3lkNGlsUjN6UXlfa0pINXZxYmdTTXBvZlFsTVpreHB2Q2pMS3Y3YVBHV0YwaVR0U04wdXlmc2NYeEJENXczUEgtQzNOcg?oc=5)
 
 ---
 

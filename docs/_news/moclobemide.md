@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 
 ## Related News (50)
 
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+---
+
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+---
+
 ### [Woman with psychosis and anxiety near Mansfield, Mansfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
 
 2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">psychosis</span>
@@ -53,6 +73,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+---
+
+### [Best Music of 2026, Part 2: Madonna, Neurosis, Noah Kahan, Brian Bromberg - Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
 
 ---
 
@@ -86,6 +116,16 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0tw
 
 ---
 
+### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+---
+
 ### [Pain and Anxiety Predict Expectations in an Endometriosis Cohort](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">anxiety</span>
@@ -93,6 +133,16 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0tw
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
+
+---
+
+### [Neurosis Are Already Planning Their Next Album After 2026 Comeback - The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
 
 ---
 
@@ -296,16 +346,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQc
 
 ---
 
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
----
-
 ### [A Newly Mapped Brain Region Could Explain Why Anxiety Makes Pain Worse](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGRMbUhrLTdKY2doaFp1T2dCdkxtbnl5TUhDRWVqcVJNNzNEcU9sajZwMWdqckw5MThzaExEd2Y0MlpNbkxTZnBWSlg0NTBKQl9aT3N3MThhQ0RZRHlSZnA5TFlHbmJNRHNLWmJwRmVFN2tsWHo2TUNWT0M3Z3BveWxDQzF3dTFtU0E4MS1Da3M0WHltdUlvdUUwVzQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">anxiety</span>
@@ -493,46 +533,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMG
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [KFXL](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdk9XSzFlRzhSSzZrX1FpaTVMYndvZHoyV0xlUHdDcUJ4eHFCWEU5ZjgxWUFFcDZTVUlfYm5WcUZFcmNfTG5Cc0xwZHVhRzA2UDIzN3dvb0E1R04zRWRVMGJZcE5BQkhQcHlHT0QzWGd3WHNqTkNJcFNlR2FZZHBQeWNERnduOENPbkppdFJ2NkpEcjJRU2pSTXNBZDVueURyUXdBZFVXWUxXSW5LNFhaNkJxendNVWc?oc=5)
-
----
-
-### [Vocal, You Beautiful Neurosis Inducing Bastard](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
----
-
-### [Initial UCSF Gender Psychiatry Cohort Reports High Mood, Anxiety, and Self-Harm](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTElwMjNHczFOMjd1aHJodXlIaDJDTnU5TVdSZElDQWs4cW9ZbWV6TkhTUlF0c0pCeWpINS1nUWpodUtPdHNoMm9aRXRfVkZQY3VBYXlNT1VRbHg5ZWNQTG5vNWhZOUo1a1F0VTNZWVZwdFl0enZnYW5hWlp4ZVpSYzJsVERCaEFURmpnM1hpa3c3c1Vlbm16LWpmTURYa3RqdXNfcg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTElwMjNHczFOMjd1aHJodXlIaDJDTnU5TVdSZElDQWs4cW9ZbWV6TkhTUlF0c0pCeWpINS1nUWpodUtPdHNoMm9aRXRfVkZQY3VBYXlNT1VRbHg5ZWNQTG5vNWhZOUo1a1F0VTNZWVZwdFl0enZnYW5hWlp4ZVpSYzJsVERCaEFURmpnM1hpa3c3c1Vlbm16LWpmTURYa3RqdXNfcg?oc=5)
-
----
-
-### [Friendly Recovery Center Publishes New Resource on Anxiety-Related Chest Tightness and Outpatient Care - citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
-
----
-
-### [Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
 
 ---
 

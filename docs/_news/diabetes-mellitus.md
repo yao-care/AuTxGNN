@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 40 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 39 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>40 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -342,14 +342,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cU
 2026-11-27
 
 Source: [Tuniscope](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
-
----
-
-### [Got a frozen shoulder? It could be down to your blood sugar and genes - Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VWlud1o0dDNlVndUekp4SUxFSXRiQlpfX1d2bkVyYUZZRkJPS1pPVVZ0QldLREZoaWNub201WlBIMHJ0bFdMZzhmU1p0dWtqYVg3b2thNkNlWXo0SDFvS1d2YjYyY2ltaVVmcE9ZUEpfcm9obUZQVVh3RQ?oc=5)
-
-2026-11-26
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VWlud1o0dDNlVndUekp4SUxFSXRiQlpfX1d2bkVyYUZZRkJPS1pPVVZ0QldLREZoaWNub201WlBIMHJ0bFdMZzhmU1p0dWtqYVg3b2thNkNlWXo0SDFvS1d2YjYyY2ltaVVmcE9ZUEpfcm9obUZQVVh3RQ?oc=5)
 
 ---
 

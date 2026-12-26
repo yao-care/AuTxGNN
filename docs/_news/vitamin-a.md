@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin A. 10 predicted indications."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Vitamin A News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin A?">
-<strong>Vitamin A</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Vitamin A</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Vitamin A with the latest he
 
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Bangladesh to Give Vitamin A to 22.7 Million Children on Dec. 29 - International Business Times](https://news.google.com/rss/articles/CBMickFVX3lxTE9EOGRyQ19Ib0hWclFfWmMzT2FlMU9rUi1xYVA1Rl9vWTFtNkNDNFQxb0VZNXBRSlUwb0ZwUDhCem5WSGx3WFR3RThsY1NjRkZ5UXVET0ZJQ2ZkRzVCeE45MFFCbHJkYTVmZDIzdHZsNGFmZw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [International Business Times](https://news.google.com/rss/articles/CBMickFVX3lxTE9EOGRyQ19Ib0hWclFfWmMzT2FlMU9rUi1xYVA1Rl9vWTFtNkNDNFQxb0VZNXBRSlUwb0ZwUDhCem5WSGx3WFR3RThsY1NjRkZ5UXVET0ZJQ2ZkRzVCeE45MFFCbHJkYTVmZDIzdHZsNGFmZw?oc=5)
+
+---
+
+### [Vitamin A Plus campaign on Dec 29, targets 2.27cr children - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdGptaWFDaXN6UXA0ejVCekJNUC0yRVBXdU1mWFdMUHliTjZFcDRER2p1QTJta0cwM1NoNmxjeVBta0VSdDhHS0xGSHg0azY1TDZN?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdGptaWFDaXN6UXA0ejVCekJNUC0yRVBXdU1mWFdMUHliTjZFcDRER2p1QTJta0cwM1NoNmxjeVBta0VSdDhHS0xGSHg0azY1TDZN?oc=5)
+
+---
+
+### [Vitamin A Plus campaign to begin on 29 December](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaY09GYXV0bmo5Q2ZuVlR3NFJmLW81NDViWDhYOTZBUFBQYTBWRGNWZ3hCR1ctVUNSVWlJMTNqLTNOSmdYbmJMUnlwTTEyS2xyczB2Vnh3?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [www.daily-sun.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaY09GYXV0bmo5Q2ZuVlR3NFJmLW81NDViWDhYOTZBUFBQYTBWRGNWZ3hCR1ctVUNSVWlJMTNqLTNOSmdYbmJMUnlwTTEyS2xyczB2Vnh3?oc=5)
+
+---
+
+### [Second round of Vitamin A Plus campaign date announced - Daily Observer](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uWDFLU2kxSkk0SFJWcmY0VUhWcWV2ZUkxV3pPeHVIYmRNY0M2MlRQOVExajhacTEyN3JCbG5ESU41UXhLUk1rQTlR?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Daily Observer](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uWDFLU2kxSkk0SFJWcmY0VUhWcWV2ZUkxV3pPeHVIYmRNY0M2MlRQOVExajhacTEyN3JCbG5ESU41UXhLUk1rQTlR?oc=5)
+
+---
 
 ### [Bangladesh to run second Vitamin A Plus round on Dec 30 - The Financial Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3BDVnNvdWdnME9pbTNlOWZpNUs2ZkdfN3dSd0JIV1pmYk1tR29xZjNNYnJYbHlOdThQWEN1ejZuMHQzekxVR1l0d0lDV1FmOTFTSm5jdmc0d1VpUkdXQXQyTG0xN2VOV0hEaG51a3NOdXZnM1VSLU0xbnk3RTZCanEwOUgxVXlhMnc?oc=5)
 

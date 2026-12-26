@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+---
+
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+---
+
+### [Best Music of 2026, Part 2: Madonna, Neurosis, Noah Kahan, Brian Bromberg - Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+---
+
+### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+---
+
+### [Neurosis Are Already Planning Their Next Album After 2026 Comeback - The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+---
 
 ### [Fashion Neurosis (@fashionneurosis)](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlS3ZvYVVCLXBmck51VjMwUk9QY3pzYnZReEl3SWJVX0U5eXptemdtWUZVRHB2MExfZTU1QVpaYV9ObmxVbWNFbk12N25jMDNQdlJISnFLaXUwODVQd25RN2puTzY?oc=5)
 
@@ -48,16 +98,6 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Substack](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlS3ZvYVVCLXBmck51VjMwUk9QY3pzYnZReEl3SWJVX0U5eXptemdtWUZVRHB2MExfZTU1QVpaYV9ObmxVbWNFbk12N25jMDNQdlJISnFLaXUwODVQd25RN2puTzY?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 

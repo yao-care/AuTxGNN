@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -430,16 +430,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cU
 <span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
 
 Source: [Tuniscope](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
-
----
-
-### [Got a frozen shoulder? It could be down to your blood sugar and genes - Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VWlud1o0dDNlVndUekp4SUxFSXRiQlpfX1d2bkVyYUZZRkJPS1pPVVZ0QldLREZoaWNub201WlBIMHJ0bFdMZzhmU1p0dWtqYVg3b2thNkNlWXo0SDFvS1d2YjYyY2ltaVVmcE9ZUEpfcm9obUZQVVh3RQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">blood sugar</span>
-
-<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VWlud1o0dDNlVndUekp4SUxFSXRiQlpfX1d2bkVyYUZZRkJPS1pPVVZ0QldLREZoaWNub201WlBIMHJ0bFdMZzhmU1p0dWtqYVg3b2thNkNlWXo0SDFvS1d2YjYyY2ltaVVmcE9ZUEpfcm9obUZQVVh3RQ?oc=5)
 
 ---
 
