@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nortriptyline. 2 predicted indications."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nortriptyline News
@@ -46,6 +46,26 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5M
 
 ---
 
+### [Woman with psychosis and anxiety near Mansfield, Mansfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+---
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
+
 ### [Brain recordings reveal a double hit behind listening struggles in children with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ADHD</span>
@@ -83,6 +103,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Herzindagi](https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5)
+
+---
+
+### [Adjusted predicted probabilities of depression-anxiety spectrum outcomes across TyG quartiles.](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ Source: [SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JI
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
-
----
-
-### [Gotye Hits Doechii With A $10 Million Lawsuit Over “Anxiety” - Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
-
----
-
-### [Review Finds No Definitive CBT Response Markers for Childhood Anxiety](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05NVmJ4MVJDWE1WZGZLOHlnMzBvMTdGSWVDMWpMWllHalZEa3hVVERzNjNiNFQta3RmLWhSVlluYVViX3JZeGtnc0p4THB2ZU1ENjhDQmFncFM3b3dTZjBMRUl0V0hvV2lRSDk0clNnZFlST2QtUk1Wa085dDBuWG91UTZ0b19hdHdMLXp1NG5UOUFHZ1ZkQS1n?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05NVmJ4MVJDWE1WZGZLOHlnMzBvMTdGSWVDMWpMWllHalZEa3hVVERzNjNiNFQta3RmLWhSVlluYVViX3JZeGtnc0p4THB2ZU1ENjhDQmFncFM3b3dTZjBMRUl0V0hvV2lRSDk0clNnZFlST2QtUk1Wa085dDBuWG91UTZ0b19hdHdMLXp1NG5UOUFHZ1ZkQS1n?oc=5)
-
----
-
-### [School-Age ADHD Reward-Delay Difference Shrinks After Bias Adjustment](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
 
 ---
 

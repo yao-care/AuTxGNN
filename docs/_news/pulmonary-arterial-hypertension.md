@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary arterial hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary arterial hypertension. 1 articles, 2 related drugs."
+description: "Health news about pulmonary arterial hypertension. 3 articles, 2 related drugs."
 permalink: /news/pulmonary-arterial-hypertension/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-26
 ---
 
 # pulmonary arterial hypertension News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary arterial hypertension?">
-<strong>pulmonary arterial hypertension</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>pulmonary arterial hypertension</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pulmonary arterial hyp
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
+
+---
+
+### [Transcriptomic study flags three genes linked to pulmonary arterial hypertension](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
+
+---
 
 ### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
 

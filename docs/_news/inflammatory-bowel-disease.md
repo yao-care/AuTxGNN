@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "inflammatory bowel disease News"
+title: "ulcerative colitis (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inflammatory bowel disease. 2 articles, 3 related drugs."
+description: "Health news about ulcerative colitis (inflammatory bowel disease). 3 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
-# inflammatory bowel disease News
+# ulcerative colitis (inflammatory bowel disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about inflammatory bowel disease?">
-<strong>inflammatory bowel disease</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about ulcerative colitis (inflammatory bowel disease)?">
+<strong>ulcerative colitis (inflammatory bowel disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “inflammatory bowel disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ulcerative colitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “inflammatory bowel dis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Idiopathic myointimal hyperplasia of mesenteric veins mimicking steroid-refractory ulcerative colitis: A case report - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
+
+2026-12-21
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
+
+---
 
 ### [Outlook on the Inflammatory Bowel Disease Treatment Market Reveals Major Growth Opportunities Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
 

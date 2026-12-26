@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Moclobemide News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 
 ## Related News (50)
 
+### [Woman with psychosis and anxiety near Mansfield, Mansfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+---
+
 ### [Home Tonometry Reduces Patient Anxiety and Boosts Ophthalmologist Confidence: Study Sheds Light - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">anxiety</span>
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+---
+
+### [Adjusted predicted probabilities of depression-anxiety spectrum outcomes across TyG quartiles.](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkan
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
-
----
-
-### [Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Balsalazide. 10 predicted indications."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Balsalazide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Balsalazide?">
-<strong>Balsalazide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Balsalazide</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Balsalazide with the latest 
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (31)
 
 ### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdm
 
 ---
 
+### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
 ### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
 
 2026-12-24 <span class="news-indication-tag">gout</span>
@@ -61,6 +71,36 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdm
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+---
+
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
+### [Adults with childhood trauma report higher rates of rheumatoid arthritis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+---
+
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
 
 ---
 
@@ -151,6 +191,16 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Idiopathic myointimal hyperplasia of mesenteric veins mimicking steroid-refractory ulcerative colitis: A case report - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ulcerative colitis</span>
+
+<span class="news-basis">Link: “ulcerative colitis” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
 
 ---
 

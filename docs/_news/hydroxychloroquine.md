@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxychloroquine. 0 predicted indications."
 permalink: /news/hydroxychloroquine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Hydroxychloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Hydroxychloroquine?">
-<strong>Hydroxychloroquine</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Hydroxychloroquine</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Hydroxychloroquine with the 
 <p><a href="{{ '/drugs/hydroxychloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ljRkVUYnd4UjJzUEw2TVcxS01PRXJtWXRSMV9MMzlnQVM1SmtyazZkZ0h4SjQzai1IYjJRU3VWb21kSFdMdFZTNEN5c0lycVB6dFJCaG1KRWhKWlJxVHZ2aE9jYTU0b0ZxZE9LRThLWGVpeDk4ZEFEZkVLUGZ4WFM2STFkVUI3U2tLOTNULTBlQm5KWVZqbHk2b0NKSUNqYVZxdHcwbWoxNjhBWDNINi02aXpHSmdkdXhnTXp1c3ljUW1QNy14N2IyMEE2RGVac2d3WkJQQUxnaHMxRlN4aXRSTmU?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Hydroxychloroquine with the 
 <span class="news-basis">Link: “hydroxychloroquine” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ljRkVUYnd4UjJzUEw2TVcxS01PRXJtWXRSMV9MMzlnQVM1SmtyazZkZ0h4SjQzai1IYjJRU3VWb21kSFdMdFZTNEN5c0lycVB6dFJCaG1KRWhKWlJxVHZ2aE9jYTU0b0ZxZE9LRThLWGVpeDk4ZEFEZkVLUGZ4WFM2STFkVUI3U2tLOTNULTBlQm5KWVZqbHk2b0NKSUNqYVZxdHcwbWoxNjhBWDNINi02aXpHSmdkdXhnTXp1c3ljUW1QNy14N2IyMEE2RGVac2d3WkJQQUxnaHMxRlN4aXRSTmU?oc=5)
+
+---
+
+### [Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Hydroxychloroquine</span>
+
+<span class="news-basis">Link: “hydroxychloroquine” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzNqd0hDS3ZTMkhrR1p2bU1fSi02RnlmaENtVDAwcDgxNk1WUEhaMXIyNFJ5MWlqX0V2QjNpRGExSEFxOWlGLXJXeUdkWEpvSkRhMTVxMnREbGVnNnllTm9yeGkzcTEwRmJXLVpJSnVrQk1HZ01RNk1jUE01ZERCeXdmRGVRZUhwV2s2cUFYZGlnVUNmaUZJOUZMQ3FXLWZmX2d1WHoxcXhwdkxkWV9IcnpmOXQxWmFvXzAzX1pzMWkxYnlUUHphTnZvRHVFNTRLam9FSnU1b0dMZlRoTVJMZ3hCdlZrYjFYZEczYnpfS3huWnlKY1BNdl9HMS1tdw?oc=5)
 
 ---
 

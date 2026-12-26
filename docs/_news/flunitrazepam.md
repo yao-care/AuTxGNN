@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunitrazepam. 8 predicted indications."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flunitrazepam News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Flunitrazepam with the lates
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
-<li class="indication-matched">anxiety<span class="indication-tag">📰 nervousness</span></li>
+<li class="indication-matched">anxiety<span class="indication-tag">📰 anxiety</span></li>
 <li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li>alcohol withdrawal delirium</li>
 <li>agoraphobia</li>
@@ -59,6 +59,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3b
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMWRHdUhvaHZqNXdJYTc5ZGdkOGowTmN0Y1k4MkRIemdvODNTZWo0U3RMaWl1RERFbjVnWUtBUFEwY3lnOTBuX0RSWXNWYl9RUjhQWk5YWVFNaWVFZUpnWDZGRXVHck5RZFJOV1lOaVdSTzBQeGRLWXpJVno5ZEpabVdQOUl6Q04wbTZSS3JLc3ZEcXB2YnMtcGlfSFRKMFdZOVp4eGFKaE1pQjBUSHdvcm9teDVpVUx0Vk1YclZwYy0yMUgyR1ozZ1NwOUFCVTRLOEJiOVhmTFFzUQ?oc=5)
+
+---
+
+### [Woman with psychosis and anxiety near Mansfield, Mansfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
 
 ---
 
@@ -99,6 +109,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+---
+
+### [Adjusted predicted probabilities of depression-anxiety spectrum outcomes across TyG quartiles.](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVG
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">nervousness</span>
-
-<span class="news-basis">Link: “nervousness” → predicted indication “anxiety” (L5), predicted indication “anxiety disorder” (L5)</span>
-
-Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Resorcinol. 6 predicted indications."
 permalink: /news/resorcinol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Resorcinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Resorcinol?">
-<strong>Resorcinol</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
+<strong>Resorcinol</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Resorcinol with the latest h
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Dietary Fat Byproduct Activates Itch Pathway in Psoriasis and Eczema, Study Finds](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
+
+---
 
 ### [Eczema Pathophysiology: Skin Barrier and Type 2 Inflammation Explained - Patient Care Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlfSDg4ZmtNZG9ORGpwTlc4Z3pTdXZRX09SNTkyNEc0eThydlZYZ2RtZU1yVWoyZGkyQ2dYSDJlZzg2NHZZYV92azRGaFNVb003NkVnWVYzWmZ2dHNTSFhOU0JXVnVWMVI1eXlYNWJKekRuVFd5RmRGOGwwaGlreV9ZblY4V2NJSU9kcERUY2hPRXNiU0FJXzlHekxONmlBaDVCOWU0bnNhRl9J?oc=5)
 

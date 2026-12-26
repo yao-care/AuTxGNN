@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (37)
+
+### [Taylor Farms recalls jalapeño products in 26 states over salmonella contamination concerns - Z93 Country](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yck9xZDV1RnRmbkY3aFlONFBPbUxzYWhhMmdjVy1jVEtGcTkzeXVDVkZKa05rYkNaMDBPRzQ2WDRIMUVpbW0xd0VSdWdmeUwyS1NwNElFTXh4SmlEaXpj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Z93 Country](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yck9xZDV1RnRmbkY3aFlONFBPbUxzYWhhMmdjVy1jVEtGcTkzeXVDVkZKa05rYkNaMDBPRzQ2WDRIMUVpbW0xd0VSdWdmeUwyS1NwNElFTXh4SmlEaXpj?oc=5)
+
+---
+
+### [Frozen Raw Cat Food Recalled Over Salmonella](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXVndVZEdHpxdUs5WVRHci03eUZERC1WU0RHcTVmNXd5ZlkwZVlxY3BnT3ZCR0Z6c1pJcmhFd0QwSERiZlQ0U0ZkcmFxVWhjRlNVLVhBUXR4NV8zYU1EZVFNaDZNLXZmSnVDcW1NcGlOampmSkJwWDdfLUhadGd3cjlhenIxNWg3bFh0SkxB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Newser](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXVndVZEdHpxdUs5WVRHci03eUZERC1WU0RHcTVmNXd5ZlkwZVlxY3BnT3ZCR0Z6c1pJcmhFd0QwSERiZlQ0U0ZkcmFxVWhjRlNVLVhBUXR4NV8zYU1EZVFNaDZNLXZmSnVDcW1NcGlOampmSkJwWDdfLUhadGd3cjlhenIxNWg3bFh0SkxB?oc=5)
+
+---
+
+### [RAWR recalls raw cat food in 17 states after FDA finds salmonella](https://news.google.com/rss/articles/CBMiakFVX3lxTE1QRWp0d1NuTXIydGFQQWpSa2ZLaHpqb0dLTEJaZUZ1aGdMbTJvQXJvd0VKbkN1d0VxM09GcmFRdEY1bXV3WmR3V2x6QkJ1NHFKaUU4eURiVEpNUFhpRDFQcTc0MW9WY3NQdWc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Inquisitr](https://news.google.com/rss/articles/CBMiakFVX3lxTE1QRWp0d1NuTXIydGFQQWpSa2ZLaHpqb0dLTEJaZUZ1aGdMbTJvQXJvd0VKbkN1d0VxM09GcmFRdEY1bXV3WmR3V2x6QkJ1NHFKaUU4eURiVEpNUFhpRDFQcTc0MW9WY3NQdWc?oc=5)
+
+---
+
+### [Popular frozen raw cat food recalled in 17 states and DC over salmonella risk - New York Post](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUnBnN3J5TTlpdjRNVXdoQlhjYVVsazBRbTEzNm9uQ2JiV0tYd1lNMUxfd21Pbk1VNEhZVGFzS183Zm1weGtldEpsY1pnUjdtcGZyTXI1TXJJVWNwTWF4U0pmT0t5U3RoVmxKc09GRGtBVEJXdG84VzJMXzR2V3hjN0kwS3l6TEk5ZHdCb1ZKaUZzclFSTnpSRVpNUG11Y19oS0JUVklhTHdjcGs3NlVfT0czcEM3MzVjZmwyQkRoWE5Ja1Z4M2t1TmRfazR3VldncE9HNmdBWTdpN3JWamxPb1NmRFRPdm5hSEMyZjZ2LTd0SHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUnBnN3J5TTlpdjRNVXdoQlhjYVVsazBRbTEzNm9uQ2JiV0tYd1lNMUxfd21Pbk1VNEhZVGFzS183Zm1weGtldEpsY1pnUjdtcGZyTXI1TXJJVWNwTWF4U0pmT0t5U3RoVmxKc09GRGtBVEJXdG84VzJMXzR2V3hjN0kwS3l6TEk5ZHdCb1ZKaUZzclFSTnpSRVpNUG11Y19oS0JUVklhTHdjcGs3NlVfT0czcEM3MzVjZmwyQkRoWE5Ja1Z4M2t1TmRfazR3VldncE9HNmdBWTdpN3JWamxPb1NmRFRPdm5hSEMyZjZ2LTd0SHc?oc=5)
+
+---
+
+### [Recall Check: Freshpet Food for Small Dogs Recalled for Salmonella Concerns - Top Class Actions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVM4WExkaHJaQ3BUT3d3SjhEbEFnZUZBNEoyWHlBak9BNzJjSkJ2bTV0aUJadUtQT2dRLTJnTlU1cjZ6VmgxcmVsUlhHbDZ3UVRyMjhzdE0xdG5WOXduTkRYOFZUVDU3ZjdzcHJfOTQ4aDNoMTY3WnBkNkwxaWhpZWpYMmVDcTEwdXB4Y2V0X19pSEltOEdMaGswdmUtSmhHWmVHOGoxYUxSanR1VGZ3QnVYbS1xSVVNdWg4VmtCaXM4MjEzY3k3VUh3ZGVHNURtQnc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVM4WExkaHJaQ3BUT3d3SjhEbEFnZUZBNEoyWHlBak9BNzJjSkJ2bTV0aUJadUtQT2dRLTJnTlU1cjZ6VmgxcmVsUlhHbDZ3UVRyMjhzdE0xdG5WOXduTkRYOFZUVDU3ZjdzcHJfOTQ4aDNoMTY3WnBkNkwxaWhpZWpYMmVDcTEwdXB4Y2V0X19pSEltOEdMaGswdmUtSmhHWmVHOGoxYUxSanR1VGZ3QnVYbS1xSVVNdWg4VmtCaXM4MjEzY3k3VUh3ZGVHNURtQnc?oc=5)
+
+---
+
+### [Breaking Recall Alert: Frozen Raw Cat Food Recalled Across 17 States Over Salmonella Risk - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV1FxMlNtUmpTMEgxSjJzZmVZQTJYMEdQVko0WTdmang0R3BNOFQ1YlhKekxiY3NuWTBvb3pYTDZJZzhLcEhlLS14c2FVOXFzRnZWb3JSbzkxWVVpa2ZqTWF2d1ZHcGkzR185TmVDX2xRV09vRGVQUlA1cGJIUllIb3U0NkxvaDBSb3I5c0lWN0ZETHE4ZVl1a2laOFVDcDRjTEo2dEw2QlU0ZUhjQmtxWEE4cUFPbUlpM0JxM2hrSlBrT2s5aGJXMmlreEVpQlliNW1oUVhsZEppWjVJelE3d2NzeGo?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV1FxMlNtUmpTMEgxSjJzZmVZQTJYMEdQVko0WTdmang0R3BNOFQ1YlhKekxiY3NuWTBvb3pYTDZJZzhLcEhlLS14c2FVOXFzRnZWb3JSbzkxWVVpa2ZqTWF2d1ZHcGkzR185TmVDX2xRV09vRGVQUlA1cGJIUllIb3U0NkxvaDBSb3I5c0lWN0ZETHE4ZVl1a2laOFVDcDRjTEo2dEw2QlU0ZUhjQmtxWEE4cUFPbUlpM0JxM2hrSlBrT2s5aGJXMmlreEVpQlliNW1oUVhsZEppWjVJelE3d2NzeGo?oc=5)
+
+---
+
+### [Like A Lion Recalls Raw Cat Food in 17 States Over Salmonella Risk](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tVVhGQ25aeEFfNzlSWnhtM2c2WWp6Wk9lNGdBYjRpZF9QaVB0SlRaellhZ2M2Wlg3bVc0c3ZGTWZadXlEc1lnbGZUaVVkZUt2REttOEVUYWxrU2l0WGdmME9wM1ZKU2k3ZlRsczVDZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE8tVVhGQ25aeEFfNzlSWnhtM2c2WWp6Wk9lNGdBYjRpZF9QaVB0SlRaellhZ2M2Wlg3bVc0c3ZGTWZadXlEc1lnbGZUaVVkZUt2REttOEVUYWxrU2l0WGdmME9wM1ZKU2k3ZlRsczVDZw?oc=5)
+
+---
+
+### [Raw Cat Food Recall Hits 17 States Over Salmonella Risk](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DTzFRdGVxbk0yamZWMWhaYlh5V3J2VFFLbWxTQ1FHR214Z1BkbFFYaEFKMG1mS0E3NTFockVFMV9LZVhrZG5mVTYxNlpRaTNXclVZSE4wM0pXSVREbEhodFdVSGthU3Bf?oc=5)
+
+2026-12-25 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Limapagi](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DTzFRdGVxbk0yamZWMWhaYlh5V3J2VFFLbWxTQ1FHR214Z1BkbFFYaEFKMG1mS0E3NTFockVFMV9LZVhrZG5mVTYxNlpRaTNXclVZSE4wM0pXSVREbEhodFdVSGthU3Bf?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tdVZUYjRLV2FLemJwQmVPMEE4ZkNPdkZ3ZjFUbXZiNWdzc0x1YVpsd2d0Ujh6eFZlSk1BU0NYbGxoN1pWYjZNdHpzdkFQNkd1dmdnSHpaQ0pnQndYc0o2UlMzMA?oc=5) · [Peradaban.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwRHpwT3pJeTdVdThraGFvTEZ5a2k5WGN5WXNvNU42TmZ1a2VFc3pIa2tmcWRJNFpBV3Faa2RrRzFUa3cyWnZjSDZUV19GN2s0bVB3cVRfaU04TzNGbnlYZm1ZUWk?oc=5)
+
+---
 
 ### [Raw Flour, E. coli and Salmonella: The Outbreak Record, the Science, and What Bakers and Industry Can Do - Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
 
@@ -51,6 +131,26 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <span class="news-basis">Link: “salmonella” → original (approved) indication</span>
 
 Source: [Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
+
+---
+
+### [Children in Latvia get salmonella after eating raw instant noodles / Article - Latvian Public Service Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Latvian Public Service Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+---
+
+### [Deadly salmonella outbreak ‘most likely’ caused by pre-cut mango - The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnlWSENKVC05Uks3RWtNYVlwT3BLX0Q3WEpuaktYMEhPQ0JyUVFrRXBIRTdrTjdQYWprTzVUX2ktdE5RMjdnMnloN085bHZXd05KbVVxUFM0VndTRm45ZjVfMTV1VTJnNlhLN1JHNXRBN2FsNU1OZ3ktbklaZE12Ty1yQjF5VjJocTF3VTBodkY2Q2hHTG54eUdaNFJ2UEpFMmxDaQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnlWSENKVC05Uks3RWtNYVlwT3BLX0Q3WEpuaktYMEhPQ0JyUVFrRXBIRTdrTjdQYWprTzVUX2ktdE5RMjdnMnloN085bHZXd05KbVVxUFM0VndTRm45ZjVfMTV1VTJnNlhLN1JHNXRBN2FsNU1OZ3ktbklaZE12Ty1yQjF5VjJocTF3VTBodkY2Q2hHTG54eUdaNFJ2UEpFMmxDaQ?oc=5)
 
 ---
 
@@ -101,6 +201,16 @@ Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1e
 <span class="news-basis">Link: “typhoid fever” → original (approved) indication</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+---
+
+### [Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
 
 ---
 
@@ -271,16 +381,6 @@ Source: [The Santa Barbara Independent](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “salmonella” → original (approved) indication</span>
 
 Source: [eFoodAlert](https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5)
-
----
-
-### [Children in Latvia get salmonella after eating raw instant noodles / Article - Latvian Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
-
-Source: [Latvian Public Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
 
 ---
 

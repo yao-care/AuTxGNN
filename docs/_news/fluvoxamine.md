@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Fluvoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### [Woman with psychosis and anxiety near Mansfield, Mansfield OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+---
 
 ### [Home Tonometry Reduces Patient Anxiety and Boosts Ophthalmologist Confidence: Study Sheds Light - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeVl4YlNjTFE1QmdsMjlKOGRIamJDcUhRenpjSWl1MEpNcC1sc1pmZ1BVTU9jdFBPX0ZOalU4S2tBTTkyTU9ISEQyZTRlLUpKczd4aEU5aHJHMFpvQzktdEIwZHpkdnBvY3hLYm85ZzhVMWZkang4cHBrSDdXOEdGUHFoVmxWUXNfajB5eURscVl4dE40elR3WTJPeTh4V3pGcWRiUVFBRWxjSXlUdVlncGJsWGQ2blRLWU1iSEpDX0FDWVpuSWlnNW90RVBxc3ozUjZxOEhhUTZ5QmsyalBMWF930gHnAUFVX3lxTE50NG0tWDFpV2VUQ0stWmN3MGpUUmRoSHktY1UtQzRnRjRFRWRWRTRHMW5YZ3dqbkI1OTRLTlhiV0YxUTJVMTFaVzJSbEdIdm8ydTUzS0ZtTEUzRWdGa0o1N2xVa09wbXRPY1RJRWR2T1F0cTNDU1hpd01FV0E0SU1hbXlValFvekpUVXFxaFZlS1lMajEtYjBucnBPSUpFX3E4dG1fNnJlckh3RWdRMGliM1pEVnpUTm1VeXZ0ZFFvMjZrNHVJdElUNzFqeFdjY3V6ZGc5ZkdjN0NmWU9OdTZ1czVBX19Wbw?oc=5)
+
+---
+
+### [Adjusted predicted probabilities of depression-anxiety spectrum outcomes across TyG quartiles.](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lejdfdkRrbVU0NkJUUlVSeU81bThHZnIzX1A1bVZGUVluaENIUi1DMlF6SlFYek9pZjBuUGZRUURUcWR0SG5BRWJBRGJ6eFhQUEZwUzZXUDE?oc=5)
 
 ---
 

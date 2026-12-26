@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
 
 ### [Many Young M’sians Are at Risk of a Stroke Due to Work Stress & Lack of Sleep, Doctor Warns](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVUlliZVJ4M2pOajdNZngtaG0ySjVVYUx2WE96RHlRX25jQjJfR1VINDZIVlBWMEljVGhLMmxPamJXZGpnMVltelExV1YtU3VkVExjZnF0RVNtbU4xdDl2MVRnY2otSzNpSlhSaC1MZXZhQXQyUnFDQXc5RmhKTFhtT3Y4YW1ENDhHUVJpUkZkYllpajdZZ01MMDYzdk5OVDVabzhLcldjR2lHaHpMa2U4dTA?oc=5)
 
@@ -536,16 +546,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUVQYUZZe
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aWVVOWNiSGVaQzkzdmIxUGpJQnAyc3g2VktvQjJEOW1KUWxYTl9jd1RTVE5XM19Jd29xUS1Ecl8yZ3dYUHppRnVLNkRkNG8?oc=5)
-
----
-
-### ['I had no warning signs... I am so lucky': England hat-trick hero Luther Blissett, 68, on his recovery from a stroke and bleed on the brain, the glory days at Watford under Graham Taylor... and rejecting a move to Man United - Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
-
-2026-12-06 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">bleed on the brain</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
 
 ---
 

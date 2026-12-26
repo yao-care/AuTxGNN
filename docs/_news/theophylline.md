@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Theophylline News
@@ -57,6 +57,16 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Watauga Democrat](https://news.google.com/rss/articles/CBMiigJBVV95cUxNODZpRUNzdndwbFY0aVl3cU8zUDFMeU5mQ2l6dWdlN2J1T0x1dDZHV2E2QlRRcmlERXcxY0NfOFVMV0RFclFfLTIzbVRlNm53Y285dEw3X3JFU2NydEM3R2xtbV93NERTVmdZWjZ3Ry0wNC0zMjNaUXhpVnV6UFhoWUc0ZGFtZ2NfR2tYRTlkRldYMnFSZVllTFc5UW1LMDZFQnNNclVhU1Ixd0pNc1dMRVFGbVNGSjhpY3NZY2NYN1JWVjRsUzZfcGw0eFNrYlBZTEI0a0dNSXJCOG1rdzVZeVhwQzdkNUtHQkVWeE1RU2RVamNKclpkcUFKd3RJUk5tZy1XTjdwODJKdw?oc=5)
+
+---
+
+### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMivgFBVV95cUxONTdTOTA
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [A-Z Animals](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pQW1BZDE0QnZERWhMa1pVdDh5WDE1OHpfVm9jR0V0UkhSWmtJRFhKV0lsY25yVEdiLTZoelZzNHBBSlBhTHNGZl9La3pNLTRDTUhEUWdCcHlHLWNnNnhfdTF3TlJfRGxOR2FyYVYxLXd6Z05lWUJiXw?oc=5)
-
----
-
-### [Vinod Kambli hospitalised in Thane after blood clots detected in his brain - Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Sports Tiger](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaTNBLUhsUGh5d1N6czYzZXVXTXhYM19ITHNra2h6Nll4cmptV1EzLTJ0OFhYWGtvcVdLYWxycW9HR2IxS3AybTBsTnB5WXQyY0JveDR6aGxKM1VnTTBqRlNCN0Y2b2dqQmpndnpSOTNiSnNaQnUxQ0tzM21BUk9YdHNGdEZCb0VrZFVDX3dNVV9VVUluUTdRWklrS3ctQ2J3NGJoTlFDeVVjQ3ZwYU1OVw?oc=5)
 
 ---
 

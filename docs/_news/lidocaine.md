@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Sapphire the Helston hedgehog’s battle with stubborn ringworm](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
+
+---
+
+### [Ringworm is no joke, but this is one of those pet-care moments where the whole household gets involved. Foster life means fast learning and plenty of "wait, what do we do now?" - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
+
+---
 
 ### [Rituximab May Improve Relapse-Free Survival in Children With Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
 

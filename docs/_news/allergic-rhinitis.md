@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 9 articles, 1 related drugs."
+description: "Health news about allergies (allergic rhinitis). 11 articles, 1 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Winter Allergies: Causes, Symptoms And Prevention - BW Healthcare World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmhRSnJEbkVuVHFFRXFMRFhVdE5VeWJKZlVfRlppd3R1N3JYeEtSdWROREU1WkhJYVhpNWtPaV8xblFsS1ZTcFJsR2RQWGd2czhUR0dmSW4tZlFjZklmdkQ3QWtYTDRhYVRycl9OcFI2LXRsYldVMG5VVktaTTh3N2pPVXNvMEh4QlJ2SW5CYkt1MURUendXQjhTNDc?oc=5)
+
+2026-12-23
+
+Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmhRSnJEbkVuVHFFRXFMRFhVdE5VeWJKZlVfRlppd3R1N3JYeEtSdWROREU1WkhJYVhpNWtPaV8xblFsS1ZTcFJsR2RQWGd2czhUR0dmSW4tZlFjZklmdkQ3QWtYTDRhYVRycl9OcFI2LXRsYldVMG5VVktaTTh3N2pPVXNvMEh4QlJ2SW5CYkt1MURUendXQjhTNDc?oc=5)
+
+---
+
+### [Winter-to-extreme-summer transition period can trigger these allergies: Doctor's tips for safety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+2026-12-22
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5)
+
+---
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 
