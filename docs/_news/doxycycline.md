@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [gum disease erectile dysfunction reddit: What the Community Actually Says vs. Medical Reality - View 5mcDGT1xH](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
 
@@ -251,16 +251,6 @@ Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95
 <span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
 
 Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2lxNC00NFZ5T1ZLaE9zdUFBMDVsVFpHMzd3eDl4cUd5RE9VNHFtaGdkN2hHdzlzT09GSWc5dkgwVzZZX1VYd2R3ejNVdVp4OWZLR1VQZmx2dWdUX2g0VE5falZWMTBfNmJ3c3NmcWpTVUxSMUI2R19lWk9UR2p2ZzBRemtxLWxPVXlEUE5NX1RFbnhnTVY5azlHNDgyRHpMRldqN1NWcFNqbHhSaURiZlpxbmNmcWFlSTYzOXlxcWpvUQ?oc=5)
-
----
-
-### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Chagas disease</span>
-
-<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 
 ---
 

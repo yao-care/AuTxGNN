@@ -228,6 +228,16 @@ Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95
 
 ---
 
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
+
 ### [FDA Approves New Class of Obesity Drug - MedPage Today](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVnAwWkNId0tZRVA0RHRRNTJiVDVxY3lwamF6TVdfT1pRYlhWMDVUSUo5a3RUeFlFU3YtWHVZMVRfX1A3N25CM19WWEROYndaM0N0ZnRLSW9BM2x3UEJpaWdtYnlNeWlJ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">obesity</span>
@@ -525,16 +535,6 @@ Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
-
----
-
-### [Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine - NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
 
 ---
 

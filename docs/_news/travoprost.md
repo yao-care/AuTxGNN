@@ -274,6 +274,16 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS
 
 ---
 
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+---
+
 ### [Longitudinal TCBI Measures Track Cardiovascular Risk in Hypertension](https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZ3WkpoSXRqSkV1SXRqWHFfUExYTWYwTTN6eklzNGRoUmxzT3hDWDd3MUwybXc1MVhsUWc3QndHemhkdFB4RlhTZjhVMXEzLWlyMVJIMkJHbld0N1cyd1Vmald0cWstU0JmVkRaQm5LQjJ3VUlmUlQtS09hY1UyNmdxNmpGS3NHbmwzbnhlNzhRdDVaLXFfag?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hypertension</span>
@@ -531,16 +541,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
----
-
-### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

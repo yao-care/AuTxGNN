@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Apomorphine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
+
+---
 
 ### [Researchers Develop Experimental mRNA Therapy for Schizophrenia - Mount Sinai](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTN5TzZhdWlKWjZ2bEs3SzBZejJ0QXFfcW53cFFyRE1VRldhVDZGWFRWWjgydFhIdWc0NGNvWVdDVE5oSFRmZ3BmZnpVcGRVMXZOOU9uMk93aFJ3NE9CUVljeXgtX3FHWHFmeXh5bW92LTJVVV8zaHpzcHIyRDdkUDhreDM1ekhnWVprNjF6MndKZ3NnN3ZyMmY4R21KNHdTcDNkRDJGRkhKcDgySklN?oc=5)
 
@@ -114,6 +124,16 @@ Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQ
 
 ---
 
+### [Experimental treatment linked to 87% drop in Parkinson’s biomarker - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+---
+
 ### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">parkinsonism</span>
@@ -124,6 +144,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNR
 
 ---
 
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Parkinson's</span>
@@ -131,6 +161,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNR
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
+
+### [Parkinson’s treatment tied to slower decline for some in clinical trial - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Psychology Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc1JLSFRySUpuQ0lCYzMzcVlRTkJrNEZTMnVLS3F6cUF5VVFBX2NWY2FmSWxRRlBFdlFQNFBlakoxbGJmQ3BzWmxubmtCRi10aGJ0Vnd5cGV1cENTaEdSTHhSWi1NSk0zVGY3U0ptdmQxOGNMYjlRb3BYMXQxOFFWVFdhTWR2NGs5LUMtSzZWRUF3T1NLbVp4aWtRbk5WZzI1UTZzd3VPOXdBelh0YW5FdW0zQy1HSWpETm5Z?oc=5)
-
----
-
-### [Odor and Facial Emotion Deficits Correlate in Cross-Sectional Schizophrenia Study](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYXRoUUdrNzIxWmdYSndBU25uMmF6QWJWZnZscGhRazhEN0RrY1VPUzJLXzV5Y2E1SHRnSURrTS0zaFJTb3F3a1BQREpNOGJwWkN0RW1VVFFULWVoaUVFU21xTnlfamlVMEYxakNRQzF6dER6aG92X1luV25XRmFXM1huM21XTWtxV3Fsc2w1Sk11OThxQ1FpV1VlSGJabUJKOEtFdTZDQXJEUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYXRoUUdrNzIxWmdYSndBU25uMmF6QWJWZnZscGhRazhEN0RrY1VPUzJLXzV5Y2E1SHRnSURrTS0zaFJTb3F3a1BQREpNOGJwWkN0RW1VVFFULWVoaUVFU21xTnlfamlVMEYxakNRQzF6dER6aG92X1luV25XRmFXM1huM21XTWtxV3Fsc2w1Sk11OThxQ1FpV1VlSGJabUJKOEtFdTZDQXJEUQ?oc=5)
-
----
-
-### [Is Schizophrenia Demonic? What to Do if You're Hearing Voices](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5nNHlDdV9fTllDbXV2MWZhRmdXN1ZOc2lhdWNuX01ZdENxLWJpMmJVbnkzaTRNVnFpNU5sZ3U1bWcxUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5nNHlDdV9fTllDbXV2MWZhRmdXN1ZOc2lhdWNuX01ZdENxLWJpMmJVbnkzaTRNVnFpNU5sZ3U1bWcxUQ?oc=5)
-
----
-
-### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
----
-
-### [LB Pharmaceuticals: The Familiar Mechanism Is The Smarter Bet In Schizophrenia - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUROU0ptZDA0d1liVmdLZjdEMHJ4aXgxZ1JHbVNQODlwcUxrOXhWVW51X3JsSld4TFRXT1FUaVU3dU5mS2NxNW9fTkVvbndoOU1qY3Vld0loVU1KTVdFRjdXbWZudml3VHRIT0pmZEJKV1R6ZUYwdXFscUs4UWxvN3lMRUpldWpheXRUZURKTDRhWDlPeUh1NGFKZTJFcGJ5S0hxQkMxejY0dDhFbUctckZJZVVROXlRZXc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUROU0ptZDA0d1liVmdLZjdEMHJ4aXgxZ1JHbVNQODlwcUxrOXhWVW51X3JsSld4TFRXT1FUaVU3dU5mS2NxNW9fTkVvbndoOU1qY3Vld0loVU1KTVdFRjdXbWZudml3VHRIT0pmZEJKV1R6ZUYwdXFscUs4UWxvN3lMRUpldWpheXRUZURKTDRhWDlPeUh1NGFKZTJFcGJ5S0hxQkMxejY0dDhFbUctckZJZVVROXlRZXc?oc=5)
 
 ---
 

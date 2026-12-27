@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mannitol. 9 predicted indications."
 permalink: /news/mannitol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Mannitol News
@@ -160,6 +160,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxN
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
----
-
-### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
 
 ---
 

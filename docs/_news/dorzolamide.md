@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">insomnia</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
+
 ### [Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">hair loss</span>
@@ -528,16 +538,6 @@ Source: [Unboxholics](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWk4L
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
-
----
-
-### [A Black man fell in love with a girl and proposed to her. On their engagement day, he tried to kiss her, but she was disgusted by his baldness and the shape of his head. So he decided to go to a hair transplant clinic, and the result was shocking.. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
-
-2026-12-18 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqANBVV95cUxOT3I0djFVOGs1ZmhQeGVoMkpSSWNwVUVlbTFoaERyekFNRkRSdVlOQmJ5ZndEOFFwMVE5WkpIUjhYUG1nRENPV3I1SHdod2lnc2w3V3dfYk1Mc0xYczQwenlxc2VWaW9CQWROVnBBM0ZET0ZFVWl0MHVZdXNvRDJlTkV3OXo1NnRQeUhBRXpBYmZtTDdDNHJGckRjbnoxTVQ4dUlrZXlENElVTEZFSjBFeFFEeEExRDRvdmRJbFF6YzZGckw3V0NJUVZ3TjZxYjJjRVlraXZZRGp4UVJCYUhwckZlWkNSSGpOSW5UQXNidUhjc3drQjRvaHNPdF9PajdZbzZmYzNiN0ctRFhMR0wyWmlzbk13aWYzVTViR3JCWUtFWTcxQTVfemd0WC0tZTByME9FS0QwX25sMkJJNDJoSXdVdkJZTE95aEl5OVpPQXBoeHdHVFJVNnplYXJpNml6MW82RWN6cVV0aUh2aC1peGp1MXVxckFYcGZqaTYyTXNkbDdwbDl0ZEpyZlVhRk03aTM5TW5xNHV3RGtEbXhyWkpWZjNVRk9T?oc=5)
 
 ---
 

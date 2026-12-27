@@ -20,12 +20,12 @@
     {
       "url": "/news/abatacept/",
       "title": "Abatacept News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/abemaciclib/": [
@@ -114,12 +114,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "Aflibercept News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/colorectal-cancer/",
       "title": "colon cancer (colorectal cancer) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/alectinib/": [
@@ -228,12 +228,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -307,8 +307,8 @@
     },
     {
       "url": "/news/parkinsons-disease/",
-      "title": "parkinsonism (Parkinson's disease) News",
-      "count": 7
+      "title": "Parkinson's (Parkinson's disease) News",
+      "count": 10
     }
   ],
   "/drugs/aprepitant/": [
@@ -559,7 +559,7 @@
     {
       "url": "/news/balsalazide/",
       "title": "Balsalazide News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/gout/",
@@ -574,7 +574,7 @@
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
@@ -972,7 +972,7 @@
     {
       "url": "/news/calcium/",
       "title": "Calcium News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/camphor/": [
@@ -1148,12 +1148,12 @@
     {
       "url": "/news/chloramphenicol/",
       "title": "Chloramphenicol News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -1325,13 +1325,13 @@
       "count": 50
     },
     {
-      "url": "/news/obesity-disorder/",
-      "title": "obesity (obesity disorder) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/obesity-disorder/",
+      "title": "obesity (obesity disorder) News",
       "count": 50
     },
     {
@@ -1530,12 +1530,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "cerebral aneurysm (brain aneurysm) News",
-      "count": 28
+      "count": 29
     }
   ],
   "/drugs/cytarabine/": [
@@ -1711,7 +1711,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 8
+      "count": 11
     }
   ],
   "/drugs/diclofenac/": [
@@ -1837,7 +1837,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1876,7 +1876,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/chronic-gingivitis/",
@@ -1891,7 +1891,7 @@
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -1934,12 +1934,12 @@
     {
       "url": "/news/edaravone/",
       "title": "Edaravone News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/cerebral-infarction/",
       "title": "ischaemic stroke (cerebral infarction) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1997,17 +1997,17 @@
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/paralysis-agitans-juvenile-of-hunt/",
+      "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
+      "count": 2
     },
     {
       "url": "/news/myelitis/",
       "title": "myelitis News",
       "count": 2
-    },
-    {
-      "url": "/news/paralysis-agitans-juvenile-of-hunt/",
-      "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
     }
   ],
   "/drugs/entecavir/": [
@@ -2596,17 +2596,17 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
-      "count": 11
+      "count": 20
+    },
+    {
+      "url": "/news/kyasanur-forest-disease/",
+      "title": "monkey fever (kyasanur forest disease) News",
+      "count": 13
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 5
-    },
-    {
-      "url": "/news/kyasanur-forest-disease/",
-      "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3514,13 +3514,13 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -3669,12 +3669,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/psoriasis/",
       "title": "skin condition (psoriasis) News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/bronchitis/",
@@ -3696,11 +3696,6 @@
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
-      "count": 50
-    },
-    {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
       "count": 50
@@ -3708,6 +3703,11 @@
     {
       "url": "/news/coronary-artery-disease/",
       "title": "clogged arteries (coronary artery disease) News",
+      "count": 50
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -4276,17 +4276,17 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 11
+      "count": 20
+    },
+    {
+      "url": "/news/kyasanur-forest-disease/",
+      "title": "monkey fever (kyasanur forest disease) News",
+      "count": 13
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 5
-    },
-    {
-      "url": "/news/kyasanur-forest-disease/",
-      "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4559,7 +4559,7 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Raltitrexed News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/pleural-mesothelioma/",
@@ -4569,7 +4569,7 @@
     {
       "url": "/news/colorectal-cancer/",
       "title": "colon cancer (colorectal cancer) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -4581,12 +4581,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -4617,17 +4617,17 @@
     {
       "url": "/news/rasagiline/",
       "title": "Rasagiline News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/paralysis-agitans-juvenile-of-hunt/",
+      "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
+      "count": 2
     },
     {
       "url": "/news/myelitis/",
       "title": "myelitis News",
       "count": 2
-    },
-    {
-      "url": "/news/paralysis-agitans-juvenile-of-hunt/",
-      "title": "juvenile parkinsonism (paralysis agitans, juvenile, of hunt) News",
-      "count": 1
     }
   ],
   "/drugs/reboxetine/": [
@@ -4886,8 +4886,8 @@
     },
     {
       "url": "/news/parkinsons-disease/",
-      "title": "parkinsonism (Parkinson's disease) News",
-      "count": 7
+      "title": "Parkinson's (Parkinson's disease) News",
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -5128,17 +5128,17 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 11
+      "count": 20
+    },
+    {
+      "url": "/news/kyasanur-forest-disease/",
+      "title": "monkey fever (kyasanur forest disease) News",
+      "count": 13
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 5
-    },
-    {
-      "url": "/news/kyasanur-forest-disease/",
-      "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5268,12 +5268,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/brain-stem-infarction/",
@@ -5391,7 +5391,7 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/otitis-externa/",
@@ -5401,7 +5401,7 @@
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -5428,7 +5428,7 @@
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/tofacitinib/": [
@@ -5717,17 +5717,17 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir News",
-      "count": 11
+      "count": 20
+    },
+    {
+      "url": "/news/kyasanur-forest-disease/",
+      "title": "monkey fever (kyasanur forest disease) News",
+      "count": 13
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 5
-    },
-    {
-      "url": "/news/kyasanur-forest-disease/",
-      "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -5819,17 +5819,17 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir News",
-      "count": 11
+      "count": 20
+    },
+    {
+      "url": "/news/kyasanur-forest-disease/",
+      "title": "monkey fever (kyasanur forest disease) News",
+      "count": 13
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "HIV infection (hiv infectious disease) News",
       "count": 5
-    },
-    {
-      "url": "/news/kyasanur-forest-disease/",
-      "title": "monkey fever (kyasanur forest disease) News",
-      "count": 4
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",

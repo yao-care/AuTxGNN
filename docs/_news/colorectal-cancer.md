@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 11 articles, 2 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 12 articles, 2 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+2026-12-25
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+---
 
 ### [Recurrent Skin Disorder Preceded Diagnosis of Sigmoid Colon Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFreEVDZWphekVDQ2hiWkl4TDJpZkJ4S2pvaHlRb00xdEViY0ZJY2d0S1JMeklCbTlpWE1wSVRmNUhkRGFIejZTMEtIWFNrbnUxS1pCTUljTF9ZZlY2Q21uM1djVWpyU3YzN2wwU2UzcFhKSTQtQUhSRlZfNnFQSk93U0EzZHRBTEhycy10amFrOE9YaVE?oc=5)
 

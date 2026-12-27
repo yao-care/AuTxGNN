@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # stroke News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Utilising Direct Oral Anticoagulant (DOAC) Plasma Concentration to Inform the Management of Breakthrough Cardioembolic Ischaemic Stroke](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
+
+---
+
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 2026-12-26
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+---
+
+### [More Young M’sians Are Suffering From Stroke, With Work Stress & Insufficient Sleep Among Risk Factors | WeirdKaya](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T2xYcnk3c1Z1ZWV0MGtUR1JtbjVGMXlUUkpFeGxMZkVPZEMwSFFycE9YYzB1MXZ3bWgzV1BBQ3AtSnotdGlPS2FjT0NvWkZGZjB0WnJtaVBfZ01QbkFaRzc5Z1d5TjNoVHhta1EtTjRtNEctblo3MWRKOS0tM0tGWTFBbzNfMEhwbGZmMnNRUFFvYjZJZllQUVRPaGRIeWtXRmNiQlBCY2FQUWRtZDlyZw?oc=5)
+
+2026-12-26
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T2xYcnk3c1Z1ZWV0MGtUR1JtbjVGMXlUUkpFeGxMZkVPZEMwSFFycE9YYzB1MXZ3bWgzV1BBQ3AtSnotdGlPS2FjT0NvWkZGZjB0WnJtaVBfZ01QbkFaRzc5Z1d5TjNoVHhta1EtTjRtNEctblo3MWRKOS0tM0tGWTFBbzNfMEhwbGZmMnNRUFFvYjZJZllQUVRPaGRIeWtXRmNiQlBCY2FQUWRtZDlyZw?oc=5)
 
 ---
 
@@ -128,6 +144,14 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOblpTU3
 
 ---
 
+### [Stroke Warning Signs: The FAST Test and Why You Should Call 112 at Once - upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRS1OU1daYkdvUENmUTJlM0s4MUExSzI0cS1nb3M3MDVXX3dfMEVuVkFTWTBRT1VrNGl5VEtLeEg3NG43NHAwWXhDUnBBYnprMi1QX2trbTVDNEdPR0dralpfVEM4MjJzcVdkUDl3RVBJT0lQV3dFQ3l1WHozVHE0M3hXeGpSYlA0Tk00X2tXT0UzN20wc0YzUmh0b2Nnenh1T1Z1Z3JB?oc=5)
+
+2026-12-23
+
+Source: [upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRS1OU1daYkdvUENmUTJlM0s4MUExSzI0cS1nb3M3MDVXX3dfMEVuVkFTWTBRT1VrNGl5VEtLeEg3NG43NHAwWXhDUnBBYnprMi1QX2trbTVDNEdPR0dralpfVEM4MjJzcVdkUDl3RVBJT0lQV3dFQ3l1WHozVHE0M3hXeGpSYlA0Tk00X2tXT0UzN20wc0YzUmh0b2Nnenh1T1Z1Z3JB?oc=5)
+
+---
+
 ### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
 
 2026-12-22
@@ -184,6 +208,14 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJVOX
 
 ---
 
+### [Basilar Artery Displacement Associated With Hemorrhage in Selected Stroke Cases](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZllKV2RnWWxkaXJXVXZ2M0ZsU0RkeldlVlA2dGN2bWo3Ymx3ckEwOGxQSzhDc05tcDZ2OXRvVG9LOWFicXd3VzhxdW8yN05ibm9OTFlNOXZMaE9WYTBmN3hoa2NXdXFhNUxPeHR3SS1LcEdPQy1iQWU2bEZ6eXdqQk1lS2ppLW9SRW94aE4wWW1ZV0hNbG0zN1NnbVY0QmxkWHc4cWlMaw?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZllKV2RnWWxkaXJXVXZ2M0ZsU0RkeldlVlA2dGN2bWo3Ymx3ckEwOGxQSzhDc05tcDZ2OXRvVG9LOWFicXd3VzhxdW8yN05ibm9OTFlNOXZMaE9WYTBmN3hoa2NXdXFhNUxPeHR3SS1LcEdPQy1iQWU2bEZ6eXdqQk1lS2ppLW9SRW94aE4wWW1ZV0hNbG0zN1NnbVY0QmxkWHc4cWlMaw?oc=5)
+
+---
+
 ### [Megan Burgess' life changed overnight after she began to feel sick in school. The 14-year-old had been sat in class at Rainhill High on October 13 when she began to feel nauseous.
 
 Teachers called Megan's mum, Emma Burgess, to come and collect her daughter and take her home, telling her the schoolgirl had had a 'funny turn'. But when the 42-year-old arrived at the school she found her daughter's legs were quite wobbly and she had to help her to the car.
@@ -195,6 +227,14 @@ Megan was taken to Whiston Hospital and underwent various tests, with doctors in
 2026-12-22
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
+
+---
+
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 
@@ -395,46 +435,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pJTEpuV0piaGdrZlE5UjBwb0JEUTVBSmhLTTRIMnhqbE9WckY5dFdXbzFPSW5QS1lZOENOcWRmSGdkRkUyMm9RR3BuSWRvb010a2RxN2FzdDZCeGotbWNnVDNqVGJYTjBnaWxtVmJDelN6MjNwVHVSd0ZaMkZkcFlrSnF2am8zcGV0Y1F0RQ?oc=5)
-
----
-
-### [Review Finds Most Proposed Scorpion-Related Stroke Mechanisms Unproven](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5)
-
-2026-12-11
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlpdUFfcUVWZnVtQUJ3LTJMN1ZRTi1URVYtZkQxdGxrRmwzelphdE96aUhfaWtuMV84Vm1Ndk5Va3VhRVY1a0VYZHU4eGJzU1RCVkdvLVlYRHFnSjNvZFRtWW9QSnNEUmV2by04a3J4b1hoaWNiY2t1SkFrT216UWdzcm5DNklPLVJoU1JvNnpUNEhCUjR6VFdBTQ?oc=5)
-
----
-
-### [Man possibly having stroke at Hampton Inn near FM 102 Road, Wharton TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
-
-2026-12-11
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWE3bmowbThBNlJqdXM3bmdudUtfSnJOLTRaSUY3S2JUdl9LU3dXSkFNM0U4YU0wSXdCdEZSWDJGc2tmQzhXMjR6VVQtY2wtb1Ztem5hV2lORzdxMGd6Si1VT2FFQjJfZWRSX1NJT1BCMjZhQy1RdEF5LUxLRnczV2hOWW5kaXFrVHFOeGk0NEkyQWVhMzNMWjZfVFFMSGM5eW1UVGlCZHZjYW84YzVHSExCTmFGY0xXUE54TU1MRlM1Z1hobks1OVo2cw?oc=5)
-
----
-
-### [CervoMed Reports Initial Results from RESTORE Stroke Trial](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFkwTW9XaUZRV0g3MjN3emVKV2hVX1FmZm54b3dMN0wxdkJOSmNVUTJ5cEpMYjZ3VVFYZkROS3JmalU3TzVwM1hvYVVjZFJsMGRrbV9lQmU5WlRyejhtbHpEMUZ1c01kbVdhUDFGQjIwaktOa1lISU9yMzdHNG9TQ1Zrckp5YmJxTzJwcDVPV1luWFJYMDAyV3QxUHNaSnFiZ2xSN2NLR2lJSWNWVXUw?oc=5)
-
-2026-12-11
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFkwTW9XaUZRV0g3MjN3emVKV2hVX1FmZm54b3dMN0wxdkJOSmNVUTJ5cEpMYjZ3VVFYZkROS3JmalU3TzVwM1hvYVVjZFJsMGRrbV9lQmU5WlRyejhtbHpEMUZ1c01kbVdhUDFGQjIwaktOa1lISU9yMzdHNG9TQ1Zrckp5YmJxTzJwcDVPV1luWFJYMDAyV3QxUHNaSnFiZ2xSN2NLR2lJSWNWVXUw?oc=5)
-
----
-
-### [Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
-
-2026-12-11
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
-
----
-
-### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
-2026-12-10
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
 
 ---
 
