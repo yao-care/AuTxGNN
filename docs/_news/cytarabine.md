@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cytarabine News
@@ -63,6 +63,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBT
 
 ---
 
+### [Supercharging leukemia cells could offer a new treatment strategy](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5)
+
+---
+
 ### [Two Leukemia Cell Lines Share Proteome Changes Under Ferroptotic Stress](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGFZODJZekt1U0dRb1R2dGR5MmhCYi1QZmZPSW9DeF9zeXBGZ3Ezb1JiMVV1SFdZUGVDNHdNbi1WMjg1MHpjeG5KUUwzbUlFbmp1SjV2aU85dmlHenc0ekstTG1EdVF6R1JrWGp5UmhZZng5U2ZfLTU3dU9XNnNpal9USXp5UlBPRDRYdm9fRWo2SHBCMmI4R2hKclA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">leukemia</span>
@@ -73,6 +83,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNW
 
 ---
 
+### [Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16U2pXVDc5STZiMGd1TEVWWlRWUEdqdzF1b2Z4WFdSU2xlZTh2ay1vRjV3a2ttd3VUSUVqR2ozcktQOG4wcWJLcElsT0VPS2pNd3VOdXZfeEQ0UHI2a0E0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukaemia</span>
+
+<span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16U2pXVDc5STZiMGd1TEVWWlRWUEdqdzF1b2Z4WFdSU2xlZTh2ay1vRjV3a2ttd3VUSUVqR2ozcktQOG4wcWJLcElsT0VPS2pNd3VOdXZfeEQ0UHI2a0E0?oc=5)
+
+---
+
 ### [‘We are asking for prayers’: Calcutta fire chief diagnosed with leukemia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjdfa2JsUjJHNS1nRHh1a2o0NUhrOF9OaWExUThieVJmWGtoZ25MSERIRmFnY1FmblZ3QXllTVUxOVlOUmhtNWprVXBMUi1xMG56RDFfdjd1WVEwWm5uYzVraFZBaU9QM1dWalNyVTl1UXdGX0lRTFVWajRvXzVSYzczTkJHUUlGam9uTGNRMVJzckctdW91SlBkbDB3UHY4d3hibEUtdEpnZE9XQmVNcjlLRnRvQ3RRWTU3TnJfRDd5T29DcEJoUG5FbVYtWGdCVm5hcHpoMUlkN0UyQTZETHNCYzd1bzRmcFhSZA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">leukemia</span>
@@ -80,6 +100,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNW
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [WFMJ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjdfa2JsUjJHNS1nRHh1a2o0NUhrOF9OaWExUThieVJmWGtoZ25MSERIRmFnY1FmblZ3QXllTVUxOVlOUmhtNWprVXBMUi1xMG56RDFfdjd1WVEwWm5uYzVraFZBaU9QM1dWalNyVTl1UXdGX0lRTFVWajRvXzVSYzczTkJHUUlGam9uTGNRMVJzckctdW91SlBkbDB3UHY4d3hibEUtdEpnZE9XQmVNcjlLRnRvQ3RRWTU3TnJfRDd5T29DcEJoUG5FbVYtWGdCVm5hcHpoMUlkN0UyQTZETHNCYzd1bzRmcFhSZA?oc=5)
+
+---
+
+### [Immunotherapy raised leukemia event-free survival in children to 83%](https://news.google.com/rss/articles/CBMivAFBVV95cUxOclNjaEx2bXd4NVI4djBOY3FER2FDdFZuUElpbFBBcVlnZDAxaWxlYzV5MFcyc3RmUkwtcWN2UVRaS3RDNnJnT1h6akFVQUxXeDBDNVhDeFBnZmpoYlpZYklXRWpJQTVadUlSWEU2N2xYTlhiMkx5ajU0U0FaZVdwdUdwek5FUU1IZEEwY3YxcVBEbERqVjJvbDlOLUtrckw2enl6NXoxMFBZNkNPNlZpaVpqTjM5cWdLbUR4cQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxOclNjaEx2bXd4NVI4djBOY3FER2FDdFZuUElpbFBBcVlnZDAxaWxlYzV5MFcyc3RmUkwtcWN2UVRaS3RDNnJnT1h6akFVQUxXeDBDNVhDeFBnZmpoYlpZYklXRWpJQTVadUlSWEU2N2xYTlhiMkx5ajU0U0FaZVdwdUdwek5FUU1IZEEwY3YxcVBEbERqVjJvbDlOLUtrckw2enl6NXoxMFBZNkNPNlZpaVpqTjM5cWdLbUR4cQ?oc=5)
+
+---
+
+### [Immunotherapy safely replaces toxic chemotherapy for childhood leukemia patients](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHBteEZhV0RMOEcwRlRCNWxBSkdoa1cycjQ0UTd6Ulh0TC1fMUVJc2ljNzhuMGhJcjdWUlgyS0ZjU0hNdDVJV3VMSDRWMkM0RFNwZjlFTnQtNjlXZlNiQjJRM3N0UDFQazVIWXBJc01jS0VNTHN6Tk92bVpDVnVzR0hrekJ5RUxYNHV0eHdURlJwenR1dV9oY0p0blZ5X013QkpiSkZmQzVOd0x5dEU2QzFLM0U4bm42c0d3VjRUQlpJUnJ0eF9F?oc=5)
+
+2026-12-23 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHBteEZhV0RMOEcwRlRCNWxBSkdoa1cycjQ0UTd6Ulh0TC1fMUVJc2ljNzhuMGhJcjdWUlgyS0ZjU0hNdDVJV3VMSDRWMkM0RFNwZjlFTnQtNjlXZlNiQjJRM3N0UDFQazVIWXBJc01jS0VNTHN6Tk92bVpDVnVzR0hrekJ5RUxYNHV0eHdURlJwenR1dV9oY0p0blZ5X013QkpiSkZmQzVOd0x5dEU2QzFLM0U4bm42c0d3VjRUQlpJUnJ0eF9F?oc=5)
 
 ---
 
@@ -100,6 +140,26 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEVNWE
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUJkZUxsc3BUUTV5djJ2OG94THk3QTlxcnZsZDFfd2pCZFQwWGlZLThnUlNINXh4YW9qeVRXSzlzbjdFNnJRVnI0V1ZSSlNIOHU5cFJHcXRmYWs4NVpiM0VmaDFyTGFlOTN1R0tKNFp6SWwwdURRRGt4bkI2a0VkXzZza1gtTFRFY1RCTTA3VQ?oc=5)
+
+---
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+---
+
+### [The ROAR study: Real-world outcomes with revumenib in R/R acute leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV04wQ25fazlFNkQ1MFJ5NWJLNDlsbldBUl9NSmJBZHBXVDQ0Yl92cDUtSmtyMFctWDEtN3c4QnRaTW9oR3ctNHpocXdsMXowNGdLa3dFQlpZcGVkS1ZMZ0RRZk5aTjVWY2ZCalBFMjNxZzVPSGNEaEY1VDQ4TEZ3V3lDWU9UQnQwaU83OFd3MFdtck9WVGkybEdZVEVTM2owUUNKVEE0M296ZlNlMmdr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [aml-hub.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV04wQ25fazlFNkQ1MFJ5NWJLNDlsbldBUl9NSmJBZHBXVDQ0Yl92cDUtSmtyMFctWDEtN3c4QnRaTW9oR3ctNHpocXdsMXowNGdLa3dFQlpZcGVkS1ZMZ0RRZk5aTjVWY2ZCalBFMjNxZzVPSGNEaEY1VDQ4TEZ3V3lDWU9UQnQwaU83OFd3MFdtck9WVGkybEdZVEVTM2owUUNKVEE0M296ZlNlMmdr?oc=5)
 
 ---
 
@@ -143,6 +203,16 @@ Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5G
 
 ---
 
+### [A blood-count model classified leukemia against healthy controls at four hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
+
+---
+
 ### [Clinicians and basic scientists join forces at the Josep Carreras Institute to rethink how leukemia is treated](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rNDE3aC1iRHBEZ3dwR3FRb2lUemVwc05ZQ1czTU4zR0M3dEhiNzgySnNoZl9rUGJkckxkQUpsdmowU1AwQ0xnNEhOeFVzaTliVWl5cWJyaW55?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leukemia</span>
@@ -150,6 +220,16 @@ Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5G
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rNDE3aC1iRHBEZ3dwR3FRb2lUemVwc05ZQ1czTU4zR0M3dEhiNzgySnNoZl9rUGJkckxkQUpsdmowU1AwQ0xnNEhOeFVzaTliVWl5cWJyaW55?oc=5)
+
+---
+
+### [Single-cell RNA sequencing uncovers m6A regulator-defined t-cell subpopulations and YTHDF1-HSP90AB1-MYC therapeutic axis in T-cell acute lymphoblastic leukemia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZR3VQd2FvNWxNYURVd2pvRlFwNXVxZmJMSXdPRkZWZERGaW15VW9yZS1XNUl4ZFpZVFhqcDJ0U0JoeV9EVjdhOWthNFpxbEw0blBUb3U0VS1FdENv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZR3VQd2FvNWxNYURVd2pvRlFwNXVxZmJMSXdPRkZWZERGaW15VW9yZS1XNUl4ZFpZVFhqcDJ0U0JoeV9EVjdhOWthNFpxbEw0blBUb3U0VS1FdENv?oc=5)
 
 ---
 
@@ -460,86 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU
 <span class="news-basis">Link: “leukaemia” → original (approved) indication</span>
 
 Source: [Lancashire Evening Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0RDSlhHRjN2MXgtRW16ZUZtV2RHdTlsOFBXMmxLYm5qV1JMZnJCM0c2dTNuSFlCbXRQRExCTE9fNHNvZDMtZF8yOGFiUGFhOWtmLUg3TFgzRHlVZGVSaExuMXFOTHF2NzY2Ul9DNXdWbHU4ZUpQU29tVW5hUUppbE9NZ1VvOFlpQ2hXZFE2UVRnT0FSclBJcg?oc=5)
-
----
-
-### [Van Andel Team Finds How Rare Leukemia Evades Immune System](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
-
----
-
-### ['I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
-
----
-
-### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
----
-
-### [Cancer Vaccine Extends Survival in Leukemia Patients](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0laRGxwSmRLeURhZW9QOUU4SE1YZFJMMVZLa0dMcDh5YVdZdlhXOHVOSjZQeWxxMEY0ZjdOSlJSVkozSzlCaXFsR0lmdHdEMkIwSWRtMERpRE1kTWdPWEZVWmxmQl9uQl8tckE5X21uV1hVV2JaOUZlWUtuVVFxc0RUMHd0Q2RUSFNr?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0laRGxwSmRLeURhZW9QOUU4SE1YZFJMMVZLa0dMcDh5YVdZdlhXOHVOSjZQeWxxMEY0ZjdOSlJSVkozSzlCaXFsR0lmdHdEMkIwSWRtMERpRE1kTWdPWEZVWmxmQl9uQl8tckE5X21uV1hVV2JaOUZlWUtuVVFxc0RUMHd0Q2RUSFNr?oc=5)
-
----
-
-### [Study targets immune evasion in rare leukemia](https://news.google.com/rss/articles/CBMiakFVX3lxTE55anRCRDBQSmw4WFdERzRNS0w1Wkw5VE1HWXZjVkZJR0J0d3hYdnVpMzhnVUxpS1BBZ2lxcmlJQVVrY0ZQc282cHNiWmVMcUpBWlM3YXRmTGdnWDNvSXZCYlBhUE5nRmdVYXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [MedyaPress](https://news.google.com/rss/articles/CBMiakFVX3lxTE55anRCRDBQSmw4WFdERzRNS0w1Wkw5VE1HWXZjVkZJR0J0d3hYdnVpMzhnVUxpS1BBZ2lxcmlJQVVrY0ZQc282cHNiWmVMcUpBWlM3YXRmTGdnWDNvSXZCYlBhUE5nRmdVYXc?oc=5)
-
----
-
-### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
-
----
-
-### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Experimental mRNA vaccine shrinks neuroblastoma tumors by 70% in preclinical tests](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
 
 ---
 

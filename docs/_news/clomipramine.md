@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Clomipramine News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <li>schizoid personality disorder</li>
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 </ul></li>
 </ul>
@@ -59,6 +59,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5M
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjlVTmNVT21hc0VSbGNuVC1vMjZWSllsblo5R2FYSkRiZlpyOEFlX0M1YVJ2Qnh6Zm9yREZIU1dBZDJLVkFiX3d5TWFDLUc0QnBKeURMYkZjeXFoWnFselM1bEpyMm10cDQ4YVJfZFdGa2VxZ2V0MHJnaTlYMldZTFdFb3o1V2poQ1loV09RblBxX2VPcXBqZDNYbGxtUzJiWG94QW5wcGxYdFFHRUlUcDI4emIyaHRNTEhMREpzVlo?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JI
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
-
----
-
-### [Gotye Hits Doechii With A $10 Million Lawsuit Over “Anxiety” - Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
 
 ---
 

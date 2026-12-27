@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Clonidine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
@@ -231,6 +241,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
+
+---
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Optometry Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFB2Z1g1ZXpjWG5uMTV6bGhXNFBPTVJZNzZnTUhjZHpTeU91Ulp4V2tBWDBNcWxabHZOQ3c3RHlEMUJIa2hkN1N0b0pkN1ZzbEJaVVQxTmhoLXFrNWQ4NlhFV3FIYzlITlZwc202dFpyRU9zb3JFVWNyODdqRC1scjJyS0wwVjREWXFOX2MwSVg?oc=5)
-
----
-
-### [NHS Must Act Earlier on Obesity to Prevent Heart Disease](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [https://politicsuk.com/](https://news.google.com/rss/articles/CBMicEFVX3lxTE90TjNqV1ZCRm54eHFVU3JaY09EUXRna2djdTdBQWljb1loOW1WNGh5NVFOUlllX1hSOU9GcElrQ0pvaktkZDF0OFcyQk80U09yNzNlZC14WjB4Z1Z3WHhNVzNfNFJ1U3lZdVcxQXluTWw?oc=5)
-
----
-
-### [Longitudinal TCBI Measures Track Cardiovascular Risk in Hypertension](https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZ3WkpoSXRqSkV1SXRqWHFfUExYTWYwTTN6eklzNGRoUmxzT3hDWDd3MUwybXc1MVhsUWc3QndHemhkdFB4RlhTZjhVMXEzLWlyMVJIMkJHbld0N1cyd1Vmald0cWstU0JmVkRaQm5LQjJ3VUlmUlQtS09hY1UyNmdxNmpGS3NHbmwzbnhlNzhRdDVaLXFfag?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZ3WkpoSXRqSkV1SXRqWHFfUExYTWYwTTN6eklzNGRoUmxzT3hDWDd3MUwybXc1MVhsUWc3QndHemhkdFB4RlhTZjhVMXEzLWlyMVJIMkJHbld0N1cyd1Vmald0cWstU0JmVkRaQm5LQjJ3VUlmUlQtS09hY1UyNmdxNmpGS3NHbmwzbnhlNzhRdDVaLXFfag?oc=5)
 
 ---
 

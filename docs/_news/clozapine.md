@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Clozapine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
 
 ### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
 
@@ -530,16 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
----
-
-### [TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
-
-2026-12-12 <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
 
 ---
 

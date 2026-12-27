@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Travoprost News
@@ -161,6 +161,16 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
+
+2026-12-23 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
-
----
-
-### [Food colouring additives, both natural and synthetic, associated with higher incidence of hypertension and heart disease - The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaEFsdjBwUTBNX1cwS01tSmJ6WjRoSmh0MEVjUlR2ZzFLT2JnWURHVU9PVkdGcWNRUTFJR0JHS2NvV1JVd3FXdzFTUnlJSGp5S1ZmNXdrdjRFRE5QanFLT1Zib3lQN0hYa0pQelU0LVBDT1lHTE1OdXdudDd4NXZ0UFdSdnduUmJtRV9UNjd3dC0xU3hwTTVpODRxM1c4b19yeGw1RERTVnc2M3NzRFByUURaekR6dnpOcDRsdGlJM29EYlRvdzlLUmtQYU9sRWNSa1BmclNmOGJoRDVCTjdaR3IxcHhzT0E?oc=5)
 
 ---
 

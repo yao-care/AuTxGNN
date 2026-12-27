@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "atopic dermatitis (eczema) News"
+title: "dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 47 articles, 2 related drugs."
+description: "Health news about dermatitis (eczema). 49 articles, 2 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# atopic dermatitis (eczema) News
+# dermatitis (eczema) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
+<strong>dermatitis (eczema)</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “atopic dermatitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dermatitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (47)
+## Related News (49)
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+---
 
 ### [Dietary Fat Byproduct Activates Itch Pathway in Psoriasis and Eczema, Study Finds](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
 
@@ -94,6 +102,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1Fi
 2026-12-23
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFfVmJGNE56Uzg0SEFSY2hKb3NGZW9STXBOUHpzV0podlBOTExFV25YVzZZalVKZkxWRGVBck11UTNfQXhEVkxCaUxJb25VbjB4RjM1cFcyX2tHdDM5MG9CNTBlSC1jS3k4WmZyZDU3aEZ1V09zOTBZdnpDZ0FfZ2N6ZVFaNDNXaHlmaXhlYlJOb01URlE3ZUhKWERzcmExMERzXzBFWDRGVzBybWZOS25QSkJxTWtlWDJQdDBkTm1jLWktY0lsTGVrbHdILTlsV2Fr0gHYAUFVX3lxTE90SWtWVmtqWDR3TGNVb2RJOFFGcGJCLUx5MmFrLW1uZkVMZUtTM05xMngwTlFvN2FjTnZrWTEwVkRhZmc4TEdlc2pXSFdVdE55NHZBNllCMW4yRnplRzdha1R4aXhrbnFNQURhQTdiR3B6QTk1Q0I5TG14NXFleW4xbWxOVWR1UDh6UHVVaGxINjZlWmFlYXVZUDhHbEdVc2d1Q0M0dF8tU2dpdjVLZ3E3QjlzRk9nM3hrclpiYjhURjl2U2F5R1lVZGRLRVJIX0J3bjZrZW5QcA?oc=5)
+
+---
+
+### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+2026-12-23
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
 
 ---
 

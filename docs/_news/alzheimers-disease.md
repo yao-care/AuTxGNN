@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 28 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 31 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # dementia (Alzheimer's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (31)
+
+### [Bruce Willis’ wife calls for US dementia registry](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+2026-12-26
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+---
+
+### [Bruce Willis’s wife urges US to create national dementia registry](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+2026-12-25
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+---
+
+### [Bruce Willis' wife Emma Heming Willis calls for US national dementia registry](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+2026-12-25
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+---
 
 ### [Top 10 Diseases Killing the Most Australians: Dementia Now Causes One in 10 Deaths as Heart Disease Falls - International Business Times Australia](https://news.google.com/rss/articles/CBMihAFBVV95cUxNblJPb2J4RjdGRHJDMWNWTE9WakpFV05XVDItZjBka3Z2MExkQ1NVY2Q3bFJUTkd0VF9OelJvS2d3TjhCbW42SlItQ2V1aDZoOGZQcXlBd1JXSTktc0pINi0zVTZFWWpQLUZFOXVwZ1Y4czBvUUZkdVNWd0hpV0FEaE5sQWs?oc=5)
 
