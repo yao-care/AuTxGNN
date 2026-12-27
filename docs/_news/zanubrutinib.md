@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zanubrutinib News
@@ -147,6 +147,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOX
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
+
+---
+
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
-
----
-
-### [Legend Biotech Reports LB2501 Lymphoma Trial Results](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [StockTitan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2c3UGtUZzNSc2VQUW1GYk10emp2NWdIbVlVRlNKbDRVRXJaY0pMN1ZPLVlPeG14cnlRZFFYb05ScWphNWhDRldaY2YxdFFJYVVGWUtDWl9Ca3JDMGlPbUtSc3JFaVdOczNiWUlLNi1veXQtVDN5aFhabXIzQ2dGeGlvZ2FzZW43VmhlWWpnZVpkUzdmQ1RyQUVkRy1ScFA4dkREbUpvTDFSWktqQWVBbjgxU3hEanJlMUJZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Vildagliptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (37)
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -410,26 +410,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOT
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEI5MkdZdmRLWHNLd1M4QzRuaWFubDllclY1UDVuNVpwVU9PemtEV05YeU9RbTVvQk9ZekxjcnFOcFd0dlMwSWJkcG8tWDVncnZRSnZodFJFRUFLRXN0V1BoUHl4cFB4cTdzMkdSTVJ1bFVFY05nUzRuaV9zV0xxcE41dlU3S0cwSXo3NTN0Z1lZeDFNYlFsTDJjNFc?oc=5)
-
----
-
-### [Diabetes silently damages kidneys for years: One yearly urine test can catch it early and help prevent di - The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVlV4dmJpa1RLMHlGejdfdUNJWnduejF2S2lPb3IxWmswazVia1dPZG8zaXl5ajdhdXJmaXJ4OWlvWjR0SHB1TjdydWZsbzAtQlZOTkRHUHA0VHZ0R3pzYk03MTRxa0pNRFl1Z0dSYXMyR2FSQjhRMjBNQXF1SnhicllvZlA1MEV4MTEzSF9jMWY1bzFna2xObDRfUlJPelU4ZjJzTWxJVUNHUXZoRW5WaDQxcWJPNEZfMzRwcXdiOHl6c2NSQ3Rwb3lCbTBfMTdyLTYtWWxQaEg0TklaYXNmamNSZXFMeWphVTY2RGdZLUs1V2xWRXFsQXN4dXU2UFhHTFp0X0Q4cGpoU03SAZACQVVfeXFMTWJqcUtZNnlVUnRuWkF3OFQ4d0wyQXlSMThkUm1ZUmVKX1RFbEFvWlhVNHRnWGVTQzBpT0djS1E1RWZGYkFSSVJ1cjhqX3N2SlNBWmE0bTdqVjQycFh3bDAzZHlBbTBiSlYzSlNRSVNSTHc4OHMwREZ5NFFndzQ0QWVVWXFfMHJxcTZJTUlpWXVROHV5bzNqM1A0OFNlay11U3FhcF85MFZkTGZoZkE0YjB1Nkl6ZmhPZUlmdF9POHBsZDJHcU5ISVpfSUhWU1BsX3FlWVdScTQ2Q3ZUZFdfYXlKdjE3VlVLdzhMRDJaNW8wSDM4SFZ5V2NYSnJ1enM3MlVySTR5dU0ySU5TSElfV3I?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVlV4dmJpa1RLMHlGejdfdUNJWnduejF2S2lPb3IxWmswazVia1dPZG8zaXl5ajdhdXJmaXJ4OWlvWjR0SHB1TjdydWZsbzAtQlZOTkRHUHA0VHZ0R3pzYk03MTRxa0pNRFl1Z0dSYXMyR2FSQjhRMjBNQXF1SnhicllvZlA1MEV4MTEzSF9jMWY1bzFna2xObDRfUlJPelU4ZjJzTWxJVUNHUXZoRW5WaDQxcWJPNEZfMzRwcXdiOHl6c2NSQ3Rwb3lCbTBfMTdyLTYtWWxQaEg0TklaYXNmamNSZXFMeWphVTY2RGdZLUs1V2xWRXFsQXN4dXU2UFhHTFp0X0Q4cGpoU03SAZACQVVfeXFMTWJqcUtZNnlVUnRuWkF3OFQ4d0wyQXlSMThkUm1ZUmVKX1RFbEFvWlhVNHRnWGVTQzBpT0djS1E1RWZGYkFSSVJ1cjhqX3N2SlNBWmE0bTdqVjQycFh3bDAzZHlBbTBiSlYzSlNRSVNSTHc4OHMwREZ5NFFndzQ0QWVVWXFfMHJxcTZJTUlpWXVROHV5bzNqM1A0OFNlay11U3FhcF85MFZkTGZoZkE0YjB1Nkl6ZmhPZUlmdF9POHBsZDJHcU5ISVpfSUhWU1BsX3FlWVdScTQ2Q3ZUZFdfYXlKdjE3VlVLdzhMRDJaNW8wSDM4SFZ5V2NYSnJ1enM3MlVySTR5dU0ySU5TSElfV3I?oc=5)
-
----
-
-### [# Can Low Blood Sugar Cause Dry Eyes?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">blood sugar</span> <span class="news-indication-tag">dry eyes</span>
-
-<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
-
-Source: [Tuniscope](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1NqcHNNcVhGNTZhbnAxUFZOUjhlRGpVRF9udVc5akxFWHdMRzJsZzYwSW9kUEJhem13R1hWTU4zbnRZQ0Z2YXdQOEJyTGczb0Y2SUZVUGpfWlhoNkllaTJIN0NLXzhNQWxjNTNjLVRaWWtaMS1iazlpSUVIeHlwTDNCMTNEWjR2UFZ2M1gwWnZtVHlqR013SjhNM1VCeHVBMXNGellKTms2TU53VFlyX1ZFQzBXQnFzNE56LXRIUkZhTEExNmFYQmpPem5QT0ZwVHE4bw?oc=5)
 
 ---
 

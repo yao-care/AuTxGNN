@@ -203,6 +203,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rN
 
 ---
 
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+---
+
 ### [Single-cell RNA sequencing uncovers m6A regulator-defined t-cell subpopulations and YTHDF1-HSP90AB1-MYC therapeutic axis in T-cell acute lymphoblastic leukemia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZR3VQd2FvNWxNYURVd2pvRlFwNXVxZmJMSXdPRkZWZERGaW15VW9yZS1XNUl4ZFpZVFhqcDJ0U0JoeV9EVjdhOWthNFpxbEw0blBUb3U0VS1FdENv?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leukemia</span>
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNR
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Diet Supply Row: HC Stays 1-Day Contempt Jail Term Of Odisha Leprosy Home Superintendent - Odisha Bytes](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWJRNWxZc2ZwTDhvcmdFaDd1ZjBCclNrQWwzSnhDcVNTVVktREVYYW1aejM5M2ZYb19NUWVCQWxLekhzS2dVLU92c0xTZUVhd1kwNXFEY1Z3ckNsdVJvWEJITks3alBFbDRXaDIzUkNoS05QTnJiUlNINTRKT3FEVWVQX2pUdWl1VnlNRlpoY0xZcGFhM25VeDVVRUdkdXoyYWJaYXZpLWVQVm0zMXNDWl9B0gG3AUFVX3lxTFB5RjlsMTNhNnpMNVFNLU9wVk5pbFg4V1NqMkJpVnk4b1R4RlJZcDNqWWtHX2FXRkpINlU2N1ZVNVFTbWQ1VlRZTGpwUW9yaURFUWxjbURKVXQzUjFBaWFseEp3T01sLW9fMlFrLUo5MjNFS1dnSlVfSTFYWGdkLWxlczJsOUtkTWFwbXhjeDMtaW9XMW1WTHdSdGdrRXpXV0cybUVvMDZBOTBCZE4taDREUkxxNm10MA?oc=5)
 
@@ -281,16 +281,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWtGZzJy
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5)
-
----
-
-### [Florida reports 26 leprosy cases in 2026. See the counties affected - The Palm Beach Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWlsbHJvNTZ5SE9vZG9uMFpJYW5JT3UydzlpWXBnaDl5NXA2cHBSYllmbVpwUFdCT3otMWlKUkphWU03TVpZZTV6S2tYUU9JckVybkdzVUd3cDR3QS0zV2tmNk1YWWJKTkNRR2JEQnF6ZE9pRXVGdVZfZUVmRFN4N0hCSi1YWHpVWXpyZU95bG0yUkQ1SHVkMEduNExrOHFwUlRsdg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [The Palm Beach Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWlsbHJvNTZ5SE9vZG9uMFpJYW5JT3UydzlpWXBnaDl5NXA2cHBSYllmbVpwUFdCT3otMWlKUkphWU03TVpZZTV6S2tYUU9JckVybkdzVUd3cDR3QS0zV2tmNk1YWWJKTkNRR2JEQnF6ZE9pRXVGdVZfZUVmRFN4N0hCSi1YWHpVWXpyZU95bG0yUkQ1SHVkMEduNExrOHFwUlRsdg?oc=5)
 
 ---
 

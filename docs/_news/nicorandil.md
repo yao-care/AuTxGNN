@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+---
 
 ### [Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQW
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
-
----
-
-### [Colorado Researchers Reverse Osteoarthritis With Single Injection](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
 
 ---
 

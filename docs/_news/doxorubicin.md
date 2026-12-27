@@ -262,6 +262,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QeU5rN
 
 ---
 
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L1)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+---
+
 ### [Single-cell RNA sequencing uncovers m6A regulator-defined t-cell subpopulations and YTHDF1-HSP90AB1-MYC therapeutic axis in T-cell acute lymphoblastic leukemia](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZR3VQd2FvNWxNYURVd2pvRlFwNXVxZmJMSXdPRkZWZERGaW15VW9yZS1XNUl4ZFpZVFhqcDJ0U0JoeV9EVjdhOWthNFpxbEw0blBUb3U0VS1FdENv?oc=5)
 
 2026-12-21 <span class="news-indication-tag">leukemia</span>
@@ -529,16 +539,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNWREejd
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
-
----
-
-### [Korean biotech HLB Innovation adds CNS lymphoma patients to SynKIR-310 trial](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [더파마뉴스](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVVWakFGN3dyRS1CUzRvYmd3TlY3UXFOT0VmbkxJamNrZktaWVN4SHU4ZjdsTHJHaG1vb19icW91dXAzWFhCNkpYYmJ1UmFncGVQR05wcFRQdThxUTJPM0NwRG9OZWtVb1J6R2dKa1hvbWloWTFSZkFpaXZlTlFsY0F5MTRFYTA?oc=5)
 
 ---
 

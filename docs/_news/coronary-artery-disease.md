@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about clogged arteries (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # clogged arteries (coronary artery disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “clogged arteries” an
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+2026-12-27
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+---
 
 ### [Nattokinase SHRANK PLAQUE in clogged arteries by 36% in TWO human studies. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG54aXdkSnplQkVsaUZiYlBVTV9Va3ktMlhjMTVBcFRTUlBoWWFhV1BJNS1YV04tbm4tV0ZESTdvdlpnbldHR1pHVmtkQTFRd1BneUJKOHF5cDZhTmlCM3JpeFR3SkxTemtfc2ZFWXN4MW5hTGFsVE1JNUNrM0hHTmxNcVNpVEJYQXl1WWdvRnVqMGlKQ0tHbkNGUnM0MzR3UTZnUzBZVHVzTm5VTHM5ZG5oR29zbzNXc196S3hKUkpjOVVjb2lmaEJ2d2tMV2NQMm9OMw?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa
 2026-12-10
 
 Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
-
----
-
-### [Stephen Baldwin says he was hospitalized and diagnosed with coronary artery disease](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
-
-2026-12-10
-
-Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZ1hzM25GQkFCUEJ0MjVUTTdON1Y2dUJxMVl6cWdYam9mWnZ5U3c0cVZmQnBoQmY3bXJUVW1aaGtTMFFEbXNiQ1VxeElNeUZM?oc=5)
 
 ---
 

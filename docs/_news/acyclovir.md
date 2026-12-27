@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [Fable Devs Built the RPG "Warts and All" for Players Who Break Games](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [EGW.News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5)
+
+---
 
 ### [Fable devs know some players "just want to break s***" because it's "inherently funny," so they built the RPG "warts and all"](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5)
 
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [GamesRadar+](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5)
+
+---
+
+### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+---
+
+### [JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [eCoustics](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5)
 
 ---
 

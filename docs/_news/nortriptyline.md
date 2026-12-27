@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nortriptyline. 2 predicted indications."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nortriptyline News
@@ -36,6 +36,66 @@ This page combines the AI-predicted indications for Nortriptyline with the lates
 
 ## Related News (50)
 
+### [ADHD in the Time of Idi Amin - Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
+
+---
+
+### [Will Kingston Says NHS Paid Over £50 Million to Two Private ADHD Clinics in 10 Months — and Taxpayers Could End Up Paying Twice](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+---
+
+### [Is ADHD a superpower? - The Irish Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sOXdMQmtqbFBoWXVvTllqVmpkcGlfN1pnZG9FNG1NakV3amg5NzJ0UlV3dVhCeGhKTXJYeUxhR0dEQlI0eEdUY09sYnVoY3lFbUdkSkJucm5MOFlSSHJxMEV1UmlwN0RieWlQOFVwbmhtVUlZaFYxOWJaUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sOXdMQmtqbFBoWXVvTllqVmpkcGlfN1pnZG9FNG1NakV3amg5NzJ0UlV3dVhCeGhKTXJYeUxhR0dEQlI0eEdUY09sYnVoY3lFbUdkSkJucm5MOFlSSHJxMEV1UmlwN0RieWlQOFVwbmhtVUlZaFYxOWJaUQ?oc=5)
+
+---
+
+### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+---
+
+### [Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+---
+
+### [NHS spending on private ADHD clinics more than doubles to over £50MILLION - GB News](https://news.google.com/rss/articles/CBMie0FVX3lxTFBvTGlQZDZ4dFU2WGdTOTIzSFEzSDdBUVdqVHlYSTY0ZDF6dldwVG9UM3V0ZWhXZXdmMzdrRmJoSXZuS2xHcXpGRWNrWFBGT0JOODlTTzFnWjVQRXJUSVAyVHBqNEtIUXhsdzlxTjMyYW50d2hBeURFMXJoOA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [GB News](https://news.google.com/rss/articles/CBMie0FVX3lxTFBvTGlQZDZ4dFU2WGdTOTIzSFEzSDdBUVdqVHlYSTY0ZDF6dldwVG9UM3V0ZWhXZXdmMzdrRmJoSXZuS2xHcXpGRWNrWFBGT0JOODlTTzFnWjVQRXJUSVAyVHBqNEtIUXhsdzlxTjMyYW50d2hBeURFMXJoOA?oc=5)
+
+---
+
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 2026-12-26 <span class="news-indication-tag">neurosis</span>
@@ -43,6 +103,26 @@ This page combines the AI-predicted indications for Nortriptyline with the lates
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+---
+
+### [Two private ADHD clinics take more than £50m from NHS in a year - The Telegraph](https://news.google.com/rss/articles/CBMijgFBVV95cUxORGxNWjYyVldicDhBRlZwbVhEd3BXOGhSd2lPVEhsUVZNNy1yZzJpb2NjUGljNHJlTFdxSTc3WnpraXR0R1c0ZlBxU2FYdjdDNXNrSG9kU0VMSnllTWt5R0F0ejRwTGdxaHZDTXl5Uks2SkczVlE2anY0ak9Kak1SMHh6eGUwd1pPcFlGVi1n?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMijgFBVV95cUxORGxNWjYyVldicDhBRlZwbVhEd3BXOGhSd2lPVEhsUVZNNy1yZzJpb2NjUGljNHJlTFdxSTc3WnpraXR0R1c0ZlBxU2FYdjdDNXNrSG9kU0VMSnllTWt5R0F0ejRwTGdxaHZDTXl5Uks2SkczVlE2anY0ak9Kak1SMHh6eGUwd1pPcFlGVi1n?oc=5)
+
+---
+
+### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
 
 ---
 
@@ -453,86 +533,6 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSE
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
-
----
-
-### [AI anxiety moves from layoff worries to existential fears](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [WTVB](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
-
----
-
-### [Merz noticed Putin and Lavrov's nervousness amid the unity of European leaders - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF9odVBLT1FFdGVRbVV3bkFiLVY2cFF2UW5sdlFlSHUwUlpoaXJZZ292eFRHQzBXRjU2WldkUE5LS1NPZjdac203VnAtQzVVYXRGR1VsaklHSEQxdXJ6eF92Q3NaSmFWYkhqMFhkeThjbm1KRlUwRGs0VGY1VnRpUFNkRXRZc3pkY3kyZkUyU1BENzVTazRSRHlvQ0tud3pZY1HSAaABQVVfeXFMUDU4WWRqUTY5dXlSOENiRndQWTBCdnY4TW5wWE9pT2o2TVFEbmhuWmo5LUhOOWFNV096TkhFRzNRVWlZWmMtSWVyMi1hTWFzRElzMGFFOHlCZnYwX0tWZHRVV0gwZUFzdFZLMU15Mmc3ZGt1dTlNN05fSl9ONFRDOVVkLUVpUUV0LTk4MGpBby0zRVV4VERicTN2bXdXMUVzMA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">nervousness</span>
-
-<span class="news-basis">Link: “nervousness” → original (approved) indication</span>
-
-Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF9odVBLT1FFdGVRbVV3bkFiLVY2cFF2UW5sdlFlSHUwUlpoaXJZZ292eFRHQzBXRjU2WldkUE5LS1NPZjdac203VnAtQzVVYXRGR1VsaklHSEQxdXJ6eF92Q3NaSmFWYkhqMFhkeThjbm1KRlUwRGs0VGY1VnRpUFNkRXRZc3pkY3kyZkUyU1BENzVTazRSRHlvQ0tud3pZY1HSAaABQVVfeXFMUDU4WWRqUTY5dXlSOENiRndQWTBCdnY4TW5wWE9pT2o2TVFEbmhuWmo5LUhOOWFNV096TkhFRzNRVWlZWmMtSWVyMi1hTWFzRElzMGFFOHlCZnYwX0tWZHRVV0gwZUFzdFZLMU15Mmc3ZGt1dTlNN05fSl9ONFRDOVVkLUVpUUV0LTk4MGpBby0zRVV4VERicTN2bXdXMUVzMA?oc=5)
-
----
-
-### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
----
-
-### [ADHD Linked to Higher Odds of Past Suicide Attempts in Bipolar Inpatients](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
-
-2026-12-15 <span class="news-indication-tag">bipolar</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JRS1BNTnZZQkFzal9ZZ3VSMFZ0YVNrR1JYbEd2alh4Q3B0RmpHbXA1VE9Ebk0tOHdqN3VpeHl3Y0FxeVVpS1RlLUotU3ZDQzZ4OVlpbUppYnBpZmJ3YWJkdUdQaWIwNVVITlNmRThaYlpaR2NMYmFVZUU3TmRIS2ZCNnJINmZPR21lN3hVUDRVZDVXVTJRc2VWb1ZZQW8?oc=5)
-
----
-
-### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
-
----
-
-### [Anthony Albanese meets the CEO of Anthropic in Florida and warns of AI anxiety](https://news.google.com/rss/articles/CBMiggJBVV95cUxNTWNnWV9WNENMRmZFc1EySF9SaWZEa3lfenBkMlFkU1JwSHYzZUg1dG8xeUkzNGZ0VXhUTjBYWldjR1NBeHFsMWljRW84cWljME5YaUZOREl3TFNfTVNxcGwyamFkV210SVRnNGFRYnJsQlktTXluZXdjRGM0NkltRnM4VF9sTlFaVXMyNWttNllKWGw3QnhJajVhdk90TElKUFlRaDA5X1NfMnFKZXpyS0hmVE1DRWxfTWZkMFR5V2hWWWZqWnF0ZjIxdU16SGV6V0liUllqUUs4ZElkN0F1RS03ZHB4bktybEIxNll1ZUstdHRLN2F0NEk4V0RBbElZMHfSAYcCQVVfeXFMTVVWZ2Nac3NLb01hZW9kd0dDX3NGLTFwaUozdFRPbFctb2dfTGM4Y0JJSnhzeVFNUU42VkRCYTRqVlZmUGdNVEREV0JUOFlNMkxlQk1BaGhONUtYb3pLb19wMFRQenZzeHRpYnlSRlBJclhWSS1KRzItX05UTGhrOXNWdFFQMF9NVk1iSVRmYVVoVnRNUWtQSjNQMV93UGt6NkxHUWV2bkxxMHMtM1ZsR3BKZVJBM3d5bHR3NUFwMUxvOUo5OVBlOTZPSVV2Q3hYTTVfSFJnV29QRjItUnVXVHhLeEY4WDZ5anQ2dnVaXzBZT2swandJRm9DbUZXWGVITmxkcmNVRGc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [News24](https://news.google.com/rss/articles/CBMiggJBVV95cUxNTWNnWV9WNENMRmZFc1EySF9SaWZEa3lfenBkMlFkU1JwSHYzZUg1dG8xeUkzNGZ0VXhUTjBYWldjR1NBeHFsMWljRW84cWljME5YaUZOREl3TFNfTVNxcGwyamFkV210SVRnNGFRYnJsQlktTXluZXdjRGM0NkltRnM4VF9sTlFaVXMyNWttNllKWGw3QnhJajVhdk90TElKUFlRaDA5X1NfMnFKZXpyS0hmVE1DRWxfTWZkMFR5V2hWWWZqWnF0ZjIxdU16SGV6V0liUllqUUs4ZElkN0F1RS03ZHB4bktybEIxNll1ZUstdHRLN2F0NEk4V0RBbElZMHfSAYcCQVVfeXFMTVVWZ2Nac3NLb01hZW9kd0dDX3NGLTFwaUozdFRPbFctb2dfTGM4Y0JJSnhzeVFNUU42VkRCYTRqVlZmUGdNVEREV0JUOFlNMkxlQk1BaGhONUtYb3pLb19wMFRQenZzeHRpYnlSRlBJclhWSS1KRzItX05UTGhrOXNWdFFQMF9NVk1iSVRmYVVoVnRNUWtQSjNQMV93UGt6NkxHUWV2bkxxMHMtM1ZsR3BKZVJBM3d5bHR3NUFwMUxvOUo5OVBlOTZPSVV2Q3hYTTVfSFJnV29QRjItUnVXVHhLeEY4WDZ5anQ2dnVaXzBZT2swandJRm9DbUZXWGVITmxkcmNVRGc?oc=5)
-
----
-
-### [Albanese warns of AI anxiety in meeting with tech boss - The Canberra Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzFHRVk0eHNVS3VkLWZJRm85amJabE0xdnpYMWw0eEptaVRjVnY4bkhJbTZhWmR0b1QySnYwSGdWQlBVTHRDdTh3aS02ZkRzNE5BNWVwbVVGb1FkWGozNkJ3MjE3R3R2RE5Dend6QWhReVRncFlSdVFlT0Z2aGNXWEVwc2VSQWEwZXZUSlRuOEtweXFVU3hiYThWeHZmclcxbHpfaQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Canberra Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzFHRVk0eHNVS3VkLWZJRm85amJabE0xdnpYMWw0eEptaVRjVnY4bkhJbTZhWmR0b1QySnYwSGdWQlBVTHRDdTh3aS02ZkRzNE5BNWVwbVVGb1FkWGozNkJ3MjE3R3R2RE5Dend6QWhReVRncFlSdVFlT0Z2aGNXWEVwc2VSQWEwZXZUSlRuOEtweXFVU3hiYThWeHZmclcxbHpfaQ?oc=5)
-
----
-
-### [Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
 
 ---
 

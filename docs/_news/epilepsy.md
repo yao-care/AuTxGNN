@@ -3,9 +3,9 @@ layout: default
 title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 11 articles, 1 related drugs."
+description: "Health news about seizures (epilepsy). 12 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # seizures (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>seizures (epilepsy)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [NDLEA Makes Multiple Drug Seizures Across Nigeria - Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+2026-12-27
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+---
 
 ### [Coping with FEBRILE SEIZURES | Woman's Weekly - womens-interest](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG5GdHlSbTJTRFNGMndMYmdFVEdnWGVFWXpJckVCMzUxNF91ZG5rTnpwS01qeUY3NVVHbzdZTF9oTi1VUXBLSUFMVk16MWdUOGp0WTZualRIbVVBUlNMZks1M0wyUFFNNkZGYnJ4Z1c3TDB4bXZnUG9xYUNuS2VrU1dFNEpyUUNPZUdYdUdwc1lJaDg0?oc=5)
 

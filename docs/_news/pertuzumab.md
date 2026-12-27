@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pertuzumab. 6 predicted indications."
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # Pertuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pertuzumab?">
-<strong>Pertuzumab</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
+<strong>Pertuzumab</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 
@@ -77,16 +77,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa
 <span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjZGQXlHUDNfakdOQ2xJNnRtZEhnQlJ5ZU5JdjMza2ZoajY5NnlqNFJqeTRtNHhHVGwtLVdBRGdDSHdUeUpGQW5zN0VIaGFZMEtZR1hfakh0bWpEZ2UyVnJ6MjFfV0UtMzg5N2ZTbkRGYlZCNUlaTWFPbHhsZXpvNXFRRVF0Q2VXeUhzT2xsdlQ0XzAwM2FkSXE0MkRxQkc1TzJQWmtJYlBZVlBpMEM0ajl1V1gtam16bUpCTEt5cVQydw?oc=5)
-
----
-
-### [Clinical and Histological Staging Show Poor Agreement in Cutaneous Kaposi Sarcoma](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjhjVnpleEQ5bWVKU3JUUk9udjRwZGpvVmp0MklweFFRdkd6c0JHT3AzLTc4czBETG5zY1N3YWdWU2dvQUlfZmhkWGFibHJTTm1wQTFocjJJZUZNQ0VSY3hSN1ByYTlEQkFXRXJSOHoyWS12aGNEWm9yTVlKTXhxdkpTbTJDQXBBRE9XckhIenVqaW54MlgybmxUanVHRlBUTjU3RTFuTDRKdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Kaposi sarcoma</span>
-
-<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjhjVnpleEQ5bWVKU3JUUk9udjRwZGpvVmp0MklweFFRdkd6c0JHT3AzLTc4czBETG5zY1N3YWdWU2dvQUlfZmhkWGFibHJTTm1wQTFocjJJZUZNQ0VSY3hSN1ByYTlEQkFXRXJSOHoyWS12aGNEWm9yTVlKTXhxdkpTbTJDQXBBRE9XckhIenVqaW54MlgybmxUanVHRlBUTjU3RTFuTDRKdw?oc=5)
 
 ---
 

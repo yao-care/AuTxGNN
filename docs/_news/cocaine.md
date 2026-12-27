@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [NDLEA Intercepts 21.45kg Cocaine Hidden In Dried Fish - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFZieWtvN2ZHcU9WUUxxYXVqR2NkUlJkQnpQQU9wbF81blJIazVGWUxzTmQxb3BZWTdnSmRQYktzOThLTW1DbGtFSTh6MWRIMUtpNnR5d1VRUzJvLWVIYkl0V04xQWhFNjFvaHR5a2tKbGoySzB3ZVZON0tfN0R2QmFVWFV1ZFFuY0VteDZ4ODdlM2VyVHh6Wg?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Cocaine</span>
+
+<span class="news-basis">Link: “cocaine” → the news mentions this drug</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFZieWtvN2ZHcU9WUUxxYXVqR2NkUlJkQnpQQU9wbF81blJIazVGWUxzTmQxb3BZWTdnSmRQYktzOThLTW1DbGtFSTh6MWRIMUtpNnR5d1VRUzJvLWVIYkl0V04xQWhFNjFvaHR5a2tKbGoySzB3ZVZON0tfN0R2QmFVWFV1ZFFuY0VteDZ4ODdlM2VyVHh6Wg?oc=5)
+
+---
 
 ### [Ethan Klein Denies Cocaine Use On Livestream; Says Sniffing Is A Tourette’s Tic](https://news.google.com/rss/articles/CBMiO0FVX3lxTE50U2ROdlZTZXFNQVFPSG15TGstUDZxU2NZVUNlRE96T0ZmNWszc2VudERQd2N0ZXNxN2Rj?oc=5)
 
