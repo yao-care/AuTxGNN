@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Moclobemide News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
 
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
@@ -523,16 +533,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVG
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

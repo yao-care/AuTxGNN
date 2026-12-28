@@ -1,7 +1,2136 @@
 {
-  "generated": "2026-12-28T06:47:47.487118+00:00",
-  "count": 2086,
+  "generated": "2026-12-28T19:31:40.101237+00:00",
+  "count": 2109,
   "news": [
+    {
+      "id": "f9ab8ee646bc",
+      "title": "Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia",
+      "published": "2026-12-28T16:18:01+00:00",
+      "sources": [
+        {
+          "name": "Essence",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab82ed24f641",
+      "title": "La Plata hair loss specialist provides free wigs to those in need - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T14:11:29+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2aa6abb3a865",
+      "title": "How this Georgia salon is restoring confidence through hair loss - The Atlanta Journal",
+      "published": "2026-12-28T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Atlanta Journal-Constitution",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e5e50c7740e",
+      "title": "Longford teen’s heartwarming gesture for children experiencing hair loss - Ireland Live News",
+      "published": "2026-12-28T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ireland Live News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a5048400ac9",
+      "title": "The protein cartographer who wants to anticipate Alzheimer's - Diari ARA",
+      "published": "2026-12-28T07:07:34+00:00",
+      "sources": [
+        {
+          "name": "Diari ARA",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "Alzheimer's",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ae77e05b7437",
+      "title": "Agoraphobia: Learning to leave the house by drumming to my own beat",
+      "published": "2026-12-28T06:21:56+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "agoraphobia",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "esketamine",
+              "name": "Esketamine",
+              "url": "/drugs/esketamine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "moclobemide",
+              "name": "Moclobemide",
+              "url": "/drugs/moclobemide/"
+            },
+            {
+              "slug": "olanzapine",
+              "name": "Olanzapine",
+              "url": "/drugs/olanzapine/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1a8408fa47f",
+      "title": "Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen",
+      "published": "2026-12-27T10:53:57+00:00",
+      "sources": [
+        {
+          "name": "BuzzFeed",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7925cc95ec1a",
+      "title": "Bruce Willis' Wife Asks Congress for a National Dementia Registry: What She Wants - Around Prague",
+      "published": "2026-12-26T22:09:29+00:00",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb29KU0gxNi1SY2hLUTdBVmc2c2YyV0p0bUN4TkhrSEN1WFIxZzdUSGZkMXNUXzBnR3EwN3JfenF3R2VBOXRLQnB2UGpoR0RRNG5yOS1SYTJlVzZzN2Y5V0tRR1k3Q0Y2Vld4cUFuby1PM3ZIbUh6V25DcFRlZlowNFBuR29MbUFYY1VYUmg0Z0Y5Y3FSeDRJVHNMQWtLSUtBMkdRZ0ZEcUVzeXBCZFBJWGgtandGRDRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c0e23073bee",
+      "title": "Man short of breath with recent angioedema at home, Lima OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T21:30:51+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ29ZTHdTM1RjV1pzR1dlTTdPN0JENEc2ZWp6UXgzS1FseTYyZ3Z3VWktR3pnLXBCcXFaR1l5dm1hbGFTYXVmdFI5YmFQUzNYTVQtWWpwMWFxWGFrRTFjYjk0SEVpY0w4YmF2aXA0OWNJSEFHWDVLLXZ1Nl9LajFQN1NrT1JvTnBGU1phZy1PZWhMVTZaZFFBMVoxcWxURmEyYmlxdnByOGlFZWYtaFM3OEpVLXhMSjNhRkRqVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd4a8291e3b0",
+      "title": "Person possibly having a stroke at Life Revitalization Center, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T21:01:16+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFNkZmhWbUhpaDdXUnh3S0NSQXBOWWdBT0lVRHhreUJxUmViUWFzWVFISlFiRnRyUU41ei1Hb0VJbnpjb21JN2dxMEFtRk1sbFU0ZnpYOVlzNVdjNkdQWmtmY0Z6RzFrZGJoWC1UZmNBUUlYTVA2TWJlX3c4M2t0WkpKN2tvUVh6T2xQa0hPZVdaWE1LR25KRG5tM3VRSTNvMGg4Q3dXdU5kUVlENnJRQkZWOTN3Z3g2Y2UxWXBlQ0V3WDUzNFV4bw?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzNJbzdxLVh6RWNIRGtYY0lieGRSeEZvOGlJZTlxU3Z6ckZjSm11NkF0OFh6MUt4TV81WXROVTEwUTZaTzlmWjhfdUFEZzBjMS04M0NndFh0UFVaejdHaE5TZGFJVW8yLXZ0eWFldU5NcXRMSTBIQTUwbE1PUW56cTU2VzluZWozOXZZOTBIWUpCeDJyMmhWU21tYkVWblFaLVl6bVNpaVpnSE9yNWpZcS1VOU9uZHl1bzFWYm16VlBMWXp4UURyNVl6XzlZbFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d37fa42d005a",
+      "title": "Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times",
+      "published": "2026-12-26T19:09:37+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9aa97633d86",
+      "title": "Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T17:23:43+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "seizures",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc2431c7e4c7",
+      "title": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times",
+      "published": "2026-12-26T14:27:32+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9951f91fe17",
+      "title": "5 Warning Signs Of Heart Disease Doctors Want People To Stop Missing In 2027: Cold Sweats, More - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T13:58:38+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1ZlS19zaVotbHNjdmU3SVlPODNGS3p1dUZteldhMWgxQ0JSNWNwLVB2bXU1RllzVVdfX3JOeWlMUmlxSWpQbXo1M0RPa1dJcFpmQzRNNVNoSDJ2OC1JbVlJdV83ZTA3ZDBTMmo1TjVMTWRLTm1tOXpuZm5pWm1ZMTRBeW4ySHFnRG44dks3YzExUXB2VXVVZ1p5QlI0d0paTm1XOVVMUVJNR3JYWXpTd0l3eXNNV29Gb3Z3Ukl3TVBfZHZkWVl1bmQ1QjRGWUV6Z3U3aE9iSWJKRFdwUS1fc3NvWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "844c2253f893",
+      "title": "Child suffering anaphylaxis at 80th Drive and Chevy Chase, Queens NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T08:14:35+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTNvZnQ5OGdWX3lGOVlmbExmQUdzRGxMY1pFTVZRaEZMOHpvMGZwcE0xR0VRLVJzcl9WbTJXUzlWTzBteENDMHdjVkpCNDdsRFEwd1g5QzVGaVNrU0tvbTNkNjNpVkhaMmpYMkduRDc3aVZkVnlGS090dmtRUUE3bzJqQW96OHdDR0kwbjRHZEdjVGpCemU2TGNzVFR6T3dVNG9lR05xbVVTWkppVURfYkFtSVVVa01Qd19IWTdfSE9tUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac7f797de2ba",
+      "title": "79-year-old man with hemorrhage and anaphylaxis reaction, Shelton CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T18:22:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVA4ZlRYT1hSSmFrUWNfVWFTUTJ0RVR4Z0l3YnZkUy1RbFF6bElzQ3BUaVhoeFBWbGgwTklIcjQ1WWloM2tMWXdBSElrMTFRLUhXOWN6NENsRzJrMEtuOG1ZMWlDVTJHTThmbGRYRVI2c2FoNU43UWoxeTUtdjkxQ3lOZDEtX25WYS02OTZJNjlFaEV0cmpEV0ZaNVhaRDF4Qjc3OUh1Q282di1sX2FLdXBYVUxIcjRPNTNfeVFYVjE0Qnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d91d8f7381a",
+      "title": "Pharmacist 'you should always check' warning for anyone on amlodipine - The Mirror",
+      "published": "2026-12-25T07:25:00+00:00",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpHRTk2SnJPcTh0cmo3ak9wRkVBMFctY3loUVRFb3BFb3BmSEhIS3Qyb2k3THEtYXRTek9XQjFHbUtENWU4V2tEcGtoOTFpMjgxd2FqR3ZoMmpqclltdEdZUmJJR3pBdUhkTjFLRVVTSW5hZl9BNFotZWg0d282LWlYbWlxUWvSAYwBQVVfeXFMUENUN19jYmctaGs2UFFjR05MWGsyVFNTVzZEUmJmMzJRR1FpcU1MQ0psQ2U4U3E5Y3BUV056djdJc3U2amZBN2JYVVpKaGgwbVZVQWRqZkEzeVNzTWF0RWJQLWZQMlROanFKR2pCbHVNZUFkc2hXN2Utcjc5N2VGR3FJeEVsakpNWkpwNGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "amlodipine",
+          "name": "Amlodipine",
+          "slug": "amlodipine",
+          "url": "/drugs/amlodipine/"
+        }
+      ]
+    },
+    {
+      "id": "45990cca7e98",
+      "title": "Pharmacist says Amlodipine users must 'always check' - Wales Online",
+      "published": "2026-12-25T05:27:00+00:00",
+      "sources": [
+        {
+          "name": "Wales Online",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "amlodipine",
+          "name": "Amlodipine",
+          "slug": "amlodipine",
+          "url": "/drugs/amlodipine/"
+        }
+      ]
+    },
+    {
+      "id": "a3a1cd9aa498",
+      "title": "Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.",
+      "published": "2026-12-25T00:46:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "cold urticaria",
+          "related_drugs": [
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a427e791ad0",
+      "title": "Man treated for anaphylaxis after nut allergy reaction, Sacramento CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T00:41:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUdMWHlZVmRiQXNBNGk5eVRYdlBjYWZweURIb0FqWEJQd1gza3NtaTNPVzY5XzBkVTJUcllmcXBYT2ZGWWE0YzZaTW44WUdJazd3NTd1UGlKV0lEQWdRb2wyX2Y4Rk1VcFRBZFpwcWhqYzBPVTNDNzFxcUZwRDdqM19PR0ZCUVB4eDJZTkgzdjF6UEg5RXZLYXVSZUNjNk4xcUZBblltWFVKc1A5SG5WeE1rdVQ3TVFoRjNhREd3ajl3a3lKTHd0QjFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "913bf9601d13",
+      "title": "Supercharging leukemia cells could offer a new treatment strategy",
+      "published": "2026-12-24T19:10:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ae3ad4de883a",
+      "title": "Top 10 pediatric allergy videos of 2026: Peanut patch, anaphylaxis, and epinephrine - Contemporary Pediatrics",
+      "published": "2026-12-24T17:59:14+00:00",
+      "sources": [
+        {
+          "name": "Contemporary Pediatrics",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUZJYmw3U2t0NG9uZDZpM0pLLUE2LXgyVEMwUVpGLTByRTZRT3hYaWVTSnZ0a1haVE5IeVFKTjFBdWFDMVRfWVAxUkwtVkpiMnpEWkVuY2NLb0o2NGJnaVV2X1JNMlZzcDZkVm1RM2t0T2E0M0RrME5ORTdVLWZTaWc2M3pVRzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "epinephrine",
+          "name": "Epinephrine",
+          "slug": "epinephrine",
+          "url": "/drugs/epinephrine/"
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8d7ec7b4877",
+      "title": "Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study",
+      "published": "2026-12-24T17:21:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66de951e82cd",
+      "title": "Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues",
+      "published": "2026-12-24T15:00:12+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9a50be27923",
+      "title": "Person suffers anaphylactic reaction at Monroe Street center, Toledo OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T13:56:04+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVRzLTRqTGRfNEFyTktCU0RKU0lVVWg1YUJDWVYxUS1rMTZVVXlJRDZzODhLTWJvNlAzZTNiaGIzVXlnZURIbUdPV1VhMEJxY3ZWR1h6OTVpM3FGWmJBTW5UMzloRDFzSWxaQXk0bFluT1Jxekt4RlNhZTBEVkVXbWNyQnpSbTk5YzhQdE82anlXbEJzY1ByakZGSEpOT2FPLXJhRDBJNUZOUzVVNjBKbUpILUxaQ25fY0JGSkpwR19mbEJIYzJKNHRn?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMm1kbDZKdm5UeVJwbmVCQmNsckpUNVl6UndHUU9teV9Wa0xTZkZMVXJMcW0tR01jUmVBZUpUUzZBT3dJcTZlRXdjZWxNSHd2SmZNYjhtMTBNYjZ2OGMzS2tqZmMxdHpJVU5scmlVRVNITW1nM0pZWWZTT0k3aGV3VUR4TmdKM3FaYXo5VGxieHdHajNMYUU3S1B1WktoVER1TXd3QXFtY21mQ1l5Y016TGFaNjRWNzN3MEtMWEF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic reaction",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49ce20540cfc",
+      "title": "Bee sting during a combat mission caused anaphylactic shock: military serviceman's parents sue for 15 million after being granted 2 million - Судово-юридична газета",
+      "published": "2026-12-24T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Судово-юридична газета",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic shock",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4695049330a1",
+      "title": "️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T08:04:44+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "agoraphobia",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "esketamine",
+              "name": "Esketamine",
+              "url": "/drugs/esketamine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "moclobemide",
+              "name": "Moclobemide",
+              "url": "/drugs/moclobemide/"
+            },
+            {
+              "slug": "olanzapine",
+              "name": "Olanzapine",
+              "url": "/drugs/olanzapine/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "641edfac99e7",
+      "title": "Korea to expand EMTs’ authority to administer epinephrine for anaphylaxis - Korea Biomedical Review",
+      "published": "2026-12-24T02:36:52+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "epinephrine",
+          "name": "Epinephrine",
+          "slug": "epinephrine",
+          "url": "/drugs/epinephrine/"
+        },
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d17239a09f9b",
+      "title": "Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.",
+      "published": "2026-12-24T00:26:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cdcc366b8934",
+      "title": "Survey Finds Reported Regrowth Across Hair Sites in Severe Alopecia",
+      "published": "2026-12-23T19:33:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a01c909a5b6d",
+      "title": "Immunotherapy raised leukemia event-free survival in children to 83%",
+      "published": "2026-12-23T18:06:35+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOclNjaEx2bXd4NVI4djBOY3FER2FDdFZuUElpbFBBcVlnZDAxaWxlYzV5MFcyc3RmUkwtcWN2UVRaS3RDNnJnT1h6akFVQUxXeDBDNVhDeFBnZmpoYlpZYklXRWpJQTVadUlSWEU2N2xYTlhiMkx5ajU0U0FaZVdwdUdwek5FUU1IZEEwY3YxcVBEbERqVjJvbDlOLUtrckw2enl6NXoxMFBZNkNPNlZpaVpqTjM5cWdLbUR4cQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5742ae9e4a34",
+      "title": "Immunotherapy safely replaces toxic chemotherapy for childhood leukemia patients",
+      "published": "2026-12-23T17:49:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHBteEZhV0RMOEcwRlRCNWxBSkdoa1cycjQ0UTd6Ulh0TC1fMUVJc2ljNzhuMGhJcjdWUlgyS0ZjU0hNdDVJV3VMSDRWMkM0RFNwZjlFTnQtNjlXZlNiQjJRM3N0UDFQazVIWXBJc01jS0VNTHN6Tk92bVpDVnVzR0hrekJ5RUxYNHV0eHdURlJwenR1dV9oY0p0blZ5X013QkpiSkZmQzVOd0x5dEU2QzFLM0U4bm42c0d3VjRUQlpJUnJ0eF9F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5f48a3f6faae",
+      "title": "Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live",
+      "published": "2026-12-23T12:11:57+00:00",
+      "sources": [
+        {
+          "name": "HCP Live",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "895f2d95ccf9",
+      "title": "Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena",
+      "published": "2026-12-23T10:40:39+00:00",
+      "sources": [
+        {
+          "name": "Clinical Trials Arena",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ada53deb11bf",
+      "title": "Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine",
+      "published": "2026-12-23T10:15:05+00:00",
+      "sources": [
+        {
+          "name": "2 Minute Medicine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03929a2b8956",
+      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology",
+      "published": "2026-12-23T10:04:48+00:00",
+      "sources": [
+        {
+          "name": "Pharmaceutical Technology",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e847b0f057be",
+      "title": "Level 1 EMTs' Scope of Practice Expanded... Intramuscular Epinephrine Injections From Ampoules Allowed",
+      "published": "2026-12-23T09:15:57+00:00",
+      "sources": [
+        {
+          "name": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KRTFGdnFGNldGQnpabU1wa0JzN1MwSGt2eFhFcHotZFpJc1VjaEp4Q09XUXZhbHQtcHRhRTNCZG1HWTliNy1MZVBhOWg4YjR4d0M5V3BlSWluMzFGbHgtclQ0aW4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "epinephrine",
+          "name": "Epinephrine",
+          "slug": "epinephrine",
+          "url": "/drugs/epinephrine/"
+        }
+      ]
+    },
+    {
+      "id": "da54f80843f4",
+      "title": "Review Links Workplace Dermatitis to Barrier Damage and Sensitization",
+      "published": "2026-12-23T08:14:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "dermatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "200a07399c1a",
+      "title": "Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata",
+      "published": "2026-12-22T19:15:00+00:00",
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3c0fa47eba7",
+      "title": "Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times",
+      "published": "2026-12-22T15:36:41+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "203b2b791706",
+      "title": "Gilead’s Zenddmya Becomes Latest CAR T Option for Multiple Myeloma Patients",
+      "published": "2026-12-22T14:30:00+00:00",
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf0a2eb7e85e",
+      "title": "Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate",
+      "published": "2026-12-22T13:56:27+00:00",
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "379a2cbf3240",
+      "title": "The ROAR study: Real-world outcomes with revumenib in R/R acute leukemia",
+      "published": "2026-12-22T13:26:17+00:00",
+      "sources": [
+        {
+          "name": "aml-hub.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV04wQ25fazlFNkQ1MFJ5NWJLNDlsbldBUl9NSmJBZHBXVDQ0Yl92cDUtSmtyMFctWDEtN3c4QnRaTW9oR3ctNHpocXdsMXowNGdLa3dFQlpZcGVkS1ZMZ0RRZk5aTjVWY2ZCalBFMjNxZzVPSGNEaEY1VDQ4TEZ3V3lDWU9UQnQwaU83OFd3MFdtck9WVGkybEdZVEVTM2owUUNKVEE0M296ZlNlMmdr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "20ee70510c36",
+      "title": "Winter-to-extreme-summer transition period can trigger these allergies: Doctor's tips for safety",
+      "published": "2026-12-22T09:45:08+00:00",
+      "sources": [
+        {
+          "name": "Onmanorama",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergies",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0a341894c5f7",
+      "title": "New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News",
+      "published": "2026-12-22T02:53:38+00:00",
+      "sources": [
+        {
+          "name": "Angioedema News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "92b107dc6cb7",
       "title": "Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima",
@@ -454,71 +2583,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d1a8408fa47f",
-      "title": "Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen",
-      "published": "2026-12-27T10:53:57+00:00",
-      "sources": [
-        {
-          "name": "BuzzFeed",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -3128,25 +5192,6 @@
       ]
     },
     {
-      "id": "5f48a3f6faae",
-      "title": "Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live",
-      "published": "2026-12-23T12:11:57+00:00",
-      "sources": [
-        {
-          "name": "HCP Live",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "5f7f6aa9e493",
       "title": "Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context",
       "published": "2026-12-23T09:39:22+00:00",
@@ -3161,25 +5206,6 @@
           "type": "indication",
           "name": "coronary artery disease",
           "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "da54f80843f4",
-      "title": "Review Links Workplace Dermatitis to Barrier Damage and Sensitization",
-      "published": "2026-12-23T08:14:18+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "dermatitis",
           "related_drugs": []
         }
       ]
@@ -3566,71 +5592,6 @@
       ]
     },
     {
-      "id": "d37fa42d005a",
-      "title": "Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times",
-      "published": "2026-12-26T19:09:37+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1d3a2d8bb07f",
       "title": "Christmas morning fire traps two women and baby behind locked door in Detroit - WXYZ 7 News Detroit",
       "published": "2026-12-26T18:10:17+00:00",
@@ -3706,71 +5667,6 @@
       ]
     },
     {
-      "id": "cc2431c7e4c7",
-      "title": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times",
-      "published": "2026-12-26T14:27:32+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8d036df562ab",
       "title": "Spider Traps Stayed Comparable Across Three Savanna Spacings",
       "published": "2026-12-26T14:15:11+00:00",
@@ -3790,37 +5686,6 @@
               "slug": "siltuximab",
               "name": "Siltuximab",
               "url": "/drugs/siltuximab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7dcbaf634919",
-      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
-      "published": "2026-12-26T14:14:49+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }
@@ -4349,112 +6214,6 @@
       ]
     },
     {
-      "id": "913bf9601d13",
-      "title": "Supercharging leukemia cells could offer a new treatment strategy",
-      "published": "2026-12-24T19:10:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b8d7ec7b4877",
-      "title": "Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study",
-      "published": "2026-12-24T17:21:37+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "alopecia areata",
-          "related_drugs": [
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "75eee756e731",
       "title": "Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia",
       "published": "2026-12-24T10:23:51+00:00",
@@ -4469,196 +6228,6 @@
           "type": "indication",
           "name": "leukemia",
           "keyword": "leukaemia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4695049330a1",
-      "title": "️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T08:04:44+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "agoraphobia",
-          "keyword": "agoraphobia",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "desvenlafaxine",
-              "name": "Desvenlafaxine",
-              "url": "/drugs/desvenlafaxine/"
-            },
-            {
-              "slug": "duloxetine",
-              "name": "Duloxetine",
-              "url": "/drugs/duloxetine/"
-            },
-            {
-              "slug": "esketamine",
-              "name": "Esketamine",
-              "url": "/drugs/esketamine/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            },
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "moclobemide",
-              "name": "Moclobemide",
-              "url": "/drugs/moclobemide/"
-            },
-            {
-              "slug": "olanzapine",
-              "name": "Olanzapine",
-              "url": "/drugs/olanzapine/"
-            },
-            {
-              "slug": "reboxetine",
-              "name": "Reboxetine",
-              "url": "/drugs/reboxetine/"
-            },
-            {
-              "slug": "tranylcypromine",
-              "name": "Tranylcypromine",
-              "url": "/drugs/tranylcypromine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesity",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cdcc366b8934",
-      "title": "Survey Finds Reported Regrowth Across Hair Sites in Severe Alopecia",
-      "published": "2026-12-23T19:33:41+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a01c909a5b6d",
-      "title": "Immunotherapy raised leukemia event-free survival in children to 83%",
-      "published": "2026-12-23T18:06:35+00:00",
-      "sources": [
-        {
-          "name": "UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOclNjaEx2bXd4NVI4djBOY3FER2FDdFZuUElpbFBBcVlnZDAxaWxlYzV5MFcyc3RmUkwtcWN2UVRaS3RDNnJnT1h6akFVQUxXeDBDNVhDeFBnZmpoYlpZYklXRWpJQTVadUlSWEU2N2xYTlhiMkx5ajU0U0FaZVdwdUdwek5FUU1IZEEwY3YxcVBEbERqVjJvbDlOLUtrckw2enl6NXoxMFBZNkNPNlZpaVpqTjM5cWdLbUR4cQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5742ae9e4a34",
-      "title": "Immunotherapy safely replaces toxic chemotherapy for childhood leukemia patients",
-      "published": "2026-12-23T17:49:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHBteEZhV0RMOEcwRlRCNWxBSkdoa1cycjQ0UTd6Ulh0TC1fMUVJc2ljNzhuMGhJcjdWUlgyS0ZjU0hNdDVJV3VMSDRWMkM0RFNwZjlFTnQtNjlXZlNiQjJRM3N0UDFQazVIWXBJc01jS0VNTHN6Tk92bVpDVnVzR0hrekJ5RUxYNHV0eHdURlJwenR1dV9oY0p0blZ5X013QkpiSkZmQzVOd0x5dEU2QzFLM0U4bm42c0d3VjRUQlpJUnJ0eF9F?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
           "related_drugs": []
         }
       ]
@@ -4683,93 +6252,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "895f2d95ccf9",
-      "title": "Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena",
-      "published": "2026-12-23T10:40:39+00:00",
-      "sources": [
-        {
-          "name": "Clinical Trials Arena",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "alopecia areata",
-          "related_drugs": [
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
             }
           ]
         }
@@ -4818,112 +6300,6 @@
               "url": "/drugs/ustekinumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ada53deb11bf",
-      "title": "Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine",
-      "published": "2026-12-23T10:15:05+00:00",
-      "sources": [
-        {
-          "name": "2 Minute Medicine",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "alopecia areata",
-          "related_drugs": [
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "03929a2b8956",
-      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology",
-      "published": "2026-12-23T10:04:48+00:00",
-      "sources": [
-        {
-          "name": "Pharmaceutical Technology",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "blood cancer",
-          "related_drugs": []
         }
       ]
     },
@@ -5011,156 +6387,6 @@
               "url": "/drugs/prednisone/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "200a07399c1a",
-      "title": "Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata",
-      "published": "2026-12-22T19:15:00+00:00",
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "alopecia areata",
-          "related_drugs": [
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "203b2b791706",
-      "title": "Gilead’s Zenddmya Becomes Latest CAR T Option for Multiple Myeloma Patients",
-      "published": "2026-12-22T14:30:00+00:00",
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0djNjBYRzVpbXliN1F5ZkNsMlJXdGJiM09uNWtrY1EyX2JLcDcyRDRrbk5FaHRkTDF5eDVpejlBdWlIOWZMV18tN0lxbVNTaFhEMDdINW5NVUEwaUFYMEFmTFM4RzRpa0dWNTFxREJZandGa0xwdm9JWDI1bGRnWEtUSnFIUDdQdGotMVB1d1RIWEhsSi1fdWFUVm1NbGhtNXczdEJfRVYwalphdDBpM2Vn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "379a2cbf3240",
-      "title": "The ROAR study: Real-world outcomes with revumenib in R/R acute leukemia",
-      "published": "2026-12-22T13:26:17+00:00",
-      "sources": [
-        {
-          "name": "aml-hub.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV04wQ25fazlFNkQ1MFJ5NWJLNDlsbldBUl9NSmJBZHBXVDQ0Yl92cDUtSmtyMFctWDEtN3c4QnRaTW9oR3ctNHpocXdsMXowNGdLa3dFQlpZcGVkS1ZMZ0RRZk5aTjVWY2ZCalBFMjNxZzVPSGNEaEY1VDQ4TEZ3V3lDWU9UQnQwaU83OFd3MFdtck9WVGkybEdZVEVTM2owUUNKVEE0M296ZlNlMmdr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "20ee70510c36",
-      "title": "Winter-to-extreme-summer transition period can trigger these allergies: Doctor's tips for safety",
-      "published": "2026-12-22T09:45:08+00:00",
-      "sources": [
-        {
-          "name": "Onmanorama",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2swT3JjeTlta0NZbGlBLW1mYm9qOEpMd2l0emNZTTB2NU9YOC1PZHRKM2x5TmllalQxaGs5c3k0NkRIcm5UQ0VwV3JKSHc5S0R2M01kVUR3OENTWnMyUGtLdkNldXVsakdESURpZU5RSTQ5aUtxb1BRcFB1bFNaTjVSek01NGduUnZCU002SjBUX0ZCVDBpSVJ5V0RqQnJiM0VxcjhLaV92WVU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergies",
-          "related_drugs": []
         }
       ]
     },
@@ -6749,68 +7975,6 @@
               "slug": "flecainide",
               "name": "Flecainide",
               "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a3a1cd9aa498",
-      "title": "Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.",
-      "published": "2026-12-25T00:46:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylactic reaction",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cold urticaria",
-          "keyword": "cold urticaria",
-          "related_drugs": [
-            {
-              "slug": "degarelix",
-              "name": "Degarelix",
-              "url": "/drugs/degarelix/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
             }
           ]
         }
@@ -11254,48 +12418,6 @@
       ]
     },
     {
-      "id": "66de951e82cd",
-      "title": "Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues",
-      "published": "2026-12-24T15:00:12+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3137ba42dba4",
       "title": "Graded Stroke Rehabilitation Linked to Better Three-Month Function",
       "published": "2026-12-24T09:54:03+00:00",
@@ -11741,36 +12863,6 @@
           "name": "breast cancer",
           "keyword": "breast cancer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0a341894c5f7",
-      "title": "New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News",
-      "published": "2026-12-22T02:53:38+00:00",
-      "sources": [
-        {
-          "name": "Angioedema News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
         }
       ]
     },
@@ -71094,26 +72186,6 @@
               "url": "/drugs/nitrazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ba91abd659cc",
-      "title": "Fulvestrant (Faslodex): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects",
-      "published": "2026-11-28T14:20:52+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jMUcxQ1FnblRWTnZjVXBtN2xiajF5c1lJREt1SWxPdDJoRHp2b3gxUnBzTjZYTnl4WTZrbXhIZll1S1BGVnlrMFN4U0VCS1FGTmlJOTkyUGZLNEZrbzJMOGx3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "fulvestrant",
-          "name": "Fulvestrant",
-          "slug": "fulvestrant",
-          "url": "/drugs/fulvestrant/"
         }
       ]
     }

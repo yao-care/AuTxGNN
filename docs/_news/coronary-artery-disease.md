@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "clogged arteries (coronary artery disease) News"
+title: "heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about clogged arteries (coronary artery disease). 50 articles, 2 related drugs."
+description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# clogged arteries (coronary artery disease) News
+# heart disease (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about clogged arteries (coronary artery disease)?">
-<strong>clogged arteries (coronary artery disease)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about heart disease (coronary artery disease)?">
+<strong>heart disease (coronary artery disease)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “clogged arteries” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “clogged arteries” an
 2026-12-27
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+---
+
+### [5 Warning Signs Of Heart Disease Doctors Want People To Stop Missing In 2027: Cold Sweats, More - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1ZlS19zaVotbHNjdmU3SVlPODNGS3p1dUZteldhMWgxQ0JSNWNwLVB2bXU1RllzVVdfX3JOeWlMUmlxSWpQbXo1M0RPa1dJcFpmQzRNNVNoSDJ2OC1JbVlJdV83ZTA3ZDBTMmo1TjVMTWRLTm1tOXpuZm5pWm1ZMTRBeW4ySHFnRG44dks3YzExUXB2VXVVZ1p5QlI0d0paTm1XOVVMUVJNR3JYWXpTd0l3eXNNV29Gb3Z3Ukl3TVBfZHZkWVl1bmQ1QjRGWUV6Z3U3aE9iSWJKRFdwUS1fc3NvWQ?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1ZlS19zaVotbHNjdmU3SVlPODNGS3p1dUZteldhMWgxQ0JSNWNwLVB2bXU1RllzVVdfX3JOeWlMUmlxSWpQbXo1M0RPa1dJcFpmQzRNNVNoSDJ2OC1JbVlJdV83ZTA3ZDBTMmo1TjVMTWRLTm1tOXpuZm5pWm1ZMTRBeW4ySHFnRG44dks3YzExUXB2VXVVZ1p5QlI0d0paTm1XOVVMUVJNR3JYWXpTd0l3eXNNV29Gb3Z3Ukl3TVBfZHZkWVl1bmQ1QjRGWUV6Z3U3aE9iSWJKRFdwUS1fc3NvWQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb
 2026-12-10
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
----
-
-### [New Guidelines Call for Much Earlier Screening for Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
-
-2026-12-10
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [NDLEA Makes Multiple Drug Seizures Across Nigeria - Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <span class="news-basis">Link: “seizures” → original (approved) indication</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+---
+
+### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">seizures</span> <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
 ---
 

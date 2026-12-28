@@ -228,7 +228,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -361,12 +361,12 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/hereditary-angioedema/",
@@ -1303,7 +1303,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clonazepam/": [
@@ -1325,6 +1325,11 @@
       "count": 50
     },
     {
+      "url": "/news/obesity-disorder/",
+      "title": "obesity (obesity disorder) News",
+      "count": 50
+    },
+    {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
       "count": 50
@@ -1332,11 +1337,6 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 50
-    },
-    {
-      "url": "/news/obesity-disorder/",
-      "title": "obesity (obesity disorder) News",
       "count": 50
     },
     {
@@ -1450,12 +1450,12 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 22
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/rhinitis/",
@@ -1682,12 +1682,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Desvenlafaxine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dexamethasone/": [
@@ -1908,12 +1908,12 @@
     {
       "url": "/news/duloxetine/",
       "title": "Duloxetine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dupilumab/": [
@@ -2032,6 +2032,13 @@
       "count": 2
     }
   ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Epinephrine News",
+      "count": 3
+    }
+  ],
   "/drugs/epirubicin/": [
     {
       "url": "/news/epirubicin/",
@@ -2077,12 +2084,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ethanol/": [
@@ -2202,12 +2209,12 @@
     {
       "url": "/news/fexofenadine/",
       "title": "Fexofenadine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergies (allergic rhinitis) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/rhinitis/",
@@ -2351,7 +2358,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fluoxetine/": [
@@ -2394,7 +2401,7 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Fluvoxamine News",
-      "count": 46
+      "count": 47
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2409,7 +2416,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/formaldehyde/": [
@@ -2487,7 +2494,7 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Fulvestrant News",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2511,12 +2518,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Galantamine News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/alzheimers-disease/",
-      "title": "dementia (Alzheimer's disease) News",
-      "count": 31
+      "title": "Alzheimer's (Alzheimer's disease) News",
+      "count": 33
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -2635,12 +2642,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/cold-urticaria/",
@@ -2728,12 +2735,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/hydroxychloroquine/": [
@@ -2868,12 +2875,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 20
+      "count": 28
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/myositis/",
@@ -2904,12 +2911,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 11
+      "count": 19
     }
   ],
   "/drugs/isoniazid/": [
@@ -3008,12 +3015,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/epilepsy/",
       "title": "seizures (epilepsy) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -3482,7 +3489,7 @@
     {
       "url": "/news/mianserin/",
       "title": "Mianserin News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -3492,7 +3499,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/midazolam/": [
@@ -3575,7 +3582,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/mometasone/": [
@@ -3707,7 +3714,7 @@
     },
     {
       "url": "/news/coronary-artery-disease/",
-      "title": "clogged arteries (coronary artery disease) News",
+      "title": "heart disease (coronary artery disease) News",
       "count": 50
     },
     {
@@ -3921,12 +3928,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Olanzapine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/olmesartan/": [
@@ -4463,24 +4470,24 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/pregabalin/": [
@@ -4639,7 +4646,7 @@
     {
       "url": "/news/reboxetine/",
       "title": "Reboxetine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -4649,7 +4656,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/resorcinol/": [
@@ -4962,12 +4969,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 22
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/asthma/",
@@ -5201,12 +5208,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Sulthiame News",
-      "count": 12
+      "count": 20
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 11
+      "count": 19
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -5478,7 +5485,7 @@
     {
       "url": "/news/tranylcypromine/",
       "title": "Tranylcypromine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -5488,7 +5495,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/trastuzumab/": [

@@ -3,9 +3,9 @@ layout: default
 title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 12 articles, 1 related drugs."
+description: "Health news about seizures (epilepsy). 13 articles, 1 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # seizures (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>seizures (epilepsy)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [NDLEA Makes Multiple Drug Seizures Across Nigeria - Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
 
 2026-12-27
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+---
+
+### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
 ---
 

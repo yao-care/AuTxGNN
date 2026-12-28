@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
 
 ### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
 
@@ -50,6 +50,26 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
+
+---
+
+### [Pharmacist 'you should always check' warning for anyone on amlodipine - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpHRTk2SnJPcTh0cmo3ak9wRkVBMFctY3loUVRFb3BFb3BmSEhIS3Qyb2k3THEtYXRTek9XQjFHbUtENWU4V2tEcGtoOTFpMjgxd2FqR3ZoMmpqclltdEdZUmJJR3pBdUhkTjFLRVVTSW5hZl9BNFotZWg0d282LWlYbWlxUWvSAYwBQVVfeXFMUENUN19jYmctaGs2UFFjR05MWGsyVFNTVzZEUmJmMzJRR1FpcU1MQ0psQ2U4U3E5Y3BUV056djdJc3U2amZBN2JYVVpKaGgwbVZVQWRqZkEzeVNzTWF0RWJQLWZQMlROanFKR2pCbHVNZUFkc2hXN2Utcjc5N2VGR3FJeEVsakpNWkpwNGQ?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFpHRTk2SnJPcTh0cmo3ak9wRkVBMFctY3loUVRFb3BFb3BmSEhIS3Qyb2k3THEtYXRTek9XQjFHbUtENWU4V2tEcGtoOTFpMjgxd2FqR3ZoMmpqclltdEdZUmJJR3pBdUhkTjFLRVVTSW5hZl9BNFotZWg0d282LWlYbWlxUWvSAYwBQVVfeXFMUENUN19jYmctaGs2UFFjR05MWGsyVFNTVzZEUmJmMzJRR1FpcU1MQ0psQ2U4U3E5Y3BUV056djdJc3U2amZBN2JYVVpKaGgwbVZVQWRqZkEzeVNzTWF0RWJQLWZQMlROanFKR2pCbHVNZUFkc2hXN2Utcjc5N2VGR3FJeEVsakpNWkpwNGQ?oc=5)
+
+---
+
+### [Pharmacist says Amlodipine users must 'always check' - Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Amlodipine</span>
+
+<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJrNG5KMlBnNEZ2bVVsa1k5Z1hYLTlLcG9odDF0dlZ2OUNGVENLdHNsNXNxU2UtVnhFQzVjczI2bUZ0akFTOTJSR1FyZnF5bVVfaE5vRHNIUEhDaXpHZHE5WkgteHphSFJzMXN2d1pUMVh4dU9rZXBUNHNiVmVXeEFyN2hHT3VjUVZWQm5Fbmp4QdIBlwFBVV95cUxQUUFqLUVRcjJyLW91R09oemZtUVlfcEZOdnBMbFpHZWFOcFJMQkpuWFg3aFBkbVRzM0xzOWJ1WEpxVjY2cDd3dDVLT0JxdGVhUXp3eXNzQ3ZNOEpOMXRHU1VSQ204REtSN2EwUUFxVE1ESEwtODJTV0JleWVWWEJ4cExnckJfSXlIUGMtbWtnM0RnaHZENm53?oc=5)
 
 ---
 

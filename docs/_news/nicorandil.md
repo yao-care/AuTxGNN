@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Essence](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+---
+
+### [La Plata hair loss specialist provides free wigs to those in need - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+---
+
+### [How this Georgia salon is restoring confidence through hair loss - The Atlanta Journal](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+---
+
+### [Longford teen’s heartwarming gesture for children experiencing hair loss - Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
 
 ### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
 
@@ -97,6 +137,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5)
+
+---
+
+### [5 Warning Signs Of Heart Disease Doctors Want People To Stop Missing In 2027: Cold Sweats, More - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1ZlS19zaVotbHNjdmU3SVlPODNGS3p1dUZteldhMWgxQ0JSNWNwLVB2bXU1RllzVVdfX3JOeWlMUmlxSWpQbXo1M0RPa1dJcFpmQzRNNVNoSDJ2OC1JbVlJdV83ZTA3ZDBTMmo1TjVMTWRLTm1tOXpuZm5pWm1ZMTRBeW4ySHFnRG44dks3YzExUXB2VXVVZ1p5QlI0d0paTm1XOVVMUVJNR3JYWXpTd0l3eXNNV29Gb3Z3Ukl3TVBfZHZkWVl1bmQ1QjRGWUV6Z3U3aE9iSWJKRFdwUS1fc3NvWQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1ZlS19zaVotbHNjdmU3SVlPODNGS3p1dUZteldhMWgxQ0JSNWNwLVB2bXU1RllzVVdfX3JOeWlMUmlxSWpQbXo1M0RPa1dJcFpmQzRNNVNoSDJ2OC1JbVlJdV83ZTA3ZDBTMmo1TjVMTWRLTm1tOXpuZm5pWm1ZMTRBeW4ySHFnRG44dks3YzExUXB2VXVVZ1p5QlI0d0paTm1XOVVMUVJNR3JYWXpTd0l3eXNNV29Gb3Z3Ukl3TVBfZHZkWVl1bmQ1QjRGWUV6Z3U3aE9iSWJKRFdwUS1fc3NvWQ?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Source: [BusinessWorld](https://news.google.com/rss/articles/CBMirgFBVV95cUxPanJ
 <span class="news-basis">Link: “heart disease” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
-
----
-
-### [Why One Mother Uses This Leave-In Conditioner ‘Religiously’ For Postpartum Hair Loss](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043Wm9FMVdWd05PSHVmejg4dzAyTmY3VjktSTNYRnZtT3ZubUhlaU1CTDJoazNfZFJtZUxVQVBIamdGR0VQMVdjelhPcG1ORDU4cnZwWmZDbDZ4QUxOUk9MUWc2RC1NTUpSTWJVRnBvN0tGbU85bmZKSWdYdEFwN0hRcW1ua1VyQVRSTDRPR2RGUHNUekYxdw?oc=5)
-
----
-
-### [Heart Disease Is 80% Preventable: Know Your Numbers - Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnF3MDRYcUF3REZRdFI0YkU5emVZOGhXNDlzQldBVDQxRnZDaEtLbk5pWGJMMldaQmhvZ1ZBbGx5MnJWSXBXNFM1Rko1bnVvTVJXT0s5UnNLc3RWLTNVZHUyUldBcXpxdWFDZzhvRHp1RWZ2WW5WWExiczJfdDBPWUpxdnVhbFE?oc=5)
-
----
-
-### [Kidney function could help predict heart disease death](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHNocXpUM3N4OTF3bEptam1VdjFFcTQ3MDZSUjlCOFQyXy0yVldxN0x1bkRRQmhkMWhkUnhiZ2ZyamdQOUk2T0MzUFF5WkdEY0dZTThhOGJDbHMzRXQtb2hHd1dyVlNxeFJJaG9YMlg1Tjd6TFBLeHZuSnM0dUNRd1prU3R5aU0?oc=5)
-
----
-
-### [Hair loss isn't just cosmetic: This doctor thinks the Philippines is ready to lead in hair health - GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
-
----
-
-### [Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
 
 ---
 

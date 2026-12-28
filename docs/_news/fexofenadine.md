@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Fexofenadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Severe cold weather, people with chronic allergies need to proactively prevent the disease](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <span class="news-basis">Link: “allergies” → original (approved) indication</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
+
+---
+
+### [Be vigilant for autoimmune diseases and chronic allergies during intensely cold weather.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
+
+2026-12-24 <span class="news-indication-tag">allergies</span>
+
+<span class="news-basis">Link: “allergies” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3JPemtNcWxBOVlrcTBuM1pIUFZlN29faXJic2JzWGRfMVZVQ1IxSWtrMUxLdHU5bTVoMm5VUWhTYTQ0RWRoNGhNMjQ1UTc3LUNUeFcxak9BWVQxZnBSNGZwaUZDT2JDaG1TRnVLZTcwODRDczFJY1hTa1p4VVMtcjFoanVHOE1C?oc=5)
 
 ---
 
