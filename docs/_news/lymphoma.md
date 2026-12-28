@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lymphoma. 50 articles, 6 related drugs."
 permalink: /news/lymphoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # lymphoma News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “lymphoma” and lists 
 </div>
 
 ## Related News (50)
+
+### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+2026-12-26
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
 
 ### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
 
@@ -425,14 +433,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSnd
 2026-12-03
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVGZodlNLQk83VGxGMlJDLWxfU2VESEQ5S0xHUkpBS3B6WGM3b0FoR2djeWJYd1FoVUZfaTlPdGl3YVNSaVZLemRzWnQ2SVVGZC1pZE43NmxBQlpHQmZDYXJXTk9DOGx5Vmg1R200Mm5hUENCeE9WM1cxWTM1T3ZpaGxNaVpBdW9vOXZRLW44bXA5RjhJVHVzNFJFa1Z5VFc3enR4dm1pNTNiQ2hITk44aGxKaW1aMXZlcHROdDd0aU8zdDVucmh0QjZ1c3lubEE4RUg5NU56aWlBQ05Uc1NRTGJhZTN2ZEtUVWlWdXNqRGtHclc4OC1LU3lyNEM0SERfVjVwNkdWQXZuX0VPQzVIbUdMWXZ2cUNXYmVXMTZfRkVKN2ttcEZvaWdrQktnWlVRWXZjU2JmSU1ZdDNFOTd3c28tdUU2aXpFZ2lGbU1Cd3MwTnpxUXJjVUhR0gHfAkFVX3lxTE1SNHE4S25mbThsdkl3X0s2Sk5qX2xxMkZqRVFERDVJa2djUWhrd0dxQ1N3NmV5TEVEckNVakdzNEdZeTZtY0dxcGhCUEtmb1ZEcVdKdG9OT0JXWnlGMWx3STlyQmlLTG5PMjJMMzJJY01sVUg5VHFGT09ySFRiUWVHY1NVS0M1MmlzN1A1T2xEU1FBcURrMERQNElpR3Zmd0J2eGdvZnNjU19VMzRpbHpKREtubklDVm9vcWtwMzRJU0gydW1KamNoZEg1c1ZLZVJ3SUkzU21nSzl5Ymw4a3RFNU4xMHB5Sm5MTXJQMERTTDExUWJXY2sySnFCZ2JQc0pfRjFRdlJOQW01aEpYLTBHQXY0ZVUwamc4MUkxMHBGYndidVQ1ME96UXR6Ym55S3FtOEN3YVFMTXlwdVlsNWdTb2Z3TWg2T2NUbDRBYjExSVM5eF9IRmI5QkhTQXZtZw?oc=5)
-
----
-
-### [Watch and Wait for Lymphoma and CLL: Your Questions Answered - Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSzBhSFFBRjh1ZVJnQUdUa21rZUN2ZEl4bXRjNENSb0h5c1dGc3VzV29tdlhiUzg2Z056WXBZMzA2OEhQTEpVTmZObGI1X3FncW55NXd6T3pvMmJkMTc3NUhaY3VLV1lsUVRTeUhkSnJ5cThKOU5HMHhZcVJxNFd0NlhYQTVmby1sd0txcG56dHg0?oc=5)
-
-2026-12-03
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSzBhSFFBRjh1ZVJnQUdUa21rZUN2ZEl4bXRjNENSb0h5c1dGc3VzV29tdlhiUzg2Z056WXBZMzA2OEhQTEpVTmZObGI1X3FncW55NXd6T3pvMmJkMTc3NUhaY3VLV1lsUVRTeUhkSnJ5cThKOU5HMHhZcVJxNFd0NlhYQTVmby1sd0txcG56dHg0?oc=5)
 
 ---
 

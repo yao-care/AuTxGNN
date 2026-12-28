@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 19 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 20 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>19 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>20 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Animal Studies Link Monoterpenes to Gastric Protection and Ulcer Healing](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFBHSTl0SGF5NVY4NjRWYS1QUjd1OGdURmVUWTNkalNKbkdsTUtPN1VEM3VNV2xQSlRzaGRtdUo4OFUzaGE3UUpnMVBmdVI3UFRwTFRNblM3bXA3M0V1d3RwS2ZFeUxvRmN0emRUWTBHTDJGOFF3dzE2VFc3WWxWakVRLUFpblo1RmtscW5icmhrcDhneTZYc3U3NE83dw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFBHSTl0SGF5NVY4NjRWYS1QUjd1OGdURmVUWTNkalNKbkdsTUtPN1VEM3VNV2xQSlRzaGRtdUo4OFUzaGE3UUpnMVBmdVI3UFRwTFRNblM3bXA3M0V1d3RwS2ZFeUxvRmN0emRUWTBHTDJGOFF3dzE2VFc3WWxWakVRLUFpblo1RmtscW5icmhrcDhneTZYc3U3NE83dw?oc=5)
+
+---
 
 ### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 

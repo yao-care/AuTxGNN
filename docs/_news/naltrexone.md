@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Naltrexone. 0 predicted indications."
 permalink: /news/naltrexone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Naltrexone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Naltrexone?">
-<strong>Naltrexone</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Naltrexone</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Naltrexone with the latest h
 <p><a href="{{ '/drugs/naltrexone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Low-Dose Naltrexone Being Studied as Treatment for Long COVID - Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Naltrexone</span>
+
+<span class="news-basis">Link: “naltrexone” → the news mentions this drug</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+---
 
 ### [Naltrexone](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBETGp5dFdxeE03M1NhOUdYT2dlT0M3bENCVmhBckVmVHo0UDZRc2dDVkdKUXJNN245dk5JWlNBWDNnNkY5cTg3YUZKMU5VMWxLamRfTUZBbU8?oc=5)
 

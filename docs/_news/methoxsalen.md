@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methoxsalen. 8 predicted indications."
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Methoxsalen News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 </div>
 
 ## Related News (50)
+
+### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
 
 ### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
----
-
-### [Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
 
 ---
 

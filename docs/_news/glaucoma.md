@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 34 articles, 5 related drugs."
+description: "Health news about glaucoma. 38 articles, 5 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>34 news articles</strong> and 5 related drugs.
+<strong>glaucoma</strong> currently has <strong>38 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,39 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (38)
+
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-27
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
+
+### [Applanation Tonometry Devices Market Growth to 2035 Supported by Expanding Glaucoma Screening](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3BfZm82bEZtVUd2bFNwOEJEei1GTi1GUVJxMHhwOGNEb0tKaTdUTlBNMVpvWnR0VWk3ZTFCMGd0bVozOUxrRl81aTZLeUdWUnhHMDVlVGpCVExBQlRFWWs3b1VLRDBlYng3VTREang5S19PZnhpMWhVaFdyVzhwN0ZKTHBzQnJ0YTZVcF8yNVVVTzZMU1RodDQ2eTA1Vy1qSUllTm1ZLXdtc1RlTzZMZ2pKTlJCTjUzcTZtNnNrZVI?oc=5)
+
+2026-12-27
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3BfZm82bEZtVUd2bFNwOEJEei1GTi1GUVJxMHhwOGNEb0tKaTdUTlBNMVpvWnR0VWk3ZTFCMGd0bVozOUxrRl81aTZLeUdWUnhHMDVlVGpCVExBQlRFWWs3b1VLRDBlYng3VTREang5S19PZnhpMWhVaFdyVzhwN0ZKTHBzQnJ0YTZVcF8yNVVVTzZMU1RodDQ2eTA1Vy1qSUllTm1ZLXdtc1RlTzZMZ2pKTlJCTjUzcTZtNnNrZVI?oc=5)
+
+---
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+2026-12-27
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+---
+
+### [In Small Study, Serum NfL and GFAP Correlated With Glaucoma Severity](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
+
+---
 
 ### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
 

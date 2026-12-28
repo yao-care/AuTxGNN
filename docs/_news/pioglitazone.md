@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Pioglitazone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 </div>
 
 ## Related News (37)
+
+### [Diabetes and Gum Health: How Choosing a Soft or Medium Toothbrush Supports Blood Sugar Management](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3llTEtlVkZtWW5pWG11NzhNVHZIWWJQN3RDaV84UkM4bnpMRmpteFZqU1hwNV9SU05aeEJ6MnZCbmFjNE45TFpacng5Y0FrSFhKMU5GSGJ6RkU0Ungzb1pCdThBTVNuTTJHUDcyVjVHNkV4bzdqVXBTTk5jZ0J1bVdrUkZuTUNtOHc?oc=5)
+
+---
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -400,16 +410,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWVI
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOTAwOUlzWjAyclZLODd0WUhOZDNHMHM0aENqZEkzVVFzblFQR1p0V3puUEh4QnlxQUlOTWRwVFhiTGVtU0FzVXQ4dFBNSEJyNEFaSmpkekRtYjBfMEZrTGhFV0JNS05KOVE5UEJpY1BCcEJieTZnLXFiMU5DbWo0cmljZ053NHR1OWxMQ1BHSHpjSm83WmFUemtDVHFwTDRUSzhBNHpvZnM1endUTXo2UEVHeERuQmxRYmItVU82VHcyci04MVVNb1dfSVZGWmIzSS1SMXE4TXZkMm9veVlHREl0OGM0QlJPbVZfN2VYOXBCa1JhaUpncXV0cWtUOFpGb1lyWTNhaGVaZkdRenBNTTdnTWVIeWJRR293UFR1NnN1dEptbUQ4VzJBQXhyb3Bn?oc=5)
-
----
-
-### [Highest Dose of Diabetes Drug Class Linked to Lower Kidney Disease Risk](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEI5MkdZdmRLWHNLd1M4QzRuaWFubDllclY1UDVuNVpwVU9PemtEV05YeU9RbTVvQk9ZekxjcnFOcFd0dlMwSWJkcG8tWDVncnZRSnZodFJFRUFLRXN0V1BoUHl4cFB4cTdzMkdSTVJ1bFVFY05nUzRuaV9zV0xxcE41dlU3S0cwSXo3NTN0Z1lZeDFNYlFsTDJjNFc?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEI5MkdZdmRLWHNLd1M4QzRuaWFubDllclY1UDVuNVpwVU9PemtEV05YeU9RbTVvQk9ZekxjcnFOcFd0dlMwSWJkcG8tWDVncnZRSnZodFJFRUFLRXN0V1BoUHl4cFB4cTdzMkdSTVJ1bFVFY05nUzRuaV9zV0xxcE41dlU3S0cwSXo3NTN0Z1lZeDFNYlFsTDJjNFc?oc=5)
 
 ---
 

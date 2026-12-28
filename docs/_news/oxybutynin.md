@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Animal Studies Link Monoterpenes to Gastric Protection and Ulcer Healing](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFBHSTl0SGF5NVY4NjRWYS1QUjd1OGdURmVUWTNkalNKbkdsTUtPN1VEM3VNV2xQSlRzaGRtdUo4OFUzaGE3UUpnMVBmdVI3UFRwTFRNblM3bXA3M0V1d3RwS2ZFeUxvRmN0emRUWTBHTDJGOFF3dzE2VFc3WWxWakVRLUFpblo1RmtscW5icmhrcDhneTZYc3U3NE83dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFBHSTl0SGF5NVY4NjRWYS1QUjd1OGdURmVUWTNkalNKbkdsTUtPN1VEM3VNV2xQSlRzaGRtdUo4OFUzaGE3UUpnMVBmdVI3UFRwTFRNblM3bXA3M0V1d3RwS2ZFeUxvRmN0emRUWTBHTDJGOFF3dzE2VFc3WWxWakVRLUFpblo1RmtscW5icmhrcDhneTZYc3U3NE83dw?oc=5)
+
+---
 
 ### [IlDong Pharmaceutical applies for product approval of new ulcer treatment drug 'CuraZan'… kicks off commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
