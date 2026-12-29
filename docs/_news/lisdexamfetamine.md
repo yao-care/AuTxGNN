@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisdexamfetamine. 9 predicted indications."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Lisdexamfetamine News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 <li>specific developmental disorder</li>
 <li>faciodigitogenital syndrome</li>
 <li>chondromyxoid fibroma</li>
-<li>autosomal dominant cerebellar ataxia</li>
+<li class="indication-matched">autosomal dominant cerebellar ataxia<span class="indication-tag">📰 spinocerebellar ataxia</span></li>
 <li>cerebellar ataxia</li>
 <li>spinocerebellar degeneration with slow eye movements</li>
 <li>trichotillomania</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 </div>
 
 ## Related News (50)
+
+### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">spinocerebellar ataxia</span>
+
+<span class="news-basis">Link: “spinocerebellar ataxia” → predicted indication “autosomal dominant cerebellar ataxia” (L5)</span>
+
+Source: [The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+---
 
 ### [ADHD in the Time of Idi Amin - Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
 
@@ -530,16 +540,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBm
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
-
----
-
-### [Nearly 8% of U.S. Adults Report an ADHD Diagnosis, Rising to 14.7% Among Those Ages 18 to 24](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
 
 ---
 

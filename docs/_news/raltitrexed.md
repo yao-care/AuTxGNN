@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
 
@@ -161,6 +161,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGF
 <span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHA2dmxTS25paXJ0UlBteFdKR2stYldkODhmMTV1bXlwYk42QVAxdmxxMENsaWxYMGFXclFvX1hVdlc4WmwyUjRXSXhtVXAtN0s4b3lQVXNtMk42eDVnSGc0akpFdno0RVk2RnEzSnl3OHp0M01jcGlvQTY3MF9RcS1yZURBeVI4UGZnaWgtNy1xbG82aFVOU3huUlAtY2s?oc=5)
+
+---
+
+### [AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Minichart](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5)
 
 ---
 

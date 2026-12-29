@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dasatinib News
@@ -200,6 +200,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNT
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+---
+
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
-
----
-
-### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
 
 ---
 

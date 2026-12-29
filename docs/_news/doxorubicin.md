@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Doxorubicin News
@@ -272,6 +272,16 @@ Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 
 ---
 
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+---
+
 ### [The ROAR study: Real-world outcomes with revumenib in R/R acute leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV04wQ25fazlFNkQ1MFJ5NWJLNDlsbldBUl9NSmJBZHBXVDQ0Yl92cDUtSmtyMFctWDEtN3c4QnRaTW9oR3ctNHpocXdsMXowNGdLa3dFQlpZcGVkS1ZMZ0RRZk5aTjVWY2ZCalBFMjNxZzVPSGNEaEY1VDQ4TEZ3V3lDWU9UQnQwaU83OFd3MFdtck9WVGkybEdZVEVTM2owUUNKVEE0M296ZlNlMmdr?oc=5)
 
 2026-12-22 <span class="news-indication-tag">leukemia</span>
@@ -529,16 +539,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZU
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
-
----
-
-### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “Hodgkin lymphoma” → original (approved) indication</span>
-
-Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 
 ---
 

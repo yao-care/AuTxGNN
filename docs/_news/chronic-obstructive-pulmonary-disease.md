@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 36 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 35 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
 
@@ -309,14 +309,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQO
 2026-11-29
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5)
-
----
-
-### [COPD is world’s 3rd leading cause of death. Are better treatments coming? - Oman Observer](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUtNVlBFLVBsd1lrcTNfZDNXZzVaaU9pUFpzWUdDVFFiSFJVTzJWRm1OUDAyQ1BuOURBTWx4MF9ZYjFXRTBwS0pPblNjNlVuVV9yWVlXclhMR25zZmotczQyUDJ6ckFPOXNLaWFUTU14VmNZZ3FIRUJtMVQ0UlAzUnhOYXRZSWRPc3ZscGg1RmdiMThadnVDdExHekxGeS04ZDZNYzBlRFJGSm1ZWWs5YU9lQ19ydUMxUmRUZVh5bTQtWjBjeWVMMWNR0gFaQVVfeXFMUFhoSEJlWmRrMjM1ZFRqbjZ2LUJvRU1hQjhRVWQxU2E1U2dJUVppc01sdmhpUEhaaFNEVTFqUk04NTdNN1lNR0R5QnRnTlY0ZXhmaXlPVXhRMzhn?oc=5)
-
-2026-11-29
-
-Source: [Oman Observer](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUtNVlBFLVBsd1lrcTNfZDNXZzVaaU9pUFpzWUdDVFFiSFJVTzJWRm1OUDAyQ1BuOURBTWx4MF9ZYjFXRTBwS0pPblNjNlVuVV9yWVlXclhMR25zZmotczQyUDJ6ckFPOXNLaWFUTU14VmNZZ3FIRUJtMVQ0UlAzUnhOYXRZSWRPc3ZscGg1RmdiMThadnVDdExHekxGeS04ZDZNYzBlRFJGSm1ZWWs5YU9lQ19ydUMxUmRUZVh5bTQtWjBjeWVMMWNR0gFaQVVfeXFMUFhoSEJlWmRrMjM1ZFRqbjZ2LUJvRU1hQjhRVWQxU2E1U2dJUVppc01sdmhpUEhaaFNEVTFqUk04NTdNN1lNR0R5QnRnTlY0ZXhmaXlPVXhRMzhn?oc=5)
 
 ---
 
