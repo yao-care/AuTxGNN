@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methoxsalen. 8 predicted indications."
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Methoxsalen News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
+
+### [B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUx
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
----
-
-### [Ajay Major։ Acalabrutinib, Rituximab and Lenalidomide as First-Line Treatment for High-Tumor-Burden Follicular Lymphoma](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Acalabrutinib</span> <span class="news-drug-tag">Lenalidomide</span> <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
 
 ---
 

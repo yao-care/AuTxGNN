@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 21 articles, 1 related drugs."
+description: "Health news about wart (common wart). 22 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [Fable Devs Built the RPG "Warts and All" for Players Who Break Games](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5)
 

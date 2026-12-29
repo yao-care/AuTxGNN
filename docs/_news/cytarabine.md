@@ -83,6 +83,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dEx
 
 ---
 
+### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+---
+
 ### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
 
 2026-12-27 <span class="news-indication-tag">blood cancer</span>
@@ -530,16 +540,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
-
----
-
-### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
 
 ---
 

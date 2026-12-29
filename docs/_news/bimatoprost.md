@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bimatoprost News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li class="indication-matched">genetic alopecia<span class="indication-tag">📰 male pattern baldness</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
@@ -43,6 +43,56 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Zoe Ball displays her hair loss after ‘horrific’ health ordeal - London Evening Standard](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUx2M1lLdXFIUlh6N25rYXdHck1GUGRUQkxnR0hYSzE3TUdwTmR4Nk4tNFVyaWVlYTYwQTZLaXRyUE5sN3MwR0ZxQm13dzhIQTQ0RVNUWjloWVBxUXF3SVdSTDYxUkROS08wbzU2Qi1URC1TSnBod2R0dy1OZmlxcHJBRQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [London Evening Standard](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUx2M1lLdXFIUlh6N25rYXdHck1GUGRUQkxnR0hYSzE3TUdwTmR4Nk4tNFVyaWVlYTYwQTZLaXRyUE5sN3MwR0ZxQm13dzhIQTQ0RVNUWjloWVBxUXF3SVdSTDYxUkROS08wbzU2Qi1URC1TSnBod2R0dy1OZmlxcHJBRQ?oc=5)
+
+---
+
+### [‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+---
+
+### [Influencer Mikayla Nogueira Breaks Down While Showing Followers Her Hair Loss, on Video](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5pcXIzS3FsejNzLW9Wc29pMFlJaEswdGJfTDlqRUhMZTFRZV9zNFJRVjJ4alh6cHZrN1RCSjFURThmVkhmNkU5MkRYN2VNNDZINDRnVDZQdDhGN05iX2xOTTZNbENZTGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [TMZ](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5pcXIzS3FsejNzLW9Wc29pMFlJaEswdGJfTDlqRUhMZTFRZV9zNFJRVjJ4alh6cHZrN1RCSjFURThmVkhmNkU5MkRYN2VNNDZINDRnVDZQdDhGN05iX2xOTTZNbENZTGc?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMingFBVV95cUxONVpDQlVJcFNQdl9WZ1FNRjJ6UXNPcFMwRm5jT3VPT04zb01CSDlEcFp5WjN2ZEprR2hsa2tYQXVSME1uY2hLeHpmTS15dDdJV0dTRk40X0dybFU3OG5BampaaER4TExYVUt6VXhyVEwyUERuT1pqR3l3dVI1TllSSlVzd0hZWEF1aERTcnpiaEo1d1NQWllPMGc1WEVhQQ?oc=5)
+
+---
+
+### [More and more young people are seeking medical attention for hair loss and baldness.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5)
+
+---
+
+### [Is Hair Loss Inherited From Your Mother or Your Father? - The Hans India](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFIwdU5Mc2xoM3F3bGZXYnNobGxpNnoyNVZVczRkaWhXSHhBZmJDWDR0cmhhM1k3S3NqWmlfNzdHTVNOcHpBU3gtRjY0aS12ZFVaZFJBQ1lMTER3NkVwNEJKY0dRcEVVTS1nU3hGLTBROU1CMmQ2OGFSWHpWbER6cV80YkhuZFNtalFJbDN0T0NMYVlVRVFDLVZMUzRKcEdsZHZKcUltQjg0S0N2RWfSAbMBQVVfeXFMUDJqNGsxZEw4NEk0cGp5MGFUT2FHSmRqTTA1ekdVV0xkS211a256UURUT1FCdDlQRzg3QUR2ZnY2MmVxdnlwTUpFS0IwWjF3cDlKX1JaUWh3N0JXeUFiNk1uNndTcHM1M09PUmpiNUlaSlA3aTVMaHl3QUNjejVnWm9YUlo1dGlfcTRTUVZEWWFNeTZKbEFnNXRwX09KZWpHajFsMDJRa25WUUFrTmpuVEpXalU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFIwdU5Mc2xoM3F3bGZXYnNobGxpNnoyNVZVczRkaWhXSHhBZmJDWDR0cmhhM1k3S3NqWmlfNzdHTVNOcHpBU3gtRjY0aS12ZFVaZFJBQ1lMTER3NkVwNEJKY0dRcEVVTS1nU3hGLTBROU1CMmQ2OGFSWHpWbER6cV80YkhuZFNtalFJbDN0T0NMYVlVRVFDLVZMUzRKcEdsZHZKcUltQjg0S0N2RWfSAbMBQVVfeXFMUDJqNGsxZEw4NEk0cGp5MGFUT2FHSmRqTTA1ekdVV0xkS211a256UURUT1FCdDlQRzg3QUR2ZnY2MmVxdnlwTUpFS0IwWjF3cDlKX1JaUWh3N0JXeUFiNk1uNndTcHM1M09PUmpiNUlaSlA3aTVMaHl3QUNjejVnWm9YUlo1dGlfcTRTUVZEWWFNeTZKbEFnNXRwX09KZWpHajFsMDJRa25WUUFrTmpuVEpXalU?oc=5)
+
+---
 
 ### [Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
 
@@ -491,56 +541,6 @@ Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3N
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5); “male pattern baldness” → predicted indication “genetic alopecia” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
-
----
-
-### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
-
----
-
-### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5) · [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
----
-
-### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
----
-
-### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
 
 ---
 

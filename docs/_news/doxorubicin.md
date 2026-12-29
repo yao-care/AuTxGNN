@@ -82,6 +82,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dEx
 
 ---
 
+### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+---
+
 ### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
 
 2026-12-27 <span class="news-indication-tag">blood cancer</span>
@@ -159,6 +169,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16U2pXVDc5ST
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [WFMJ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjdfa2JsUjJHNS1nRHh1a2o0NUhrOF9OaWExUThieVJmWGtoZ25MSERIRmFnY1FmblZ3QXllTVUxOVlOUmhtNWprVXBMUi1xMG56RDFfdjd1WVEwWm5uYzVraFZBaU9QM1dWalNyVTl1UXdGX0lRTFVWajRvXzVSYzczTkJHUUlGam9uTGNRMVJzckctdW91SlBkbDB3UHY4d3hibEUtdEpnZE9XQmVNcjlLRnRvQ3RRWTU3TnJfRDd5T29DcEJoUG5FbVYtWGdCVm5hcHpoMUlkN0UyQTZETHNCYzd1bzRmcFhSZA?oc=5)
+
+---
+
+### [B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbW
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
-
----
-
-### [The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Ewing's sarcoma</span>
-
-<span class="news-basis">Link: “Ewing's sarcoma” → predicted indication “Ewing sarcoma” (L1)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
-
----
-
-### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Idelalisib News
@@ -57,6 +57,16 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMixgFBVV95cU
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
----
-
-### [Bispecific Combos and Cytotoxic-Free Regimens Headline Lymphoma at ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
-
-2026-12-08 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
 
 ---
 

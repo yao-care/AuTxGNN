@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
 
@@ -71,16 +71,6 @@ Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N
 <span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
-
----
-
-### [Suspected Pediatric Transverse Myelitis Case Managed Without Advanced Imaging in Gaza](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
-
-2026-11-29 <span class="news-indication-tag">myelitis</span>
-
-<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
 
 ---
 

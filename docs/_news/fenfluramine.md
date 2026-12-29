@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenfluramine. 4 predicted indications."
 permalink: /news/fenfluramine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Fenfluramine News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Fenfluramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUj
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
----
-
-### [Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
 
 ---
 

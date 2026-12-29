@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (HIV/AIDS) News"
+title: "hiv/aids (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV/AIDS). 14 articles, 10 related drugs."
+description: "Health news about hiv/aids (HIV/AIDS). 15 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
-# AIDS (HIV/AIDS) News
+# hiv/aids (HIV/AIDS) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (HIV/AIDS)?">
-<strong>AIDS (HIV/AIDS)</strong> currently has <strong>14 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about hiv/aids (HIV/AIDS)?">
+<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>15 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hiv/aids” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
 

@@ -1,7 +1,1466 @@
 {
-  "generated": "2026-12-29T07:20:46.722108+00:00",
-  "count": 2126,
+  "generated": "2026-12-29T20:06:38.398740+00:00",
+  "count": 2152,
   "news": [
+    {
+      "id": "8fd4d0b71299",
+      "title": "Shirley Raines Cause of Death: Heart Disease at 58, Coroner Confirmed",
+      "published": "2026-12-29T19:35:17+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHRXZ3VLRWhZejh3ajFjSWs5NUVnekNIOG9YYVFCTmE5dGozRFJLNE5LSko0TjNKcFVuVmFWZEt5NFRnNnY1amdJSHF3Tmg1aWdoejQzMHRNNWxmbEhZT29kaG1UTkZrUzVVREQzY0xaaW42NlRrVDBvNEw0T2hoQTA1SWxLSzdlejgzMEd1OEEtc0pxVWlFNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "60cc6f3648c3",
+      "title": "Leading Cause of Death in US: Heart Disease Killed 695,900 in 2025",
+      "published": "2026-12-29T19:27:48+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHFQYmQ3TzFyTC1rYUkzQ2VmOUF2YmRndjdkS2REMmlwUGVNcG1MV1FHTGRQcVFwTEpuVC1UQ09PeWowY2pzR2ZIZ3JoWEF4enZBYlFtM3FkckZoalh4QTFzaTVOQnZoT2RCbkxiLXJ3SnJWTmpTQl9oLU9kcnRtLXh2UmJsaXIwb2Q2aExObmNTWEhk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "89e0fb24862d",
+      "title": "Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types",
+      "published": "2026-12-29T19:09:13+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60b25049df7f",
+      "title": "Influencer Mikayla Nogueira Breaks Down While Showing Followers Her Hair Loss, on Video",
+      "published": "2026-12-29T13:34:15+00:00",
+      "sources": [
+        {
+          "name": "TMZ",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5pcXIzS3FsejNzLW9Wc29pMFlJaEswdGJfTDlqRUhMZTFRZV9zNFJRVjJ4alh6cHZrN1RCSjFURThmVkhmNkU5MkRYN2VNNDZINDRnVDZQdDhGN05iX2xOTTZNbENZTGc?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONVpDQlVJcFNQdl9WZ1FNRjJ6UXNPcFMwRm5jT3VPT04zb01CSDlEcFp5WjN2ZEprR2hsa2tYQXVSME1uY2hLeHpmTS15dDdJV0dTRk40X0dybFU3OG5BampaaER4TExYVUt6VXhyVEwyUERuT1pqR3l3dVI1TllSSlVzd0hZWEF1aERTcnpiaEo1d1NQWllPMGc1WEVhQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99b78be8b001",
+      "title": "Greenfield's The Eye Center Expands Into Advanced Interventional Glaucoma Care in Its 28th Year - The Detroit News",
+      "published": "2026-12-29T17:57:06+00:00",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1FyT2ZEam53MTFhckVUQ3ZaZWE3R2JQUUphazF0SlBkM1UyM0FBbWJjZEJlTlJ3bEMyZG8yU3MzbkJPNXBzVk1DWjVtOEUxb0t1MG9JeFhZMVdZV21vY2wwSWNEOHJRaUQ1cTczNDNseVh2VGhCU2V0b0tmeG54ZVNvOGFVN25DVnFfSkdrS3N2TkFmMllHY01tRUo1cUVYSVpzQjlENVV2Ni1HQ09lczhKZzJCMTh0SFNOZFlBb3ZrenlEblM1eC05MU1oQXNGMEItbUdzUDIzanliLXhrQkJOZVM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98917469a340",
+      "title": "AI extracts an extra heart-risk signal from scans already used to measure calcium - Superpower Daily",
+      "published": "2026-12-29T17:32:09+00:00",
+      "sources": [
+        {
+          "name": "Superpower Daily",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa1lQbEtmTFhyWUNscFk4UDNIcW9xREdRY2RNRUtudFhpUDI4MnVlMlBTY2lvbzN5QUdubWFYcXoybXF5QlNyZ0lzc2NxY2VRTzVpVlVZVmVmOUhscG0wVEVxbmZMXzFRQkJITW9fOFVTMTk2UTM2Wkh5RFpCYXhjRk9TRUNMSm5KRklyUmYwV29wNnJ4SkZWcXVySjZTWkVmNWR4U3pnRklIYXZESmtFMFNTR2pjQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "calcium",
+          "name": "Calcium",
+          "slug": "calcium",
+          "url": "/drugs/calcium/"
+        }
+      ]
+    },
+    {
+      "id": "666e7bba05c6",
+      "title": "Ultra-processed foods could raise risk of deadly heart failure surging in young Americans - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T17:13:42+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1NEMlpTQUpqOUtENVdCOF9pdGotWG90elFVRFlxUzJJZFp1NkZENlkxenlTOExpMFNmVzJmMEpHWHB1bFhZajA5RUthYXJwYjZUR05uTFltNkM4WFFaZVU2bTNRVlRKSTQ4UWJLT3l5d2x4eDA5M3RlLVJnVHZFYjVUa1RUa3Fkb1Q0WFRZNkswaEZHQjhvSi1fenRDNEdqRDNELUZQQUwwYVVNc29aWDlMZjFEcFBPUl85VEVGRW1iTVZtYmdtTXlMVVl5NVlWVnVhc01VOXlBVUxmNFA4dg?oc=5"
+        },
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1JTOXRITTUwd0xyTUpPLUNYZVJhRGhwcllsaDhzZEdjZFZOX1JJOUh2UmtJN3hJZUtQamJwZWZsLVJ4YVNLc2VFSWRvLXp1Y0FEUk5VYXFQOTFNZVNFSU1CeFRsaEJ0cE1EdmUxc2FZSE9VQjdvbXBmOXhEcWpMcWw3LWd2RHdRclFZWHBHc3ZVZVo2Y3NfNzVUeUMtZnR4Z1c3MWNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dce724395ba3",
+      "title": "Zoe Ball displays her hair loss after ‘horrific’ health ordeal - London Evening Standard",
+      "published": "2026-12-29T16:23:35+00:00",
+      "sources": [
+        {
+          "name": "London Evening Standard",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUx2M1lLdXFIUlh6N25rYXdHck1GUGRUQkxnR0hYSzE3TUdwTmR4Nk4tNFVyaWVlYTYwQTZLaXRyUE5sN3MwR0ZxQm13dzhIQTQ0RVNUWjloWVBxUXF3SVdSTDYxUkROS08wbzU2Qi1URC1TSnBod2R0dy1OZmlxcHJBRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9613c24e1cfd",
+      "title": "‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers",
+      "published": "2026-12-29T16:21:52+00:00",
+      "sources": [
+        {
+          "name": "LEADERSHIP Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "111753963a98",
+      "title": "SAHPRA recalls blood pressure and heart failure medication over counterfeit concerns",
+      "published": "2026-12-29T15:51:39+00:00",
+      "sources": [
+        {
+          "name": "Mapepeza",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWV0WHllbFhpNnVUQ0Z1amtvbUFzYmxPTUpLcXdDdnBiZjEwWVRqR3Q1aF80YlNVSzc1Z1pHOG8tdk9KOXdITzE1NFVtY0dMS1J0ZF9XTFJXRnJPNXVzdFVhN2N0QThWVWxzVzJ2YkU2NnYxUEEyd0ZaSFdjZ21TSnpkaHB0ODZ6YTlDNjhFSDlLZUI0TmFQSk9LRWI2N080dEpQcEk2MXdLZXdZbHpyTGk3NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d839bc558b2",
+      "title": "As Part of National Glaucoma Month, Prevent Blindness Offers New and Updated Educational Resources on the \"Silent Thief of Sight\" - Yahoo Finance",
+      "published": "2026-12-29T13:45:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUtwVzVpYzdIaklRMmhQaEdMRHcyRy1NR09rNDF6Z19KVFl5UVRNUFh0UGhZT0RENTd1RzNLXzgyOWdkbnRHRGlDeHZJbDhMZzFTa25FcWkzc2lZUDBjQU5fcEFjNnZXYU9xZEJkUFV6LXVVRGRGYmNTUE94UkhqLWJQT2hfT2piaV9RSTBpSlVtWHFxVG5XWlBzQnZwQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "475833b0b251",
+      "title": "More and more young people are seeking medical attention for hair loss and baldness.",
+      "published": "2026-12-29T13:22:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01306821619f",
+      "title": "God singer Park Jun-hyung's father died of heart disease that couldn't be treated — now the procedure is done 70,000 times a year in Korea",
+      "published": "2026-12-29T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vNFRkRUZnemRsczRyNTNOcmM5elJuUWZUWVhqZmdwS0JvTEp3MFJ5U0xsNFVieUdxZUUzaWRhYWRXSlFfOUZTTVRYNV9IaVg5TDNJbDVwYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a3e57911c714",
+      "title": "Telara Pharma raises €558K to protect retinal nerves in glaucoma",
+      "published": "2026-12-29T11:41:34+00:00",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXBPQi1EXzdlODlpQ1YyTjRzaV9SMzc1ZmlfYzlmTS1IamJuelJmakdaMjg1ZFdsbzVNMjJpN1ZlQURWeGZ1YjBDbDJyV2k4ZjU0clRMc1QwRklUUkY0SmhVWmZTNGM3NEZjRmVsYmtYLU9ONmxnMTdLUXVRMnFXNzZIdG1BejZYbmFDQTkxbUdLZmJpeHltb2I3cG5BUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4711db8aa7de",
+      "title": "Is Hair Loss Inherited From Your Mother or Your Father? - The Hans India",
+      "published": "2026-12-29T10:58:55+00:00",
+      "sources": [
+        {
+          "name": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFIwdU5Mc2xoM3F3bGZXYnNobGxpNnoyNVZVczRkaWhXSHhBZmJDWDR0cmhhM1k3S3NqWmlfNzdHTVNOcHpBU3gtRjY0aS12ZFVaZFJBQ1lMTER3NkVwNEJKY0dRcEVVTS1nU3hGLTBROU1CMmQ2OGFSWHpWbER6cV80YkhuZFNtalFJbDN0T0NMYVlVRVFDLVZMUzRKcEdsZHZKcUltQjg0S0N2RWfSAbMBQVVfeXFMUDJqNGsxZEw4NEk0cGp5MGFUT2FHSmRqTTA1ekdVV0xkS211a256UURUT1FCdDlQRzg3QUR2ZnY2MmVxdnlwTUpFS0IwWjF3cDlKX1JaUWh3N0JXeUFiNk1uNndTcHM1M09PUmpiNUlaSlA3aTVMaHl3QUNjejVnWm9YUlo1dGlfcTRTUVZEWWFNeTZKbEFnNXRwX09KZWpHajFsMDJRa25WUUFrTmpuVEpXalU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26777c00e057",
+      "title": "New glaucoma laser cuts treatment times - Optician Online",
+      "published": "2026-12-29T08:49:59+00:00",
+      "sources": [
+        {
+          "name": "Optician Online",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRzBEd3FKR1Rlb05PWExkWDNlVmVpUFhaMUJfb3lzUVFCYUZqTFRCcC1ocHQ5MG1xd21NX2M5a3hGR19Vb1ZiZ2JwaWk3Tl9RTXp0d29aaUQyWm45NFhUazdld25VNDZ5SDdVb3VHT0tNU21naTVJcVJsSFhCTl8wMnRMVy02Ym84MHF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87a09fd52a5c",
+      "title": "SAHPRA issues recall of heart failure, high blood pressure medication - South African Government News Agency",
+      "published": "2026-12-29T07:54:43+00:00",
+      "sources": [
+        {
+          "name": "South African Government News Agency",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGNCSUJ2b2JRT210VnU4bC1VT0hmZHJCUG5RNXlhMmhXa19XOHRYTUI3c2dJMjNWSDlZaGdIbERYR21NckdTWE9sNVpjWnA4QWl0cUJfZ3FILVJDb3hZa1Z4U3B6cXhBNGVNQmxGVElKZFZ5U2FTWld5emhRNGU0TG50eDd1dGxLeHg5OUdiTFdrNER1a2I4SjhEaEpYMC1wR25Oa3JJTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0fbbb0c0107d",
+      "title": "ACCES glaucoma team wins Allied Health Team of the Year - Insight News",
+      "published": "2026-12-29T04:30:55+00:00",
+      "sources": [
+        {
+          "name": "Insight News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0NabmJ2WGlWM08zakhpM0VQU3dYdklaU1Z1NE13YVM1S3ZKOEJ5RndSTHRSTnB0X0dUVnBjZFF0RkpDMTJfUDhlWWtmUEtrUjdYZFYyVUtWV05EckVja2JwVERIdy1kQURNM3AwcnpNRzVTQUNxc0tPU0tONUFubVlSR2NfcjdGUXZyN2hGZ2k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e83017a27131",
+      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
+      "published": "2026-12-29T02:03:48+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "451291f67906",
+      "title": "The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health",
+      "published": "2026-12-29T01:30:46+00:00",
+      "sources": [
+        {
+          "name": "Cancer Health",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ccec5b163100",
+      "title": "Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?",
+      "published": "2026-12-29T00:01:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "semaglutide",
+          "name": "Semaglutide",
+          "slug": "semaglutide",
+          "url": "/drugs/semaglutide/"
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c60375d36729",
+      "title": "Hospitals across Allegheny Health Network earned national distinctions for heart failure, coronary artery disease and stroke care. - The Lufkin Daily News",
+      "published": "2026-12-28T22:45:14+00:00",
+      "sources": [
+        {
+          "name": "The Lufkin Daily News",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "coronary artery disease",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1df06350e701",
+      "title": "Nine Pittsburgh-area AHN hospitals earn national recognition for heart and stroke care - USA Today",
+      "published": "2026-12-28T22:45:00+00:00",
+      "sources": [
+        {
+          "name": "USA Today",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbzRTQkQ4ampDQUJBVjlWRVJ4RVpPTG5aejEwT1pydkhFVnBZTEhzc2gzTWQwVlRRYU1KalVvSTVYYWVnYThtWnpTTkZjZ3FtbEI3aTg2djV2WHdSUlltcFQwRkVsTDd1UTZMVjVGZ3hkVjNJZzN4ZjBXMFVSSEhFZkRsTUhaekNxTVhrSmFFbmFyRTF5R0xLVllFQmhHZE1UZGNXdzdSY21xeFJ4cW9WT2NuTDdtem1RbWU5Um55Sm5sRlRZQUFjNkY3UlU2UUlDS3BCdDFMZ1hIWE5aNVVhQ1luNXRFLXNXOEZEWVVjdC1NNFoyaVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e7dffab1979",
+      "title": "Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control",
+      "published": "2026-12-28T22:09:23+00:00",
+      "sources": [
+        {
+          "name": "Diabetes In Control",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bd3f58c91d34",
+      "title": "Heart Failure Links Were Strongest With Obesity in UK Biobank Study",
+      "published": "2026-12-28T19:24:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93c262acbc0d",
+      "title": "Tooth loss in old age increases the risk of dementia: Scientists have identified unexpected consequences",
+      "published": "2026-12-28T16:56:00+00:00",
+      "sources": [
+        {
+          "name": "www.unian.info",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer's disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8eb0f1c79557",
+      "title": "Full text: Pediatric endocrinology, diabetology, and metabolic medicine in 2024–2025: evolving paradigms from early interception to holistic care, Barbara Głowińska-Olszewska - Pediatric Endocrinology Diabetes and Metabolism 4/2026",
+      "published": "2026-12-28T16:44:24+00:00",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUG5lSi1lR0NtLWdzbmhWdGx2dTQ3RklYMVRmTTR2Vm5JZFk5ZTYxelZhU1gzcC1CeVRkdTkyUnIyWHBZS0JieVRBazhNMlFod2hBcU1lOFRTbFZfQURQWDcyXzc0SnpmLWxSSXdiV255Ukp2NVF1MWd5ZEwtMk9telJqQndYWFQwVFBsTWk0WWY0dy1Bejl6YU5lUzZIaEJWWm9EbGRMMVVuQjN5RE1fNHhSR1R5ZEJHVjQ3UWUzUVYyMkppS1RpT1pqYWwyWjZzczZfT3J6OFA5VmhZTkR0RHhwejZjcUFRaTIwbTgxd0JEb196Ujg2RXN1OTBDQld5cjc3bQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ba5c6d28f3b4",
+      "title": "Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report",
+      "published": "2026-12-28T10:24:01+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "perhexiline",
+              "name": "Perhexiline",
+              "url": "/drugs/perhexiline/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92b107dc6cb7",
+      "title": "Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima",
+      "published": "2026-12-28T06:21:00+00:00",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1be96080265a",
+      "title": "Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times",
+      "published": "2026-12-28T02:38:03+00:00",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b159e9af9503",
+      "title": "Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup",
+      "published": "2026-12-28T00:06:25+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7bf672aa3997",
+      "title": "Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia",
+      "published": "2026-12-27T23:11:44+00:00",
+      "sources": [
+        {
+          "name": "CEO Insights Asia",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "164391ae88a6",
+      "title": "Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T10:10:57+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "02ffc63ffc37",
+      "title": "Top 5 Lymphoma Articles of 2026 - Cure Today",
+      "published": "2026-12-26T16:22:37+00:00",
+      "sources": [
+        {
+          "name": "Cure Today",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "91816dd191ca",
+      "title": "Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post",
+      "published": "2026-12-26T10:44:24+00:00",
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "isolated growth hormone deficiency",
+          "keyword": "growth hormone deficiency",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1645a7f62962",
+      "title": "Exploring Diet Manipulation for Migraine Relief",
+      "published": "2026-12-24T20:05:00+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "perhexiline",
+              "name": "Perhexiline",
+              "url": "/drugs/perhexiline/"
+            },
+            {
+              "slug": "periciazine",
+              "name": "Periciazine",
+              "url": "/drugs/periciazine/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40756ba97cfe",
+      "title": "B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider",
+      "published": "2026-12-23T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "SNS Insider",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0b2c0b060dd3",
+      "title": "Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune",
+      "published": "2026-12-23T05:22:25+00:00",
+      "sources": [
+        {
+          "name": "The Assam Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "69c9eaeffcac",
+      "title": "Gastro, gonorrhoea and the bugs that made NSW sick in 2026",
+      "published": "2026-12-23T00:48:54+00:00",
+      "sources": [
+        {
+          "name": "HMRI",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gonococcal urethritis",
+          "keyword": "gonorrhoea",
+          "related_drugs": [
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "65b0a11ba7d0",
       "title": "Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly",
@@ -2780,25 +4239,6 @@
       ]
     },
     {
-      "id": "92b107dc6cb7",
-      "title": "Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima",
-      "published": "2026-12-28T06:21:00+00:00",
-      "sources": [
-        {
-          "name": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "blood cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "472691d76d73",
       "title": "Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today",
       "published": "2026-12-28T05:59:02+00:00",
@@ -2872,25 +4312,6 @@
               "url": "/drugs/bimatoprost/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "1be96080265a",
-      "title": "Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times",
-      "published": "2026-12-28T02:38:03+00:00",
-      "sources": [
-        {
-          "name": "The Korea Times",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "blood cancer",
-          "related_drugs": []
         }
       ]
     },
@@ -3012,25 +4433,6 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7bf672aa3997",
-      "title": "Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia",
-      "published": "2026-12-27T23:11:44+00:00",
-      "sources": [
-        {
-          "name": "CEO Insights Asia",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "blood cancer",
           "related_drugs": []
         }
       ]
@@ -3364,25 +4766,6 @@
       ]
     },
     {
-      "id": "02ffc63ffc37",
-      "title": "Top 5 Lymphoma Articles of 2026 - Cure Today",
-      "published": "2026-12-26T16:22:37+00:00",
-      "sources": [
-        {
-          "name": "Cure Today",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lymphoma",
-          "keyword": "lymphoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "6f70f9fd2420",
       "title": "Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment",
       "published": "2026-12-26T16:15:11+00:00",
@@ -3496,31 +4879,6 @@
               "slug": "rivastigmine",
               "name": "Rivastigmine",
               "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91816dd191ca",
-      "title": "Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post",
-      "published": "2026-12-26T10:44:24+00:00",
-      "sources": [
-        {
-          "name": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "isolated growth hormone deficiency",
-          "keyword": "growth hormone deficiency",
-          "related_drugs": [
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -3776,31 +5134,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "69c9eaeffcac",
-      "title": "Gastro, gonorrhoea and the bugs that made NSW sick in 2026",
-      "published": "2026-12-23T00:48:54+00:00",
-      "sources": [
-        {
-          "name": "HMRI",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gonococcal urethritis",
-          "keyword": "gonorrhoea",
-          "related_drugs": [
-            {
-              "slug": "framycetin",
-              "name": "Framycetin",
-              "url": "/drugs/framycetin/"
             }
           ]
         }
@@ -12857,151 +14190,6 @@
       ]
     },
     {
-      "id": "1645a7f62962",
-      "title": "Exploring Diet Manipulation for Migraine Relief",
-      "published": "2026-12-24T20:05:00+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraine",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "perhexiline",
-              "name": "Perhexiline",
-              "url": "/drugs/perhexiline/"
-            },
-            {
-              "slug": "periciazine",
-              "name": "Periciazine",
-              "url": "/drugs/periciazine/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e90fe5f45cd5",
       "title": "Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger",
       "published": "2026-12-24T18:27:12+00:00",
@@ -13415,25 +14603,6 @@
           "type": "indication",
           "name": "breast cancer",
           "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0b2c0b060dd3",
-      "title": "Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune",
-      "published": "2026-12-23T05:22:25+00:00",
-      "sources": [
-        {
-          "name": "The Assam Tribune",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
           "related_drugs": []
         }
       ]
@@ -64444,31 +65613,6 @@
       ]
     },
     {
-      "id": "6a7635c99fd4",
-      "title": "Invasive Pasteurella multocida Infection: A Case Report of Endocarditis and C1-C2 Atlantoaxial Osteomyelitis Presenting Following a Cat Bite",
-      "published": "2026-11-29T09:10:14+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc3NiNjd1bnpiT2hrWmZOcTcwMmtBa0RHTHNKTl9rOHdIeHR5SDR5eHFXVmVUczIxSURMYmFsVDZ4SUhxTElhM1RMZFV1SUh0ZWl2di1OTDE5VWc1OHQxamE0TWdSWDFHRU9zS3BZVFpUd3QtU3NrWkt2dTdhamwzRkp0VlRIWXdPa09IeWIxenFBcW9HVEdSWVlfelM2V0RCZm9TcTVBMGJmNVNWS0xZN3RaTUl5a1Rob0NXMmhzRDVaYmpwRi1fVGpWaE51UmdXbUlyRTZPcVVEUWppeFdoSndsc2kza3YwY0NrTlZLdjVSZnRicXN4bUVxOTF5SUE3MXF4RS02blh4dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "endocarditis",
-          "keyword": "endocarditis",
-          "related_drugs": [
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f090f821c3de",
       "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
       "published": "2026-12-05T20:57:40+00:00",
@@ -68235,45 +69379,6 @@
       ]
     },
     {
-      "id": "cb06bf1a93d2",
-      "title": "Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care",
-      "published": "2026-11-29T15:40:14+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "chronic obstructive pulmonary disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "66235a38c939",
-      "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study - CityNews Toronto",
-      "published": "2026-11-29T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "CityNews Toronto",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJMSGw0R2VaWHZoRmdpT3FZZEp0bGFZMUl5ZjZkQ0tudTNmU1U0Q1FiajZzdFNMNWVaRlRNSTB4UjRBRElIZW9qYXBGOEFsZ3lFWmFoWDNmeE1Bd3VtOW9tSklDdHlIYV9BanNvdTBIMTFLMDFHb09RQXNsOUpGNVhfZzVQZThjWDIyNzNvdWdQWXFaRjRaa2g5dHpQMXpFam0wODhxbXVPY1ZXYlB2MQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        }
-      ]
-    },
-    {
       "id": "b34bba125a86",
       "title": "A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society",
       "published": "2026-12-04T22:48:06+00:00",
@@ -69473,51 +70578,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad22672f5eb3",
-      "title": "Suspected Pediatric Transverse Myelitis Case Managed Without Advanced Imaging in Gaza",
-      "published": "2026-11-29T17:03:05+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelitis",
-          "keyword": "myelitis",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
             }
           ]
         }
@@ -70844,25 +71904,6 @@
           "type": "indication",
           "name": "allergic rhinitis",
           "keyword": "allergies",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5c1fa874dc14",
-      "title": "Bridging the Evidence-to-Practice Gap in Cardiorenal-Metabolic Care: A Kuwait Expert Opinion on Optimizing Chronic Kidney Disease Management in Patients With Type 2 Diabetes",
-      "published": "2026-11-29T17:45:14+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOTAwOUlzWjAyclZLODd0WUhOZDNHMHM0aENqZEkzVVFzblFQR1p0V3puUEh4QnlxQUlOTWRwVFhiTGVtU0FzVXQ4dFBNSEJyNEFaSmpkekRtYjBfMEZrTGhFV0JNS05KOVE5UEJpY1BCcEJieTZnLXFiMU5DbWo0cmljZ053NHR1OWxMQ1BHSHpjSm83WmFUemtDVHFwTDRUSzhBNHpvZnM1endUTXo2UEVHeERuQmxRYmItVU82VHcyci04MVVNb1dfSVZGWmIzSS1SMXE4TXZkMm9veVlHREl0OGM0QlJPbVZfN2VYOXBCa1JhaUpncXV0cWtUOFpGb1lyWTNhaGVaZkdRenBNTTdnTWVIeWJRR293UFR1NnN1dEptbUQ4VzJBQXhyb3Bn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
           "related_drugs": []
         }
       ]

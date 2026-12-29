@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # heart disease (coronary artery disease) News
@@ -31,6 +31,46 @@ This page brings together the latest health news about “heart disease” and l
 </div>
 
 ## Related News (50)
+
+### [Shirley Raines Cause of Death: Heart Disease at 58, Coroner Confirmed](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHRXZ3VLRWhZejh3ajFjSWs5NUVnekNIOG9YYVFCTmE5dGozRFJLNE5LSko0TjNKcFVuVmFWZEt5NFRnNnY1amdJSHF3Tmg1aWdoejQzMHRNNWxmbEhZT29kaG1UTkZrUzVVREQzY0xaaW42NlRrVDBvNEw0T2hoQTA1SWxLSzdlejgzMEd1OEEtc0pxVWlFNQ?oc=5)
+
+2026-12-29
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHRXZ3VLRWhZejh3ajFjSWs5NUVnekNIOG9YYVFCTmE5dGozRFJLNE5LSko0TjNKcFVuVmFWZEt5NFRnNnY1amdJSHF3Tmg1aWdoejQzMHRNNWxmbEhZT29kaG1UTkZrUzVVREQzY0xaaW42NlRrVDBvNEw0T2hoQTA1SWxLSzdlejgzMEd1OEEtc0pxVWlFNQ?oc=5)
+
+---
+
+### [Leading Cause of Death in US: Heart Disease Killed 695,900 in 2025](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHFQYmQ3TzFyTC1rYUkzQ2VmOUF2YmRndjdkS2REMmlwUGVNcG1MV1FHTGRQcVFwTEpuVC1UQ09PeWowY2pzR2ZIZ3JoWEF4enZBYlFtM3FkckZoalh4QTFzaTVOQnZoT2RCbkxiLXJ3SnJWTmpTQl9oLU9kcnRtLXh2UmJsaXIwb2Q2aExObmNTWEhk?oc=5)
+
+2026-12-29
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHFQYmQ3TzFyTC1rYUkzQ2VmOUF2YmRndjdkS2REMmlwUGVNcG1MV1FHTGRQcVFwTEpuVC1UQ09PeWowY2pzR2ZIZ3JoWEF4enZBYlFtM3FkckZoalh4QTFzaTVOQnZoT2RCbkxiLXJ3SnJWTmpTQl9oLU9kcnRtLXh2UmJsaXIwb2Q2aExObmNTWEhk?oc=5)
+
+---
+
+### [God singer Park Jun-hyung's father died of heart disease that couldn't be treated — now the procedure is done 70,000 times a year in Korea](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vNFRkRUZnemRsczRyNTNOcmM5elJuUWZUWVhqZmdwS0JvTEp3MFJ5U0xsNFVieUdxZUUzaWRhYWRXSlFfOUZTTVRYNV9IaVg5TDNJbDVwYw?oc=5)
+
+2026-12-29
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vNFRkRUZnemRsczRyNTNOcmM5elJuUWZUWVhqZmdwS0JvTEp3MFJ5U0xsNFVieUdxZUUzaWRhYWRXSlFfOUZTTVRYNV9IaVg5TDNJbDVwYw?oc=5)
+
+---
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [Hospitals across Allegheny Health Network earned national distinctions for heart failure, coronary artery disease and stroke care. - The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5)
+
+2026-12-28
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5)
+
+---
 
 ### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
 
@@ -389,46 +429,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEd
 2026-12-11
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
----
-
-### [Can a Simple Notification Letter Prevent Heart Disease?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
-
-2026-12-11
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnFNWndwQUhjTEtHT3lvS2FPUElFTFdhMEhzcldCT2tpcHZzYWw5VEg2Sm5NaFBQajYydXROVWhFYndTa25OMFpYTWRXY1IxSEx4aGdrSFpLNVZQenNBM1VnSXNYcERtcFZERTFqMThNalB3NWVnWW9XZnFPNXlDYjZUbHFGZERWekdtMkUtLUZGRFo3QmNpNlNGTHYwbjdJQms5cHVZbWY?oc=5)
-
----
-
-### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
-2026-12-11
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
----
-
-### [Lakeville Fire Chief Michael O'Brien Undergoes Open Heart Surgery After Severe Coronary Artery Disease Is Found](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
-
-2026-12-10
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONGQ3anNjSHlYZ0ZwTlNfNFZLN0wtLXhSY1NjbkQtVlkyQklmUkpKWUc0MkYzNVJZMDhGdjVSVFREaHprZHVnbGpqQThjRFdGUzVYNmw1MnJYLVg3bFUyTV9pZ18tb0hZQy1KcUVsZzZMV1FLa1Aza213RGtQOVhKdjJhWU9jRnRKT3lYZW1iTHZaM2VPT2I1b2VR?oc=5)
-
----
-
-### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
-2026-12-10
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
-
----
-
-### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
-2026-12-10
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
 
 ---
 

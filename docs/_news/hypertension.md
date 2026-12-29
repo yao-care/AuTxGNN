@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about blood pressure (hypertension). 50 articles, 7 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # blood pressure (hypertension) News
@@ -37,6 +37,30 @@ This page brings together the latest health news about “blood pressure” and 
 </div>
 
 ## Related News (50)
+
+### [SAHPRA recalls blood pressure and heart failure medication over counterfeit concerns](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWV0WHllbFhpNnVUQ0Z1amtvbUFzYmxPTUpLcXdDdnBiZjEwWVRqR3Q1aF80YlNVSzc1Z1pHOG8tdk9KOXdITzE1NFVtY0dMS1J0ZF9XTFJXRnJPNXVzdFVhN2N0QThWVWxzVzJ2YkU2NnYxUEEyd0ZaSFdjZ21TSnpkaHB0ODZ6YTlDNjhFSDlLZUI0TmFQSk9LRWI2N080dEpQcEk2MXdLZXdZbHpyTGk3NA?oc=5)
+
+2026-12-29
+
+Source: [Mapepeza](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWV0WHllbFhpNnVUQ0Z1amtvbUFzYmxPTUpLcXdDdnBiZjEwWVRqR3Q1aF80YlNVSzc1Z1pHOG8tdk9KOXdITzE1NFVtY0dMS1J0ZF9XTFJXRnJPNXVzdFVhN2N0QThWVWxzVzJ2YkU2NnYxUEEyd0ZaSFdjZ21TSnpkaHB0ODZ6YTlDNjhFSDlLZUI0TmFQSk9LRWI2N080dEpQcEk2MXdLZXdZbHpyTGk3NA?oc=5)
+
+---
+
+### [SAHPRA issues recall of heart failure, high blood pressure medication - South African Government News Agency](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGNCSUJ2b2JRT210VnU4bC1VT0hmZHJCUG5RNXlhMmhXa19XOHRYTUI3c2dJMjNWSDlZaGdIbERYR21NckdTWE9sNVpjWnA4QWl0cUJfZ3FILVJDb3hZa1Z4U3B6cXhBNGVNQmxGVElKZFZ5U2FTWld5emhRNGU0TG50eDd1dGxLeHg5OUdiTFdrNER1a2I4SjhEaEpYMC1wR25Oa3JJTQ?oc=5)
+
+2026-12-29
+
+Source: [South African Government News Agency](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGNCSUJ2b2JRT210VnU4bC1VT0hmZHJCUG5RNXlhMmhXa19XOHRYTUI3c2dJMjNWSDlZaGdIbERYR21NckdTWE9sNVpjWnA4QWl0cUJfZ3FILVJDb3hZa1Z4U3B6cXhBNGVNQmxGVElKZFZ5U2FTWld5emhRNGU0TG50eDd1dGxLeHg5OUdiTFdrNER1a2I4SjhEaEpYMC1wR25Oa3JJTQ?oc=5)
+
+---
+
+### [Patient admitted with low blood pressure and heart block, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEZyMkk0WWVwcV8xY1JQMFJuQ3A0cERKenVlRS1EZWI3M2pKWnpuZjlYRE1YLUdRZXVZWU9YZmo1ZU4yUjZ4cjhEOXQ3WGtjZEVOVjl3d0xhRHJja2lCVzBpaWhkckpERzFZWWxtVkJtY1daeTFPZ0pwWWVwYWdFMHVFaFBtYVBqUmdmd0FjZ19Ga3YyZl9kd3AtaWVCS0JMRl96d0V5UzlNWVN2MVl4YXVWQXZzQUhuN3NrT2VNb3RMd25vNHI2NG02MG1ibmFWX0E?oc=5)
+
+---
 
 ### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
 
@@ -411,30 +435,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxPN
 2026-12-10
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTTUzbng4OXp6UE9xQWJSVVJWN21pTXpaWHFYR1E2VktvMHo1OTI5SWRsLWVDQ200OHdNaXl0R1pDM3FhNThtZk42Tm1KT1ljR3pLNUxKaFFweVFGdVpVc3J6WjU?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
-2026-12-07
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
 
 ---
 

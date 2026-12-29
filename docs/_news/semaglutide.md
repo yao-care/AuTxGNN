@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Semaglutide. 0 predicted indications."
 permalink: /news/semaglutide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Semaglutide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Semaglutide?">
-<strong>Semaglutide</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Semaglutide</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Semaglutide with the latest 
 <p><a href="{{ '/drugs/semaglutide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “semaglutide” → the news mentions this drug</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+---
 
 ### [Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWpUVExtb3JLblAwMHNzMGNvZUJwYW5RUnRoNUhEd1J5YzZyM2JiT01qY0JxX2FvMVVEQjd0N2U1VlhkbkdhQTBhWkEyN2VxaF92X3plT3FrNUFXb0o1RDdOb09ESUc2Q192UUh5Qnd1TTA2X0xGSkZHQWZFd0xyMG9vVzh4bXYweUdpeFlRMmt4bmtJRlBUUUpn?oc=5)
 

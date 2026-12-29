@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Flecainide News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Hospitals across Allegheny Health Network earned national distinctions for heart failure, coronary artery disease and stroke care. - The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">coronary artery disease</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5)
+
+---
+
+### [Nine Pittsburgh-area AHN hospitals earn national recognition for heart and stroke care - USA Today](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbzRTQkQ4ampDQUJBVjlWRVJ4RVpPTG5aejEwT1pydkhFVnBZTEhzc2gzTWQwVlRRYU1KalVvSTVYYWVnYThtWnpTTkZjZ3FtbEI3aTg2djV2WHdSUlltcFQwRkVsTDd1UTZMVjVGZ3hkVjNJZzN4ZjBXMFVSSEhFZkRsTUhaekNxTVhrSmFFbmFyRTF5R0xLVllFQmhHZE1UZGNXdzdSY21xeFJ4cW9WT2NuTDdtem1RbWU5Um55Sm5sRlRZQUFjNkY3UlU2UUlDS3BCdDFMZ1hIWE5aNVVhQ1luNXRFLXNXOEZEWVVjdC1NNFoyaVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbzRTQkQ4ampDQUJBVjlWRVJ4RVpPTG5aejEwT1pydkhFVnBZTEhzc2gzTWQwVlRRYU1KalVvSTVYYWVnYThtWnpTTkZjZ3FtbEI3aTg2djV2WHdSUlltcFQwRkVsTDd1UTZMVjVGZ3hkVjNJZzN4ZjBXMFVSSEhFZkRsTUhaekNxTVhrSmFFbmFyRTF5R0xLVllFQmhHZE1UZGNXdzdSY21xeFJ4cW9WT2NuTDdtem1RbWU5Um55Sm5sRlRZQUFjNkY3UlU2UUlDS3BCdDFMZ1hIWE5aNVVhQ1luNXRFLXNXOEZEWVVjdC1NNFoyaVE?oc=5)
+
+---
 
 ### [India records over 12 lakh new stroke cases annually; winter cold adds to health risks](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blgxVTBaMEgyYUh0Z3FQVlNaNnRsSHJuNl9ucDRHekJPZTJLV1ZUbUI1S2RVQmp2cVRTaXZ5QnRQOGVINzVBWE1GY3hzMkxOa0NOM1JyZWRfdUZpYlYxU1k3SktUaDEwTGZhbFFHSE5ubzBEclpaN215eTRIYmpmQVZnVGRXWjVkRldteUx0REVDNjFZOFlSR3pUSFRVdUw4bGZtbDYwVjZ3U2Vma3RNcjJXRmNNU08tWEptdkxONGVQSDFlM2ltRG1wVVZncXRR0gHYAUFVX3lxTFBVaFNmeXpVTzRvdWwwbW9rbWg4WWVDc0xRcGdEbHpZTmt0cnVzQkg5YWxIV0xORGNBNTlGMDd5VzNsQW4walFKbkhxV1lDWks0WTJiV0NNeVhoOENmR3RMWXFQbmEtNWpicXVDY2Q5cDhiZ2EwcGMzTGZvR3lGQ3dLemxfeEM4QnlKSU1LVUFWaFpGcFU2SE1WT0dhWUtYYXZ0T216bGZaMjFXM3VlTVhQSzJOQjZNaU9McUpVVloybGE4RVhuVlRHUkh6QVkxUFloLVhqVEhhZQ?oc=5)
 
@@ -526,26 +546,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxPS
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5)
-
----
-
-### [Brain Cooling During Stroke Thrombectomy Improves Recovery in One Trial but Not Another](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOWdtZVRDMnJ1Zm5KSUYtenhGLWhZOUtCNm9UaUdKUGxxRTc0THNLc0JQeXhwN0NyQXUtLXhDQ2VLWktnVThCazRKYllwRDRLLVQ3a2VzeTVBNHBDdlNoWjdWdDBBUlRTNDM0Wmc2X1BCV3JDcGZuN3F1d2VQQmp2eWJSSEwwQQ?oc=5)
-
----
-
-### [A Hit and a Miss for Targeted Brain Cooling With Stroke Thrombectomy - MedPage Today](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVVKMGZ0SThHWWRHYVYwX2dWbWFiU1VXdkFtREpEQmI0cU1ZRUdNWFdqeTBIaFJ6akUxZVFBNWNBaXRvdGZfNWM4Tk1LX1N5WDRtc0pkXzcyWlFCRHp0eUN5eU1hem9waDJhN05KSmtDRDVjVmlYUS1VRQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTVVKMGZ0SThHWWRHYVYwX2dWbWFiU1VXdkFtREpEQmI0cU1ZRUdNWFdqeTBIaFJ6akUxZVFBNWNBaXRvdGZfNWM4Tk1LX1N5WDRtc0pkXzcyWlFCRHp0eUN5eU1hem9waDJhN05KSmtDRDVjVmlYUS1VRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicotine. 0 predicted indications."
 permalink: /news/nicotine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Nicotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Nicotine?">
-<strong>Nicotine</strong> currently has <strong>34 news articles</strong>, with 0 predicted indications.
+<strong>Nicotine</strong> currently has <strong>33 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nicotine with the latest hea
 <p><a href="{{ '/drugs/nicotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [Health: Shisha's sweet appeal masks dangers of nicotine addi](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE1UNG4wWUdlc0VnZzNHbVFEWGJDUmtob0k2MVlhOXhvazdXWGtzY3l0a0hTMmlqZERJNGg5U1NLeHYtbFBvSkRINUxnYjBTZzlzUGhIREliUTIzNkQ1YkFyR2U2SDFEQnRxc2I5RHREdjBET0ZUem51ZDB1c1AxTHhFTUoyM3F5WkI2R2Y2TFNPOEJHUUduN2xPcHluVmZ3TW5pNVhpbFZ3Zw?oc=5)
 
@@ -359,16 +359,6 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWFoT
 <span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
 
 Source: [Startups Magazine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlkzZGo3REJ2UnRvMjZHQ244YnR3MXVZaU9Wa0xUa2lWRmt6clZhajlNY2d6eWxLNlFvOEdKZi1yY3d3WUx4a3FIMlBfZ1RjU3hoS1UtbEQ4NDEzMDE5X0QweVBubjVSOXNpb0RqLWJCdE9maEhvb3BDTFZKVzJid3FxM1Z2MXhxeGg2SU1BRDJVV1VuSHU0V3ZUczdsc2FoVXBBNHBTTFU5dw?oc=5)
-
----
-
-### [Many nicotine pouches, vaping fluids used in Canada may be illegal: study - CityNews Toronto](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJMSGw0R2VaWHZoRmdpT3FZZEp0bGFZMUl5ZjZkQ0tudTNmU1U0Q1FiajZzdFNMNWVaRlRNSTB4UjRBRElIZW9qYXBGOEFsZ3lFWmFoWDNmeE1Bd3VtOW9tSklDdHlIYV9BanNvdTBIMTFLMDFHb09RQXNsOUpGNVhfZzVQZThjWDIyNzNvdWdQWXFaRjRaa2g5dHpQMXpFam0wODhxbXVPY1ZXYlB2MQ?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Nicotine</span>
-
-<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
-
-Source: [CityNews Toronto](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkJMSGw0R2VaWHZoRmdpT3FZZEp0bGFZMUl5ZjZkQ0tudTNmU1U0Q1FiajZzdFNMNWVaRlRNSTB4UjRBRElIZW9qYXBGOEFsZ3lFWmFoWDNmeE1Bd3VtOW9tSklDdHlIYV9BanNvdTBIMTFLMDFHb09RQXNsOUpGNVhfZzVQZThjWDIyNzNvdWdQWXFaRjRaa2g5dHpQMXpFam0wODhxbXVPY1ZXYlB2MQ?oc=5)
 
 ---
 

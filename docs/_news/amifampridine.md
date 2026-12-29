@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (48)
+
+### [Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
+
+---
+
+### [Greenfield's The Eye Center Expands Into Advanced Interventional Glaucoma Care in Its 28th Year - The Detroit News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1FyT2ZEam53MTFhckVUQ3ZaZWE3R2JQUUphazF0SlBkM1UyM0FBbWJjZEJlTlJ3bEMyZG8yU3MzbkJPNXBzVk1DWjVtOEUxb0t1MG9JeFhZMVdZV21vY2wwSWNEOHJRaUQ1cTczNDNseVh2VGhCU2V0b0tmeG54ZVNvOGFVN25DVnFfSkdrS3N2TkFmMllHY01tRUo1cUVYSVpzQjlENVV2Ni1HQ09lczhKZzJCMTh0SFNOZFlBb3ZrenlEblM1eC05MU1oQXNGMEItbUdzUDIzanliLXhrQkJOZVM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc1FyT2ZEam53MTFhckVUQ3ZaZWE3R2JQUUphazF0SlBkM1UyM0FBbWJjZEJlTlJ3bEMyZG8yU3MzbkJPNXBzVk1DWjVtOEUxb0t1MG9JeFhZMVdZV21vY2wwSWNEOHJRaUQ1cTczNDNseVh2VGhCU2V0b0tmeG54ZVNvOGFVN25DVnFfSkdrS3N2TkFmMllHY01tRUo1cUVYSVpzQjlENVV2Ni1HQ09lczhKZzJCMTh0SFNOZFlBb3ZrenlEblM1eC05MU1oQXNGMEItbUdzUDIzanliLXhrQkJOZVM?oc=5)
+
+---
+
+### [As Part of National Glaucoma Month, Prevent Blindness Offers New and Updated Educational Resources on the "Silent Thief of Sight" - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxObUtwVzVpYzdIaklRMmhQaEdMRHcyRy1NR09rNDF6Z19KVFl5UVRNUFh0UGhZT0RENTd1RzNLXzgyOWdkbnRHRGlDeHZJbDhMZzFTa25FcWkzc2lZUDBjQU5fcEFjNnZXYU9xZEJkUFV6LXVVRGRGYmNTUE94UkhqLWJQT2hfT2piaV9RSTBpSlVtWHFxVG5XWlBzQnZwQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxObUtwVzVpYzdIaklRMmhQaEdMRHcyRy1NR09rNDF6Z19KVFl5UVRNUFh0UGhZT0RENTd1RzNLXzgyOWdkbnRHRGlDeHZJbDhMZzFTa25FcWkzc2lZUDBjQU5fcEFjNnZXYU9xZEJkUFV6LXVVRGRGYmNTUE94UkhqLWJQT2hfT2piaV9RSTBpSlVtWHFxVG5XWlBzQnZwQQ?oc=5)
+
+---
+
+### [Telara Pharma raises €558K to protect retinal nerves in glaucoma](https://news.google.com/rss/articles/CBMingFBVV95cUxQZXBPQi1EXzdlODlpQ1YyTjRzaV9SMzc1ZmlfYzlmTS1IamJuelJmakdaMjg1ZFdsbzVNMjJpN1ZlQURWeGZ1YjBDbDJyV2k4ZjU0clRMc1QwRklUUkY0SmhVWmZTNGM3NEZjRmVsYmtYLU9ONmxnMTdLUXVRMnFXNzZIdG1BejZYbmFDQTkxbUdLZmJpeHltb2I3cG5BUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMingFBVV95cUxQZXBPQi1EXzdlODlpQ1YyTjRzaV9SMzc1ZmlfYzlmTS1IamJuelJmakdaMjg1ZFdsbzVNMjJpN1ZlQURWeGZ1YjBDbDJyV2k4ZjU0clRMc1QwRklUUkY0SmhVWmZTNGM3NEZjRmVsYmtYLU9ONmxnMTdLUXVRMnFXNzZIdG1BejZYbmFDQTkxbUdLZmJpeHltb2I3cG5BUQ?oc=5)
+
+---
+
+### [New glaucoma laser cuts treatment times - Optician Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRzBEd3FKR1Rlb05PWExkWDNlVmVpUFhaMUJfb3lzUVFCYUZqTFRCcC1ocHQ5MG1xd21NX2M5a3hGR19Vb1ZiZ2JwaWk3Tl9RTXp0d29aaUQyWm45NFhUazdld25VNDZ5SDdVb3VHT0tNU21naTVJcVJsSFhCTl8wMnRMVy02Ym84MHF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Optician Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRzBEd3FKR1Rlb05PWExkWDNlVmVpUFhaMUJfb3lzUVFCYUZqTFRCcC1ocHQ5MG1xd21NX2M5a3hGR19Vb1ZiZ2JwaWk3Tl9RTXp0d29aaUQyWm45NFhUazdld25VNDZ5SDdVb3VHT0tNU21naTVJcVJsSFhCTl8wMnRMVy02Ym84MHF3?oc=5)
+
+---
+
+### [ACCES glaucoma team wins Allied Health Team of the Year - Insight News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0NabmJ2WGlWM08zakhpM0VQU3dYdklaU1Z1NE13YVM1S3ZKOEJ5RndSTHRSTnB0X0dUVnBjZFF0RkpDMTJfUDhlWWtmUEtrUjdYZFYyVUtWV05EckVja2JwVERIdy1kQURNM3AwcnpNRzVTQUNxc0tPU0tONUFubVlSR2NfcjdGUXZyN2hGZ2k?oc=5)
+
+2026-12-29 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Insight News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0NabmJ2WGlWM08zakhpM0VQU3dYdklaU1Z1NE13YVM1S3ZKOEJ5RndSTHRSTnB0X0dUVnBjZFF0RkpDMTJfUDhlWWtmUEtrUjdYZFYyVUtWV05EckVja2JwVERIdy1kQURNM3AwcnpNRzVTQUNxc0tPU0tONUFubVlSR2NfcjdGUXZyN2hGZ2k?oc=5)
+
+---
+
+### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Semaglutide</span> <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+---
 
 ### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
 

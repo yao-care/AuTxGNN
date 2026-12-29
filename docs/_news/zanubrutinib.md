@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Zanubrutinib News
@@ -67,6 +67,16 @@ Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiw
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5)
-
----
-
-### [Verismo Therapeutics Presents First-in-Human Data for SynKIR™-310 in B-Cell Lymphoma at ASH 2026 Oral Session, Highlighting Promising Efficacy Signals and Favorable Safety Profile - PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS0JLZ1R2dHFzWlp2emx6bWZOYzBKN1ZTdU5XelFUcFJsTU1XR2JnTENyMDFjUUlEekFSZF9KRl9JdHdMNDVidU1najB3QUNVV0U2bnVheWxNaDNMMHV2V1lzUzFUeGxSQksxVWcyazBRcDV3S21OSkljVl9fTkJLNEtCeE5pMVdOQXlpV1h6N0NXdUxoam91VHpEdkFIOExneXNxVlo1NHpwUmZucHcxU054WVhQaGNQZ3BnS0hVSGt5dXZRdjJJN1lvLUs5U3BJT3U3bUlQOEdhdTJaMHN5RUdmR2hMMjcxcEFiNHhaZ1hDMmhOYnV2S1NfQlZDaXFGejF6ZDhyYzhKOUsyYlhDZ2p2RENPRjlyVkF0U0xQOWdYc3BvMmZTbUVzTG8yYXViaUxwME1pdm95TldadUk0dXBMWVU5WVFvMVVjWHZhWFE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOektPS0JLZ1R2dHFzWlp2emx6bWZOYzBKN1ZTdU5XelFUcFJsTU1XR2JnTENyMDFjUUlEekFSZF9KRl9JdHdMNDVidU1najB3QUNVV0U2bnVheWxNaDNMMHV2V1lzUzFUeGxSQksxVWcyazBRcDV3S21OSkljVl9fTkJLNEtCeE5pMVdOQXlpV1h6N0NXdUxoam91VHpEdkFIOExneXNxVlo1NHpwUmZucHcxU054WVhQaGNQZ3BnS0hVSGt5dXZRdjJJN1lvLUs5U3BJT3U3bUlQOEdhdTJaMHN5RUdmR2hMMjcxcEFiNHhaZ1hDMmhOYnV2S1NfQlZDaXFGejF6ZDhyYzhKOUsyYlhDZ2p2RENPRjlyVkF0U0xQOWdYc3BvMmZTbUVzTG8yYXViaUxwME1pdm95TldadUk0dXBMWVU5WVFvMVVjWHZhWFE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (Alzheimer's disease) News"
+title: "dementia (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer's disease). 33 articles, 1 related drugs."
+description: "Health news about dementia (Alzheimer's disease). 34 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# Alzheimer's (Alzheimer's disease) News
+# dementia (Alzheimer's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
-<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
+<strong>dementia (Alzheimer's disease)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Tooth loss in old age increases the risk of dementia: Scientists have identified unexpected consequences](https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5)
+
+2026-12-28
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5)
+
+---
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 

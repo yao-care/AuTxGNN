@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Galantamine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Tooth loss in old age increases the risk of dementia: Scientists have identified unexpected consequences](https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5)
+
+---
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUx
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5)
-
----
-
-### [Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
 
 ---
 

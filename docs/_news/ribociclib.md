@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ribociclib News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
 
 ### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MzZVZHI
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [scanx.trade](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtvWVhrN2xtcVh5b2FMTkhKNzhwcXVqSjZjRTNFcFZNYTdQSEp0MDFSRWdkNmRjME92dGYtWUcyOVRzNGdfMUxUVDRPdzJwWHo5c1ZDUE8zZXhaSzN4NGFQb19fcEF1SFk1U1hGS2M0ZWtVQXFVZGw5akZKME5pZlhFUU40QW5lRWFoWlFVQmotVXBLNE5lYVdTaGFaci05U1BKc1N5LTZ0NnBacHpR?oc=5)
-
----
-
-### [Nomograms modestly predict survival in HR-positive, HER2-negative breast cancer with lung metastases](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1VybWRhM1VRNmNRTVpnSFFZd3dub2VGc0VMemRfcTZDb3hMSThtTEs3bGV5QmtkdXFHZm83MGRxRFluQXkydFVhajBHb2xWc203UkxnNHFGZHhhM1JpQTZKZ1dvM3pRWUQ4OEJtRnN6UUZRQzIzWnRzeHFvU2hKYVBocjlNb25JbldfUV9FNkpHVEIwdWxqRXNDNXpDX0l3VGEtbk4wbVdkYUFvTWdQRzhXalVIeEh1SnVSNHNyWHVuZw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1VybWRhM1VRNmNRTVpnSFFZd3dub2VGc0VMemRfcTZDb3hMSThtTEs3bGV5QmtkdXFHZm83MGRxRFluQXkydFVhajBHb2xWc203UkxnNHFGZHhhM1JpQTZKZ1dvM3pRWUQ4OEJtRnN6UUZRQzIzWnRzeHFvU2hKYVBocjlNb25JbldfUV9FNkpHVEIwdWxqRXNDNXpDX0l3VGEtbk4wbVdkYUFvTWdQRzhXalVIeEh1SnVSNHNyWHVuZw?oc=5)
 
 ---
 
