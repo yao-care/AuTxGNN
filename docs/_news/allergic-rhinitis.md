@@ -3,9 +3,9 @@ layout: default
 title: "allergies (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergies (allergic rhinitis). 13 articles, 1 related drugs."
+description: "Health news about allergies (allergic rhinitis). 12 articles, 1 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # allergies (allergic rhinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about allergies (allergic rhinitis)?">
-<strong>allergies (allergic rhinitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>allergies (allergic rhinitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “allergies” and lists
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Severe cold weather, people with chronic allergies need to proactively prevent the disease](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
 
@@ -125,14 +125,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZF
 2026-12-02
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
----
-
-### [The Best Humidifiers for Coughs, Allergies, and Dry Skin - Good Housekeeping](https://news.google.com/rss/articles/CBMie0FVX3lxTFBuSDVsOF8tbi1Hc0wtQ1g5QldsT2RLYkh0a2IzVGx6VGhRVzZfU1ZhZXVuTEdkaC0wWmlNMzhKZ1Z5aHlmUEJLdnlySGNBU3JFWDFaTkZIUHdPdllUMkM4SzJ5YmhXQ1RwbnY1ZmkzaXE5eFNhbXYyRFVZRQ?oc=5)
-
-2026-11-30
-
-Source: [Good Housekeeping](https://news.google.com/rss/articles/CBMie0FVX3lxTFBuSDVsOF8tbi1Hc0wtQ1g5QldsT2RLYkh0a2IzVGx6VGhRVzZfU1ZhZXVuTEdkaC0wWmlNMzhKZ1Z5aHlmUEJLdnlySGNBU3JFWDFaTkZIUHdPdllUMkM4SzJ5YmhXQ1RwbnY1ZmkzaXE5eFNhbXYyRFVZRQ?oc=5)
 
 ---
 

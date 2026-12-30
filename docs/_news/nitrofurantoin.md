@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
@@ -401,16 +401,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUJQRjZfUjlndWFKQ1Q2YzdzWkx2QjRxc2NrVU9GZ25VN0tKNHJuZGZhbmpKdXBwdDVhWjZOWWM0TDdHVEExcXNVN2xvOWR0bi1sbTg1aU4ycHlWVmlmNnQ1TjJDRnBoMkRnUkJ3TTJlaUQybDJYdldwQUNvYWYwQ2ZMR1J4ZTVmVVhOYm9zejdVeFYzcGhEUzBmcUlwTFppWTBSb3FjQmhCWFhIRi03ZHFWQTRBNG5mRmZSUlAyLU5IYmJabHc?oc=5)
-
----
-
-### [Maintenance Hemodialysis Linked to Improved Survival in Advanced Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5)
 
 ---
 

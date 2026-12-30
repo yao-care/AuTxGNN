@@ -3,9 +3,9 @@ layout: default
 title: "myeloid leukemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukemia. 8 articles, 10 related drugs."
+description: "Health news about myeloid leukemia. 9 articles, 10 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # myeloid leukemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukemia?">
-<strong>myeloid leukemia</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
+<strong>myeloid leukemia</strong> currently has <strong>9 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “myeloid leukemia” an
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
 
 ### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Expert Insights on New Myositis Treatment Options | Rare Diseases Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
+
+---
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 

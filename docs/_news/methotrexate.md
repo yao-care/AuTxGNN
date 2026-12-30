@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrexate. 7 predicted indications."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Methotrexate News
@@ -40,6 +40,66 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 </div>
 
 ## Related News (50)
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
+
+### [Y13 Inhibits K562 Leukemia Cells in Laboratory Assays](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlV5cEo5UzF5SFk2aTkxcHNOWFlJbmFwQ29kVXFmeTRISFpNRmxyYkpvUWxDOV9XZ3Y0SGNnemRES0hiUE9pejg2aGZiQ19OT2lmNGl6dk5lYnAwYnBJVXp3aTlCdUh6YnJ0dlAwRndhazZNT2cxSDZOeXdzTno2a2Z1emQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlV5cEo5UzF5SFk2aTkxcHNOWFlJbmFwQ29kVXFmeTRISFpNRmxyYkpvUWxDOV9XZ3Y0SGNnemRES0hiUE9pejg2aGZiQ19OT2lmNGl6dk5lYnAwYnBJVXp3aTlCdUh6YnJ0dlAwRndhazZNT2cxSDZOeXdzTno2a2Z1emQ?oc=5)
+
+---
+
+### [Emily in Paris Star Ashley Park and Leukemia: An Inspiring Story of Survival](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+---
+
+### [J&J Blood Cancer Drug Shows Strong Early Trial Results - Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+---
+
+### [Madison's Fight Against Leukemia – Together](https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [GiveSendGo](https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5)
+
+---
+
+### [Enzomenib meets primary endpoint in Phase II leukemia study - The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2l1X0RZR1dldWVLRHhUNjdpTktPeHMxbldjeHcyMkhHQ1RmNzdVcG1zbjRJS3lEZGl4c1lqRmgwQjFJOHZLV01EYUtiTWZQV2hfbTBCWkpxX0JmSDV1VVlWY3pZOWxYTWVqdWlxRFFXZzBmVk0zR0U0cWhQZWVxaWJucHdzclFVTlVLNW5keWhhLTNKQUxhWU5uMlU0UUhCOUFUbUF0WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2l1X0RZR1dldWVLRHhUNjdpTktPeHMxbldjeHcyMkhHQ1RmNzdVcG1zbjRJS3lEZGl4c1lqRmgwQjFJOHZLV01EYUtiTWZQV2hfbTBCWkpxX0JmSDV1VVlWY3pZOWxYTWVqdWlxRFFXZzBmVk0zR0U0cWhQZWVxaWJucHdzclFVTlVLNW5keWhhLTNKQUxhWU5uMlU0UUhCOUFUbUF0WQ?oc=5)
+
+---
 
 ### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
 
@@ -478,66 +538,6 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZFYjd
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0l4OURnd1RscEVZU2FEaHBSVC14V2tnWXhab014NFltOW9meUJ6dWdVWnRKbUxhWVBTenpZbE9EVEtmNmlHVzZDYWhjc3ItMzNPQ0psSE1hUm9UWldXcEU1U2E4bC1aWFdOM2xQSkxZajVsblU1Ym9nQjd5UXdmQTdWMUZrOEZBdWEyZ2Q1Z0duSHFtRS13RTVMcDFRbzNvWU1VM1hLSQ?oc=5)
-
----
-
-### [Ascentage Pharma reports 100% remission in pediatric leukemia study](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5)
-
-2026-12-15 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [grafa.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEhxOTFGcjJvVTJaOHVXSm4zczNaM3MxQ1BKVnl0YVI3MnJ5a3ZXRUhKMzhDTlE5TlR3QTRqUzBzbXR1c0ZlM0toTHpYOHhqcHlmMVdnM2lfU0ZvLXFXM1hFRGR1UzF2Q2ZLbXBhdTkzZERxdGh3OWdneUZvUTBRcUU1dmVVVFVIY1hxOWNFbXE2RmlXS194djd1RjRRR0NFdG84?oc=5)
-
----
-
-### [LigaChem Biosciences' Blood Cancer Drug Candidate Posts 57% Response Rate in Phase 1 Trial](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
-
----
-
-### [Novel STAMP Inhibitor Shows Meaningful Efficacy in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTB2Rnc2NmNyOHE2Rjd3bVZBTjZCX1JSaUJpUXFDc2c2Y3NkR3daSGIwUi1ESGQ0Q0h5eFlHZlRraEt6ZWxtclFsWDIteEZGbTVFZW5rdFdHNzNWaU1Za0JFU3ZuQzllR0l0VVZQR0E1Vy1rQU9wVHhRZU1MZFN6UEp0Y2czRV9oQjdBSndhUWM5TUN1M3BENVctVTZCUG9tcnh2ZzFSZkxubWdqQXF3?oc=5)
-
----
-
-### [Menarini Group and Ryvu Therapeutics Present Initial Phase II JASPIS-01 Data in Heavily Pretreated Relapsed/Refractory Aggressive B-cell non-Hodgkin Lymphoma at the 2026 American Society of Hematology (ASH) Annual Meeting - The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQLWJiT2htQ0RuMVNzb203RnptTmU4Z1NqZkJMMjFtd3I3YXhxOE90dFFlYklTeEFkZ1UxVWF1b2JLVG1BZUFsYmpGekZoYjFGX2NGTjRkckI1NzBUUldwUmhlaWx3cjFualJ2ekFOeDRiZGU5NVdrcnAwZTlXTzdlcTdQNVhvbWJoSFRQVTdYTXlYUldNVmVPbVRMN3gxcWpXUGZwb1RPOWRxbDZMU2gzRWkxMDQyU1FfZUo2N041YUp6dUo1U0RpSExFVjlmN3pIU1NDOVVCdmwzMWJwSm5FSjY1Q25aZW84ODlqYmpYX1FlZWhSS2M0WWJTMVJSVzlQRTlWNjVHcmV1TG10aS1zTU1nRlE2Ni1McFNJSHo5UE1fZnpnVlBYUGJ0TXkwblJBdXJXNzNaMmlnSF9fVW1NVEdpRnFaa3NGLTRBN2xYMk5Wb2M1NUd5YTh5YzhkRFJlVVFXQ1B6eVprM2oyb29RNkNDb0YySnY3UG5md0NCNlVqVmhUODBaY1UzYkJLZWQta094QlpuX2owUlNzNEVrd09B0gGnA0FVX3lxTFBtc0RhOVlHNVg0ZU05TkFJdTA5YlBzSzE4WHktbVFraTJnMEE3OGVTeXRiU2s1c2MxWEhUU2xMM2RJRy1iNFVlM3UwWTJ6RXdQLTQtNHg0eF80d2lFSTdISjh1UlhaUkgteU9HbXBoYlBISklZVWdDMTZjMDFOYVVNb1BOV0RsaHdpR1pDTXVSb2xZd2lOSlBPQjE5czNpTXBEQUtlR0k0c1ZBYUNqVEd6RXZEVzJ3cUV1RVZlaHdDSDM0eHAtS05rS0hvdU1MYjIzTFp4RVItX0xYWmZSaFkydy02NVkydlVSZ3ZaRW1NWnpWdlN3OC1kcW1fdDNVYlBWVVRMcUV0MHMyUEh6LWNTUjdHOFdWQVBCZld0WUZLajhUZDJ0TXZKXzhLNUYxM2pBMnRKSHY0RVpvaDVFR2VLTW9uX2Q1UnhucENLMUFfOXhXMFl4emd1X21sajVnLVdSemxGNVhMZFhkQVpSc3N1OVBYRk5IcjFnODA3Z1pRR0U5TXpNakp3Qkd6Ty1fMXgtRjJHVHptb3lSdG9Sc2NRNGF4cVBrSQ?oc=5)
-
----
-
-### [Mum's plea to parents after three doctors failed to spot daughter's blood cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
-
----
-
-### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
 
 ---
 

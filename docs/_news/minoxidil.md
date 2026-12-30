@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Minoxidil News
@@ -171,6 +171,16 @@ Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxORkNxNDRJZ1JLSXpxOUdHbXRFOEtaTThmM29MYjhZN1VKOG9ldlhuNjQxUHJXZkl2RVMyMVFXSURNYXozMEt0em9rczNYVF9GSmtxYjlTZF9PYUFYMEpKZnZFRS12c0NFUTlldXU5OVBYR0U1QnBQaldWaWhQNmc1ZmZKd0FlUQ?oc=5)
+
+---
+
+### [Blood pressure still spikes on a bitterly cold day even without a headache.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Parents](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTZ0U043W
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [GMA Network](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2JCOHFYRkYyV0s3eUtZVDAtamdLaWROTGdfV0U4NlJSNjQ5OTl1SGdCNFZCUTFFZWFKWE5ucHVJMURsa2NoVHE0YUowOFFWR3RCWFA2bFhGTzBDVXhqa05iWGVOeWhxZEMtTi1KdEc3blNuNUlkbmZEZDh0WGRxSDY1WkNjcGxYUEhCT2FaSlY0OVd5T0tQQjlTdTFoMHNXa28tVU9hWnVjMVBDajlvMkt2azhoRldHOG1PLUw2ZjNfMERLcW9hZlZhek5fVDFvUUZLekQ3aFphSEpkVDJkSU4xWXk2WUxQUjIwdVJHUURoQQ?oc=5)
-
----
-
-### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
-
-2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">parkinsonism</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 
 ---
 

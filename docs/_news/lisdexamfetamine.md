@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lisdexamfetamine. 9 predicted indications."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Lisdexamfetamine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Lisdexamfetamine with the la
 </div>
 
 ## Related News (50)
+
+### [Dr Bilal Aslam highlights advances that could reshape future of narcolepsy treatment and diagnosis - The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">narcolepsy</span>
+
+<span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
+
+Source: [The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
+
+---
 
 ### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “narcolepsy” → predicted indication “narcolepsy” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVIelBmd21yMk1VcGtHTGoyWWxpcFQ3WlhoVWR1elJxa1FSRElEd2xieTN6UTRxYXZKNE1HcHUxekQ0cGpSRW9pRFdfVWgtYmRkb3EycVdxTXlDS0pzbW96RFc0Yzd6U3JxR0tJTjRuWmRQZHVOdWs2ODZId3EwLU5VQ1kzTVlDY3NJOW1iVHh2cFZqNWNUWFRTVTlIMHgyZTBabjVtd0VyS2JvVHEwUFdLOVF0M0FUYzdv?oc=5)
-
----
-
-### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
 ---
 

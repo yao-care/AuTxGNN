@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # stroke News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
+
+---
 
 ### [Hospitals across Allegheny Health Network earned national distinctions for heart failure, coronary artery disease and stroke care. - The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV95cUxPMDVtcWUwYllTVVJOZlIyai1ucnFNT2xxOE1EUHR3WWJNQWlkN2FFMlRxdzVXX194cjBxVVVjRFVkdE9ySlBldXBiNktCUkFUcGxKSHItakhaLU8zVzRfbDEyT3RuQW9MYVd0Tk1RVEtpWmxMNFlqTVJkWENNY1FFWEFKNHZIWThUZ3ZBdEpZQzA0UHZVZ3FEcmUxcFhlNGRkZm5IaUduTEtYQTM4aXB0MnhHMFdEd0FDcEtveFptMXZ3NlFSWUNnYXpGYUFqZ25ZSXRXbWRsTE03TXd2VkVuYkljcGowLVYzOWl4SGEtdjA5Sy1KajJha1IzWkNrVzBYRDFMTjZoWDJZOEhlZjhFbUtfWVF5S2FJXzdvd1h3VXd6eGdtMnpkT1hrb2JmRUs0TGxRTWVHNjRodw?oc=5)
 
@@ -427,14 +435,6 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDljZEpISmMwM3dIempGTnE4cklnUllHTEpqbGRUcXFycFAxUWRNdVpuVld5bUJiRlQ5RzNGMTc1UjU5VVFqYUZkS2JtT2ZTdWxuLVJmY0JuRmYyemQxdEREN3dXd0VPMUVwckFFSGNwQXo3NHJRR2pWa2RKZ3BfaFF0SHlpdklURHVjdnYzSVVORXZDMEFNSFFsNzdmZG5sZEV4WjBxVm5NOGRuWlRlMEdyZ1VESUU?oc=5)
-
----
-
-### [Stroke Review Finds Uneven Evidence for Three Mitochondrial Death Pathways](https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5)
-
-2026-12-11
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3VQeGNTa3BlSlU5Y0NLRmtCTTdsMnRHYm5GdWpZNnhKeEN2VFFUVmdKcVR3ekd3RFhNaS03Qkgwa3NwOTBjWkt0RFNoZ1FzeHZnYkU2NVFoY0JEZ3dXMkRaWFF0a3liSUVSWjg1ZnhrOXNfZnpUclZ3YnFPYnNodXJqUTFjWjM1Q29Hb2x0THREMEYtVnJIYm02b1Z6aXJJ?oc=5)
 
 ---
 

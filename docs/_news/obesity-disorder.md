@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity (obesity disorder). 50 articles, 2 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # obesity (obesity disorder) News
@@ -39,6 +39,54 @@ This page brings together the latest health news about “obesity” and lists t
 </div>
 
 ## Related News (50)
+
+### [Eating fruit at dinner is associated with better overnight blood glucose control in adults with obesity](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5)
+
+2026-12-30
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5)
+
+---
+
+### [What AbbVie (ABBV)'s Obesity Drug Push Means For Shareholders - Simply Wall St](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2hKQU4yRjltNkpkQ0VrbnRDU1ZLM1N1Y0hHU0F0cEJGVE9GUjU4MGpxS256REVwajd3Z0JWZTJia0FhYkgxcW1zeS1sZ2tmd0ZIa1Y2OTItNndrTFdpek4tLUdvVFBhLTNsQVA4NGdzUGNXUlVMQ2ZmZjNjSU9tcmlvUXMxSENzZGxCeng4ZmN3TVhyQUl1a09IVGdiOUkxTXZpV3dSNTViQzM3UEFMcEVWazlaLTktdHJPcEZtNEtWUVFQdmo4Y1ZJdHU5VTE3NnfSAdcBQVVfeXFMTmk1TF9LRGx4YnhzSWNheTB1blRyaldFWHVTd183b0gzRWYyaTVJa0dEeWJicTY4WG8yUkZiay1BemMxSG82bGIxcWZpcTJzMHJ6Qk5oTDZ3S3BCNTdIQ0tydm44U1p0Y3hxVklIeGhYRWItWTlycTRRSW56cFpoWUtxQVlGZVFIYmw5VzhmbFFvZDBfVEJnNGdNZjZnUVNFR0NMTjdTR3VxZGZrUHJTUjAydHNxQXl1MUxwelFYVjhCSHo2TnBBdFh1Q09ZSmRjdEZYZzV4ckE?oc=5)
+
+2026-12-30
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2hKQU4yRjltNkpkQ0VrbnRDU1ZLM1N1Y0hHU0F0cEJGVE9GUjU4MGpxS256REVwajd3Z0JWZTJia0FhYkgxcW1zeS1sZ2tmd0ZIa1Y2OTItNndrTFdpek4tLUdvVFBhLTNsQVA4NGdzUGNXUlVMQ2ZmZjNjSU9tcmlvUXMxSENzZGxCeng4ZmN3TVhyQUl1a09IVGdiOUkxTXZpV3dSNTViQzM3UEFMcEVWazlaLTktdHJPcEZtNEtWUVFQdmo4Y1ZJdHU5VTE3NnfSAdcBQVVfeXFMTmk1TF9LRGx4YnhzSWNheTB1blRyaldFWHVTd183b0gzRWYyaTVJa0dEeWJicTY4WG8yUkZiay1BemMxSG82bGIxcWZpcTJzMHJ6Qk5oTDZ3S3BCNTdIQ0tydm44U1p0Y3hxVklIeGhYRWItWTlycTRRSW56cFpoWUtxQVlGZVFIYmw5VzhmbFFvZDBfVEJnNGdNZjZnUVNFR0NMTjdTR3VxZGZrUHJTUjAydHNxQXl1MUxwelFYVjhCSHo2TnBBdFh1Q09ZSmRjdEZYZzV4ckE?oc=5)
+
+---
+
+### [Can Viking Therapeutics (NASDAQ:VKTX) Shake Off the AbbVie Obesity Blow?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hDaWJ3LXFpZmExNE9yUkhIdERMUkw5bW9zYmtpZlhhZFZPODJZTGU1eXZsWGd3T01IaDBaWm9CT3NnN2JIeUx1ejJGbHVYdnVoYmh5MHFOZlFGTmg1UTJxbGFnOTI5U1Y4NE9qcGUtQzR4Z2lUUmQzdFBkaXA2am5fV19pNXlpRmx3cmhDZ0xvc0FYRDc1cUhTWHpWdl9MWklIdTJXR2N2NUE?oc=5)
+
+2026-12-30
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hDaWJ3LXFpZmExNE9yUkhIdERMUkw5bW9zYmtpZlhhZFZPODJZTGU1eXZsWGd3T01IaDBaWm9CT3NnN2JIeUx1ejJGbHVYdnVoYmh5MHFOZlFGTmg1UTJxbGFnOTI5U1Y4NE9qcGUtQzR4Z2lUUmQzdFBkaXA2am5fV19pNXlpRmx3cmhDZ0xvc0FYRDc1cUhTWHpWdl9MWklIdTJXR2N2NUE?oc=5)
+
+---
+
+### [Adult obesity has risen in past decade - survey](https://news.google.com/rss/articles/CBMikgFBVV95cUxPelNhd2RlVERVczhVR0JFNGx2WDVoekEzQnNHQW9LMl9NTU5WYjgwbE1TbGcwcmhTSlhsY3NMeEFIY3h6WnQ5azRmajF3RWVLRzY0djFKRFhCbWxjZFZaZm1vNkVId0todHVMbmRiMkVEbk53NWdpdTIwMUYxSGJVeU9jWGFWWV9BVWNCS19oX0hlQQ?oc=5)
+
+2026-12-30
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPelNhd2RlVERVczhVR0JFNGx2WDVoekEzQnNHQW9LMl9NTU5WYjgwbE1TbGcwcmhTSlhsY3NMeEFIY3h6WnQ5azRmajF3RWVLRzY0djFKRFhCbWxjZFZaZm1vNkVId0todHVMbmRiMkVEbk53NWdpdTIwMUYxSGJVeU9jWGFWWV9BVWNCS19oX0hlQQ?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+---
+
+### [Why did Zealand hit pause on its obesity drug?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+2026-12-30
+
+Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+---
+
+### [S.Korea mulls insurance coverage for high-risk obesity patients to cut Mounjaro, Wegovy prices - KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5)
+
+2026-12-30
+
+Source: [KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5)
+
+---
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -389,54 +437,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRX
 2026-12-05
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
-
----
-
-### [Free obesity drugs return for 43,500 patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1pnNHJzSGVnaWhOcm9zcTN3MjlyMXZnNGFkWDN5d0ZOdzAtZ1p3blNNaUNodWMzTE5kSEYwcjZCUlF1bTc1ekZqMTl1bnM3TTNrMlQ1alo3VGRGNmU3QW1NUi1UMlhnNnV6S2lWcEp1OFR0ZUduTUZ6dHRBczJDZ0ZlQWYwQmRDQ2FrQVZGRWNBWlQ5ZGZYSE5sRkVlUXpWd3RxYmZKMjM3R0NU?oc=5)
-
-2026-12-04
-
-Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1pnNHJzSGVnaWhOcm9zcTN3MjlyMXZnNGFkWDN5d0ZOdzAtZ1p3blNNaUNodWMzTE5kSEYwcjZCUlF1bTc1ekZqMTl1bnM3TTNrMlQ1alo3VGRGNmU3QW1NUi1UMlhnNnV6S2lWcEp1OFR0ZUduTUZ6dHRBczJDZ0ZlQWYwQmRDQ2FrQVZGRWNBWlQ5ZGZYSE5sRkVlUXpWd3RxYmZKMjM3R0NU?oc=5)
-
----
-
-### [ARO-ALK7 Plus Tirzepatide Cuts Weight About 11% in Obesity With T2DM - BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
-
-2026-12-04
-
-Source: [BioPharm International](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGdiSTdETVpNWUpzVU9tWWRfZHE3OWUwVGFEYWZ3YnRDck9EdFZsbHYzNWlQUUgyWi1wVTBTbDFlS3dENlZVWUtUa282Z0MwOXFnUG5NNUlLb1V5VnJIemthdDlrbGRCekY2c1ZjZ01qdHB2dDVGajJBakFNTlVjRDVuTENXVHdyUnJ5YmliUFNnRWxfMlVHNm01a3daRy1i?oc=5)
-
----
-
-### [Resalis’ next-gen anti-obesity drug selectively cuts excessive fat by metabolically increasing energy consumption - The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
-
-2026-12-04
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
-
----
-
-### [Flagship starts first-in-human trial of MC4R agonist for obesity](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
-
-2026-12-04
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
-
----
-
-### [Why do communitarians support some public campaigns against smoking and obesity?](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
-
-2026-12-04
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
-
----
-
-### [Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
-2026-12-04
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "narcolepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about narcolepsy. 10 articles, 2 related drugs."
+description: "Health news about narcolepsy. 11 articles, 2 related drugs."
 permalink: /news/narcolepsy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-30
 ---
 
 # narcolepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about narcolepsy?">
-<strong>narcolepsy</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>narcolepsy</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “narcolepsy” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Dr Bilal Aslam highlights advances that could reshape future of narcolepsy treatment and diagnosis - The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
+
+2026-12-29
+
+Source: [The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
+
+---
 
 ### [From narcolepsy to ADHD: How far can orexin agonists go? - Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2VKNS0tTkw2Q0YyNlRHNmhsX1NSZDNIMWNWSkFsNVB1cnhJUmduRnUxdV8yWUxNOVNPTGhKM19rQXc0S05leHpFUGVuZ21KVFlUeE4tT0JkV1RJclljamlwYW5DOXhGTGFOWWUxVE5jN0dwUFlRRXllVEpSNElYVjN2MDFIck84eGVSbkRablNtYWhXbm5YVGVB?oc=5)
 

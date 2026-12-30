@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felodipine. 5 predicted indications."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Felodipine News
@@ -56,6 +56,16 @@ Source: [Mapepeza](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWV0WHll
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [South African Government News Agency](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGNCSUJ2b2JRT210VnU4bC1VT0hmZHJCUG5RNXlhMmhXa19XOHRYTUI3c2dJMjNWSDlZaGdIbERYR21NckdTWE9sNVpjWnA4QWl0cUJfZ3FILVJDb3hZa1Z4U3B6cXhBNGVNQmxGVElKZFZ5U2FTWld5emhRNGU0TG50eDd1dGxLeHg5OUdiTFdrNER1a2I4SjhEaEpYMC1wR25Oa3JJTQ?oc=5)
+
+---
+
+### [Blood pressure still spikes on a bitterly cold day even without a headache.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTY
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [TheCable Lifestyle](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQjVtNFdHVFNENlJndVNsOWphazNaNHdDMFczMkFwbjVYM2Z2eHdfX0ppSTBqd0F2aFpWYXhQbDZZWHhWNnRsMmNNNWtNXzNBWU5qOXg3czB3bmdjMzM4S2IyWXNTZjJhSDVndi1ySXdmTmdaS1hMcHJEWmE2U0pKRE94YUlRQVRldWRScTdJNmdvSnZSM0d5eGtfZw?oc=5)
-
----
-
-### [Skin alpha-synuclein rose over a year and tracked orthostatic blood pressure drops in early suspected MSA](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5fMWJUWHVLenBaV20xcldBNFBiV0xST2UyQjZNSnpmVXlHV1pzd2dBa2ZCQkRNNjZvQ01kd2p0T2FrTV8yajdiLWJuU2VwS3haOGNwcW9HNjQzMlBKS1pFbXcwd3Z0Y0d2ekRvb3dYb0xub1VITE1rMEt2VjFRT3FfNjNvU0N6eS1WbG5sNHpIR0FjTU1DNTNEQUtRUjVyQTdtT19Tem9EQVdvWTFnYmRVUVljSzNhU2FmUnhIR3pQTG9DekNTZm9R?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clonidine News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Eating fruit at dinner is associated with better overnight blood glucose control in adults with obesity](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5)
+
+---
+
+### [What AbbVie (ABBV)'s Obesity Drug Push Means For Shareholders - Simply Wall St](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2hKQU4yRjltNkpkQ0VrbnRDU1ZLM1N1Y0hHU0F0cEJGVE9GUjU4MGpxS256REVwajd3Z0JWZTJia0FhYkgxcW1zeS1sZ2tmd0ZIa1Y2OTItNndrTFdpek4tLUdvVFBhLTNsQVA4NGdzUGNXUlVMQ2ZmZjNjSU9tcmlvUXMxSENzZGxCeng4ZmN3TVhyQUl1a09IVGdiOUkxTXZpV3dSNTViQzM3UEFMcEVWazlaLTktdHJPcEZtNEtWUVFQdmo4Y1ZJdHU5VTE3NnfSAdcBQVVfeXFMTmk1TF9LRGx4YnhzSWNheTB1blRyaldFWHVTd183b0gzRWYyaTVJa0dEeWJicTY4WG8yUkZiay1BemMxSG82bGIxcWZpcTJzMHJ6Qk5oTDZ3S3BCNTdIQ0tydm44U1p0Y3hxVklIeGhYRWItWTlycTRRSW56cFpoWUtxQVlGZVFIYmw5VzhmbFFvZDBfVEJnNGdNZjZnUVNFR0NMTjdTR3VxZGZrUHJTUjAydHNxQXl1MUxwelFYVjhCSHo2TnBBdFh1Q09ZSmRjdEZYZzV4ckE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Simply Wall St](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2hKQU4yRjltNkpkQ0VrbnRDU1ZLM1N1Y0hHU0F0cEJGVE9GUjU4MGpxS256REVwajd3Z0JWZTJia0FhYkgxcW1zeS1sZ2tmd0ZIa1Y2OTItNndrTFdpek4tLUdvVFBhLTNsQVA4NGdzUGNXUlVMQ2ZmZjNjSU9tcmlvUXMxSENzZGxCeng4ZmN3TVhyQUl1a09IVGdiOUkxTXZpV3dSNTViQzM3UEFMcEVWazlaLTktdHJPcEZtNEtWUVFQdmo4Y1ZJdHU5VTE3NnfSAdcBQVVfeXFMTmk1TF9LRGx4YnhzSWNheTB1blRyaldFWHVTd183b0gzRWYyaTVJa0dEeWJicTY4WG8yUkZiay1BemMxSG82bGIxcWZpcTJzMHJ6Qk5oTDZ3S3BCNTdIQ0tydm44U1p0Y3hxVklIeGhYRWItWTlycTRRSW56cFpoWUtxQVlGZVFIYmw5VzhmbFFvZDBfVEJnNGdNZjZnUVNFR0NMTjdTR3VxZGZrUHJTUjAydHNxQXl1MUxwelFYVjhCSHo2TnBBdFh1Q09ZSmRjdEZYZzV4ckE?oc=5)
+
+---
+
+### [Can Viking Therapeutics (NASDAQ:VKTX) Shake Off the AbbVie Obesity Blow?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hDaWJ3LXFpZmExNE9yUkhIdERMUkw5bW9zYmtpZlhhZFZPODJZTGU1eXZsWGd3T01IaDBaWm9CT3NnN2JIeUx1ejJGbHVYdnVoYmh5MHFOZlFGTmg1UTJxbGFnOTI5U1Y4NE9qcGUtQzR4Z2lUUmQzdFBkaXA2am5fV19pNXlpRmx3cmhDZ0xvc0FYRDc1cUhTWHpWdl9MWklIdTJXR2N2NUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hDaWJ3LXFpZmExNE9yUkhIdERMUkw5bW9zYmtpZlhhZFZPODJZTGU1eXZsWGd3T01IaDBaWm9CT3NnN2JIeUx1ejJGbHVYdnVoYmh5MHFOZlFGTmg1UTJxbGFnOTI5U1Y4NE9qcGUtQzR4Z2lUUmQzdFBkaXA2am5fV19pNXlpRmx3cmhDZ0xvc0FYRDc1cUhTWHpWdl9MWklIdTJXR2N2NUE?oc=5)
+
+---
+
+### [Adult obesity has risen in past decade - survey](https://news.google.com/rss/articles/CBMikgFBVV95cUxPelNhd2RlVERVczhVR0JFNGx2WDVoekEzQnNHQW9LMl9NTU5WYjgwbE1TbGcwcmhTSlhsY3NMeEFIY3h6WnQ5azRmajF3RWVLRzY0djFKRFhCbWxjZFZaZm1vNkVId0todHVMbmRiMkVEbk53NWdpdTIwMUYxSGJVeU9jWGFWWV9BVWNCS19oX0hlQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPelNhd2RlVERVczhVR0JFNGx2WDVoekEzQnNHQW9LMl9NTU5WYjgwbE1TbGcwcmhTSlhsY3NMeEFIY3h6WnQ5azRmajF3RWVLRzY0djFKRFhCbWxjZFZaZm1vNkVId0todHVMbmRiMkVEbk53NWdpdTIwMUYxSGJVeU9jWGFWWV9BVWNCS19oX0hlQQ?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5)
+
+---
+
+### [Why did Zealand hit pause on its obesity drug?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5)
+
+---
+
+### [S.Korea mulls insurance coverage for high-risk obesity patients to cut Mounjaro, Wegovy prices - KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5)
+
+---
 
 ### [Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
 
@@ -151,6 +211,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
+
+---
+
+### [Blood pressure still spikes on a bitterly cold day even without a headache.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlV
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L3)</span>
 
 Source: [TV47 Digital](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGxFWHBDdmRSVmF2VXRod1R0RzRLendiNE5EczNaR1p3amxPTTR1c0dZZ3pWMmRHdUV3d2tGU21iUkNCZy1GR09KcFgwNUdDOER4M3lJanZvM2VtTU1vSTNKc3h5NktxZWNjU2c0dWdvTGtYOXlSMnRvNC1HX3B0dms5NmRvYnRUaEtlSHFTdzdTOGswZDVWR3NmRmdNZlJVRXF4enpFX2Q5WUYzNXQwVDdNdlVGcVZtaDBzaEF3?oc=5)
-
----
-
-### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
-
----
-
-### [A CACNA1A Frameshift Was Linked to Ataxia and Migraine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRjd2RZZHNVbFlLbWQtRWN4R1J0ODc1YlI1QmNQLS1XSjg0RWZZVlVXRldBUlBFVzBEcUlwYzR1bzM5SmtoWHNadndsTFpuNkc4YkpLcnR5VHBFRjU2cXFUWWRhOG5Pamh0YURYYmJ3amZDck5sQXRwNG95aEVvMGpxQURTdw?oc=5)
-
----
-
-### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">agoraphobia</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
-
----
-
-### [Anatara Lifesciences (ASX:ANR): Demonstration Batch Planned for Anti-Obesity Compound](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkdJdWo2Wk5Od0dVQ25CWmZ4TWtCTi0wRmoya2dCaDBFSDVLRXgzVUM2eWpScmpnQlNQdXp3Um43c1Ztdkk3ZEE0emJLcVI0SXhuUFBzRTE0ZjdtSVZyNHV2dEtOTVRBSkl5VXpLUF9kUnotdGlmVXhPMnZyaElZdHMyYlhPQWJNYnRPQjlxVnJBWVlMUndZX1pxVzNVQkJ5M3RTLVEzOGwyMXdiaG1oZ01nOE9pSER0aWoycg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkdJdWo2Wk5Od0dVQ25CWmZ4TWtCTi0wRmoya2dCaDBFSDVLRXgzVUM2eWpScmpnQlNQdXp3Um43c1Ztdkk3ZEE0emJLcVI0SXhuUFBzRTE0ZjdtSVZyNHV2dEtOTVRBSkl5VXpLUF9kUnotdGlmVXhPMnZyaElZdHMyYlhPQWJNYnRPQjlxVnJBWVlMUndZX1pxVzNVQkJ5M3RTLVEzOGwyMXdiaG1oZ01nOE9pSER0aWoycg?oc=5)
-
----
-
-### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
-
-2026-12-24 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
-
----
-
-### [Georgina Njenga opens up about mental breakdown and worst manic episode in 2026 - K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
-
-2026-12-24 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L3)</span>
-
-Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNV8yWklZVEplOG5WMnRqcTc0Ymw5QnR3blRrWFZXSlRaTUlGcWF0RE1DcktFSUVHNm10MjRQMmJBUkI4Sm5FQjRpM1pOTHdObTVXakdxaG4tdV8ySFpDX3YtQVpiTllFeVM3QzVrM0dkanQ0VkdxdGxXSFE3elZuS3U4TllodUVldVFHM3lNVnJwcTZtQUV2b0lETmF3a0I4NXJaWmIwVTNmVTBLNkVYN0hfUUxJZGdxRzBLVDlVZ2I?oc=5)
-
----
-
-### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -527,16 +537,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTEwT
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
-
----
-
-### [City of Hope Vaccine Stimulates Renewed CAR T Cell Expansion in Patients With Aggressive Lymphoma, Early Study Finds](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRTJTdTlwbU1mYVBmOEJGcm10RUZwYVFCd1B5R2FGOW9lVFdhQjVlVEdRNzBEQnNsWHZmUnlibFlCVnVwUUNQMjJUNGFxWXVFc0dEOVU4eXg5VXBRVDJZVjJoN0tmcTV6Z3dLMXlwNnp3TWh4aHpvN0FqRkg1RXN3elZTejNJalR0b2hoc1ZmeXQzSmtIRHZoVmd4ZlB6dUg1S2dOWmJYSXJ3T3Y5YmxjSDhXQldVYmJzZnlDT1NOZ1Z5Qy1SYzl0cktENWpLcHJuX0Q2N3FYZmdjcVo4TmdXN1RhbXAtVVNqcVM0?oc=5)
 
 ---
 

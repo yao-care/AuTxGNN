@@ -144,6 +144,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1h
 
 ---
 
+### [Blood pressure still spikes on a bitterly cold day even without a headache.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5)
+
+---
+
 ### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
 
 2026-12-27 <span class="news-indication-tag">glaucoma</span>
@@ -531,16 +541,6 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjMw
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Scrip](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTllSMldmMExhVDc0OGY2RnFRUDlVemxJc08zX29mNUhfZFlzN3pMSWZqZkNWM2t4Wm94ZWx6ZGJiODZxSzh0LUNtanc2ZzFTMlppWE5qUFlnZWQxY2RObzhPSGhhOTB5amtnSERub1dnaUE3b1NwZ2thNS0xQmFEMk1RSVYySWV6UmFWX2tFT0ZJOGg4dmU4QWl5aW1kWF9RTS1MTDdqcXFtNVlRcFQ1UWdScXI0TmhfeWpIbVk3RnZUeVVnbngtT3BYQ0dkWDZydFN3WGxuc0gxZWZQVmF4U09UaUhMQ2VEWDhSa0R2NUV1cVZyR1NoQ1JPQ0Fkd28?oc=5)
-
----
-
-### [FDA clears ELIOS, Bausch + Lomb's excimer laser for glaucoma - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
 
 ---
 

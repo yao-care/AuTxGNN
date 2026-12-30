@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [NuCana presents data showing NUC-7738 enhances carfilzomib activity](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkc1T1dlbDVpOEJOOFJrUE1wU19IS1RoOHFzVVFZWGRaZlNoRnZOdmx0eXoxWEQ1NkVoN0NTZjlJYTROY3FJUFducEZrdDQ1MGk5RXVQWUl3NEpPV0NVZk9CZ1h0c0pYRHVfX0RCemV0cXpRX1ByWGs0bzExYzI3bm5PdTllM1l5ZzM4WEp5eXpxaHdmUTZSSlIwRUZtUVFLOC1wMHAtZExTVUVqVkVvLW9UWFZweXlFT2l6eVVHYXlFQQ?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Carfilzomib</span>
+
+<span class="news-basis">Link: “carfilzomib” → the news mentions this drug</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkc1T1dlbDVpOEJOOFJrUE1wU19IS1RoOHFzVVFZWGRaZlNoRnZOdmx0eXoxWEQ1NkVoN0NTZjlJYTROY3FJUFducEZrdDQ1MGk5RXVQWUl3NEpPV0NVZk9CZ1h0c0pYRHVfX0RCemV0cXpRX1ByWGs0bzExYzI3bm5PdTllM1l5ZzM4WEp5eXpxaHdmUTZSSlIwRUZtUVFLOC1wMHAtZExTVUVqVkVvLW9UWFZweXlFT2l6eVVHYXlFQQ?oc=5)
+
+---
 
 ### [New Study Reveals How Melanoma Develops Resistance to Immunotherapy - Technology Org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS1QTDlXN3JkUmxJb2ptYS04cDI2YmhUN1FlTTE2ZDVmbDBiVERSM3QwTm1IcmF4N01PaE1HZmQ2SFpWdU9zSVJydV9wdmdpSVk2OWwwUHY1eFdtZVAySnVDd2hVZUtFVnYwOWdrSEpXcU1fUjdJMTNIXzYxcG5pZFp0MjVab2g3bjFZTUllYkV6MDRiMzUtYzBocXV6UFJxS1E5S2QzX2RTUQ?oc=5)
 

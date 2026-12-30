@@ -3,9 +3,9 @@ layout: default
 title: "Kaposi sarcoma (human herpesvirus 8-related tumor) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 3 articles, 3 related drugs."
+description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 2 articles, 3 related drugs."
 permalink: /news/human-herpesvirus-8-related-tumor/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Kaposi sarcoma (human herpesvirus 8-related tumor) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Kaposi sarcoma (human herpesvirus 8-related tumor)?">
-<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “Kaposi sarcoma” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 
@@ -47,14 +47,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMz
 2026-11-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
-
----
-
-### [Pulmonary Kaposi Sarcoma in Severe Immunosuppression: A Presumptive Clinical Diagnosis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjZGQXlHUDNfakdOQ2xJNnRtZEhnQlJ5ZU5JdjMza2ZoajY5NnlqNFJqeTRtNHhHVGwtLVdBRGdDSHdUeUpGQW5zN0VIaGFZMEtZR1hfakh0bWpEZ2UyVnJ6MjFfV0UtMzg5N2ZTbkRGYlZCNUlaTWFPbHhsZXpvNXFRRVF0Q2VXeUhzT2xsdlQ0XzAwM2FkSXE0MkRxQkc1TzJQWmtJYlBZVlBpMEM0ajl1V1gtam16bUpCTEt5cVQydw?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjZGQXlHUDNfakdOQ2xJNnRtZEhnQlJ5ZU5JdjMza2ZoajY5NnlqNFJqeTRtNHhHVGwtLVdBRGdDSHdUeUpGQW5zN0VIaGFZMEtZR1hfakh0bWpEZ2UyVnJ6MjFfV0UtMzg5N2ZTbkRGYlZCNUlaTWFPbHhsZXpvNXFRRVF0Q2VXeUhzT2xsdlQ0XzAwM2FkSXE0MkRxQkc1TzJQWmtJYlBZVlBpMEM0ajl1V1gtam16bUpCTEt5cVQydw?oc=5)
 
 ---
 

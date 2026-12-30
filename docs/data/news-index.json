@@ -1,7 +1,1393 @@
 {
-  "generated": "2026-12-30T06:39:52.822343+00:00",
-  "count": 2178,
+  "generated": "2026-12-30T19:42:13.294875+00:00",
+  "count": 2207,
   "news": [
+    {
+      "id": "4fce7f56bcbc",
+      "title": "Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder",
+      "published": "2026-12-30T18:38:06+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cafeeaf966d",
+      "title": "FDA Expands Myeloma Therapy Indications and Approves First Generic Crinone",
+      "published": "2026-12-30T18:27:28+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT21XbGpPRHRYRVdEZ0xWNG5HLXBlTU04REpGNGZJSkVJcVBmd29oS3BUa1VtcDlibkxGc3BTdmp5N19WNTVtR1Fub3lielhhTG4tSlRBVFFYTXhFV25PZ3htTGxrRlBTNnJ2cl94VFUwcTFRLW12Ym5rRGV3bU51TC1RNGFvMHhBWEJsN1I5WVVWd2VvNFdibmNmWEczQjlDRUlJUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceb287093db2",
+      "title": "Eating fruit at dinner is associated with better overnight blood glucose control in adults with obesity",
+      "published": "2026-12-30T18:23:05+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7d00534abc2",
+      "title": "New York State Quitline offers free nicotine replacement medications and guidance to help residents quit - Mid Hudson News",
+      "published": "2026-12-30T17:48:04+00:00",
+      "sources": [
+        {
+          "name": "Mid Hudson News",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdXpCQnhwTDVJc1dzS1Y4Mkk0Tk9iZUhoMDh1OXAzYXdIeFkybkd3emgxVWVNUFFxQWxMb1M5UGx4YjNmeVNkSW9fRENWZ0NZZVBSdldScThBdWd1amlEWnFyeldraGZzTWYtdkRWbDc3emhfQ0NDSnlCQlY2MEZ3NXZJZnFoenp4WWVTbGJlSFMyWHNmbHBXVFhFRFlIY0ktN0xfck1sX0hLalMzOGZ1VVFabjVhcmFCd0hBSHJudld0blR0cDVkU29hazY3bkRxNWREMDh6aXFTQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "741f304e3e71",
+      "title": "What AbbVie (ABBV)'s Obesity Drug Push Means For Shareholders - Simply Wall St",
+      "published": "2026-12-30T17:11:15+00:00",
+      "sources": [
+        {
+          "name": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX2hKQU4yRjltNkpkQ0VrbnRDU1ZLM1N1Y0hHU0F0cEJGVE9GUjU4MGpxS256REVwajd3Z0JWZTJia0FhYkgxcW1zeS1sZ2tmd0ZIa1Y2OTItNndrTFdpek4tLUdvVFBhLTNsQVA4NGdzUGNXUlVMQ2ZmZjNjSU9tcmlvUXMxSENzZGxCeng4ZmN3TVhyQUl1a09IVGdiOUkxTXZpV3dSNTViQzM3UEFMcEVWazlaLTktdHJPcEZtNEtWUVFQdmo4Y1ZJdHU5VTE3NnfSAdcBQVVfeXFMTmk1TF9LRGx4YnhzSWNheTB1blRyaldFWHVTd183b0gzRWYyaTVJa0dEeWJicTY4WG8yUkZiay1BemMxSG82bGIxcWZpcTJzMHJ6Qk5oTDZ3S3BCNTdIQ0tydm44U1p0Y3hxVklIeGhYRWItWTlycTRRSW56cFpoWUtxQVlGZVFIYmw5VzhmbFFvZDBfVEJnNGdNZjZnUVNFR0NMTjdTR3VxZGZrUHJTUjAydHNxQXl1MUxwelFYVjhCSHo2TnBBdFh1Q09ZSmRjdEZYZzV4ckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "863211e0a6d9",
+      "title": "Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - The Detroit News",
+      "published": "2026-12-30T17:07:04+00:00",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c81a6de0f28",
+      "title": "Can Viking Therapeutics (NASDAQ:VKTX) Shake Off the AbbVie Obesity Blow?",
+      "published": "2026-12-30T16:13:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hDaWJ3LXFpZmExNE9yUkhIdERMUkw5bW9zYmtpZlhhZFZPODJZTGU1eXZsWGd3T01IaDBaWm9CT3NnN2JIeUx1ejJGbHVYdnVoYmh5MHFOZlFGTmg1UTJxbGFnOTI5U1Y4NE9qcGUtQzR4Z2lUUmQzdFBkaXA2am5fV19pNXlpRmx3cmhDZ0xvc0FYRDc1cUhTWHpWdl9MWklIdTJXR2N2NUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9c40029ec46",
+      "title": "Adult obesity has risen in past decade - survey",
+      "published": "2026-12-30T15:18:40+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPelNhd2RlVERVczhVR0JFNGx2WDVoekEzQnNHQW9LMl9NTU5WYjgwbE1TbGcwcmhTSlhsY3NMeEFIY3h6WnQ5azRmajF3RWVLRzY0djFKRFhCbWxjZFZaZm1vNkVId0todHVMbmRiMkVEbk53NWdpdTIwMUYxSGJVeU9jWGFWWV9BVWNCS19oX0hlQQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CZUtUNEY1WmpuODdPWi1IRmhHSVR0X3NScWZjdnZ5MnZLUGpkdm5LUjBTWWFFNE8wM0FPVnBiRFhvc3hqcEpmbFpsSHRiTWdFbDk5NEFldGVNWDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1819bf568208",
+      "title": "Drive for Early Intervention Sparks Ghobrial’s Contributions to Myeloma Care",
+      "published": "2026-12-30T15:09:21+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnFHb20zLW5PNTdLS0swT3hwdjIyTjJJSGR6Z0lOd0NWNHAyZkhsN0Y5WW0wdkE0aUtWSEluVlhkMEhXdlJVY3hxeVI3WkdkYnFEaFdsSW05X2w0WWlrT2h1ZXRqcWNodEVSa05XTVM5SHV2VDJYam82RW9ySkdjU2tPRnAwWE5hSE43Z3ZEVUZMWmxxdWNLWW53eXRESEZaOHJ4NjhXZnA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b538c5c8f8f8",
+      "title": "Why did Zealand hit pause on its obesity drug?",
+      "published": "2026-12-30T13:41:51+00:00",
+      "sources": [
+        {
+          "name": "Longevity.Technology",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVka3hnRzVpcklBQVJhYUdod2tSbGNIZlY3V3NEVUhlR3ROZHd3YlZvTTlrM2NCRUdXcHFybjA1UnFYNmRmOFZacVF0b0ktbkh3YTVTb2lpVnBaOUxrWE80TW9mY3poQVZPSGpTWElkSVVVNGR5dWs3N2F5YnpuM256Uy11Zlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a05f441fb1d",
+      "title": "S.Korea mulls insurance coverage for high-risk obesity patients to cut Mounjaro, Wegovy prices - KED Global",
+      "published": "2026-12-30T13:06:00+00:00",
+      "sources": [
+        {
+          "name": "KED Global",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesity",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c223e96dedf",
+      "title": "The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine",
+      "published": "2026-12-30T12:46:31+00:00",
+      "sources": [
+        {
+          "name": "Ghost Cult Magazine",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b01c0c980cfe",
+      "title": "Single NMOSD Case Reports Improvement After Ravulizumab Rescue Therapy",
+      "published": "2026-12-30T12:37:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlZVNVB6VWMyS05BY3dadUhFY1EyVHFvUnlfT0JUUXRKeENzcldkZzdxaFp1UlVraGNkb0JaLXFDQkpwN2duLTlxdmtTM0ZOeFVHWW1YNzllVl9heUJUNTdIbGUzRlJTdERQVjdtUGpSMXNhQWx5bFdiWjFTRF9ZdGxLYzNVOTJURWtrSzRhdTY2T2hORUFwaWY4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ravulizumab",
+          "name": "Ravulizumab",
+          "slug": "ravulizumab",
+          "url": "/drugs/ravulizumab/"
+        }
+      ]
+    },
+    {
+      "id": "52fd25f0b8b4",
+      "title": "RNF7 Linked to Myeloma Growth and Bortezomib Resistance",
+      "published": "2026-12-30T06:30:12+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "bortezomib",
+          "name": "Bortezomib",
+          "slug": "bortezomib",
+          "url": "/drugs/bortezomib/"
+        },
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afb06faaace3",
+      "title": "Amanda Seyfried Discusses OCD Anxiety and Divorce Developments",
+      "published": "2026-12-30T04:59:40+00:00",
+      "sources": [
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36ad028f7c10",
+      "title": "NuCana presents data showing NUC-7738 enhances carfilzomib activity",
+      "published": "2026-12-30T03:30:56+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkc1T1dlbDVpOEJOOFJrUE1wU19IS1RoOHFzVVFZWGRaZlNoRnZOdmx0eXoxWEQ1NkVoN0NTZjlJYTROY3FJUFducEZrdDQ1MGk5RXVQWUl3NEpPV0NVZk9CZ1h0c0pYRHVfX0RCemV0cXpRX1ByWGs0bzExYzI3bm5PdTllM1l5ZzM4WEp5eXpxaHdmUTZSSlIwRUZtUVFLOC1wMHAtZExTVUVqVkVvLW9UWFZweXlFT2l6eVVHYXlFQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "carfilzomib",
+          "name": "Carfilzomib",
+          "slug": "carfilzomib",
+          "url": "/drugs/carfilzomib/"
+        }
+      ]
+    },
+    {
+      "id": "5b18c7f8b754",
+      "title": "Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter",
+      "published": "2026-12-29T23:08:18+00:00",
+      "sources": [
+        {
+          "name": "Fall River Reporter",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd81fb72fec2",
+      "title": "Y13 Inhibits K562 Leukemia Cells in Laboratory Assays",
+      "published": "2026-12-29T23:04:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlV5cEo5UzF5SFk2aTkxcHNOWFlJbmFwQ29kVXFmeTRISFpNRmxyYkpvUWxDOV9XZ3Y0SGNnemRES0hiUE9pejg2aGZiQ19OT2lmNGl6dk5lYnAwYnBJVXp3aTlCdUh6YnJ0dlAwRndhazZNT2cxSDZOeXdzTno2a2Z1emQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "556fbfbde352",
+      "title": "Emily in Paris Star Ashley Park and Leukemia: An Inspiring Story of Survival",
+      "published": "2026-12-29T22:54:40+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "243cb4ac6cfd",
+      "title": "Dr Bilal Aslam highlights advances that could reshape future of narcolepsy treatment and diagnosis - The University of Lahore (UOL)",
+      "published": "2026-12-29T21:30:49+00:00",
+      "sources": [
+        {
+          "name": "The University of Lahore (UOL)",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narcolepsy",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2ac50594fdd",
+      "title": "Expert Insights on New Myositis Treatment Options | Rare Diseases Today",
+      "published": "2026-12-29T20:36:27+00:00",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a33d0a4f470",
+      "title": "J&J Blood Cancer Drug Shows Strong Early Trial Results - Business explainer",
+      "published": "2026-12-29T20:36:12+00:00",
+      "sources": [
+        {
+          "name": "Business explainer",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1aed6a58442e",
+      "title": "Madison's Fight Against Leukemia – Together",
+      "published": "2026-12-29T20:22:02+00:00",
+      "sources": [
+        {
+          "name": "GiveSendGo",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a0c9d6a418c4",
+      "title": "How Will Mezigdomide and CELMoDs Impact The Future of R/R Multiple Myeloma?",
+      "published": "2026-12-29T19:03:49+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllIa3RDbXIwR1VyRS1CRk1SUVB4SDlNdjNWT1NyV1VKeDRsNWR4SV9IamtwLXBWbFM0OWRZbkVDZU1HaXhSVjBONk1kejJGRE84RUJWMmpMaURCUmN5Y3hHRVhZbi0tQ0wza1UtTThxd1Z1TmNlRktUdzJZOWMxVUZKb25zaTZjUU5rWGZYSUNWMkVvRndQZHBMb1JUY2lKX1NkMV9tTUZrY3hCbDBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f8967e3c7c0",
+      "title": "Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today",
+      "published": "2026-12-29T17:17:29+00:00",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a19e24cdb697",
+      "title": "Enzomenib meets primary endpoint in Phase II leukemia study - The Pharma Letter",
+      "published": "2026-12-29T16:20:54+00:00",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2l1X0RZR1dldWVLRHhUNjdpTktPeHMxbldjeHcyMkhHQ1RmNzdVcG1zbjRJS3lEZGl4c1lqRmgwQjFJOHZLV01EYUtiTWZQV2hfbTBCWkpxX0JmSDV1VVlWY3pZOWxYTWVqdWlxRFFXZzBmVk0zR0U0cWhQZWVxaWJucHdzclFVTlVLNW5keWhhLTNKQUxhWU5uMlU0UUhCOUFUbUF0WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5393a6ea2ed9",
+      "title": "How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health",
+      "published": "2026-12-29T15:41:43+00:00",
+      "sources": [
+        {
+          "name": "UVA Health",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrotic syndrome",
+          "keyword": "nephrotic syndrome",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3329a90ba30f",
+      "title": "The Sweet-Smelling Trap: Nicotine Pouches And Pakistan’s Youth - WE News English",
+      "published": "2026-12-29T15:32:58+00:00",
+      "sources": [
+        {
+          "name": "WE News English",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUR6cFE4U0w1dDVrWkx1LVZFWDVyb2xpU09FNy1Ga2I2UFAtczdKUEhBQ0t6MTV6bzE0RjVLNnU1TWJvTFZ1X09jLTViS0ZQeldYSUNfTmlHMzBwWDJTdVVZZWxGdEN1aGxNSjBzQ09heDBfbndiYk1IdXVJQnUwbUJGZi1EVm1nYWZXbUZpYUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "bcb7bd74b516",
+      "title": "Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.",
+      "published": "2026-12-29T14:59:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "387559bf0c60",
+      "title": "Balancing Treatment Efficacy and Quality of Life in Multiple Myeloma",
+      "published": "2026-12-29T13:28:48+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ede5bbbd98ec",
+      "title": "Clinical Scenario: Treatment Selection After BCMA-Directed Therapy in Multiple Myeloma",
+      "published": "2026-12-29T13:08:48+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1ctakZNNWVUMkdsYXBOb25zTkF1TUVvMUJXYm9JdkhfbU9WR2Y4Nzh2R0ZWQV9QR2k1ZmFIZ3NSOWxBLU10NjBWQVprVW1rZ0c3S2UwcnBaY1M4SFV6bmVYZG4wd2t6dlNDVGJ6NXJyV3V5TWVnWFJLRXRvTTNpQ1ZSNkZpb3JVRU1qd3NCLUZNQjdiNktkcWdFeFVPczlkcmZUdVhpd1JaSGQ0NjZBSHZhUTBtZWF2d0MtNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f6713d7e57a",
+      "title": "What Myeloma's Definition of Cure Means for Oncology Nurses - Oncology Nursing News",
+      "published": "2026-12-29T13:02:17+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c07824ab7d4c",
+      "title": "Saudi Arabia approves China's IASO Bio BCMA-targeted CAR-T for multiple myeloma",
+      "published": "2026-12-29T12:31:03+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2ZUd3cyU2NVYVZRSEVOUWFGclZJMmlVZzZIR2pEbHBIZ1ZJbThIMkExVUd0dzhvYWkwcXN1MTZGSTBzOTczVENTcDc2blZIOE45ZzZ1RWNobHlZZEd4YnFJR041WGJBbXBIY2pBWXk0Y3d2MWJ2SW92TnctZ0phRFZzZTI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "329ead03b9ce",
+      "title": "Vitamin A crucial to boost immune system: RpCC Administrator - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-29T12:12:47+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sOVNldFoxWXI3bVdfSUMwbWp6djAyYV9DT3Yxak1OQ0VLSm5TeFlGdTBOYmg1OXRmaldrYjlRUF9ZaDA0aXpEQldSa2JqNXk1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "2d20b5f22999",
+      "title": "Vitamin A Plus Campaign underway targeting 2.27cr children - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-28T11:05:57+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hVHhfLTNWYmlCaXVqSzc2OWVCRDQyX21aR3NrWmdFbGs4RWRaQTZkX0dCLURnbEpZM0pvZGNxeFhwdk96VzZaQ2o2VmdyVmdRZUNR?oc=5"
+        },
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rdGlGeFhTZU5nbEF4dWJ3ajV0QkM2ekZ4eGZIRkFaZGhfd05YZDlPZkhRc0x4OE00ZEcxeThYVWV0d09PZ0tLeWN1aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "680850a78d01",
+      "title": "Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis",
+      "published": "2026-12-28T20:47:11+00:00",
+      "sources": [
+        {
+          "name": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab241fa62174",
+      "title": "Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard",
+      "published": "2026-12-28T08:12:08+00:00",
+      "sources": [
+        {
+          "name": "The Standard",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec40f19b2dc1",
+      "title": "Blood pressure still spikes on a bitterly cold day even without a headache.",
+      "published": "2026-12-27T15:43:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDBQVkZBRkNESG15QXNFRWduM19tTDJaRm5aaHpUelctTFZTSzB3dG9fTzJHRTRkZ1lEVFNEUVJpNmZtTWxnMThSeWdKUkZzVkVWd3JIZ1V1ZUY0TTducTZmcEV1bXRvd09qMnlON3pJby1QaGFBZkxaMjJOMHhHTzNPQWZXMHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3f92c18512a0",
+      "title": "KCC to administer Vitamin A capsules to over 109,000 children Tuesday - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-27T13:20:37+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52anVleXNsSXZTZ1ZCWTF1TjlrRzRrWVF6WlVPa0hid1JsaGlCc09nd1MyU3k2WE4tM1Zaa0NvWkxMeXJYeDhMcU52SlZmMzU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "f7876a15505a",
+      "title": "450,329 children to receive Vitamin A capsules in Rangpur - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-27T12:55:37+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JSU9Qc0pzaWl5RlN5dXBXd24weTNSSG9aZEd5OXRPNkhZY3RRb29jWURWd3RDN1llSE5zd3hzc05GSFNTMVh3UHRyRnk4ZnhQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "0ce4889289cf",
+      "title": "Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma",
+      "published": "2026-12-27T11:12:57+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6f870ed5153",
+      "title": "‘EU tobacco law changes a chance to recognise not all nicotine products carry same risk’: expert - The Malta Independent Online",
+      "published": "2026-12-27T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Malta Independent Online",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTJWTFhFcDBzS0d6cVZVYWRYMUlsejluVGFFSC10ZFFYczM3RVBEcTFic05KTkU1REtxUDNLVGJyelAyRGlHWDNEMThIMm5sX3R1TkwtSVJTTmtPSjVQbHpJdi1WVm54OEg4XzVuZ3RqOVBfYWZqNk1CaE9yczRIM21QVk51aWZnUG9RcEllc2xXSVVhYS04ek1jb29ObnhKZUhpdE1JdlAzaDNfU3lCeVlTQk5KNl9VNEFObExVSm5vUjEwbTlVMmlMb1lyTkhXY3h2SEZiSkM1eWlTT3hLRVpGZ2VHai1iZmtJeG1nN0FUVG5TVndyZFRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "972f73cae217",
+      "title": "Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T17:30:47+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e806531bbada",
+      "title": "‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier",
+      "published": "2026-12-25T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "Inverness Courier",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "neuroblastoma",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31e3bb84b827",
+      "title": "Nick Cannon gets real about his narcissistic personality disorder: \"I get a lot of s***\" - TAG24 NEWS USA INC",
+      "published": "2026-12-24T22:14:00+00:00",
+      "sources": [
+        {
+          "name": "TAG24 NEWS USA INC",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b060993ed98f",
+      "title": "NEUROSIS To Play Red Rocks Amphitheater",
+      "published": "2026-12-24T20:34:03+00:00",
+      "sources": [
+        {
+          "name": "KNAC.COM",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "neurosis",
+          "related_drugs": [
+            {
+              "slug": "mianserin",
+              "name": "Mianserin",
+              "url": "/drugs/mianserin/"
+            },
+            {
+              "slug": "reboxetine",
+              "name": "Reboxetine",
+              "url": "/drugs/reboxetine/"
+            },
+            {
+              "slug": "tranylcypromine",
+              "name": "Tranylcypromine",
+              "url": "/drugs/tranylcypromine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58af028b203a",
+      "title": "Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - E! News",
+      "published": "2026-12-24T18:28:00+00:00",
+      "sources": [
+        {
+          "name": "E! News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ef2744c85d3",
+      "title": "Oral Isotretinoin-Associated Repigmentation in Progressive Macular Hypomelanosis: A Case Report",
+      "published": "2026-12-24T12:51:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBGVV9vSjBoNTF2UHJ3cWdOX3VBWTdQUnBtNXJMTHNXNy1fcTQ3OHhMZkJzQ0xuTHRwSEtCMVpvUjFIT3N4alZPbk5aU1NERVVDbmZKbTNpSng4RUxaQnJJQS1qX0dKbzNyTEtsWDZtY3FsMWh3MFBFRVJpcldjekRJbjNTQ2NKazI4cTROMm5VaEZqS3c3bFRLODNpd2VJaFo0Rms3SHBhNmdneTdJN28yWThma0ZQemJxazBzSUJsNzE0cFhtSmhINl9PZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "isotretinoin",
+          "name": "Isotretinoin",
+          "slug": "isotretinoin",
+          "url": "/drugs/isotretinoin/"
+        }
+      ]
+    },
+    {
+      "id": "9fb2ecae8fb5",
+      "title": "Over 13 lakh children to receive vitamin A capsules in Barishal - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-24T11:33:16+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZ3lZRU1YaHd5d2VIUUlrc3Vfak5FcTYzaXBpWWlVZ1Q4Mmo2NEpyQzk4SlZOYU04RmY4eUlJd010dlk0UnlIcWFNQ1ZxYWJ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "1961d08d8b93",
+      "title": "Health: Shisha's sweet appeal masks dangers of nicotine addi",
+      "published": "2026-12-24T10:27:03+00:00",
+      "sources": [
+        {
+          "name": "NewVision.co.ug",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE1UNG4wWUdlc0VnZzNHbVFEWGJDUmtob0k2MVlhOXhvazdXWGtzY3l0a0hTMmlqZERJNGg5U1NLeHYtbFBvSkRINUxnYjBTZzlzUGhIREliUTIzNkQ1YkFyR2U2SDFEQnRxc2I5RHREdjBET0ZUem51ZDB1c1AxTHhFTUoyM3F5WkI2R2Y2TFNPOEJHUUduN2xPcHluVmZ3TW5pNVhpbFZ3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        }
+      ]
+    },
+    {
+      "id": "98864caedc0d",
+      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease",
+      "published": "2026-12-24T09:34:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic eye disease",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "lipegfilgrastim",
+              "name": "Lipegfilgrastim",
+              "url": "/drugs/lipegfilgrastim/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye disease",
+          "related_drugs": [
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68f90bd2891a",
+      "title": "Working Toward a Vaccine to Stop Nicotine Addiction",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nicotine",
+          "name": "Nicotine",
+          "slug": "nicotine",
+          "url": "/drugs/nicotine/"
+        },
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "nicotine addiction",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2a6fb4b2977d",
       "title": "74-year-old male with black ulcer on back at Southwood Dr, Lima OH - NewsBreak: Local News & Alerts",
@@ -9151,26 +10537,6 @@
       ]
     },
     {
-      "id": "1961d08d8b93",
-      "title": "Health: Shisha's sweet appeal masks dangers of nicotine addi",
-      "published": "2026-12-26T10:00:05+00:00",
-      "sources": [
-        {
-          "name": "NewVision.co.ug",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE1UNG4wWUdlc0VnZzNHbVFEWGJDUmtob0k2MVlhOXhvazdXWGtzY3l0a0hTMmlqZERJNGg5U1NLeHYtbFBvSkRINUxnYjBTZzlzUGhIREliUTIzNkQ1YkFyR2U2SDFEQnRxc2I5RHREdjBET0ZUem51ZDB1c1AxTHhFTUoyM3F5WkI2R2Y2TFNPOEJHUUduN2xPcHluVmZ3TW5pNVhpbFZ3Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        }
-      ]
-    },
-    {
       "id": "0148f07d7403",
       "title": "Concert Review: Neurosis - Spectrum Culture",
       "published": "2026-12-26T08:10:50+00:00",
@@ -9264,56 +10630,6 @@
               "slug": "sulfasalazine",
               "name": "Sulfasalazine",
               "url": "/drugs/sulfasalazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e806531bbada",
-      "title": "‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier",
-      "published": "2026-12-25T16:30:00+00:00",
-      "sources": [
-        {
-          "name": "Inverness Courier",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuroblastoma",
-          "keyword": "neuroblastoma",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
             }
           ]
         }
@@ -9454,41 +10770,6 @@
               "slug": "sulfasalazine",
               "name": "Sulfasalazine",
               "url": "/drugs/sulfasalazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b060993ed98f",
-      "title": "NEUROSIS To Play Red Rocks Amphitheater",
-      "published": "2026-12-24T20:34:03+00:00",
-      "sources": [
-        {
-          "name": "KNAC.COM",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "reboxetine",
-              "name": "Reboxetine",
-              "url": "/drugs/reboxetine/"
-            },
-            {
-              "slug": "tranylcypromine",
-              "name": "Tranylcypromine",
-              "url": "/drugs/tranylcypromine/"
             }
           ]
         }
@@ -9779,38 +11060,6 @@
               "slug": "clonidine",
               "name": "Clonidine",
               "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ab241fa62174",
-      "title": "Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard",
-      "published": "2026-12-24T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Standard",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        },
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
             }
           ]
         }
@@ -16244,26 +17493,6 @@
           "name": "leukemia",
           "keyword": "leukemia",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1ef2744c85d3",
-      "title": "Oral Isotretinoin-Associated Repigmentation in Progressive Macular Hypomelanosis: A Case Report",
-      "published": "2026-12-24T12:51:37+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBGVV9vSjBoNTF2UHJ3cWdOX3VBWTdQUnBtNXJMTHNXNy1fcTQ3OHhMZkJzQ0xuTHRwSEtCMVpvUjFIT3N4alZPbk5aU1NERVVDbmZKbTNpSng4RUxaQnJJQS1qX0dKbzNyTEtsWDZtY3FsMWh3MFBFRVJpcldjekRJbjNTQ2NKazI4cTROMm5VaEZqS3c3bFRLODNpd2VJaFo0Rms3SHBhNmdneTdJN28yWThma0ZQemJxazBzSUJsNzE0cFhtSmhINl9PZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "isotretinoin",
-          "name": "Isotretinoin",
-          "slug": "isotretinoin",
-          "url": "/drugs/isotretinoin/"
         }
       ]
     },
@@ -49004,38 +50233,6 @@
       ]
     },
     {
-      "id": "68f90bd2891a",
-      "title": "Working Toward a Vaccine to Stop Nicotine Addiction",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        },
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "26c90207c100",
       "title": "Vapes, VELO and Nicotine Products banned - The Opinion",
       "published": "2026-12-09T06:46:13+00:00",
@@ -63477,51 +64674,6 @@
       ]
     },
     {
-      "id": "bccb5e239d9e",
-      "title": "LSO/Pappano/Jansen review – how a schizophrenic visionary inspired a new colour-filled concerto - The Guardian",
-      "published": "2026-11-30T18:41:00+00:00",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1IbGh1b2pCUTRkNGxncTVuZGN0aVp2akJHdHEtT3RGZ2xDd05zXzd4aThwVVhta3lqNUZqTXcyNFcyWTFycUhnWmxYeWVtTHgzNl9WWG55SEdJWmxySi15U1g2dkZ5Nm9iWTF1eG05UUwtVTMxX2c0T2ladzhKbnpDcEZHSDZmZHBGdG5JcDlWV2VGVjQ3MlFGbjY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenic",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ddf33912f32",
       "title": "What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today",
       "published": "2026-12-06T17:29:00+00:00",
@@ -65028,50 +66180,6 @@
       ]
     },
     {
-      "id": "559d46cc688a",
-      "title": "Left Thoracic Erector Spinae Block Lowers Blood Pressure While Preserving Myocardial Function",
-      "published": "2026-11-30T14:39:16+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdG1rdjlWZW9ZUUQ2V3ppbkFJUEpiVjE0VEJYX0hrWmhBand3N1BuOG5Zajh2eXFRN29kT1p5bmFfZmZUN2JXa1Z1dlZReUM1dE9DaEtPaTJWY1RSS0xZWm9iY3dCU25hWDEzZTFOTEp2X3ZkZkZKY3VhSUg1Q1I4UUhTcmJmaVk1aVhJTnlDWGhHY01uTHZfX0JvUGxtV0xxSk5heDZDaURka29UM0tfN3VDM0kzdXZRdXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "blood pressure",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "fd124dbfe471",
-      "title": "Arnold Clavio reveals he suffered a hemorrhagic stroke, shares his realizations - GMA Network",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "GMA Network",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlh5TkM5X0xtSUtrYjJSbXltT3FCd1hpa3V0RmVIUm9vMHpxdFNxbWFjRHRLaFN2Vi12YXhkeEJTSVZiRzF1MHNTcVdhSmZuQVNBUTAyV3RqNlRDblVxMm9acmtVRmVJdGRzdUwxRXlMUERFNFRocDNzZ2JCTjFEdHZwODlTZkYyVkV2UDhrLThMMFVJbkVmdkd4ajRGdVF5dkJpa1JFR2owUmctcENnMzJnWTRWNEhYS1p6czdTQllnNlJPMXVYWWdxLTJPSlNqT0lJU2VR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "94951fdd13d8",
       "title": "Serum iodine declines during methimazole treatment in pediatric Graves’ disease study",
       "published": "2026-12-06T06:28:07+00:00",
@@ -66199,41 +67307,6 @@
               "slug": "ivermectin",
               "name": "Ivermectin",
               "url": "/drugs/ivermectin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fa51b62d5c2",
-      "title": "Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed",
-      "published": "2026-11-30T10:50:05+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain bleed",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
             }
           ]
         }
@@ -68618,103 +69691,6 @@
       ]
     },
     {
-      "id": "7bca4819ff0b",
-      "title": "Symptom-free carrier found in hereditary angioedema family",
-      "published": "2026-11-30T18:06:22+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg4N3ZfTmhGX3ppaG9hT1lCak9VWjVWdnRNYVNPT1gtczNoSldiMkYyaEVlZmNlcnJLMFRWdkdBT3R6TTZWM0Q4bXF2QUtsTG9GVDFGanZXZnhD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ec052d932fe6",
-      "title": "Pharmacist's 'sock test' warning for anyone taking amlodipine - and when to dial 999 - The Mirror",
-      "published": "2026-11-30T15:06:00+00:00",
-      "sources": [
-        {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmRrODAzU1VLS1Q1OUpJbVhzNUJnTVp0Sm11SjRmaWJBTl9fUnctNjJHaXB4ZkJNbVY2UVV0azJOZmdvb1NyNnBFNDVLaGV5U3hsSXlaNlN1bTRPQVBzTUI2RGg5VGNXZzAzYW5odHRra1VaWV9tN0NSTk5kaTY3Si1ISEk0ZUR4ZlHSAY8BQVVfeXFMUHZZRF9zXzRtMFBkT3pQWWJPckN4R0JnY0pyQ3p5Znc3WlNoS2laY01iaS1nVlRXem1QaGh1Um9RQXN2ejlpRUdwX2NSVU9RLUFCRzZsR2xyRGpxZTFwRkNjRExOemxiY2Npc1JnQTAyUjZHUWdESl9xVDFJWlhjdUwzR3RKVTAyRjhRZXNLdjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "amlodipine",
-          "name": "Amlodipine",
-          "slug": "amlodipine",
-          "url": "/drugs/amlodipine/"
-        }
-      ]
-    },
-    {
-      "id": "0e412ea26eee",
-      "title": "Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes",
-      "published": "2026-11-30T13:05:36+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ac650e92702",
       "title": "Back-to-School Anxiety: 3 Ways to Help Kids - Trend Hunter",
       "published": "2026-12-05T10:09:08+00:00",
@@ -69931,81 +70907,6 @@
       ]
     },
     {
-      "id": "ee4c1044819a",
-      "title": "Putting down the vape: the startup targeting the habit, not just the nicotine - Startups Magazine",
-      "published": "2026-11-30T14:40:15+00:00",
-      "sources": [
-        {
-          "name": "Startups Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlkzZGo3REJ2UnRvMjZHQ244YnR3MXVZaU9Wa0xUa2lWRmt6clZhajlNY2d6eWxLNlFvOEdKZi1yY3d3WUx4a3FIMlBfZ1RjU3hoS1UtbEQ4NDEzMDE5X0QweVBubjVSOXNpb0RqLWJCdE9maEhvb3BDTFZKVzJid3FxM1Z2MXhxeGg2SU1BRDJVV1VuSHU0V3ZUczdsc2FoVXBBNHBTTFU5dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        }
-      ]
-    },
-    {
-      "id": "85236cf84e95",
-      "title": "Infusion-Aligned Oral Cryotherapy Reduces Severe Mucositis in Split-Dose Melphalan Conditioning",
-      "published": "2026-11-30T10:19:09+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnY3Q215QUU4Smd6cUlITXE1WlIwR2VNMlFDWFRGYjktenNWS2w5SGd3VnZmS1FicW5vbnozMVA5NjJ5VXpOeVBudnRxQVVjUzUyOFhTU1lTZ2YyVzZwaHhGZ0RBNFlxbC0yWlcxM0VSbzJLRGVCY2szeWtjLXVwd0tOZE82WGpLamFzREFzeWRCbzBfYV81aE0zeWtkYkM2WTVfZlRWcHJUWW9FSjIzN3d5aGh4SnJXVUZ6Vg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "melphalan",
-          "name": "Melphalan",
-          "slug": "melphalan",
-          "url": "/drugs/melphalan/"
-        }
-      ]
-    },
-    {
-      "id": "2580aa3f94f7",
-      "title": "Glaucoma Therapeutics Market to Reach US$9.97 Billion by 2033 as",
-      "published": "2026-11-30T09:52:07+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b34bba125a86",
       "title": "A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society",
       "published": "2026-12-04T22:48:06+00:00",
@@ -71068,143 +71969,6 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7da1f1596e0e",
-      "title": "Infection Is Independently Associated With Higher Clozapine Concentration-to-Dose Ratios in Hospitalized Patients",
-      "published": "2026-11-30T18:34:23+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdVk1V3Z0Vi1QVHRyZGJfajNfSC1HU2JkNUNKcVM5blV6YkJSMkp0cXFBZDZRdHFpLXd4TVR2NjhLdjBsWVZGS2szdW4xSURFUjV3S2QweWIwbWp1QXFCbXBjZzFpOENxZGZFeHZsZkJ5RW0xLWt3aE85Nm4xRWxTTV9XOTZkVEZyeGJzYkVyb1JqdEdRRkVYalptV0lQbGpHOFd2U0E5WGZvYXpMQTl2aGNuTXBHczBUVzFkX0V4cFRoM1EtajlqMkt4M1hQNFZROFkwQw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "clozapine",
-          "name": "Clozapine",
-          "slug": "clozapine",
-          "url": "/drugs/clozapine/"
-        }
-      ]
-    },
-    {
-      "id": "1582f962c815",
-      "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
-      "published": "2026-11-30T11:42:08+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVkhxeTJaazUtMnY2aTFpM2dsQkJ1UkMyNE82RXVDR01qQ1hhNkVzekpGbUlFeWFoVmEtYWdrVFNBT2NRV2E5X1ptT2NOQWw3XzZkRWpKZzdHS0ZQdkdn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "clozapine",
-          "name": "Clozapine",
-          "slug": "clozapine",
-          "url": "/drugs/clozapine/"
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
-          "related_drugs": [
-            {
-              "slug": "apomorphine",
-              "name": "Apomorphine",
-              "url": "/drugs/apomorphine/"
-            },
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1cc4b35f3013",
-      "title": "Best Products for Postpartum Hair Loss in 2026",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Healthline",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -72478,60 +73242,6 @@
               "url": "/drugs/griseofulvin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2dc442baacc2",
-      "title": "Maintenance Hemodialysis Linked to Improved Survival in Advanced Diabetic Kidney Disease",
-      "published": "2026-11-30T11:19:11+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSy1YQ0ZzUG1HdGVWaUdfc0N4VDBuZlZKSGxOODhRc2JRb0N0Q0xlNzBHaGZ3cndCZWJrS05KNDk2S0NIdFV4elJjN0VHM1FncEkzbmtKaWpPZWZ3TnJoc1A2LUVYZXJLY0VPdTNzWU5qNDRteUVxMWtOa210U3gzSjBrYWVwM2Z3ekNoN0otRm1VdDVKM0pTaHQ1TXlRS3poTXR2WXloWTl2a3RkQllja25aVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc5eb01a6780",
-      "title": "The Best Humidifiers for Coughs, Allergies, and Dry Skin - Good Housekeeping",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Good Housekeeping",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuSDVsOF8tbi1Hc0wtQ1g5QldsT2RLYkh0a2IzVGx6VGhRVzZfU1ZhZXVuTEdkaC0wWmlNMzhKZ1Z5aHlmUEJLdnlySGNBU3JFWDFaTkZIUHdPdllUMkM4SzJ5YmhXQ1RwbnY1ZmkzaXE5eFNhbXYyRFVZRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergies",
-          "related_drugs": []
         }
       ]
     },
@@ -74246,66 +74956,6 @@
               "slug": "dienogest",
               "name": "Dienogest",
               "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cb7b2d7f7e70",
-      "title": "Pulmonary Kaposi Sarcoma in Severe Immunosuppression: A Presumptive Clinical Diagnosis",
-      "published": "2026-11-30T18:55:20+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjZGQXlHUDNfakdOQ2xJNnRtZEhnQlJ5ZU5JdjMza2ZoajY5NnlqNFJqeTRtNHhHVGwtLVdBRGdDSHdUeUpGQW5zN0VIaGFZMEtZR1hfakh0bWpEZ2UyVnJ6MjFfV0UtMzg5N2ZTbkRGYlZCNUlaTWFPbHhsZXpvNXFRRVF0Q2VXeUhzT2xsdlQ0XzAwM2FkSXE0MkRxQkc1TzJQWmtJYlBZVlBpMEM0ajl1V1gtam16bUpCTEt5cVQydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "human herpesvirus 8-related tumor",
-          "keyword": "Kaposi sarcoma",
-          "related_drugs": [
-            {
-              "slug": "avelumab",
-              "name": "Avelumab",
-              "url": "/drugs/avelumab/"
-            },
-            {
-              "slug": "pertuzumab",
-              "name": "Pertuzumab",
-              "url": "/drugs/pertuzumab/"
-            },
-            {
-              "slug": "trastuzumab",
-              "name": "Trastuzumab",
-              "url": "/drugs/trastuzumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e9506e8ee69a",
-      "title": "Korsakoff Syndrome Linked to High Mortality and Diagnostic Challenges: JAMA Study - Medical Dialogues",
-      "published": "2026-11-30T15:15:23+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZlNscXNHejBKT19hOFp2S1JIMHcxOE5ySjRCQ1pocWtTbXlRZEtwa2VjcC1CT21lT1Eyc1AxOUtKUTNxZ21VMlpIaDF1eDhaY2hJMGhKRTg1Wm5jYmtTUGNuWHJNMmNieUJ5Q3BXRXBXMmR3Y3JVT2MzSVkxR2NQdGQ4aEdwa2hUdEVaRFdPRGwwLUdKb1p5UDUxZGJnTTB6dEZkOGpjdVNEQVpOZkpfYWgxS1RNbGRtYzBSb2hzbC1TVFJpdDdDWXpldnlEZ1M2dl9zaHhEdE5jM03SAeABQVVfeXFMTVhudlBNZkVRdVV2WEpxQWpQSnQ1dnlHTlFaenYwMWxkLUxia2NmUHI1aTdKVlZjZ1R5dFdLSnhXaTlXaGo2RXp3WFpvck40TEdJTFA2aDk0U3ZIMU56U0tqRnpJVExUV29KX1NHakZHeGRfY2Ixa2JDenpZbWZINFFTV3lBek5YbGhRZWNCei1FMGFWU0M4WGxKZzNYZW9EcE1jQXhWV0swZVRGRU5HenNac1ZQT08td1RVaGQxQklmTHRRcUNtWS1vbU5NaHhzUWN1S3RzbC1oc1Z1NWctRkI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "wernicke-korsakoff syndrome",
-          "keyword": "Korsakoff syndrome",
-          "related_drugs": [
-            {
-              "slug": "nitrazepam",
-              "name": "Nitrazepam",
-              "url": "/drugs/nitrazepam/"
             }
           ]
         }
