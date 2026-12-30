@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Fluvoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Pride.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 

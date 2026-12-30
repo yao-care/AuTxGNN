@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+---
 
 ### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
 
@@ -100,6 +110,16 @@ Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWF
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5BajJtUGIzcDdSc3lyMVRLNFV5dWRSb3MtaEVhYWlCeVNhN0hrR2FZNXQ4OW84N3IxYzJWVldXNnFJTFVjcDNFb0RnWFBtLXMtd1YyUzRicUxKcVpaWXY0SjlQLWlLOFRwYkVFb2VkckQ4cU4yZWVBOFlkVS1NcEVUTlFRQ09hUjVaMEV0Zjd2MVI4cnpkSFdEMzJYN3JCN3pxM2x0RVJ5MVVjN3lXSmZwNmlhVHfSAc4BQVVfeXFMTUNXc3J4UElKNjNEc3NhVWJCODk5UV9BanFNVEhmOGlBQ0lyLWtmMGZyVEhhNFg5NEJwbk5idHB4MjhUUDMzMUJQRzE3TGY3X0ZWNEdVSklrRDVjT29rQzZRbnhFdVVTS3BWZnVmWFpXbmZ6Ul92Uk9haGc3V01ZSExiNGU0TTJOdVpjbFlvNW1Idlp0c2JwblQwRXFwZGZldUt1eWJaenJielN6QmZwQXVZZ1NZZVJQU0RwUGkzQ0VZdFBvNTB2cjJJRzdFY2c?oc=5)
+
+---
+
+### [Chickenpox cases rise as state tries to remove vaccine requirement](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [JaxToday](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nortriptyline. 2 predicted indications."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nortriptyline News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Nortriptyline with the lates
 </div>
 
 ## Related News (50)
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Pride.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+---
 
 ### [ADHD in the Time of Idi Amin - Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
 
@@ -523,16 +533,6 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMG
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSEYxMWQ2TjhZQjZDMGtrZVU4S1V1UDNybEtkbGJpbV9PVXNCbzRkLVRXaFRweUxPd011QVJSVVBQb2V2NnN3TjhSaGE2WDZoNVpudHJUY3ZqWXZ6MDYwTHpVWjFBZWJERlpHTEsxbnI1dmJJVUZvQVppQWhQRkJrZXUwQUxBZjRNOFhROGs?oc=5)
-
----
-
-### [Herb Pharm Certified Organic Lemon Balm, Alcohol-Free, 1 oz | Nervousness & Over-Excitement Support, Fast-Absorbing & Sugar-Free Calming Extract Made w/Lemon Balm Herb, Liquid Glycerite (Pack of 2) - Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
-
-2026-12-16 <span class="news-indication-tag">nervousness</span>
-
-<span class="news-basis">Link: “nervousness” → original (approved) indication</span>
-
-Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
 
 ---
 

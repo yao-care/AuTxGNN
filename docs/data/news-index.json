@@ -1,7 +1,744 @@
 {
-  "generated": "2026-12-29T20:06:38.398740+00:00",
-  "count": 2152,
+  "generated": "2026-12-30T06:39:52.822343+00:00",
+  "count": 2178,
   "news": [
+    {
+      "id": "2a6fb4b2977d",
+      "title": "74-year-old male with black ulcer on back at Southwood Dr, Lima OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T03:45:28+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTREMEVlQ2Ztek9fS3FHQzczUi1VUGM1NnRSTzNGRkVaaWhvOGhoRkwzbm1aZUZBcF9jVmlacG1Cb1loMkw0QkVyWTNfR1I2ZnBOcUh6NmxRYU5ydGRscUR6Qy0ta2VkTktnVGkxdzMtUmJka0hmMV94RTBscG9KcHpwZzgtRmN3b292Yk4xZjdVXzlBWVBZU1FMMjM5R2FTSTY2WWpVRC04SHJYMmFpTjExZWNJa3J3OFhSV19HanBBcFlUTmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84214fb19d4",
+      "title": "\"Half of Children Aged 1–4 Have No Chickenpox Antibodies\"... After COVID-19, Immunity Gap Shifts to Ages 5–9",
+      "published": "2026-12-30T01:24:28+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90c04f1a6f90",
+      "title": "College football has its warts, but the playoff gets one thing right - New York Post",
+      "published": "2026-12-30T01:13:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa4bb16954c",
+      "title": "Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?",
+      "published": "2026-12-30T00:16:57+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4022946d69d8",
+      "title": "Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats",
+      "published": "2026-12-29T19:51:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bba64bcfad0",
+      "title": "Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business",
+      "published": "2026-12-29T18:29:43+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Business",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "vitamin D deficiency",
+          "related_drugs": [
+            {
+              "slug": "calcitriol",
+              "name": "Calcitriol",
+              "url": "/drugs/calcitriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02bbcf03f4c3",
+      "title": "China’s PRIMES registry study: Three-year prospective follow-up suggests that carefully selected patients may benefit from transvaginal mesh repair for pelvic organ prolapse",
+      "published": "2026-12-29T16:50:40+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1amVwU2VobUxfcFhRbHIwZlRpdXhPSXRSV2g4dG5jb3dHQ0pUaFFsRjRPVE5iQjVoX1ZmRzNVUDhENUlfRXdVc3F5UG9pVkFqYVRpS1lZaDNkSXdq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "740ed51359f4",
+      "title": "Typhoid outbreak claims lives of chief, former MCE in Oti Region",
+      "published": "2026-12-29T15:27:12+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54a7dca89c0e",
+      "title": "Huge medical breakthrough as experts now think they can cure mouth ulcers quicker - Daily Express",
+      "published": "2026-12-29T14:59:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Express",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ulcerative stomatitis",
+          "keyword": "mouth ulcers",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97055293854f",
+      "title": "Pressure Ulcer Devices Market to Reach US$ 7.93 Billion by 2035 as",
+      "published": "2026-12-29T07:49:48+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUx4ZXJlamo0T1lOeVVrU1ZQMi1DcEw1WGlVTE5sY2gweDNtX1J0SHVCUk5EOWZtbUZrVm1TWmc0bEN4ZmhhYWFBaGJfX01zV0YxUVIxZzB5clh0OHlrSS1rMW5qeHl4QWtEbVlGWDFmcnpjQllNVmpsazF2ajA3YjQ3NS05b3dVektBeTB3T2lQU2VZelpMeS14V0JOdFoyS2Jz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cc1055026ab",
+      "title": "Bucheon Sejong Hospital Treats Three Ethiopian Children With Congenital Heart Disease",
+      "published": "2026-12-29T06:17:58+00:00",
+      "sources": [
+        {
+          "name": "국민일보",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lYlNsTGNEUEp0RFE3NFNUX0VpdGpwS3IzejRGaWZGcVItejY5d1VEVTVzSlg1U2U2NmZUeE9tcUdLdFExdEhNWEVMTzNwb2FtQWJNdFhDeXhuUG9j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e83017a27131",
+      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
+      "published": "2026-12-29T02:03:48+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV/AIDS",
+          "keyword": "hiv/aids",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defe9652f974",
+      "title": "Experts list perils of vitamin D deficiency - The Express Tribune",
+      "published": "2026-12-29T02:00:17+00:00",
+      "sources": [
+        {
+          "name": "The Express Tribune",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGxVU1lHbFJQWnNkWS1oV0ZMMGY0Nnk0Uk1SNmY2bVhSdFVWbk5GeF9wTDlZU2IxSmowbmNSRFNnbEJOc1VsQnF0UnVUa01lSkdBa2tTWUVHWjZxSWJOV1NBZDVuVFRpVmpSQ3hTUVduNTBGSTZSYkplYmdldVdNMTV5LXBuUUnSAY8BQVVfeXFMTkpOUWEwTzkyMkNUbTZCUVdicm1RbGRzdVdTSXJ3N2ZKOWxyOVItTFAxYW8xdVJKSk4yV0M5SmNQcHA2TDVXQzJzaE83b01BM2tFaGxKS0JWeVlVajhTVjMzaWMyaEV0dDdHdTVVMTZ6dVVFMFliY3lDTUhnVXE2OFJhSDFoVzNoTWl1LXBoQk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "vitamin D deficiency",
+          "related_drugs": [
+            {
+              "slug": "calcitriol",
+              "name": "Calcitriol",
+              "url": "/drugs/calcitriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e195dc223f74",
+      "title": "Seoul Asan Hospital Releases 5-Year Outcomes Book on Severe Heart Disease Treatment",
+      "published": "2026-12-29T01:18:45+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG8zbGRvQkpPdHlDNmFyNGlTRGNORDZBY1dxQThJTlh0VzRhXy1Qc3ZMUFcyblJjdTdZOWhsV0QwNmNaVzVMV0NfdlRIb3lxTXJ5bDJvQ3pTeFFxYVV3eF9TU0duSlJqMlpmUTZMVUN5V2dvWHkxTVY4TFNlTjZ3bHk0cC1FZC1HWkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "heart disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "907e95ff04ac",
+      "title": "Trans teens with family support are less likely to face chronic anxiety and depression, study finds",
+      "published": "2026-12-28T23:45:45+00:00",
+      "sources": [
+        {
+          "name": "Pride.com",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "022591da5655",
+      "title": "Low Blood Sugar: Signs and the 15-15 Rule Explained",
+      "published": "2026-12-28T21:15:05+00:00",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1NXByRWpaeVRRVjZ3YWFqblJGY2lYUkNEWUhmLWdxZS12My12Z2wzNHYwaVZBc18wWnpPTk5BdUtFbkJxN2h5ZnZrQWhncnEwVWFmUWRJcmQ1SWMyWk9zVC1vTGRTa3hLRnhyM0Y0dDh6NE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "blood sugar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9534dd919d4d",
+      "title": "EMS dispatched for diabetic foot ulcer at veterans home, Oxford MS - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T16:41:32+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX3Q0Rmt5cDB3V3JOWFp5MjZROUxYUTFremZSdzNoVU9QR2pnMEhPdU91cTBWQU8yeTI1RnFKekw0Rm1lZEljdVJuN3NyVDBlQWhiTllrLXR2WXpVcTJjU3VVSFFIX0ZyYlJ3TTdYZ1FFTEh1YmFSbnZud2hIWDZuUUdPc0xaVnVxdkEtSlZsUTdpZWY0d002ZjBpcUY3QVMzSFd3UDVoT1hlWUJKbVQtLVRwb24wYnlFLURzMHpOeUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "ulcer",
+          "related_drugs": [
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2e54411770d",
+      "title": "Persistent Atrial Fibrillation Linked to Lower Diastolic Calcium in Heart Cells",
+      "published": "2026-12-28T06:41:11+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDluUWpHRjZ5NW80aHJRaFk3YmFPOVVSR0xfYjNMSTRFcWNuT3BsUHZLUHNnSHVNbUo1Y3dZdjBXSWVnOFVPcEItMXVkYXJ4WERCQURva09KUUQ0eVdkUGtLLXBlV0JDVEE2VUNoVDhPOTB5QkdRa0twQTk4R0F5Sk55OVMtaE84TW9QdTRRWUwwc05tN0pfX2t5cm1aOGhHZ3hBVUgwcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "calcium",
+          "name": "Calcium",
+          "slug": "calcium",
+          "url": "/drugs/calcium/"
+        }
+      ]
+    },
+    {
+      "id": "b5e5d1ca5283",
+      "title": "Low Testosterone Linked to Ocular Vascular Diagnoses in Men",
+      "published": "2026-12-28T05:51:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXVLOXdRekZjaVFxc3VxZEVCdzZqU2V5cjVQdHpnckJTNTRMZHJwRXVPclZ1N28wVG03VVFPeEd3bHdlSG16TE5zYWQtUk42bjd5NFc3RWlVdDduX2pRVTdPUTY2YzBmQkFSRXkwcFpYbjNNcE5UNGdRRHRhbEZ0OHdjcDV0RW8yTmRUYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "testosterone",
+          "name": "Testosterone",
+          "slug": "testosterone",
+          "url": "/drugs/testosterone/"
+        }
+      ]
+    },
+    {
+      "id": "9fdb409a30dc",
+      "title": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment",
+      "published": "2026-12-28T04:49:23+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "miconazole",
+          "name": "Miconazole",
+          "slug": "miconazole",
+          "url": "/drugs/miconazole/"
+        }
+      ]
+    },
+    {
+      "id": "516d80e03d35",
+      "title": "Five crore children to get typhoid vaccine - New Age BD",
+      "published": "2026-12-27T23:36:21+00:00",
+      "sources": [
+        {
+          "name": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1dpaDVhWFNqUmVSeXBJMGVlYmlhQXBKaHNJbDNuekNPZzdSMkFqT0c3Q2QyOFQ1YVd0c3Jia1hKYnB6ZE95aldlMWktZllFMk5sckVMekhCdXZjbEU4X3MtTUV4X0VIOWN4a1QxZ0Y3Q1RMZFlTQk91ejRwM0RHV2J2YUZ1RmpqZ095Q1QzNnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50eb3018e654",
+      "title": "Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY",
+      "published": "2026-12-27T01:47:45+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
+      "published": "2026-12-27T01:12:29+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0792af835dc9",
+      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
+      "published": "2026-12-26T11:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "enteric fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d0a000c02c9",
+      "title": "Leland Wart",
+      "published": "2026-12-25T23:18:51+00:00",
+      "sources": [
+        {
+          "name": "FloWrestling",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffb3991a372f",
+      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
+      "published": "2026-12-24T17:06:42+00:00",
+      "sources": [
+        {
+          "name": "Brantford Expositor",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
+        },
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0df2a5669fd0",
+      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Columbus Dispatch",
+      "published": "2026-12-24T18:18:02+00:00",
+      "sources": [
+        {
+          "name": "The Columbus Dispatch",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdERFeDJ6UWloVUNhQjF6Z3FMTzlVQXJiT1JmYU0tNll0N05QMlFxQmZRZTlqZ2VIanNLQTdMUjBlbmFxVmhob0tlOXQ5eWlldXVBdV9sSVZzdkVOVVJuOWwyMzZRcUVlamlkUVhRYmlxNVEya1V4ZXdpOEJYenZzbU9ubl9SVi1oQUJSb05YNjE2MXZaVThIZmRWMFhZQ2JESjVBU3RVTVRYNXBlTmE0X1RZQllldDJWbXY2Q0xSRF9vWkQ4cTcxSnN5T3R0bEdDSFVURzh3OVpGaHhUTEhCN0pCc0dmLVNT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b084c30752a",
+      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93e5517d2215",
+      "title": "Chickenpox cases rise as state tries to remove vaccine requirement",
+      "published": "2026-12-23T18:50:09+00:00",
+      "sources": [
+        {
+          "name": "JaxToday",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07a50979c571",
+      "title": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements",
+      "published": "2026-12-23T17:37:29+00:00",
+      "sources": [
+        {
+          "name": "Patch",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8fd4d0b71299",
       "title": "Shirley Raines Cause of Death: Heart Disease at 58, Coroner Confirmed",
@@ -704,37 +1441,6 @@
               "slug": "rivastigmine",
               "name": "Rivastigmine",
               "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e83017a27131",
-      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
-      "published": "2026-12-29T02:03:48+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "hiv/aids",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
             }
           ]
         }
@@ -6172,31 +6878,6 @@
       ]
     },
     {
-      "id": "9b084c30752a",
-      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
-      "published": "2026-12-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f93e5ff3658",
       "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
       "published": "2026-12-23T14:00:00+00:00",
@@ -9969,35 +10650,6 @@
         {
           "name": "WFLA",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffb3991a372f",
-      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
-      "published": "2026-12-24T17:06:42+00:00",
-      "sources": [
-        {
-          "name": "Brantford Expositor",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
-        },
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5"
         }
       ],
       "keywords": [
@@ -14789,31 +15441,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "07a50979c571",
-      "title": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements",
-      "published": "2026-12-23T17:37:29+00:00",
-      "sources": [
-        {
-          "name": "Patch",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

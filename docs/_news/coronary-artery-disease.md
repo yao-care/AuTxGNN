@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # heart disease (coronary artery disease) News
@@ -56,11 +56,27 @@ Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vN
 
 ---
 
+### [Bucheon Sejong Hospital Treats Three Ethiopian Children With Congenital Heart Disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lYlNsTGNEUEp0RFE3NFNUX0VpdGpwS3IzejRGaWZGcVItejY5d1VEVTVzSlg1U2U2NmZUeE9tcUdLdFExdEhNWEVMTzNwb2FtQWJNdFhDeXhuUG9j?oc=5)
+
+2026-12-29
+
+Source: [국민일보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lYlNsTGNEUEp0RFE3NFNUX0VpdGpwS3IzejRGaWZGcVItejY5d1VEVTVzSlg1U2U2NmZUeE9tcUdLdFExdEhNWEVMTzNwb2FtQWJNdFhDeXhuUG9j?oc=5)
+
+---
+
 ### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 
 2026-12-29
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [Seoul Asan Hospital Releases 5-Year Outcomes Book on Severe Heart Disease Treatment](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG8zbGRvQkpPdHlDNmFyNGlTRGNORDZBY1dxQThJTlh0VzRhXy1Qc3ZMUFcyblJjdTdZOWhsV0QwNmNaVzVMV0NfdlRIb3lxTXJ5bDJvQ3pTeFFxYVV3eF9TU0duSlJqMlpmUTZMVUN5V2dvWHkxTVY4TFNlTjZ3bHk0cC1FZC1HWkE?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG8zbGRvQkpPdHlDNmFyNGlTRGNORDZBY1dxQThJTlh0VzRhXy1Qc3ZMUFcyblJjdTdZOWhsV0QwNmNaVzVMV0NfdlRIb3lxTXJ5bDJvQ3pTeFFxYVV3eF9TU0duSlJqMlpmUTZMVUN5V2dvWHkxTVY4TFNlTjZ3bHk0cC1FZC1HWkE?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 2026-12-12
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1U0ajRqUjRzMUFMWHJTU29RZi0tTzQyOExXbkdaeU9KVFNSU0JKcFlXSE95M2pnZWRYaUxLVmJUelNraTVNMlRqZThYZ3lwYU53SUc2ak5RcHlFdDRDbVc3ZFJPWUcwZTIwMG1PNWJJZUl6VUVMVmx2QkJMQnpBbU8wazB2bjJrLWNyWEhxNWhHNU5hYVFRbUNodGFYeEpzelJGeTZhNA?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
-
-2026-12-11
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFvVEdJcHVhdnFqZGNtYXI1dVVxT2M4Y0tpYTdmOEl6ZEZLN1RNRmpkS0N6TjB0a3p1WlI0NGdjOHNETlNxbVY3YVB0UmJOZGluSUNReGYyTmJCaWtNejB5Q0hTRl9sZXZhUmk4VnRyTHJfazFLU0ViWGViZ1FYdjQ1UTNUWEJBVDBBeA?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
-2026-12-11
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
 
 ---
 

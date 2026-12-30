@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [College football has its warts, but the playoff gets one thing right - New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+---
 
 ### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
+
+### [Leland Wart](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
+
+2026-12-25 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [FloWrestling](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
 
 ---
 

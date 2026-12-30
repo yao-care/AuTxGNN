@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcitriol. 5 predicted indications."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Calcitriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Calcitriol?">
-<strong>Calcitriol</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Calcitriol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Calcitriol with the latest h
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
+
+---
+
+### [Experts list perils of vitamin D deficiency - The Express Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGxVU1lHbFJQWnNkWS1oV0ZMMGY0Nnk0Uk1SNmY2bVhSdFVWbk5GeF9wTDlZU2IxSmowbmNSRFNnbEJOc1VsQnF0UnVUa01lSkdBa2tTWUVHWjZxSWJOV1NBZDVuVFRpVmpSQ3hTUVduNTBGSTZSYkplYmdldVdNMTV5LXBuUUnSAY8BQVVfeXFMTkpOUWEwTzkyMkNUbTZCUVdicm1RbGRzdVdTSXJ3N2ZKOWxyOVItTFAxYW8xdVJKSk4yV0M5SmNQcHA2TDVXQzJzaE83b01BM2tFaGxKS0JWeVlVajhTVjMzaWMyaEV0dDdHdTVVMTZ6dVVFMFliY3lDTUhnVXE2OFJhSDFoVzNoTWl1LXBoQk0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
+
+Source: [The Express Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGxVU1lHbFJQWnNkWS1oV0ZMMGY0Nnk0Uk1SNmY2bVhSdFVWbk5GeF9wTDlZU2IxSmowbmNSRFNnbEJOc1VsQnF0UnVUa01lSkdBa2tTWUVHWjZxSWJOV1NBZDVuVFRpVmpSQ3hTUVduNTBGSTZSYkplYmdldVdNMTV5LXBuUUnSAY8BQVVfeXFMTkpOUWEwTzkyMkNUbTZCUVdicm1RbGRzdVdTSXJ3N2ZKOWxyOVItTFAxYW8xdVJKSk4yV0M5SmNQcHA2TDVXQzJzaE83b01BM2tFaGxKS0JWeVlVajhTVjMzaWMyaEV0dDdHdTVVMTZ6dVVFMFliY3lDTUhnVXE2OFJhSDFoVzNoTWl1LXBoQk0?oc=5)
+
+---
 
 ### [Reduced sun exposure in winter increases vitamin D deficiency risk: Doctor shares warning signs and steps to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
 

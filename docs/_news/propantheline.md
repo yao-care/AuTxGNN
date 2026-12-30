@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propantheline. 1 predicted indications."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Propantheline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Propantheline?">
-<strong>Propantheline</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Propantheline</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Propantheline with the lates
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [74-year-old male with black ulcer on back at Southwood Dr, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTREMEVlQ2Ztek9fS3FHQzczUi1VUGM1NnRSTzNGRkVaaWhvOGhoRkwzbm1aZUZBcF9jVmlacG1Cb1loMkw0QkVyWTNfR1I2ZnBOcUh6NmxRYU5ydGRscUR6Qy0ta2VkTktnVGkxdzMtUmJka0hmMV94RTBscG9KcHpwZzgtRmN3b292Yk4xZjdVXzlBWVBZU1FMMjM5R2FTSTY2WWpVRC04SHJYMmFpTjExZWNJa3J3OFhSV19HanBBcFlUTmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTREMEVlQ2Ztek9fS3FHQzczUi1VUGM1NnRSTzNGRkVaaWhvOGhoRkwzbm1aZUZBcF9jVmlacG1Cb1loMkw0QkVyWTNfR1I2ZnBOcUh6NmxRYU5ydGRscUR6Qy0ta2VkTktnVGkxdzMtUmJka0hmMV94RTBscG9KcHpwZzgtRmN3b292Yk4xZjdVXzlBWVBZU1FMMjM5R2FTSTY2WWpVRC04SHJYMmFpTjExZWNJa3J3OFhSV19HanBBcFlUTmc?oc=5)
+
+---
+
+### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+---
+
+### [Pressure Ulcer Devices Market to Reach US$ 7.93 Billion by 2035 as](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUx4ZXJlamo0T1lOeVVrU1ZQMi1DcEw1WGlVTE5sY2gweDNtX1J0SHVCUk5EOWZtbUZrVm1TWmc0bEN4ZmhhYWFBaGJfX01zV0YxUVIxZzB5clh0OHlrSS1rMW5qeHl4QWtEbVlGWDFmcnpjQllNVmpsazF2ajA3YjQ3NS05b3dVektBeTB3T2lQU2VZelpMeS14V0JOdFoyS2Jz?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUx4ZXJlamo0T1lOeVVrU1ZQMi1DcEw1WGlVTE5sY2gweDNtX1J0SHVCUk5EOWZtbUZrVm1TWmc0bEN4ZmhhYWFBaGJfX01zV0YxUVIxZzB5clh0OHlrSS1rMW5qeHl4QWtEbVlGWDFmcnpjQllNVmpsazF2ajA3YjQ3NS05b3dVektBeTB3T2lQU2VZelpMeS14V0JOdFoyS2Jz?oc=5)
+
+---
+
+### [EMS dispatched for diabetic foot ulcer at veterans home, Oxford MS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX3Q0Rmt5cDB3V3JOWFp5MjZROUxYUTFremZSdzNoVU9QR2pnMEhPdU91cTBWQU8yeTI1RnFKekw0Rm1lZEljdVJuN3NyVDBlQWhiTllrLXR2WXpVcTJjU3VVSFFIX0ZyYlJ3TTdYZ1FFTEh1YmFSbnZud2hIWDZuUUdPc0xaVnVxdkEtSlZsUTdpZWY0d002ZjBpcUY3QVMzSFd3UDVoT1hlWUJKbVQtLVRwb24wYnlFLURzMHpOeUU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX3Q0Rmt5cDB3V3JOWFp5MjZROUxYUTFremZSdzNoVU9QR2pnMEhPdU91cTBWQU8yeTI1RnFKekw0Rm1lZEljdVJuN3NyVDBlQWhiTllrLXR2WXpVcTJjU3VVSFFIX0ZyYlJ3TTdYZ1FFTEh1YmFSbnZud2hIWDZuUUdPc0xaVnVxdkEtSlZsUTdpZWY0d002ZjBpcUY3QVMzSFd3UDVoT1hlWUJKbVQtLVRwb24wYnlFLURzMHpOeUU?oc=5)
+
+---
 
 ### [Animal Studies Link Monoterpenes to Gastric Protection and Ulcer Healing](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFBHSTl0SGF5NVY4NjRWYS1QUjd1OGdURmVUWTNkalNKbkdsTUtPN1VEM3VNV2xQSlRzaGRtdUo4OFUzaGE3UUpnMVBmdVI3UFRwTFRNblM3bXA3M0V1d3RwS2ZFeUxvRmN0emRUWTBHTDJGOFF3dzE2VFc3WWxWakVRLUFpblo1RmtscW5icmhrcDhneTZYc3U3NE83dw?oc=5)
 

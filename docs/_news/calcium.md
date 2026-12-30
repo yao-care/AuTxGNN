@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcium. 0 predicted indications."
 permalink: /news/calcium/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Calcium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Calcium?">
-<strong>Calcium</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Calcium</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Calcium with the latest heal
 <p><a href="{{ '/drugs/calcium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [AI extracts an extra heart-risk signal from scans already used to measure calcium - Superpower Daily](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa1lQbEtmTFhyWUNscFk4UDNIcW9xREdRY2RNRUtudFhpUDI4MnVlMlBTY2lvbzN5QUdubWFYcXoybXF5QlNyZ0lzc2NxY2VRTzVpVlVZVmVmOUhscG0wVEVxbmZMXzFRQkJITW9fOFVTMTk2UTM2Wkh5RFpCYXhjRk9TRUNMSm5KRklyUmYwV29wNnJ4SkZWcXVySjZTWkVmNWR4U3pnRklIYXZESmtFMFNTR2pjQQ?oc=5)
 
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Calcium with the latest heal
 <span class="news-basis">Link: “calcium” → the news mentions this drug</span>
 
 Source: [Superpower Daily](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa1lQbEtmTFhyWUNscFk4UDNIcW9xREdRY2RNRUtudFhpUDI4MnVlMlBTY2lvbzN5QUdubWFYcXoybXF5QlNyZ0lzc2NxY2VRTzVpVlVZVmVmOUhscG0wVEVxbmZMXzFRQkJITW9fOFVTMTk2UTM2Wkh5RFpCYXhjRk9TRUNMSm5KRklyUmYwV29wNnJ4SkZWcXVySjZTWkVmNWR4U3pnRklIYXZESmtFMFNTR2pjQQ?oc=5)
+
+---
+
+### [Persistent Atrial Fibrillation Linked to Lower Diastolic Calcium in Heart Cells](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDluUWpHRjZ5NW80aHJRaFk3YmFPOVVSR0xfYjNMSTRFcWNuT3BsUHZLUHNnSHVNbUo1Y3dZdjBXSWVnOFVPcEItMXVkYXJ4WERCQURva09KUUQ0eVdkUGtLLXBlV0JDVEE2VUNoVDhPOTB5QkdRa0twQTk4R0F5Sk55OVMtaE84TW9QdTRRWUwwc05tN0pfX2t5cm1aOGhHZ3hBVUgwcw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Calcium</span>
+
+<span class="news-basis">Link: “calcium” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDluUWpHRjZ5NW80aHJRaFk3YmFPOVVSR0xfYjNMSTRFcWNuT3BsUHZLUHNnSHVNbUo1Y3dZdjBXSWVnOFVPcEItMXVkYXJ4WERCQURva09KUUQ0eVdkUGtLLXBlV0JDVEE2VUNoVDhPOTB5QkdRa0twQTk4R0F5Sk55OVMtaE84TW9QdTRRWUwwc05tN0pfX2t5cm1aOGhHZ3hBVUgwcw?oc=5)
 
 ---
 

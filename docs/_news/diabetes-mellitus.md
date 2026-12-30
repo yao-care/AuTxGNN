@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 38 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 39 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
 
 2026-12-28
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+---
+
+### [Low Blood Sugar: Signs and the 15-15 Rule Explained](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1NXByRWpaeVRRVjZ3YWFqblJGY2lYUkNEWUhmLWdxZS12My12Z2wzNHYwaVZBc18wWnpPTk5BdUtFbkJxN2h5ZnZrQWhncnEwVWFmUWRJcmQ1SWMyWk9zVC1vTGRTa3hLRnhyM0Y0dDh6NE0?oc=5)
+
+2026-12-28
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1NXByRWpaeVRRVjZ3YWFqblJGY2lYUkNEWUhmLWdxZS12My12Z2wzNHYwaVZBc18wWnpPTk5BdUtFbkJxN2h5ZnZrQWhncnEwVWFmUWRJcmQ1SWMyWk9zVC1vTGRTa3hLRnhyM0Y0dDh6NE0?oc=5)
 
 ---
 
