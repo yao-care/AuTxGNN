@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Armodafinil. 1 predicted indications."
 permalink: /news/armodafinil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Armodafinil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Armodafinil?">
-<strong>Armodafinil</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Armodafinil</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Armodafinil with the latest 
 <p><a href="{{ '/drugs/armodafinil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (8)
 
 ### [Dr Bilal Aslam highlights advances that could reshape future of narcolepsy treatment and diagnosis - The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
 
@@ -112,36 +112,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodT
 <span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5)
-
----
-
-### [Suven Starts Phase 3 Narcolepsy Trial of Samelisant](https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2R2TnpLblNuY0ROaEJCR180OEg0TzZGTUpKclY5YXVINC1Cc0laTGM1V05OUnBQYWVsVTBHR3UwcmZPRHpHZ201YXhrdm1lTlh2bkdieENHX3RhR2RJUmhwbTdqWTRrT3VtakdWdTE0TEZGV09kbmhkTTRINllUalRNTzFEZ1E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2R2TnpLblNuY0ROaEJCR180OEg0TzZGTUpKclY5YXVINC1Cc0laTGM1V05OUnBQYWVsVTBHR3UwcmZPRHpHZ201YXhrdm1lTlh2bkdieENHX3RhR2RJUmhwbTdqWTRrT3VtakdWdTE0TEZGV09kbmhkTTRINllUalRNTzFEZ1E?oc=5)
-
----
-
-### [First Patient Randomized in Global Phase 3 Study for Narcolepsy Drug Candidate - Sleep Review](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlU0Ym9GdEUtemM3VFduQ2QwOGRyZDhSeHBaZVVPZXp2UlJGRktocHhQMXFDWkpvYWhObGx6V2tkV3k2WGJoN2Zra1hQQWt6SVlaLTQ0N1p2N19CWi1xQ2NzNVNJbUVWNGNjRGRxdWYzNVoyZXhsanZMWlgyWmNqOGplak1PbEROdDNvMW42T2RkcWdDWVIxb0hMc0xaSGRxVUFEQ2tXd09KLW14MlBJMlE5enVUTXNjV2gtM3hlMUc3ZDdyQzNPb0Q2WjhjZlF4dnNFRTZpUTJBRDY5NUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
-
-Source: [Sleep Review](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlU0Ym9GdEUtemM3VFduQ2QwOGRyZDhSeHBaZVVPZXp2UlJGRktocHhQMXFDWkpvYWhObGx6V2tkV3k2WGJoN2Zra1hQQWt6SVlaLTQ0N1p2N19CWi1xQ2NzNVNJbUVWNGNjRGRxdWYzNVoyZXhsanZMWlgyWmNqOGplak1PbEROdDNvMW42T2RkcWdDWVIxb0hMc0xaSGRxVUFEQ2tXd09KLW14MlBJMlE5enVUTXNjV2gtM3hlMUc3ZDdyQzNPb0Q2WjhjZlF4dnNFRTZpUTJBRDY5NUE?oc=5)
-
----
-
-### [New drug takes aim at root cause of narcolepsy](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWQ5UjBkbGZBT0ZES0F1ZEoxY0pBOWJwWV9Tc2lfWXR0TVpreG5iSlBPQjN6b25tZ2t6c3FPOWtacVppTmllRjVBOHpuTFJ2T3lQbnVkblIwZHFKdVYxeHRON2VSX0lCNm5wSDEtb3N6TFp3dy05RnRJdEJNWi0wbEpiTzFSekdoM1NXWEwxaFl5YzVpTUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
-
-Source: [Ideastream](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWQ5UjBkbGZBT0ZES0F1ZEoxY0pBOWJwWV9Tc2lfWXR0TVpreG5iSlBPQjN6b25tZ2t6c3FPOWtacVppTmllRjVBOHpuTFJ2T3lQbnVkblIwZHFKdVYxeHRON2VSX0lCNm5wSDEtb3N6TFp3dy05RnRJdEJNWi0wbEpiTzFSekdoM1NXWEwxaFl5YzVpTUE?oc=5)
 
 ---
 

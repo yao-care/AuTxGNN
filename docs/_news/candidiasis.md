@@ -3,7 +3,7 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 9 articles, 5 related drugs."
+description: "Health news about thrush (candidiasis). 12 articles, 5 related drugs."
 permalink: /news/candidiasis/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,31 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Ugly Sisters Navicular and Thrush and a horse called Turmeric – it’s vet panto time again (oh yes it is!) - Horse & Hound](https://news.google.com/rss/articles/CBMickFVX3lxTE1DVTQtY0RtcFV0TWxoWm5Nd0FJOTZick1oSDNfaS1HOWZpdnpBUEJrRC1zeUxZNnBGaTJDSWM1enZIZGZibk16am5JUzF0SUx6VW5Kb1NOZWZQX0FkcDlGaUNDbm1MYUdXZzVZZ1BOazVWdw?oc=5)
+
+2026-12-31
+
+Source: [Horse & Hound](https://news.google.com/rss/articles/CBMickFVX3lxTE1DVTQtY0RtcFV0TWxoWm5Nd0FJOTZick1oSDNfaS1HOWZpdnpBUEJrRC1zeUxZNnBGaTJDSWM1enZIZGZibk16am5JUzF0SUx6VW5Kb1NOZWZQX0FkcDlGaUNDbm1MYUdXZzVZZ1BOazVWdw?oc=5)
+
+---
+
+### [Varied Thrush Spotted at Jacobus Park in Wauwatosa, Wisconsin](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
+
+2026-12-30
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0JaX2J5eTdvLUt2QlZrX05VNFlGWVdYY0dxMmxGWmd0SllNb004S3A0dmlNbVZwQWR2MUpmZVJacGZhbFphXzBzWk5mdFBrenVnWVV1ZERITWNZVDlxLWRuNjNlYzRoelozRGtoNzNBU0h1bmdRdmVNSGk4clR1OXlRX2xqVjU2eXZhZXZWZ2FGbGdQME9NU3BpNFRsTlpGM1lEbEtzSUc?oc=5)
+
+---
+
+### [Birdwatchers flock to Tosa's Jacobus Park for rare (to us) sighting of varied thrush - Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
+
+2026-12-29
+
+Source: [Tosa Forward News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUndNdVdkRERrc3c3bC0zQnJrRTVaLTNPT3hWbDdtR1M5cGNSMkN2RllrUF8zS3dvd2kxdGRUTGVoblRwNXd4V1QtTms0NGp5d05XaW84NTdIb1A0SFp2VXhZQVp2TFlQTVBCUXNLMm9hVVowT212V3BaNV9kM3pyT3Q0Y0ZfZ0VxYW5xcVg4WEJka1JCcVJmS05nQnAxdXJEWkhVeTdoVkRNR0U?oc=5)
+
+---
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 

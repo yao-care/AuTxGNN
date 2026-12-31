@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methoxsalen. 8 predicted indications."
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Methoxsalen News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 </div>
 
 ## Related News (50)
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLV
 <span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUwweVdyWUJhUkozVXlZTEcteEc5ZE40bGw0dF9NdjFPa3NCMk5LVlRUeG12enNMZUFyZm5jU0k4dldiX3ptOE5za2xjVjY4NUpTRzRFTUNZQTVlaEtHeWxkLUhjenQzNGZtSXlIVGdLbm1XOXlnY2JFQUVfYlpaT2V0c2d6dEtzektHdXFEUUMya2xBZFR1NFA1UQ?oc=5)
-
----
-
-### [AbbVie will present blood cancer studies spanning lymphoma, myeloma and leukemia this December. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiVmdidkRjVFV1Y3J6SmZHVFl3OVl2dWdRQjFLSFZmWnc5dFVFeVNRQXMwUXpiOHdwQ1lBZ2l5Q1Q3WXdkQldnVGgtSkpHZmJFTXRud3o3d0NrUnJibWlQOXJhc2FtT2wxVlBZd2tmWEQyU2xJNzFNYzBaWXBNMS13VDlBVDR0dkxya0VETDVqS2ZLODhFUFZJaWl4OFp1dVdyVFZJQldBLTVqejkzVlRlVHU0QWFSNnJfN28xa3M?oc=5)
 
 ---
 

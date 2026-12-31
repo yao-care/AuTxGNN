@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 20 articles, 6 related drugs."
+description: "Health news about dermatitis. 19 articles, 6 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>20 news articles</strong> and 6 related drugs.
+<strong>dermatitis</strong> currently has <strong>19 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
@@ -193,14 +193,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 2026-12-02
 
 Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
-
----
-
-### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
-2026-12-01
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
 
 ---
 

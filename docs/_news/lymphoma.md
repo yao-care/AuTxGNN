@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lymphoma. 50 articles, 6 related drugs."
 permalink: /news/lymphoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # lymphoma News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “lymphoma” and lists 
 </div>
 
 ## Related News (50)
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -425,14 +433,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd
 2026-12-03
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOG8wWVV6allXNEZ6aE04YjFIUUxRZWQxUkhiY1NucDAwOVp5MDkwQXFaOXZhZFhWXzJORWNuTnRYU1pGanVYU2VXVWxYQk5IUVlEV091MWJRYUItN05maDRsTl95ZWViTGdvU25RREVmby1uWmUxb0ZIdFZkbHp6ZkhxLUZBR05uVU05M1NPYVdxTmE4OWpKMklkS2E3RmxPeXB0SVdLLXg0VHA0Mlk4NUdmVGtBOTRfQng3WWlXbzVPdFk?oc=5)
-
----
-
-### [FDA Grants Fast Track Designation to Zaloblideg for Rare, Hard-to-Treat T-Cell Lymphoma](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
-
-2026-12-03
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWkRXSndVUTJCYkt5Vno3TWFQS0xYMVVIenowaFdFbjVYb3JUUGNqQmFGMkJlNkR1aVpLUG5IMy0zakNOMXRjaG1LWFdwR2EwVHJxNVItSjgwWXVsenNBQUowWGo?oc=5)
 
 ---
 

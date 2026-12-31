@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (Alzheimer's disease) News"
+title: "Alzheimer's (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer's disease). 34 articles, 1 related drugs."
+description: "Health news about Alzheimer's (Alzheimer's disease). 35 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
-# dementia (Alzheimer's disease) News
+# Alzheimer's (Alzheimer's disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (Alzheimer's disease)?">
-<strong>dementia (Alzheimer's disease)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
+<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+2026-12-29
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
+
+---
 
 ### [Tooth loss in old age increases the risk of dementia: Scientists have identified unexpected consequences](https://news.google.com/rss/articles/CBMinwFBVV95cUxON185bkVZd3ZpdDEzM2drOGxjUFlnTGpYc3V2emE3OXZpdnZFeloxTUU2d0tiNWpEak5nck5NSktrQ3dkZU9rWFgwcXVnREsyWVp5OVZSUW1MVWtxSkZacVdtTU9JN1Zxcl9ORGhrMXJlT1ZlbGNfN0RBWThNcDMxUjBjMWIyREFJcVE5Y3g4QkVLWDZIcXdlR2ptZkFrbjQ?oc=5)
 

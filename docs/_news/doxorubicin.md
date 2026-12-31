@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxorubicin. 8 predicted indications."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Doxorubicin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Doxorubicin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDBWaW
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
-
----
-
-### [Analysis of outcomes in acute myeloid leukemia or myelodysplastic syndrome (IMAGE)](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">myelodysplastic syndrome</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wX0VOSnVEMUQ5VjY5a3VBSFNCU2F4Um5NN1pMZlNWWVUtX3lvN2d2ZF9FbTN6cHlWaEtFVFFtbnYwbWRnRExyRDlkZk1nV1BNMWN5cHZIVWk?oc=5)
 
 ---
 

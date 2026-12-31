@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Icatibant. 6 predicted indications."
 permalink: /news/icatibant/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Icatibant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Icatibant?">
-<strong>Icatibant</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Icatibant</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Icatibant with the latest he
 <p><a href="{{ '/drugs/icatibant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (22)
 
 ### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkx3ZzhyTUYzclp1V0pONkxiWDRLMmJYMDZuNzY0Z0lxNmthRUdNVXBHQTlza1RoN2Zla3U0WUl1bTRxbGc1aFNCNlNQNWtsQnVOdlh5V0s1enhYejd1dFd4ZWV3TTFzZ29TSF9tNVg1WnE5cmhOa2tNSHVFOU1GaEJ0UGdWc0REd25hZFFBM2dYWnNEQnRFLTZKQjhjQ2hreXNSaDN1R0pQa01oU0VpMERlRkk1YVV3R2hqYWV0VWRLTWtoV0dsd1JRVDAxSnVLenVhYXJ4SU90RHBJRjNSeQ?oc=5)
 
@@ -257,26 +257,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5i
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUzg0eHZVU3JtbHN0YTZkM2xqRkRjMUVQMDFJd2NBVkJPX1IzdFZRZmw4c2R3VzhWcVEyeDA3TFliQjJwd0J3Y0hfX3laS2xqblpKWEswM3pDOFA0VnV4NXhCSVNHUQ?oc=5)
-
----
-
-### [Trading Systems Reacting to (IMNM) Volatility - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWhqSGFnMnRPemJpQ291RUFHcF9VakxHY21LUDJWbEFRakNKekI3T1M5R2RNVGhiWWNmOGZrWVlaZEtPaE9iM05WZDZGVExodUg1bGt1Yzk5QXQyWWpTNnc0SDZQQUx1ek1yYzN3T3M4OU5mWGpkb0Rqdnc2dE5Xc1NpRW9UY0o5WFE1Y25NZkxTeUFIRzRPbG04bXpSV0JhX29oZlp5MXVzLWFiNTYyZm95YWF5cTV2cUdQY0NHdjM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWhqSGFnMnRPemJpQ291RUFHcF9VakxHY21LUDJWbEFRakNKekI3T1M5R2RNVGhiWWNmOGZrWVlaZEtPaE9iM05WZDZGVExodUg1bGt1Yzk5QXQyWWpTNnc0SDZQQUx1ek1yYzN3T3M4OU5mWGpkb0Rqdnc2dE5Xc1NpRW9UY0o5WFE1Y25NZkxTeUFIRzRPbG04bXpSV0JhX29oZlp5MXVzLWFiNTYyZm95YWF5cTV2cUdQY0NHdjM?oc=5)
-
----
-
-### [IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNWxKeFpVYTJKQnRQeVMxUDFndDZ5T2VtN1lvVzZxVjJVUHNKYmstdzQ3a2kzZEpseF90bEZXRUZaY2kzRXZ0djkzR1hUTlhOZ0pOM0Vsa1h5OVVudWkxR3hyLWc?oc=5)
 
 ---
 

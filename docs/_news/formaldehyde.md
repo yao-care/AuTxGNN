@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-31
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
 
@@ -141,16 +141,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNL
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
-
----
-
-### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “influenza” → original (approved) indication</span>
-
-Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 
 ---
 

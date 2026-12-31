@@ -3,9 +3,9 @@ layout: default
 title: "skin cancer (melanoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin cancer (melanoma). 25 articles, 2 related drugs."
+description: "Health news about skin cancer (melanoma). 24 articles, 2 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # skin cancer (melanoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about skin cancer (melanoma)?">
-<strong>skin cancer (melanoma)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>skin cancer (melanoma)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “skin cancer” and lis
 </ul>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [New Study Reveals How Melanoma Develops Resistance to Immunotherapy - Technology Org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS1QTDlXN3JkUmxJb2ptYS04cDI2YmhUN1FlTTE2ZDVmbDBiVERSM3QwTm1IcmF4N01PaE1HZmQ2SFpWdU9zSVJydV9wdmdpSVk2OWwwUHY1eFdtZVAySnVDd2hVZUtFVnYwOWdrSEpXcU1fUjdJMTNIXzYxcG5pZFp0MjVab2g3bjFZTUllYkV6MDRiMzUtYzBocXV6UFJxS1E5S2QzX2RTUQ?oc=5)
 
@@ -245,14 +245,6 @@ Source: [NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzV4QlZMb3ZtY29XZXZ2eHIwSWZuaWc2RlBkVzdSejVKX096b25YZVhoVGZkdTQxclFmOUdwaGNvWWtUQ3dCYlNDM2Q2eVVCYkNVdDNXblhUODMyRjk2YmpLQWpWNU53VFBDMHpidEdJbUZaems2OWdNdEZFbXA2N3pXZVJUeTNhVmtRODc5akFFYTlxWGJpMHVobU5kOTNvTlJyVGYxcE1jZDYxMzlRX2gyMA?oc=5)
-
----
-
-### [Smartphone Apps Poor at Detecting Skin Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
-
-2026-12-01
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
 
 ---
 

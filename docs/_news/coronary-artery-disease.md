@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Hybrid Treatment Preserved Options in One Young Patient’s Complex Heart Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+---
+
 ### [Personalised Prevention of Coronary Artery Disease: From Risk Prediction to Direct Coronary Imaging-Can... - Medical Dialogues](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeFN0alJRRFNoRl9pWDhjcW5JQjVXVmVyLTRmSlBmZXZ4eHQ1SHpIVXhfcE9ZTHZaVVBPR19WdThfQTBqb09SS2dQR2dhbzc5MWJYaXk1UXRrOVRNMFZucDR2X2hjRVM0RkJILXROaVQxNGFtbkdweFl1ODJQX0ZhV2g5a3h2SWdnWjZfNFZvY3Y4OVA2UGFCOTlUMXJUemdoU0h4RldZYlN6NDFjWlJDQmcweW41U0Zwc2RuTndLdU9FSllZVVJYWV9vUWRpWUhiMU9TeWFVN0ZOLTVpTEtsTXBsRHA4dW9GSkZnQXV0bjhDOVZzVDRvU3RHNWpvNUR6cmNhaGhsSkh1NU1PMFFEVmVyeUtLdG9Nc21UdVBNNHFpVXNlekltVlZvWXlrd9IBswJBVV95cUxPWWc1el82MlBzcV9yMDJXUnEyd0ppaHVrTDZDUnp0SnFlTkFSLUdlR3dSMWtYOHJYTGltOEQweE5PYjdJM3pMcXA0ZlY2dXBrNzNieHBaTVlzdkQ1bVRmVERnWWFlY1kydjJFcEJiRE1XNVlraWt2RU81WXE1S2ZDRUlsaGdybWhpODBkdUdZN2wzNzltUllzVnVDUWwtcWpLaUpweXZ5M0FCVmhjbGg1RC10ZWY3R1FBLUl4bGlQZTNGNlNZczVtM1ZEWGI1NkJteVJOSDJVT0ZkbW5nVTcxVmhRUFNmUWNwNVVyNV90WjNXLTRGNHR1aU4zNVRZRG13SVN3WkNEU1RNOENDZVdIMjU0Q0JUS0RJcDNSWnE1TlFuaWxRYWZfWmJ6U21WR3pmb1lR?oc=5)
 
 2026-12-31
@@ -421,14 +429,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3
 2026-12-12
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5)
-
----
-
-### [Regular, moderate tea consumption lowers risk of stroke and heart disease: Study - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
-
-2026-12-12
-
-Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWEFFZFRsOVgyM01PX21WZncwaXBVc1FNa1hIY2JlczU1ZzY1WXFnanNNTHJLWkdKa2g1S21ROFc4UGNwOHFER1JVZ1VfUQ?oc=5)
 
 ---
 

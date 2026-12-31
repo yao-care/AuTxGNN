@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 40 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 41 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>40 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Older Adults Describe Care Beyond the Wound in Diabetes Ulcer Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+---
 
 ### [Diabetes Isn't Just About Blood Sugar: Stronger Grip Linked to Up to 32% Lower Cardiovascular Risk - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9iOXBIZ0lqMW9EdnBHNjBIYUcxaWNGZUFLYVVnTDlwQ08wNGZUNnRqOHpUOGxiOGtxMXFpSXhZN0ZXZWhHUUpOeFlPVWhPWjlBN2JhRUVtSUhfbGFTTGpuMFRrXy00ZkJwVDN6LW9pZmpBN3g0VUlRYXZUOA?oc=5)
 

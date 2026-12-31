@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 24 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 27 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>24 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>27 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (24)
+## Related News (27)
+
+### [Woman with shin ulcer has trouble following commands, Portland OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdfTWk4WTMtUDBRR0NVZmh0WlFMWVpnNy15R0dPSEdtOXFTVUozelAzeThDb2hCalZuWlpzemg1XzVPcXljMGpQQzNod0dDVlRac0JMenUtWUtnWHFSYk9YVndiYkF5QUYxQjZwQ1pfWUtiZHNtR0ZBbGlHdHNldFBXZnlUTlc4Nm1TUk1McEItWDdxMFRQelh6XzVwQ2hreG9UaG10ZlVTX0lXdVM1bFlyU2djSjlnVEJNcktVWG1SZ2JEM2c?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdfTWk4WTMtUDBRR0NVZmh0WlFMWVpnNy15R0dPSEdtOXFTVUozelAzeThDb2hCalZuWlpzemg1XzVPcXljMGpQQzNod0dDVlRac0JMenUtWUtnWHFSYk9YVndiYkF5QUYxQjZwQ1pfWUtiZHNtR0ZBbGlHdHNldFBXZnlUTlc4Nm1TUk1McEItWDdxMFRQelh6XzVwQ2hreG9UaG10ZlVTX0lXdVM1bFlyU2djSjlnVEJNcktVWG1SZ2JEM2c?oc=5)
+
+---
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+2026-12-31
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+---
+
+### [Older Adults Describe Care Beyond the Wound in Diabetes Ulcer Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+---
 
 ### [74-year-old male with black ulcer on back at Southwood Dr, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTREMEVlQ2Ztek9fS3FHQzczUi1VUGM1NnRSTzNGRkVaaWhvOGhoRkwzbm1aZUZBcF9jVmlacG1Cb1loMkw0QkVyWTNfR1I2ZnBOcUh6NmxRYU5ydGRscUR6Qy0ta2VkTktnVGkxdzMtUmJka0hmMV94RTBscG9KcHpwZzgtRmN3b292Yk4xZjdVXzlBWVBZU1FMMjM5R2FTSTY2WWpVRC04SHJYMmFpTjExZWNJa3J3OFhSV19HanBBcFlUTmc?oc=5)
 

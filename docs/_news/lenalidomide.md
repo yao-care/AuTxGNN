@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Lenalidomide News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
 
 ### [FDA Expands Myeloma Therapy Indications and Approves First Generic Crinone](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT21XbGpPRHRYRVdEZ0xWNG5HLXBlTU04REpGNGZJSkVJcVBmd29oS3BUa1VtcDlibkxGc3BTdmp5N19WNTVtR1Fub3lielhhTG4tSlRBVFFYTXhFV25PZ3htTGxrRlBTNnJ2cl94VFUwcTFRLW12Ym5rRGV3bU51TC1RNGFvMHhBWEJsN1I5WVVWd2VvNFdibmNmWEczQjlDRUlJUA?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV9
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
-
----
-
-### [Anito-cel Linked to High Response Rates in R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxORWZuSjFaa3I1aEo2Y1RhSjhRRU5KclFmNVVLek1fZGhwdHZMNmt0M25TT0hjUF9wOFhha0NkZ1NTVzJLcndxNW9CMm9QMWpIUTBkVG0wbl9tUXE2aXlvT1NFNEdBeGFZRk1MeEs4X3BnYWdfeHZleTdPdl9BUzJGVTdwcmFzd1ROeWMtUThHSFRqV2s0bXh3aTQ3V0EzWjBndUtweUNsbTQzd29mMVE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxORWZuSjFaa3I1aEo2Y1RhSjhRRU5KclFmNVVLek1fZGhwdHZMNmt0M25TT0hjUF9wOFhha0NkZ1NTVzJLcndxNW9CMm9QMWpIUTBkVG0wbl9tUXE2aXlvT1NFNEdBeGFZRk1MeEs4X3BnYWdfeHZleTdPdl9BUzJGVTdwcmFzd1ROeWMtUThHSFRqV2s0bXh3aTQ3V0EzWjBndUtweUNsbTQzd29mMVE?oc=5)
 
 ---
 

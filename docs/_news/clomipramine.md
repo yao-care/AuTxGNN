@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clomipramine News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
+
+---
+
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [inkl](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2l0Z3hvUXlUdE5JcmNBMGFfQUdqZFh3WjBGbFdhVmpYZWhfSllXc2xJakoyTUg0MGFOYzEwNF9XNUV2bXhzaHY1b0QzMVl4MlNIME9DVWR5MjJIZE1ielk2Z0ZGYWpZMXJoMmZxaHJYekZNaG5GOHZxZXBnTG9aUXlXaG52bldNSU9PVHNZclFNSjEtZUJVSmZtY1pVaWRUeWNNUXQxdC13V2NadmV2SU5qVGJWano3dkxzeFJIVU4?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjdnRjdYSE
 <span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMi8gJBVV95cUxObjlqSEhLU0FydDNUcVdtUmhhWmlTd011bTZYX3NaX1I1ZnNTSVhpMjE5LTJ2cllNYlVoYVlqNUd1NkRtc0ZlUlR3cEhFWlVIV1phMm1rV25rZHVLcmFDYkpDaHVVbG9VU2JidG5kNGxERXhfVUFCZ3lMcnphMkIzT241TWpicnI5U3dTWF9nMzNKRnZkVzdpU0tDQXlDSTVwMEVFZ2pYQTNhTGFwZlpYZnVENGJzU3A0SWpCRnRfaVN5a1pJX0J5bUIwNDNha1p4NTd5OEIxMnE0ZWkyc2xBOXlxa1BtRkpmSUVYbGw1TlB2dldYUEtoUFNFVFV6TmpmcU04d0VPNW5PamNjZTBjOE1sTVd3WjJQNGxYQXVPRDF4RHhKU0JnQTRyTVpXOUY3X0xxOGgyRUpOMGdLVE1rYkZHSlRBSGNjLVpCamh5SFNXZmNldUJHc0VKVk1aLWpZMS1hTWlNMUpwMVl4MTBqd25R?oc=5)
-
----
-
-### [AI anxiety moves from layoff worries to existential fears](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [WTVB](https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJYaHF2aWpkQmFhTGVjc2oyalpkaG0zT2FfaFhrWVROeDlka1o0emZPc05XaDAzX0pCOWJBQXJ1aXJ6MUc5VV92dU1lOXhyRFNWMTgzN1RYMkpRWERTUi1CVmhOTVpiNkRVdm8talF0SGFVZlUzdTk0cW9Dd2hQbm1TRk8wN2ZldGd2eVljLWpndw?oc=5)
 
 ---
 

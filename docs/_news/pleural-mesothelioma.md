@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 21 articles, 3 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 20 articles, 3 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [West Virginia Widow Wins Mesothelioma Benefits Appeal](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmxaVTkzc0RjN19WalZqZFRfODFUX3EtU0V4MmYwczg0MUliMUZJdUVwM3l1dUlTUFJ4dFJ4a1JISE40S1lrMWNQZ3NOZkEtQS1RajNEWWZQdmFpeThJTWdvN2RiT0ZxSU03Q18wZ2hYUkI2NFVLaHRNQllDSi1Sb01HLVpLRTBFV3BRdUFEYTJxUXZmX014SFF1OS1VZw?oc=5)
 
@@ -198,14 +198,6 @@ Source: [Dealroom](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDFRSTdX
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
-
----
-
-### [Mesothelioma Study Finds Flexibility in Treatment Order](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFhcnNxVlBVMllSYjVqUzRRakhkZ0MyMmhSNjlEUzZSRGlCZkFoakl1TDhaMDZKMlJBbjE1WGRLeHZUenJEMFlEQmFVSGlOeFQtR0FHSnZZb2ZMSGhmVENicW12eGNfb1ZSY0t6VnFBMk1NOFZrdkRhQ0JhZDZUcXVoU04zTC00VnJ2U0RhSGFKNERMSHJranh4LXliUi1l?oc=5)
-
-2026-12-01
-
-Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFhcnNxVlBVMllSYjVqUzRRakhkZ0MyMmhSNjlEUzZSRGlCZkFoakl1TDhaMDZKMlJBbjE1WGRLeHZUenJEMFlEQmFVSGlOeFQtR0FHSnZZb2ZMSGhmVENicW12eGNfb1ZSY0t6VnFBMk1NOFZrdkRhQ0JhZDZUcXVoU04zTC00VnJ2U0RhSGFKNERMSHJranh4LXliUi1l?oc=5)
 
 ---
 

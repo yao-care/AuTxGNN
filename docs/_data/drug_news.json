@@ -56,7 +56,7 @@
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -155,12 +155,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 40
+      "count": 38
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 24
+      "count": 22
     },
     {
       "url": "/news/gout/",
@@ -228,7 +228,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -356,12 +356,12 @@
     {
       "url": "/news/armodafinil/",
       "title": "Armodafinil News",
-      "count": 11
+      "count": 8
     },
     {
       "url": "/news/narcolepsy/",
       "title": "narcolepsy News",
-      "count": 11
+      "count": 8
     }
   ],
   "/drugs/artemether/": [
@@ -426,17 +426,17 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Atomoxetine News",
-      "count": 21
+      "count": 24
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -630,12 +630,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Benralizumab News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     }
   ],
   "/drugs/benzatropine/": [
@@ -998,7 +998,7 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1013,7 +1013,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/candesartan/": [
@@ -1061,19 +1061,19 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Carfilzomib News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/melanoma/",
       "title": "skin cancer (melanoma) News",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/cefazolin/": [
     {
       "url": "/news/infectious-otitis-media/",
       "title": "ear infection (infectious otitis media) News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/cefazolin/",
@@ -1199,7 +1199,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/trichotillomania/",
@@ -1344,6 +1344,11 @@
       "count": 50
     },
     {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 50
+    },
+    {
       "url": "/news/obesity-disorder/",
       "title": "obesity (obesity disorder) News",
       "count": 50
@@ -1351,11 +1356,6 @@
     {
       "url": "/news/hypertension/",
       "title": "blood pressure (hypertension) News",
-      "count": 50
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -1369,14 +1369,14 @@
       "count": 13
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/open-angle-glaucoma/",
@@ -1433,14 +1433,14 @@
       "count": 20
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/trichotillomania/",
@@ -1452,12 +1452,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Cobimetinib News",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/melanoma/",
       "title": "skin cancer (melanoma) News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1508,12 +1508,12 @@
     {
       "url": "/news/cortisone/",
       "title": "Cortisone News",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -1671,6 +1671,13 @@
       "count": 4
     }
   ],
+  "/drugs/decitabine/": [
+    {
+      "url": "/news/decitabine/",
+      "title": "Decitabine News",
+      "count": 1
+    }
+  ],
   "/drugs/deferasirox/": [
     {
       "url": "/news/deferasirox/",
@@ -1717,13 +1724,6 @@
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
       "count": 2
-    }
-  ],
-  "/drugs/dexamethasone/": [
-    {
-      "url": "/news/dexamethasone/",
-      "title": "Dexamethasone News",
-      "count": 1
     }
   ],
   "/drugs/diazepam/": [
@@ -1777,13 +1777,6 @@
       "count": 1
     }
   ],
-  "/drugs/diltiazem/": [
-    {
-      "url": "/news/diltiazem/",
-      "title": "Diltiazem News",
-      "count": 2
-    }
-  ],
   "/drugs/disopyramide/": [
     {
       "url": "/news/disopyramide/",
@@ -1798,7 +1791,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/trichotillomania/",
@@ -1881,13 +1874,13 @@
       "count": 50
     },
     {
-      "url": "/news/leukemia/",
-      "title": "blood cancer (leukemia) News",
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
       "count": 50
     },
     {
-      "url": "/news/lymphoma/",
-      "title": "lymphoma News",
+      "url": "/news/leukemia/",
+      "title": "blood cancer (leukemia) News",
       "count": 50
     },
     {
@@ -2091,12 +2084,12 @@
     {
       "url": "/news/eribulin/",
       "title": "Eribulin News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/liposarcoma/",
@@ -2221,12 +2214,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/fexofenadine/": [
@@ -2296,12 +2289,12 @@
     {
       "url": "/news/fluconazole/",
       "title": "Fluconazole News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/oral-candidiasis/",
@@ -2457,12 +2450,12 @@
     {
       "url": "/news/formaldehyde/",
       "title": "Formaldehyde News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/influenza/",
       "title": "seasonal flu (influenza) News",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/streptococcal-pneumonia/",
@@ -2561,8 +2554,8 @@
     },
     {
       "url": "/news/alzheimers-disease/",
-      "title": "dementia (Alzheimer's disease) News",
-      "count": 34
+      "title": "Alzheimer's (Alzheimer's disease) News",
+      "count": 35
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -2681,12 +2674,17 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
       "count": 13
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
     },
     {
       "url": "/news/cold-urticaria/",
@@ -2697,11 +2695,6 @@
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/bronchitis/",
@@ -2735,17 +2728,17 @@
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine News",
-      "count": 19
+      "count": 22
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2812,12 +2805,12 @@
     {
       "url": "/news/icatibant/",
       "title": "Icatibant News",
-      "count": 24
+      "count": 22
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 24
+      "count": 22
     }
   ],
   "/drugs/idelalisib/": [
@@ -2926,7 +2919,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 30
+      "count": 28
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2936,7 +2929,7 @@
     {
       "url": "/news/myositis/",
       "title": "myositis News",
-      "count": 11
+      "count": 9
     }
   ],
   "/drugs/indomethacin/": [
@@ -3034,7 +3027,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide News",
-      "count": 27
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3042,14 +3035,14 @@
       "count": 13
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/trichotillomania/",
@@ -3078,7 +3071,7 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/epilepsy/",
@@ -3088,19 +3081,19 @@
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lanadelumab/": [
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 39
+      "count": 37
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 24
+      "count": 22
     },
     {
       "url": "/news/pancreatitis/",
@@ -3231,7 +3224,7 @@
     {
       "url": "/news/narcolepsy/",
       "title": "narcolepsy News",
-      "count": 11
+      "count": 8
     },
     {
       "url": "/news/trichotillomania/",
@@ -3332,12 +3325,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -3453,17 +3446,17 @@
     {
       "url": "/news/methadone/",
       "title": "Methadone News",
-      "count": 18
+      "count": 21
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/common-cold/",
@@ -3599,13 +3592,13 @@
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "blood pressure (hypertension) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/hypertension/",
+      "title": "blood pressure (hypertension) News",
       "count": 50
     },
     {
@@ -3686,7 +3679,7 @@
     {
       "url": "/news/morphine/",
       "title": "Morphine News",
-      "count": 33
+      "count": 36
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3694,14 +3687,14 @@
       "count": 13
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -3781,13 +3774,13 @@
       "count": 50
     },
     {
-      "url": "/news/coronary-artery-disease/",
-      "title": "heart disease (coronary artery disease) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/coronary-artery-disease/",
+      "title": "heart disease (coronary artery disease) News",
       "count": 50
     },
     {
@@ -3800,7 +3793,7 @@
     {
       "url": "/news/nicotine/",
       "title": "Nicotine News",
-      "count": 35
+      "count": 34
     }
   ],
   "/drugs/nilotinib/": [
@@ -4045,12 +4038,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/bronchitis/",
@@ -4098,12 +4091,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -4262,12 +4255,12 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/phenol/": [
@@ -4279,12 +4272,12 @@
     {
       "url": "/news/eczema/",
       "title": "dermatitis (eczema) News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -4325,12 +4318,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/phylloquinone/": [
@@ -4388,12 +4381,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/piroxicam/": [
@@ -4465,12 +4458,12 @@
     {
       "url": "/news/pralatrexate/",
       "title": "Pralatrexate News",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
@@ -4589,12 +4582,12 @@
     {
       "url": "/news/primidone/",
       "title": "Primidone News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/prochlorperazine/": [
@@ -4613,12 +4606,12 @@
     {
       "url": "/news/propantheline/",
       "title": "Propantheline News",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "ulcer (peptic ulcer disease) News",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -4649,12 +4642,12 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Raltitrexed News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/colorectal-cancer/",
@@ -4748,17 +4741,17 @@
     {
       "url": "/news/resorcinol/",
       "title": "Resorcinol News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/eczema/",
       "title": "dermatitis (eczema) News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     }
   ],
   "/drugs/ribociclib/": [
@@ -4773,13 +4766,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "myeloid leukemia News",
-      "count": 9
-    },
-    {
       "url": "/news/thrombocytopenia/",
       "title": "low platelet count (thrombocytopenia) News",
+      "count": 13
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "myeloid leukemia News",
       "count": 9
     }
   ],
@@ -4841,12 +4834,12 @@
     {
       "url": "/news/rifaximin/",
       "title": "Rifaximin News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/candidiasis/",
       "title": "thrush (candidiasis) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/oral-candidiasis/",
@@ -4887,12 +4880,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     }
   ],
   "/drugs/risperidone/": [
@@ -5393,6 +5386,13 @@
       "count": 1
     }
   ],
+  "/drugs/temozolomide/": [
+    {
+      "url": "/news/temozolomide/",
+      "title": "Temozolomide News",
+      "count": 1
+    }
+  ],
   "/drugs/teriparatide/": [
     {
       "url": "/news/teriparatide/",
@@ -5678,12 +5678,12 @@
     {
       "url": "/news/trimethoprim/",
       "title": "Trimethoprim News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/infectious-otitis-media/",
       "title": "ear infection (infectious otitis media) News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -5729,12 +5729,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 20
+      "count": 19
     }
   ],
   "/drugs/valine/": [
@@ -5778,14 +5778,14 @@
   ],
   "/drugs/vancomycin/": [
     {
-      "url": "/news/vancomycin/",
-      "title": "Vancomycin News",
-      "count": 22
-    },
-    {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
       "count": 21
+    },
+    {
+      "url": "/news/vancomycin/",
+      "title": "Vancomycin News",
+      "count": 20
     },
     {
       "url": "/news/typhoid-fever/",
@@ -5900,12 +5900,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/vinblastine/": [
@@ -6024,12 +6024,12 @@
     {
       "url": "/news/ziprasidone/",
       "title": "Ziprasidone News",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/trichotillomania/",
@@ -6041,7 +6041,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide News",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/fibromyalgia/",
@@ -6049,14 +6049,14 @@
       "count": 12
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 8
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 7
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourette's (tourette syndrome) News",
-      "count": 5
     },
     {
       "url": "/news/trichotillomania/",

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -527,16 +537,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMiogNBVV95cUxQ
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTEwTkhZb2FHa0RwZ3BrNHRBQjBtb2pONjY1ZVVvakJnMTNTd2dxTzhwSFlpcWhxQ0cwa2VvSG9LQmJ1S0gwcTV1OVQ2ei1iTUQzR25PMHp1MFVxZVdWU1BEMUs3S3ZxSThDcng1U3dVd0pRcTE5TUxhVHBEamRQT0hxeGNvMU11OVJ4TEdwdk1MTW1XMFlldkRrOUVNTTFwUkhMSkFscGZSaHFmcDIwbWpaZTktZWNJWWxpclFja0NWV3FlU29FaA?oc=5)
-
----
-
-### [Verismo’s SynKIR-310 Shows 85.7% Response Rate, Outpatient Dosing in Lymphoma Trial - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlFoa01mR3RZSWZJcE11THhqelhrTkpUbW15QWlrZ3FmM1ZFU1BTZTFHVmpOX283NTRIUE9oZjNLUm9uWm04RmF2NUNiRFlkM19kZFFHdTB3RVdHYlNtNGhyTjZkS2RWNXhmYXM3RUNfS25kZ1pIc0RKeWxGejR0WjZIbEhzejBxM0lWdDdvYlBRSEhvMWFhTG9pREpKTFdPalZkblVLQTBSM2FjS1N6aHByQ2NCU2VOWWJ3X3JzUEpKZw?oc=5)
 
 ---
 

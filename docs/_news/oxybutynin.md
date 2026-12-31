@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>29 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Woman with shin ulcer has trouble following commands, Portland OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdfTWk4WTMtUDBRR0NVZmh0WlFMWVpnNy15R0dPSEdtOXFTVUozelAzeThDb2hCalZuWlpzemg1XzVPcXljMGpQQzNod0dDVlRac0JMenUtWUtnWHFSYk9YVndiYkF5QUYxQjZwQ1pfWUtiZHNtR0ZBbGlHdHNldFBXZnlUTlc4Nm1TUk1McEItWDdxMFRQelh6XzVwQ2hreG9UaG10ZlVTX0lXdVM1bFlyU2djSjlnVEJNcktVWG1SZ2JEM2c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdfTWk4WTMtUDBRR0NVZmh0WlFMWVpnNy15R0dPSEdtOXFTVUozelAzeThDb2hCalZuWlpzemg1XzVPcXljMGpQQzNod0dDVlRac0JMenUtWUtnWHFSYk9YVndiYkF5QUYxQjZwQ1pfWUtiZHNtR0ZBbGlHdHNldFBXZnlUTlc4Nm1TUk1McEItWDdxMFRQelh6XzVwQ2hreG9UaG10ZlVTX0lXdVM1bFlyU2djSjlnVEJNcktVWG1SZ2JEM2c?oc=5)
+
+---
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+---
+
+### [Older Adults Describe Care Beyond the Wound in Diabetes Ulcer Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">ulcer</span>
+
+<span class="news-basis">Link: “ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
+
+---
 
 ### [74-year-old male with black ulcer on back at Southwood Dr, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTREMEVlQ2Ztek9fS3FHQzczUi1VUGM1NnRSTzNGRkVaaWhvOGhoRkwzbm1aZUZBcF9jVmlacG1Cb1loMkw0QkVyWTNfR1I2ZnBOcUh6NmxRYU5ydGRscUR6Qy0ta2VkTktnVGkxdzMtUmJka0hmMV94RTBscG9KcHpwZzgtRmN3b292Yk4xZjdVXzlBWVBZU1FMMjM5R2FTSTY2WWpVRC04SHJYMmFpTjExZWNJa3J3OFhSV19HanBBcFlUTmc?oc=5)
 

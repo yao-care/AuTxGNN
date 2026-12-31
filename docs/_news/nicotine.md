@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicotine. 0 predicted indications."
 permalink: /news/nicotine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nicotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Nicotine?">
-<strong>Nicotine</strong> currently has <strong>35 news articles</strong>, with 0 predicted indications.
+<strong>Nicotine</strong> currently has <strong>34 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nicotine with the latest hea
 <p><a href="{{ '/drugs/nicotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [New York State Quitline offers free nicotine replacement medications and guidance to help residents quit - Mid Hudson News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdXpCQnhwTDVJc1dzS1Y4Mkk0Tk9iZUhoMDh1OXAzYXdIeFkybkd3emgxVWVNUFFxQWxMb1M5UGx4YjNmeVNkSW9fRENWZ0NZZVBSdldScThBdWd1amlEWnFyeldraGZzTWYtdkRWbDc3emhfQ0NDSnlCQlY2MEZ3NXZJZnFoenp4WWVTbGJlSFMyWHNmbHBXVFhFRFlIY0ktN0xfck1sX0hLalMzOGZ1VVFabjVhcmFCd0hBSHJudld0blR0cDVkU29hazY3bkRxNWREMDh6aXFTQQ?oc=5)
 
@@ -49,6 +49,16 @@ Source: [Mid Hudson News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd
 <span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
 
 Source: [WE News English](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUR6cFE4U0w1dDVrWkx1LVZFWDVyb2xpU09FNy1Ga2I2UFAtczdKUEhBQ0t6MTV6bzE0RjVLNnU1TWJvTFZ1X09jLTViS0ZQeldYSUNfTmlHMzBwWDJTdVVZZWxGdEN1aGxNSjBzQ09heDBfbndiYk1IdXVJQnUwbUJGZi1EVm1nYWZXbUZpYUs?oc=5)
+
+---
+
+### [Ministry of Health marks World No Tobacco Day with messages against nicotine and tobacco - Bota Sot](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRThhVGQ1S2I1RWJ0RUNHN1NUSGt1VGNBWW4yV004NlZoYVV2SlYxcTBtaGxuZEoyY0dCS0FfdHhCRUYzVE13eW0xNlZkWExHUDBqMS1XR2NoVGhYOUkwNjBFb2hfRFZNcWJlQjFFbWdVRWJRalVKcGxjZDlNa1V0RzNQek01NE1qVTdjVlg4cHBPQUhfR1Q3YUVIeGhuWHExQ0F5SnByQWVINEc1NkJrWENnS21lMDdTdFh5YXpDcjFrRnUxZ1VtUWlEbkNKaVpPM0FZUFJlOHNSZ1VaVnVN?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Nicotine</span>
+
+<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
+
+Source: [Bota Sot](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRThhVGQ1S2I1RWJ0RUNHN1NUSGt1VGNBWW4yV004NlZoYVV2SlYxcTBtaGxuZEoyY0dCS0FfdHhCRUYzVE13eW0xNlZkWExHUDBqMS1XR2NoVGhYOUkwNjBFb2hfRFZNcWJlQjFFbWdVRWJRalVKcGxjZDlNa1V0RzNQek01NE1qVTdjVlg4cHBPQUhfR1Q3YUVIeGhuWHExQ0F5SnByQWVINEc1NkJrWENnS21lMDdTdFh5YXpDcjFrRnUxZ1VtUWlEbkNKaVpPM0FZUFJlOHNSZ1VaVnVN?oc=5)
 
 ---
 
@@ -359,26 +369,6 @@ Source: [MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95
 <span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
 
 Source: [Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
-
----
-
-### [Does nicotine improve concentration? What studies show - Gazeta Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQamRZMDlHc0VaUjBiNEQ5RTNEVVVFakp0X09ScThBVE9UeUliWlU4MHEyNldMSmhDVU9JdVhoTzZraXZGVFJwWThkVmZtRlprZnkzc3RLam9wcVFHRjB5RFlGLTJJTGJBUnhHdGVDUVduZVJHd083VmRSMWNFREFDOXNRcEYxVHpHcmZuZHFweWVIOVRB?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Nicotine</span>
-
-<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
-
-Source: [Gazeta Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxQamRZMDlHc0VaUjBiNEQ5RTNEVVVFakp0X09ScThBVE9UeUliWlU4MHEyNldMSmhDVU9JdVhoTzZraXZGVFJwWThkVmZtRlprZnkzc3RLam9wcVFHRjB5RFlGLTJJTGJBUnhHdGVDUVduZVJHd083VmRSMWNFREFDOXNRcEYxVHpHcmZuZHFweWVIOVRB?oc=5)
-
----
-
-### [Vapes, nicotine pouches: Hidden dangers many consumers overlook - K24 Digital](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWFoTy1DVEt2QTZGQnVYdGcyUEJ3eHJIZFgxa0d4MDBBSEszYnZYZ0xadkFrR1JlNWdfLTRIRExGbmtoZlZiRVVoTDdHZ2VhY1hiaS1ybVVRSFU0WlBaY25RT1VyY0hOc3JKLXdMZkE3dUM2b1o3d2xaQklUMUg5LXNibElqVWNWNHlfaHhkQlZMVWFLYXNjaFVfOXlKTFc2S1RSN2lOTmlyWDRLRFZr?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Nicotine</span>
-
-<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
-
-Source: [K24 Digital](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWFoTy1DVEt2QTZGQnVYdGcyUEJ3eHJIZFgxa0d4MDBBSEszYnZYZ0xadkFrR1JlNWdfLTRIRExGbmtoZlZiRVVoTDdHZ2VhY1hiaS1ybVVRSFU0WlBaY25RT1VyY0hOc3JKLXdMZkE3dUM2b1o3d2xaQklUMUg5LXNibElqVWNWNHlfaHhkQlZMVWFLYXNjaFVfOXlKTFc2S1RSN2lOTmlyWDRLRFZr?oc=5)
 
 ---
 

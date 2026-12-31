@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
@@ -421,26 +421,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5i
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUzg0eHZVU3JtbHN0YTZkM2xqRkRjMUVQMDFJd2NBVkJPX1IzdFZRZmw4c2R3VzhWcVEyeDA3TFliQjJwd0J3Y0hfX3laS2xqblpKWEswM3pDOFA0VnV4NXhCSVNHUQ?oc=5)
-
----
-
-### [Trading Systems Reacting to (IMNM) Volatility - Stock Traders Daily](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWhqSGFnMnRPemJpQ291RUFHcF9VakxHY21LUDJWbEFRakNKekI3T1M5R2RNVGhiWWNmOGZrWVlaZEtPaE9iM05WZDZGVExodUg1bGt1Yzk5QXQyWWpTNnc0SDZQQUx1ek1yYzN3T3M4OU5mWGpkb0Rqdnc2dE5Xc1NpRW9UY0o5WFE1Y25NZkxTeUFIRzRPbG04bXpSV0JhX29oZlp5MXVzLWFiNTYyZm95YWF5cTV2cUdQY0NHdjM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWhqSGFnMnRPemJpQ291RUFHcF9VakxHY21LUDJWbEFRakNKekI3T1M5R2RNVGhiWWNmOGZrWVlaZEtPaE9iM05WZDZGVExodUg1bGt1Yzk5QXQyWWpTNnc0SDZQQUx1ek1yYzN3T3M4OU5mWGpkb0Rqdnc2dE5Xc1NpRW9UY0o5WFE1Y25NZkxTeUFIRzRPbG04bXpSV0JhX29oZlp5MXVzLWFiNTYyZm95YWF5cTV2cUdQY0NHdjM?oc=5)
-
----
-
-### [IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNWxKeFpVYTJKQnRQeVMxUDFndDZ5T2VtN1lvVzZxVjJVUHNKYmstdzQ3a2kzZEpseF90bEZXRUZaY2kzRXZ0djkzR1hUTlhOZ0pOM0Vsa1h5OVVudWkxR3hyLWc?oc=5)
 
 ---
 

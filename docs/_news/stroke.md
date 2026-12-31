@@ -32,6 +32,86 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Community rallies to support Richland police officer recovering after sudden stroke - Tri-City Herald](https://news.google.com/rss/articles/CBMicEFVX3lxTE5sS1hibWxWZ2lHd2NxWWVJem5hSzBpRHRXNFR6VXVvYld5UlVaUG81Y2ZDQ1p3aGU1UHo0c3ltMXgzVEhoM01CZ1lvMC0xNDZCSG54LXA2T0ExQ3JSdnpVcm1IN0tpZFJYeGFjMXFYZmjSAXBBVV95cUxOWng5alM3M0pGdTlRbnBRcEs5U0ZEYTY3blZOdk10Y0lPM1ctd3dPV0p0UGl6VHVEbEIzQjNCVEMtdVFSTDNndWpYMXF2VVc1OXVfWW80QjAwQnAzX2dDckF3elhRUGI1QW1PS2hWX0JD?oc=5)
+
+2026-12-31
+
+Source: [Tri-City Herald](https://news.google.com/rss/articles/CBMicEFVX3lxTE5sS1hibWxWZ2lHd2NxWWVJem5hSzBpRHRXNFR6VXVvYld5UlVaUG81Y2ZDQ1p3aGU1UHo0c3ltMXgzVEhoM01CZ1lvMC0xNDZCSG54LXA2T0ExQ3JSdnpVcm1IN0tpZFJYeGFjMXFYZmjSAXBBVV95cUxOWng5alM3M0pGdTlRbnBRcEs5U0ZEYTY3blZOdk10Y0lPM1ctd3dPV0p0UGl6VHVEbEIzQjNCVEMtdVFSTDNndWpYMXF2VVc1OXVfWW80QjAwQnAzX2dDckF3elhRUGI1QW1PS2hWX0JD?oc=5)
+
+---
+
+### [How a simple salt swap could reduce Aussies’ stroke risk - Melton & Moorabool | Star Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFVYNU5ERVZyaV9MWVg1elpDWThNX01HbmhUTW5TMkprR3NhVFdmTmtaTVMzSUxrMDB1bXNvOUNFMjRqSl9LRDNCQ2NVcExXMnpjS3BoaU9idE5HeGpPbmIwM2dKaDk3elE4REdqRHJnR3lOck5fb2k3MHNiSk0zanNCWGhReFR3SDNDT0VULVU4TF94TWIyOEUtLS1IODdKbEZvbi11UTY?oc=5)
+
+2026-12-31
+
+Source: [Melton & Moorabool | Star Weekly](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFVYNU5ERVZyaV9MWVg1elpDWThNX01HbmhUTW5TMkprR3NhVFdmTmtaTVMzSUxrMDB1bXNvOUNFMjRqSl9LRDNCQ2NVcExXMnpjS3BoaU9idE5HeGpPbmIwM2dKaDk3elE4REdqRHJnR3lOck5fb2k3MHNiSk0zanNCWGhReFR3SDNDT0VULVU4TF94TWIyOEUtLS1IODdKbEZvbi11UTY?oc=5)
+
+---
+
+### [Susan Boyle makes surprising genre jump with first record after stroke - The Independent](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUhNZHRrdnV1Z3JNS3pXYWpzRl94MmlJdk1heHBPYVgzVkxIWnhUZWVxRm92TkU2RFZzemY4NTR1dml3QUdlRy02Wl8zbXJ6LXpzRU0zZmdrVDY3SUEteW03OHdtVG04S2dvdU91V0c2VkdSY3l5d21pMTZzUURXdGdXTms1V1l3?oc=5)
+
+2026-12-31
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUhNZHRrdnV1Z3JNS3pXYWpzRl94MmlJdk1heHBPYVgzVkxIWnhUZWVxRm92TkU2RFZzemY4NTR1dml3QUdlRy02Wl8zbXJ6LXpzRU0zZmdrVDY3SUEteW03OHdtVG04S2dvdU91V0c2VkdSY3l5d21pMTZzUURXdGdXTms1V1l3?oc=5)
+
+---
+
+### [Brain cooling during stroke treatment shows mixed results in clinical trials - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxON1JWcUZCZFR2V0ZTcWRFbzdmSkFtaXFDM1ExX09sQndHcGkycG9lb1lUUGgzcFVOZk16TFJOUGUyWEVQU2tGcnU4aWJvOEFRTmo5RFZEV3dBZHRHZDhJOFRFQUNqeTM3TTZ5bG5pazA1VGFWM0lTcGtTakJNeWViZVJGRWIxNUpRVVJlQQ?oc=5)
+
+2026-12-31
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxON1JWcUZCZFR2V0ZTcWRFbzdmSkFtaXFDM1ExX09sQndHcGkycG9lb1lUUGgzcFVOZk16TFJOUGUyWEVQU2tGcnU4aWJvOEFRTmo5RFZEV3dBZHRHZDhJOFRFQUNqeTM3TTZ5bG5pazA1VGFWM0lTcGtTakJNeWViZVJGRWIxNUpRVVJlQQ?oc=5)
+
+---
+
+### [F1H2O: Mercury 2.5 Two-Stroke Extended to End of 2028 - Powerboat News](https://news.google.com/rss/articles/CBMidEFVX3lxTE40TDdqWWxjUWNHTy1BOWpwOW5wMy11anNaajFaQVZCTld6TkdqZTdNNmFBc2daMnRFOWtMMXdvZ0J3VHREY2MwbGw4ekNRX0hEcWcySExFZ2xqZnZSdUJGVXlTejcxMEhqZzhCUXdsVU12WFhV?oc=5)
+
+2026-12-31
+
+Source: [Powerboat News](https://news.google.com/rss/articles/CBMidEFVX3lxTE40TDdqWWxjUWNHTy1BOWpwOW5wMy11anNaajFaQVZCTld6TkdqZTdNNmFBc2daMnRFOWtMMXdvZ0J3VHREY2MwbGw4ekNRX0hEcWcySExFZ2xqZnZSdUJGVXlTejcxMEhqZzhCUXdsVU12WFhV?oc=5)
+
+---
+
+### [NeurologyLive® Year in Review 2026: Stroke & Cerebrovascular Disease](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkZfYTl3S016MEhJRUo0bXEya3lVb1RNV1BPMmlCNVI2TmFZaElLLW5VUnQ3WmNPa0d6YW9RWmlFNzVwQWRoOFRCUUxSU2ZiaDNxdzJBRlU0d29Cd1BuTXVFTVZBeWtqT0JmZEVoYmpKY2cxNGlrTDliRmMwUVhIZE5XMEN3SFQzRnRVY0EyZHhHVW5iSWdwRmpTVlI?oc=5)
+
+2026-12-31
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkZfYTl3S016MEhJRUo0bXEya3lVb1RNV1BPMmlCNVI2TmFZaElLLW5VUnQ3WmNPa0d6YW9RWmlFNzVwQWRoOFRCUUxSU2ZiaDNxdzJBRlU0d29Cd1BuTXVFTVZBeWtqT0JmZEVoYmpKY2cxNGlrTDliRmMwUVhIZE5XMEN3SFQzRnRVY0EyZHhHVW5iSWdwRmpTVlI?oc=5)
+
+---
+
+### [Susan Boyle announces dance music comeback after stroke: ‘Fans are in for a treat’ - Yahoo News New Zealand](https://news.google.com/rss/articles/CBMif0FVX3lxTFBnYl9RMDNVeHJrdVByYTJ4R3RQWVFOUnBFZXVHNElMWjlUc25HT1dfQUlQUTRxZ08yeUpvdUM5WDBOaG54R0syZlh5Q1k1cDVZY3dmdUJ1b0ZoajluTWI3N09WbzZOX0tTWEdlQ0VJYjFsN1UySktiR0NSRHFMU2c?oc=5)
+
+2026-12-31
+
+Source: [Yahoo News New Zealand](https://news.google.com/rss/articles/CBMif0FVX3lxTFBnYl9RMDNVeHJrdVByYTJ4R3RQWVFOUnBFZXVHNElMWjlUc25HT1dfQUlQUTRxZ08yeUpvdUM5WDBOaG54R0syZlh5Q1k1cDVZY3dmdUJ1b0ZoajluTWI3N09WbzZOX0tTWEdlQ0VJYjFsN1UySktiR0NSRHFMU2c?oc=5)
+
+---
+
+### [Stroke and Survival Outcomes in Patients With Lymphoma - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+2026-12-31
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSGwxcndrQmpkMExrZHpFR3JIQmNRclo3b2NvQzl5cFBFcHNrNWp4Mkd6eFdjUjFsa0UteHZ5LVZ4QmNVckVXejNjeDQtU0F0TWZHMG9DOGNDSFVRRU9Vcnppal9CV05obmc?oc=5)
+
+---
+
+### [Meet the man running 28.8km every day in December for stroke charities](https://news.google.com/rss/articles/CBMirAFBVV95cUxON2dsak01dVJ2Y2U1cFJuRzhpcEpsOUlmQjhmc0duYTFEdkpVMTU0VHhTcW9HRHhkTXBGMldHMTFrd0NfQm10TE5DWm1GRWpaVGQyN0pKdU5BMTROXzM2STNaZjZ2WGMyVDlDWk1kX0s5dXBqc1NfTGZzVlViX094VXFqZ2VyLUE0TnVqczNIWTd1RVl5bE90N2o4VFlxYWNJeTZaV3dvLWZRbGFI?oc=5)
+
+2026-12-31
+
+Source: [ITVX](https://news.google.com/rss/articles/CBMirAFBVV95cUxON2dsak01dVJ2Y2U1cFJuRzhpcEpsOUlmQjhmc0duYTFEdkpVMTU0VHhTcW9HRHhkTXBGMldHMTFrd0NfQm10TE5DWm1GRWpaVGQyN0pKdU5BMTROXzM2STNaZjZ2WGMyVDlDWk1kX0s5dXBqc1NfTGZzVlViX094VXFqZ2VyLUE0TnVqczNIWTd1RVl5bE90N2o4VFlxYWNJeTZaV3dvLWZRbGFI?oc=5)
+
+---
+
+### [Three generations of women in Inner Mongolia celebrate grandmother’s recovery from a stroke - South China Morning Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTS1TTDNRU21oYU12UTFEZXVheVN1ZzR0WnNpTXh3ODB6WjJvSi1SU3ZRVFktOURmcGVuWktlMUdid2s4SzNuQTRHTmUzZ3ZJOVAwR1MtSndHNmdqeDJycklpcjhiWWVhSzZDcnFBQnA4X09xRjBJZHNPMEc4TnR1SzJBNTAxWmJ0d0piUVRuOFhqMHdqeUswT2l0Q1NIZkl4TV9yS0stM1NWZWNacnVsRGlsS2dKblRGY2c?oc=5)
+
+2026-12-31
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTS1TTDNRU21oYU12UTFEZXVheVN1ZzR0WnNpTXh3ODB6WjJvSi1SU3ZRVFktOURmcGVuWktlMUdid2s4SzNuQTRHTmUzZ3ZJOVAwR1MtSndHNmdqeDJycklpcjhiWWVhSzZDcnFBQnA4X09xRjBJZHNPMEc4TnR1SzJBNTAxWmJ0d0piUVRuOFhqMHdqeUswT2l0Q1NIZkl4TV9yS0stM1NWZWNacnVsRGlsS2dKblRGY2c?oc=5)
+
+---
+
 ### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 2026-12-29
@@ -355,86 +435,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDF
 2026-12-18
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMUpmN0RmWEdBdXgyWEU4Z3BpU19RUmp1OTZEeDV0aUFLOEtEdV9NUFJpMEl5T1hPd3NYYlRUQWRjM0NIcjcyZ0hZMkNOajFZdVB2QnlVR2VHNnRoSjNnZWJZU3p6T3VZZl9vbHMxR3YyU3pZZXRWdmlLdGh2MWx4Y2VWTUNDeFpEazZ1SFpwelQ3UmJTNVkzUUZRSmRacU5sRDFQZkduNDZYcVBUWVJuQzBtVUlRaG80bzhj?oc=5)
-
----
-
-### [New Stroke Guideline Urges Hospitals to Launch Code ICH Protocols and Scan Brain Bleed Patients Within 25 Minutes - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
-2026-12-18
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
----
-
-### [New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
-
-2026-12-18
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5)
-
----
-
-### [Stroke Preceded Fatal Hemorrhage in a Thrombosed Basilar Aneurysm](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
-
-2026-12-17
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
-
----
-
-### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
-2026-12-16
-
-Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
----
-
-### [Severe Headache at 20 Leads to Stroke From Rare Cerebral Venous Sinus Thrombosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
-
-2026-12-16
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVZtbm8tN3JCSzE4dGV3bWFTWmZicDRqUmcydGNiZmU3TW9oQzFXdGU5alpZcjRrNjRmWnVjVU5vZ3E5OE05ZU41dS1FTUJSX2Vfa1ZlNFZMXzhqZnZOaXdHeUZBNVgwNkNWa3hBRW5QSlNKR2FWVGJyRUZfUmN4bXZXaldVU0lmTHc?oc=5)
-
----
-
-### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
-
-2026-12-15
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2ZKbU9SZ3dGRFVDcWZrWXRwVGw1NjFKMENwQXI4X2IzN0p2ajNsTTBKNUd0cFZNVHZ5a04tVWhnUFJ6MU1BaHRfa0F4NDlxUFFRVEwwd0NvS183U0JSNkttbUZhMGJLaU5mam16VkIxOWtKRnZERDU2Z2FpNi1ISG9vdnotUlNPQmpQN2RldTdZZDhtS2tYcEZrbzFQZFlkdkw3X0RsLVVxdw?oc=5)
-
----
-
-### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
-
-2026-12-15
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
-
----
-
-### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
-2026-12-15
-
-Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
----
-
-### [Stroke Review Maps Neural Stem Cell Repair Bottlenecks](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjA5SXRTR0ZnVU9temE4WURIeDF2UWYwNWRjV2hRUnB3RW10UXp2am1IdXNwbWVVWEJsS0tYazJhS3VFNWZVeG5STXM2R1RPUVNSREJfUEZ0NE85T0tjRTRBMzg5Q2ZqUW9XQ3U3czBrMlJZY0RzYXlQajdIUXgwZGRIaG5mdw?oc=5)
-
-2026-12-12
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjA5SXRTR0ZnVU9temE4WURIeDF2UWYwNWRjV2hRUnB3RW10UXp2am1IdXNwbWVVWEJsS0tYazJhS3VFNWZVeG5STXM2R1RPUVNSREJfUEZ0NE85T0tjRTRBMzg5Q2ZqUW9XQ3U3czBrMlJZY0RzYXlQajdIUXgwZGRIaG5mdw?oc=5)
-
----
-
-### [30-year alert of heart attack or stroke, scientists find - Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5)
-
-2026-12-12
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHg3OGU5Y3pneUhsd2lNWTl3V211WTdwTG1sSDE2RkJfMUNrcDVlS1VrdXJEVk1vSk1iUmw0WlFjZEhiSU01SXlEbHRJaHhOakVoQVB1T3daQjRMVGg3am9JVlZ2VDExeTdGRjAyV253bHlpMnJZSzJiX3JybkdBX3VFZzlfQlRrLTR5QWdRVGQ?oc=5)
 
 ---
 

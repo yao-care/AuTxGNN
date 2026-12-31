@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Apomorphine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Newron (NWRN.SW) Gains EUR 5.5 Mln Funding To Advance Evenamide In Phase 3 Schizophrenia Study](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW54cVl3dTc1SG5rWkxlWjd0TWRPSUJqOFAxS2JydjhnS29UN0NrN1JlWkloeHc3bUJlTnp6QTJienBpN1JYSzBOaTN1OUpsV2dSbHNJRXpqTnNIWTBhdWx2NElBWC1xc2x3SVNlUEs5RnZna1FYUEZ6MW03MWJOQm85WW9Edm5LTjNmcGNlVS1xMDhtd0M2QVVYcElwWWdTU3I1RmdwRWNiZi1wa043ZjFUNUFjLTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW54cVl3dTc1SG5rWkxlWjd0TWRPSUJqOFAxS2JydjhnS29UN0NrN1JlWkloeHc3bUJlTnp6QTJienBpN1JYSzBOaTN1OUpsV2dSbHNJRXpqTnNIWTBhdWx2NElBWC1xc2x3SVNlUEs5RnZna1FYUEZ6MW03MWJOQm85WW9Edm5LTjNmcGNlVS1xMDhtd0M2QVVYcElwWWdTU3I1RmdwRWNiZi1wa043ZjFUNUFjLTA?oc=5)
+
+---
+
+### [Newron Secures EUR 5.5 Million in Third Funding Tranche for Schizophrenia Drug - citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3QwNGlOQmRXWFhTdV9laHBJZ05ORXBwaHBlRC1pWlozdDJDUkFGbXNRWWY5QW9KN0hYMDdIM29Kd25ZTUdKNUIyeHRtWUNzd1RlQVZ4ZnRKZFlhTzZacVk0bVR3WnpVU0hVQm9ueVM0RDFDblp5a2VZZk5PN0NFbmZCLXhLZVhLZTZXR0U1Xy1GZVozbXNiekw2V3h4eU9CeTBXZFNOUGdyTjJrcEpmQkU0VQ?oc=5)
+
+---
 
 ### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Mad In America](https://news.google.com/rss/articles/CBMinAFBVV95cUxObU
 <span class="news-basis">Link: “parkinson's disease” → original (approved) indication</span>
 
 Source: [联合日报](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
-
----
-
-### [Insomnia and Appetite Loss Dominate Admission Records in Retrospective Schizophrenia Study](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
-
----
-
-### [Opposite Genetic Profiles of Autism vs. Schizophrenia - Psychology Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc1JLSFRySUpuQ0lCYzMzcVlRTkJrNEZTMnVLS3F6cUF5VVFBX2NWY2FmSWxRRlBFdlFQNFBlakoxbGJmQ3BzWmxubmtCRi10aGJ0Vnd5cGV1cENTaEdSTHhSWi1NSk0zVGY3U0ptdmQxOGNMYjlRb3BYMXQxOFFWVFdhTWR2NGs5LUMtSzZWRUF3T1NLbVp4aWtRbk5WZzI1UTZzd3VPOXdBelh0YW5FdW0zQy1HSWpETm5Z?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc1JLSFRySUpuQ0lCYzMzcVlRTkJrNEZTMnVLS3F6cUF5VVFBX2NWY2FmSWxRRlBFdlFQNFBlakoxbGJmQ3BzWmxubmtCRi10aGJ0Vnd5cGV1cENTaEdSTHhSWi1NSk0zVGY3U0ptdmQxOGNMYjlRb3BYMXQxOFFWVFdhTWR2NGs5LUMtSzZWRUF3T1NLbVp4aWtRbk5WZzI1UTZzd3VPOXdBelh0YW5FdW0zQy1HSWpETm5Z?oc=5)
 
 ---
 

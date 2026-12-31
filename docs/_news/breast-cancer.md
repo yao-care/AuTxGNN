@@ -32,6 +32,14 @@ This page brings together the latest health news about “breast cancer” and l
 
 ## Related News (50)
 
+### [Twenty years after radiation therapy for breast cancer, the woman developed chest ulcers and necrosis of three ribs.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTdmZE5RbHhPWl9Ld3RDY0ZmNVQ0VkxFTjFQYTdhQjRoaGdHZ2J0OHE2c1NyS1EwUHFpLUc0LWZ4SXBvRTMtV19wWHBEaTdDMmtFZ2haN0Y2cVA1cGpqRDhWQ0hlcFdCdXFCaEhuMThuU05jZ29QXzRXRGpMZHFxd242YWpqVlZMbTFSUThPanVzVU90bFA0N3h6UkZXM01YQXlDendwRWVBeWs?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTdmZE5RbHhPWl9Ld3RDY0ZmNVQ0VkxFTjFQYTdhQjRoaGdHZ2J0OHE2c1NyS1EwUHFpLUc0LWZ4SXBvRTMtV19wWHBEaTdDMmtFZ2haN0Y2cVA1cGpqRDhWQ0hlcFdCdXFCaEhuMThuU05jZ29QXzRXRGpMZHFxd242YWpqVlZMbTFSUThPanVzVU90bFA0N3h6UkZXM01YQXlDendwRWVBeWs?oc=5)
+
+---
+
 ### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
 
 2026-12-31
@@ -421,14 +429,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEQyX0
 2026-12-19
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
-
----
-
-### [Weight Loss Over 10% on GLP-1 Agonists Marks a Lower Breast Cancer Risk](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHhUdWlUOFVfSnJfdmJtaVBXZEJ1TVFlR0xLaXc1VTN4TUxZak1sT0NFUG1ybmlqc2RURTBUWjdvLS1pTmx4cFh1NFpQX25sVFZ1cUpDZEQ2RzAzNnVqWi1YMFdIZk15Y3pqakM5UmpQeVhiV3VweTVOYUJEQmFwWmwyNG5yWHZ0MTBldVlDUmQ3ek1Pd0dUdEpMcE1oM3A1aWhCaXVvaWU?oc=5)
-
-2026-12-19
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHhUdWlUOFVfSnJfdmJtaVBXZEJ1TVFlR0xLaXc1VTN4TUxZak1sT0NFUG1ybmlqc2RURTBUWjdvLS1pTmx4cFh1NFpQX25sVFZ1cUpDZEQ2RzAzNnVqWi1YMFdIZk15Y3pqakM5UmpQeVhiV3VweTVOYUJEQmFwWmwyNG5yWHZ0MTBldVlDUmQ3ek1Pd0dUdEpMcE1oM3A1aWhCaXVvaWU?oc=5)
 
 ---
 
