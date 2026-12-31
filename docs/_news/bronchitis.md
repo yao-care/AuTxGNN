@@ -3,9 +3,9 @@ layout: default
 title: "bronchitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bronchitis. 1 articles, 15 related drugs."
+description: "Health news about bronchitis. 3 articles, 15 related drugs."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # bronchitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about bronchitis?">
-<strong>bronchitis</strong> currently has <strong>1 news articles</strong> and 15 related drugs.
+<strong>bronchitis</strong> currently has <strong>3 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,23 @@ This page brings together the latest health news about “bronchitis” and list
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
 
 ### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nicorandil News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Personalised Prevention of Coronary Artery Disease: From Risk Prediction to Direct Coronary Imaging-Can... - Medical Dialogues](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeFN0alJRRFNoRl9pWDhjcW5JQjVXVmVyLTRmSlBmZXZ4eHQ1SHpIVXhfcE9ZTHZaVVBPR19WdThfQTBqb09SS2dQR2dhbzc5MWJYaXk1UXRrOVRNMFZucDR2X2hjRVM0RkJILXROaVQxNGFtbkdweFl1ODJQX0ZhV2g5a3h2SWdnWjZfNFZvY3Y4OVA2UGFCOTlUMXJUemdoU0h4RldZYlN6NDFjWlJDQmcweW41U0Zwc2RuTndLdU9FSllZVVJYWV9vUWRpWUhiMU9TeWFVN0ZOLTVpTEtsTXBsRHA4dW9GSkZnQXV0bjhDOVZzVDRvU3RHNWpvNUR6cmNhaGhsSkh1NU1PMFFEVmVyeUtLdG9Nc21UdVBNNHFpVXNlekltVlZvWXlrd9IBswJBVV95cUxPWWc1el82MlBzcV9yMDJXUnEyd0ppaHVrTDZDUnp0SnFlTkFSLUdlR3dSMWtYOHJYTGltOEQweE5PYjdJM3pMcXA0ZlY2dXBrNzNieHBaTVlzdkQ1bVRmVERnWWFlY1kydjJFcEJiRE1XNVlraWt2RU81WXE1S2ZDRUlsaGdybWhpODBkdUdZN2wzNzltUllzVnVDUWwtcWpLaUpweXZ5M0FCVmhjbGg1RC10ZWY3R1FBLUl4bGlQZTNGNlNZczVtM1ZEWGI1NkJteVJOSDJVT0ZkbW5nVTcxVmhRUFNmUWNwNVVyNV90WjNXLTRGNHR1aU4zNVRZRG13SVN3WkNEU1RNOENDZVdIMjU0Q0JUS0RJcDNSWnE1TlFuaWxRYWZfWmJ6U21WR3pmb1lR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeFN0alJRRFNoRl9pWDhjcW5JQjVXVmVyLTRmSlBmZXZ4eHQ1SHpIVXhfcE9ZTHZaVVBPR19WdThfQTBqb09SS2dQR2dhbzc5MWJYaXk1UXRrOVRNMFZucDR2X2hjRVM0RkJILXROaVQxNGFtbkdweFl1ODJQX0ZhV2g5a3h2SWdnWjZfNFZvY3Y4OVA2UGFCOTlUMXJUemdoU0h4RldZYlN6NDFjWlJDQmcweW41U0Zwc2RuTndLdU9FSllZVVJYWV9vUWRpWUhiMU9TeWFVN0ZOLTVpTEtsTXBsRHA4dW9GSkZnQXV0bjhDOVZzVDRvU3RHNWpvNUR6cmNhaGhsSkh1NU1PMFFEVmVyeUtLdG9Nc21UdVBNNHFpVXNlekltVlZvWXlrd9IBswJBVV95cUxPWWc1el82MlBzcV9yMDJXUnEyd0ppaHVrTDZDUnp0SnFlTkFSLUdlR3dSMWtYOHJYTGltOEQweE5PYjdJM3pMcXA0ZlY2dXBrNzNieHBaTVlzdkQ1bVRmVERnWWFlY1kydjJFcEJiRE1XNVlraWt2RU81WXE1S2ZDRUlsaGdybWhpODBkdUdZN2wzNzltUllzVnVDUWwtcWpLaUpweXZ5M0FCVmhjbGg1RC10ZWY3R1FBLUl4bGlQZTNGNlNZczVtM1ZEWGI1NkJteVJOSDJVT0ZkbW5nVTcxVmhRUFNmUWNwNVVyNV90WjNXLTRGNHR1aU4zNVRZRG13SVN3WkNEU1RNOENDZVdIMjU0Q0JUS0RJcDNSWnE1TlFuaWxRYWZfWmJ6U21WR3pmb1lR?oc=5)
+
+---
 
 ### [Shirley Raines Cause of Death: Heart Disease at 58, Coroner Confirmed](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHRXZ3VLRWhZejh3ajFjSWs5NUVnekNIOG9YYVFCTmE5dGozRFJLNE5LSko0TjNKcFVuVmFWZEt5NFRnNnY1amdJSHF3Tmg1aWdoejQzMHRNNWxmbEhZT29kaG1UTkZrUzVVREQzY0xaaW42NlRrVDBvNEw0T2hoQTA1SWxLSzdlejgzMEd1OEEtc0pxVWlFNQ?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cU
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5)
-
----
-
-### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
 
 ---
 

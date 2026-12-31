@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vildagliptin. 9 predicted indications."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Vildagliptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Diabetes Isn't Just About Blood Sugar: Stronger Grip Linked to Up to 32% Lower Cardiovascular Risk - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9iOXBIZ0lqMW9EdnBHNjBIYUcxaWNGZUFLYVVnTDlwQ08wNGZUNnRqOHpUOGxiOGtxMXFpSXhZN0ZXZWhHUUpOeFlPVWhPWjlBN2JhRUVtSUhfbGFTTGpuMFRrXy00ZkJwVDN6LW9pZmpBN3g0VUlRYXZUOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9iOXBIZ0lqMW9EdnBHNjBIYUcxaWNGZUFLYVVnTDlwQ08wNGZUNnRqOHpUOGxiOGtxMXFpSXhZN0ZXZWhHUUpOeFlPVWhPWjlBN2JhRUVtSUhfbGFTTGpuMFRrXy00ZkJwVDN6LW9pZmpBN3g0VUlRYXZUOA?oc=5)
+
+---
 
 ### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
 

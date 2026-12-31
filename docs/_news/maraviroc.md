@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Maraviroc News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <li class="indication-matched">pediatric systemic lupus erythematosus<span class="indication-tag">📰 pediatric systemic lupus erythematosus</span></li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
 <li>primary cutaneous B-cell lymphoma</li>
-<li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
+<li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
 <li>complement component 4a deficiency</li>
 <li>cytomegalovirus infection</li>
 <li>HER2 positive breast carcinoma</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 </div>
 
 ## Related News (15)
+
+### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
+
+---
 
 ### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
 
@@ -181,16 +191,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rOEZXTDZ3Uz
 <span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
 
 Source: [National Audubon Society](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU5JaG1IVmNxbUh6cXp5bVJfMjhTUGNIVlBaUFZCQjN6eF9ibnlvY2M1TTFlVlc1U0M3SmowR0RGRXBVVndQNzZWUUhYUUtUV2p2RXFVd1ROMWMxNXhITllmdG9NZEhfLVBKc0hGOGxDMjZXSG1ndlFfQlFBU2pFNEM2aVpVU0RqWXZDR1ZrOENpLVBt?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Amphotericin B</span> <span class="news-indication-tag">candidiasis</span> <span class="news-indication-tag">invasive candidiasis</span>
-
-<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

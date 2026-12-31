@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
@@ -301,16 +301,6 @@ Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBV
 <span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
-
----
-
-### [Clinicians Document Rare Dual Echinococcosis Involving Liver and Lung Infections](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">echinococcosis</span>
-
-<span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
 
 ---
 

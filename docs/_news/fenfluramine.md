@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenfluramine. 4 predicted indications."
 permalink: /news/fenfluramine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Fenfluramine News
@@ -95,6 +95,16 @@ Source: [Longevity.Technology](https://news.google.com/rss/articles/CBMihwFBVV95
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQnpqRG41amZ5WHVCY3pWZF95TnlwNm5wRjQ0Y3E4cDJmdUJUaUJqRmZJTS0yN0M2eDh2SEtJSkZGYjhGeFhGdnBiWWFpTG1CT2NGelFOSHhoT3liVHJvMEVnT09DUTJYd2VB?oc=5)
+
+---
+
+### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
-
----
-
-### [ACS launches first national registry to collect standardized clinical data on obesity treatment](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
-
-2026-12-05 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5)
 
 ---
 

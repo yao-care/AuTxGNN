@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "COPD (chronic obstructive pulmonary disease) News"
+title: "chronic bronchitis (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 34 articles, 1 related drugs."
+description: "Health news about chronic bronchitis (chronic obstructive pulmonary disease). 35 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
-# COPD (chronic obstructive pulmonary disease) News
+# chronic bronchitis (chronic obstructive pulmonary disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about chronic bronchitis (chronic obstructive pulmonary disease)?">
+<strong>chronic bronchitis (chronic obstructive pulmonary disease)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “COPD” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “chronic bronchitis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+2026-12-28
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
+
+---
 
 ### [“Thought It Was Just Age...” If You Get Short of Breath Climbing Stairs, Suspect COPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzhQVHdNTXdURzJYanhZWjJJTXNPRkZSVVR3MmNhcXJYUWJzUXk5NjZTOVdJMmNYcWlsRXpOcXU1MVFyblBhZkZMdTVsSFZwUTRhUktTSlVUanRKbzhtVzRTcnQzVEx3MTdreXBDVF9IODdZcDE3QmYzS0hLSVpZVA?oc=5)
 

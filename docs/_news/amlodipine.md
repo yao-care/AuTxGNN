@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
 
 ### [Straining on the Toilet Raises Brain Bleed Risk 37.6 Times for an Hour - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDh3LWQyLWtmYzIwQjYteDFqUmRfVWdranBwZWlSTWpCclVkRVEzZ0lUYkxJYi02UXItU1ZaTU9jU0VnLS1IZXZ2SkwwazJwU0V1am41REZIQzE1Y0hQWXBhZGN5bFJYa1hOa2xMNFpFQkM2WjZXa1hrdEp1bUtYM292cW9OY0U3Y2pBQ0dCdFVnVU5ZczNFNmpEUFM3Wm1n?oc=5)
 
@@ -416,26 +426,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3
 <span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmlpcGxvWTFPVEJlaklCWEY1RVhuN0N3eURJdF9xV3dyVXJWM0JXZ1o0R0c2QzNKVzJaVVZjWFdwYjAyXzRsMEVQMGUtUzU4MDBZMWVUMGNjVURRcmpCOTlOTkhwZFhIVk9uOV9IbnFyMEMyUmhpRnlSZXBieWdZa2dYcTA0OFRVZVQ2VzUzSjdyWFU1Z2R2RXFWTWV1d2Z2SlHSAacBQVVfeXFMUDhweGFaZldNY2lfTmtETHlnNnZocHR5Wk9BTlR2aHdQMk9HQWxnYnZ6R2NiSm01SEtsb3FVZkpkQWFteVN2dk5BeDFIOS0yYkJBc19SNXd1dTNXdko0Y3djZFhocjZvWm1BNlVzemE2a0RaSm5mV2hVNEVBTjZPQXBBTHdkcXNQNkxJNUxjRXk2clZORVJiVGx2N25IVmRZVEI1Yk1iVnc?oc=5)
-
----
-
-### [Amlodipine: Uses, benefits, side effects - Harvard Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Amlodipine</span>
-
-<span class="news-basis">Link: “amlodipine” → the news mentions this drug</span>
-
-Source: [Harvard Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5)
-
----
-
-### [A Massage Gun Aimed at a Sore Neck for 2 Hours Preceded a 25-Year-Old's Brainstem Stroke - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
-
-<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDk4OTFiZ1hWT1gxN2hzbFg4bzE3T21fQTVtQUlWSUJ2OHUxcnVKYTJkemMybnZoaEJmNHc2MzFvX1ZBT29BZ25Jem5saWg0U2FwdzEyVU5RcWVlSm9OYnl6RUpGZjJjNWx0ajJQQXd6emNsQm8tZkNlTVV5ZE1ZZF9B?oc=5)
 
 ---
 

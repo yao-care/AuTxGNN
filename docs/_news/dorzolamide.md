@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Dorzolamide News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Pediatric Heart Failure Review Maps Evidence Gaps and Research Priorities](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxvbGV4OU5GZDZ0aE9yRGtEVzVfUVppYTh3RlZZcU1zUlk3Y2NUNjh6dnBBd19SMG85TlBKa3Z6SnprLWZTYmxqa04xb05tbHlLNkdLc1dNR2lCMmcySHVTbk5HMW9mSzVET0Yxb0hISmRSVmwxa2J4b0tyNl9ETktiVk41NmhnNnhyczljVDFwTy0ydGxtR2M1UWxzNTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxvbGV4OU5GZDZ0aE9yRGtEVzVfUVppYTh3RlZZcU1zUlk3Y2NUNjh6dnBBd19SMG85TlBKa3Z6SnprLWZTYmxqa04xb05tbHlLNkdLc1dNR2lCMmcySHVTbk5HMW9mSzVET0Yxb0hISmRSVmwxa2J4b0tyNl9ETktiVk41NmhnNnhyczljVDFwTy0ydGxtR2M1UWxzNTg?oc=5)
+
+---
+
+### [The bigger the belly, the more dangerous it is for the heart: Be aware of the risk of heart failure.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWMtb1lLdXI0Ny1ncnp5WE1aVlFydjRGUmZoUEl2RldQWnZNX1NsRzdyQlNCQWFJUjRHSi1lUHpZT0UtMkFnLUJuQlM2UmFIMm5weWpWMjNlTHc5MlZFTkU5V3ZqOThlSDdNbnZUaWREMTUtS1JraDU1QlNGaFBPODR5bEk1cUtlZXByY1ZRZHAxZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWMtb1lLdXI0Ny1ncnp5WE1aVlFydjRGUmZoUEl2RldQWnZNX1NsRzdyQlNCQWFJUjRHSi1lUHpZT0UtMkFnLUJuQlM2UmFIMm5weWpWMjNlTHc5MlZFTkU5V3ZqOThlSDdNbnZUaWREMTUtS1JraDU1QlNGaFBPODR5bEk1cUtlZXByY1ZRZHAxZw?oc=5)
+
+---
 
 ### [Ultra-processed foods could raise risk of deadly heart failure surging in young Americans - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1NEMlpTQUpqOUtENVdCOF9pdGotWG90elFVRFlxUzJJZFp1NkZENlkxenlTOExpMFNmVzJmMEpHWHB1bFhZajA5RUthYXJwYjZUR05uTFltNkM4WFFaZVU2bTNRVlRKSTQ4UWJLT3l5d2x4eDA5M3RlLVJnVHZFYjVUa1RUa3Fkb1Q0WFRZNkswaEZHQjhvSi1fenRDNEdqRDNELUZQQUwwYVVNc29aWDlMZjFEcFBPUl85VEVGRW1iTVZtYmdtTXlMVVl5NVlWVnVhc01VOXlBVUxmNFA4dg?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPU
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2U3LVZobUJacU9JWmRiQnRHbVRsa2NRUEZGYUZQTzVGaHhWcE53WXExV1YzR1A4SDRYVzZOaFJZdzMyd1hpX3dpSnR2QVhKWi1IY0FiYTBiY18yT3VtVWNyTlMtLWNjOHgzTTl4MkdscDhHR3BPa3JSU1lDdzJJMVItNmQyUDhqbkpNRDZpTDhXSW4yVjRNWHlFaVhWRWJ4Z0dQVE5scHd5U28tS3c?oc=5)
-
----
-
-### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
-
----
-
-### [Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
 
 ---
 

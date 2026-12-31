@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 1 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # breast cancer News
@@ -31,6 +31,62 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [When breast cancer appears to progress: recognizing pseudoprogression during treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+2026-12-31
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00QzlEYzkyTHByeUF3Rmlkb1lJS2RIcDJHdW8wazBLWnBsWEM0ZGlRR0NRbVZiVHJnTVlScHlBYXIzbXdCdkMwYmZVVXN1QkdTSTdwQ2lORXcxcjJv?oc=5)
+
+---
+
+### [Bristol mother of three faces financial hardship after stage 4 breast cancer diagnosis](https://news.google.com/rss/articles/CBMitAFBVV95cUxPenpUMGdDTTRHVUhnVEMxa2tJQjhhWU53M0JxTVFBQzMwbWZzSlQwQnE5UHVtRGloM3FvUUdjZWRKQ202YUR4N25tUGlBOUxDOFJRajNVX1lzM1RiYXFneGs3ZVJ6V1ljZ2ExamZOUUdoSmpYcEVrUDk5VU94Z0JfLVFUVzVPQTljMVh3WWxkR0UxX2gtLXh1bDJwdkhDUHIzTWRsSnc5cUo5aVJONTcyZ3pRdG8?oc=5)
+
+2026-12-30
+
+Source: [WCYB](https://news.google.com/rss/articles/CBMitAFBVV95cUxPenpUMGdDTTRHVUhnVEMxa2tJQjhhWU53M0JxTVFBQzMwbWZzSlQwQnE5UHVtRGloM3FvUUdjZWRKQ202YUR4N25tUGlBOUxDOFJRajNVX1lzM1RiYXFneGs3ZVJ6V1ljZ2ExamZOUUdoSmpYcEVrUDk5VU94Z0JfLVFUVzVPQTljMVh3WWxkR0UxX2gtLXh1bDJwdkhDUHIzTWRsSnc5cUo5aVJONTcyZ3pRdG8?oc=5)
+
+---
+
+### [Former News Channel 9 reporter Leslie Dominique shares stage 2 breast cancer diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTmhjVlRnSlVhQ1E2LV9CT0w0a1VGeDJ3YU1pSHZVelVJN05oUU03RE9sdTktbEticGVtR3lLWmpQM2hmSzVRVWpSSXZUX0dmM1BpbUNNOC1UQjdIWFByLVBDZmZmQ1RWLVZpWVROSkQ2M0Q2WXp3aVhXOUpYclZfWGVOWnRjc3FNWHdTT3hTNHpTWlJBV1pHYWU0c0s3dExVMHZ5SGYzTldCcVBndUJidGU3YTFfQ09LSHd0c2ZNdUJrVWVRVmVSN3ZGTE9WVGg3T25nWFpldENWTUpwRGZB?oc=5)
+
+2026-12-30
+
+Source: [WTVC](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTmhjVlRnSlVhQ1E2LV9CT0w0a1VGeDJ3YU1pSHZVelVJN05oUU03RE9sdTktbEticGVtR3lLWmpQM2hmSzVRVWpSSXZUX0dmM1BpbUNNOC1UQjdIWFByLVBDZmZmQ1RWLVZpWVROSkQ2M0Q2WXp3aVhXOUpYclZfWGVOWnRjc3FNWHdTT3hTNHpTWlJBV1pHYWU0c0s3dExVMHZ5SGYzTldCcVBndUJidGU3YTFfQ09LSHd0c2ZNdUJrVWVRVmVSN3ZGTE9WVGg3T25nWFpldENWTUpwRGZB?oc=5)
+
+---
+
+### [Highlights in HR+/HER2- Breast Cancer From SABCS 2026](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm9La3pqR2JRM3Qzdkg4SUVUZnVzNlJLeTFPUDBGVmxRLTRJS21nTUJva3p4NVZ5TERHcXhZU2hIcmhNNUx3VWJadEp2bmctVHEwQUpOc2JXWmZBbUhKQWF6VElaTjNya0FvUmdPSkNUOTZnM1RBd3BqS2NiMGxRTXh2d3ZfdFUzUzdYdF9Wek1PbFFGc21mdzhhM2FkcHlHLTZvS1AxVlNWU21f?oc=5)
+
+2026-12-30
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm9La3pqR2JRM3Qzdkg4SUVUZnVzNlJLeTFPUDBGVmxRLTRJS21nTUJva3p4NVZ5TERHcXhZU2hIcmhNNUx3VWJadEp2bmctVHEwQUpOc2JXWmZBbUhKQWF6VElaTjNya0FvUmdPSkNUOTZnM1RBd3BqS2NiMGxRTXh2d3ZfdFUzUzdYdF9Wek1PbFFGc21mdzhhM2FkcHlHLTZvS1AxVlNWU21f?oc=5)
+
+---
+
+### [How immune defences are organised within the tumour could be a new key to understanding breast cancer - Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0d6dkpnbDJQVmlRRlIzaTQ2Um1hUGFMUkZfR29jVURtQ0J0b0ViM0paSlV1eUgxclFOb3RTbTdXbHlSTFJXMlEyY0gtaWtqMTJhNk84djI4aEh5a1h1TFR3RmFHUmZrOVo1WnBWM2RySHlRNjY3X1lCcVRjdTZrdEM4S3NqUFI1YV9BYno2eWpFc1RqcndQQkdwUWs0bXI0bWhMRVNkeWNXSlhOT0JOZ3NzZnFnN3lWRFUza3NOcTM5b042TENINjhMWVBJMjg5ZlYxVS1NdXpaUWFRZlE0Tld6V1BoVjV5UlRJ?oc=5)
+
+2026-12-30
+
+Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0d6dkpnbDJQVmlRRlIzaTQ2Um1hUGFMUkZfR29jVURtQ0J0b0ViM0paSlV1eUgxclFOb3RTbTdXbHlSTFJXMlEyY0gtaWtqMTJhNk84djI4aEh5a1h1TFR3RmFHUmZrOVo1WnBWM2RySHlRNjY3X1lCcVRjdTZrdEM4S3NqUFI1YV9BYno2eWpFc1RqcndQQkdwUWs0bXI0bWhMRVNkeWNXSlhOT0JOZ3NzZnFnN3lWRFUza3NOcTM5b042TENINjhMWVBJMjg5ZlYxVS1NdXpaUWFRZlE0Tld6V1BoVjV5UlRJ?oc=5)
+
+---
+
+### [Tracy Shaw is 'still fighting' in breast cancer battle update - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNU1Ndzc5RlRnb2ZxQ0dYek1YR3dkWHlkU05ud1NOUE1IeWRBaF9ZLVdKbHdibVUzeFZaOUVQUnIyOXFzVWF4aGVyNHAxZDZaMzlZQWV6dk05SVVTZDI2TjRnd3NWTWl3cjlfRWRsSmJCVFdjUDhWRWNiNlNOOWMtcncwc2MzeDlCemRCb3JDNTJqbFN5cFgtWTYxQnB2emRGQnFjSmd0QkpOdUlyZk1UQ1ZwSUxwcFNi?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNU1Ndzc5RlRnb2ZxQ0dYek1YR3dkWHlkU05ud1NOUE1IeWRBaF9ZLVdKbHdibVUzeFZaOUVQUnIyOXFzVWF4aGVyNHAxZDZaMzlZQWV6dk05SVVTZDI2TjRnd3NWTWl3cjlfRWRsSmJCVFdjUDhWRWNiNlNOOWMtcncwc2MzeDlCemRCb3JDNTJqbFN5cFgtWTYxQnB2emRGQnFjSmd0QkpOdUlyZk1UQ1ZwSUxwcFNi?oc=5)
+
+---
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
 
 ### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 
@@ -373,62 +429,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5
 2026-12-19
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHhUdWlUOFVfSnJfdmJtaVBXZEJ1TVFlR0xLaXc1VTN4TUxZak1sT0NFUG1ybmlqc2RURTBUWjdvLS1pTmx4cFh1NFpQX25sVFZ1cUpDZEQ2RzAzNnVqWi1YMFdIZk15Y3pqakM5UmpQeVhiV3VweTVOYUJEQmFwWmwyNG5yWHZ0MTBldVlDUmQ3ek1Pd0dUdEpMcE1oM3A1aWhCaXVvaWU?oc=5)
-
----
-
-### [Breast cancer prevention and early detection: What every woman should know - 6abc Philadelphia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHdKYWllTTltM25XZW9ENXYzbzd4Q0pLMUJMNEg4VE1ld1U0eTgzMnFOeXowMFdldFpob3JxZXpHWXZZQTQ5Y0o4dkNiN2JBaU8xdXREbjhVNmhpdVJXNEpiTFVCSUlJV2JaaVVlaVVmRnlxVXJIeUhiSEUyS1lpNXUzcXdYdWRsb0VkS2tENEUzeUtXUWNhLUpPVWh4QWwwZXRJ?oc=5)
-
-2026-12-19
-
-Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHdKYWllTTltM25XZW9ENXYzbzd4Q0pLMUJMNEg4VE1ld1U0eTgzMnFOeXowMFdldFpob3JxZXpHWXZZQTQ5Y0o4dkNiN2JBaU8xdXREbjhVNmhpdVJXNEpiTFVCSUlJV2JaaVVlaVVmRnlxVXJIeUhiSEUyS1lpNXUzcXdYdWRsb0VkS2tENEUzeUtXUWNhLUpPVWh4QWwwZXRJ?oc=5)
-
----
-
-### [Developing the Breast Cancer Control Plan for Da Nang City – C/Can](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MzZVZHI3YlUtdnktcko0V1MzWFRRSlFwZ1lSaDlZYzhwOXlaZEVJX0d3dGpIUmlFQ01waEtkUndKaGF3T1lQcjgzcG80R3ZjRkRqR3FNZ0xjeXpWNlFLR0JuU0ZhQQ?oc=5)
-
-2026-12-19
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MzZVZHI3YlUtdnktcko0V1MzWFRRSlFwZ1lSaDlZYzhwOXlaZEVJX0d3dGpIUmlFQ01waEtkUndKaGF3T1lQcjgzcG80R3ZjRkRqR3FNZ0xjeXpWNlFLR0JuU0ZhQQ?oc=5)
-
----
-
-### [Enhertu approved in EU for HER2 positive early breast cancer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtvWVhrN2xtcVh5b2FMTkhKNzhwcXVqSjZjRTNFcFZNYTdQSEp0MDFSRWdkNmRjME92dGYtWUcyOVRzNGdfMUxUVDRPdzJwWHo5c1ZDUE8zZXhaSzN4NGFQb19fcEF1SFk1U1hGS2M0ZWtVQXFVZGw5akZKME5pZlhFUU40QW5lRWFoWlFVQmotVXBLNE5lYVdTaGFaci05U1BKc1N5LTZ0NnBacHpR?oc=5)
-
-2026-12-19
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtvWVhrN2xtcVh5b2FMTkhKNzhwcXVqSjZjRTNFcFZNYTdQSEp0MDFSRWdkNmRjME92dGYtWUcyOVRzNGdfMUxUVDRPdzJwWHo5c1ZDUE8zZXhaSzN4NGFQb19fcEF1SFk1U1hGS2M0ZWtVQXFVZGw5akZKME5pZlhFUU40QW5lRWFoWlFVQmotVXBLNE5lYVdTaGFaci05U1BKc1N5LTZ0NnBacHpR?oc=5)
-
----
-
-### [Nomograms modestly predict survival in HR-positive, HER2-negative breast cancer with lung metastases](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1VybWRhM1VRNmNRTVpnSFFZd3dub2VGc0VMemRfcTZDb3hMSThtTEs3bGV5QmtkdXFHZm83MGRxRFluQXkydFVhajBHb2xWc203UkxnNHFGZHhhM1JpQTZKZ1dvM3pRWUQ4OEJtRnN6UUZRQzIzWnRzeHFvU2hKYVBocjlNb25JbldfUV9FNkpHVEIwdWxqRXNDNXpDX0l3VGEtbk4wbVdkYUFvTWdQRzhXalVIeEh1SnVSNHNyWHVuZw?oc=5)
-
-2026-12-19
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1VybWRhM1VRNmNRTVpnSFFZd3dub2VGc0VMemRfcTZDb3hMSThtTEs3bGV5QmtkdXFHZm83MGRxRFluQXkydFVhajBHb2xWc203UkxnNHFGZHhhM1JpQTZKZ1dvM3pRWUQ4OEJtRnN6UUZRQzIzWnRzeHFvU2hKYVBocjlNb25JbldfUV9FNkpHVEIwdWxqRXNDNXpDX0l3VGEtbk4wbVdkYUFvTWdQRzhXalVIeEh1SnVSNHNyWHVuZw?oc=5)
-
----
-
-### [Patel Explores Artera AI's Role in Breast Cancer Treatment Decisions - Targeted Onc](https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdORW5ablhmWHlOVmJHWUlIMm1BY291RGpuZnE2TGpEeDN4bGZ4YXNGYlFyMG1FY2p5NjdtcXNhMGhEUTR2a19HLVJxeFRkUDZydUpsVko3Z01KbThlQWhvSTJnb2FreE9pMG9nNVdtSUpLZGxob1lZRnF1MWlweWtTZWZPdkllbDMxbW1NMlBnZG0wQ293UTllYmdWeFhl?oc=5)
-
-2026-12-18
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMioAFBVV95cUxONzdORW5ablhmWHlOVmJHWUlIMm1BY291RGpuZnE2TGpEeDN4bGZ4YXNGYlFyMG1FY2p5NjdtcXNhMGhEUTR2a19HLVJxeFRkUDZydUpsVko3Z01KbThlQWhvSTJnb2FreE9pMG9nNVdtSUpLZGxob1lZRnF1MWlweWtTZWZPdkllbDMxbW1NMlBnZG0wQ293UTllYmdWeFhl?oc=5)
-
----
-
-### [AI-Grade Shows Prognostic Power in NSABP B-20 Breast Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
-
-2026-12-18
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5)
-
----
-
-### [Giredestrant Plus Abemaciclib Shows No New Safety Signals in Early Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXB6RVFRRC0xVUdua1Zkb1J1RmdoRkd4WEx0NzNsS2t3bkdSQUR3Wkc1d2kyMW1kdlcyVmMxQnBKR2wyT1BpaXRfZXhfMnpTTlR3SGxMaE9MdU1DUVJCNzh1Y0dDUGNZY3FCdG1GUzAxc3E3amxwSVNvUE5vNjNoRlBEZGRlSjRIcG4xRkpDY2dodEZCLU9zVmZOc2xjWGQ3VGxxSFMyN21GNTh0TkJoSFRMb0tXZw?oc=5)
-
-2026-12-18
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXB6RVFRRC0xVUdua1Zkb1J1RmdoRkd4WEx0NzNsS2t3bkdSQUR3Wkc1d2kyMW1kdlcyVmMxQnBKR2wyT1BpaXRfZXhfMnpTTlR3SGxMaE9MdU1DUVJCNzh1Y0dDUGNZY3FCdG1GUzAxc3E3amxwSVNvUE5vNjNoRlBEZGRlSjRIcG4xRkpDY2dodEZCLU9zVmZOc2xjWGQ3VGxxSFMyN21GNTh0TkJoSFRMb0tXZw?oc=5)
 
 ---
 
