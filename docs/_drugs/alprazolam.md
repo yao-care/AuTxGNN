@@ -8,7 +8,7 @@ indication_count: 2
 monitor_inn: "Alprazolam"
 predicted_indications: ["insomnia (disease)", "benign paroxysmal torticollis of infancy"]
 last_modified_at: 2026-11-24
-description: "Alprazolam: predicted new indication 失眠 (insomnia (disease)) (evidence level L3). In Australia: 3 PBS items (3 currently listed)"
+description: "Alprazolam: predicted new indication insomnia (disease) (evidence level L3). In Australia: 3 PBS items (3 currently listed)"
 ---
 
 # Alprazolam
@@ -33,8 +33,14 @@ Evidence Level: **L3** | Predicted Indications: **2**
 
 </div>
 
-## Alprazolam: 失眠 (insomnia (disease))
+## Alprazolam: insomnia (disease)
 {: .text-alpha }
+
+<!-- review:begin au-lang-20270101-alprazolam-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Alprazolam: 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 AuTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/AuTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end au-lang-20270101-alprazolam-2 -->
 
 ## One-Sentence Summary
 
@@ -45,12 +51,18 @@ Alprazolam is a benzodiazepine that enhances GABA-A receptor signalling. The TxG
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | 失眠 (insomnia (disease)) |
+| Predicted New Indication | insomnia (disease) |
 | TxGNN Prediction Score | 0.9981 |
 | Evidence Level | L3 |
 | Australia Market Status | Listed on the PBS Schedule (3 of 3 items) – TGA (ARTG) registration status is not included in this data |
 | Number of PBS Items | 3 (valid: 3) |
 | Recommended Decision | Hold |
+
+<!-- review:begin au-lang-20270101-alprazolam-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 AuTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/AuTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end au-lang-20270101-alprazolam-3 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -162,6 +174,9 @@ Below is the review log for this page: statements checked against official Austr
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
 | 2026-12-25 | PBS listing facts for Australia (counted over 3 item(s) currently listed) | Added a sourced section | [PBS — Pharmaceutical Benefits Scheme (public data API)](https://www.pbs.gov.au/pbs/home) |
 | 2026-12-25 | Registered trials in Australia: 3 (selected from ClinicalTrials.gov by the country of the trial site) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | 失眠 (insomnia (disease)) (evidence level L3). In Australia: 3 PBS items (3 currently listed)" | Corrected | [本站語言設定 AuTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/AuTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Alprazolam: 失眠 (insomnia (disease)) | Corrected | [本站語言設定 AuTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/AuTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / 失眠 (insomnia (disease)) | Corrected | [本站語言設定 AuTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/AuTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
