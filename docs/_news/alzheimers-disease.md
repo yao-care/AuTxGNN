@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer's (Alzheimer's disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer's disease). 35 articles, 1 related drugs."
+description: "Health news about Alzheimer's (Alzheimer's disease). 32 articles, 1 related drugs."
 permalink: /news/alzheimers-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Alzheimer's (Alzheimer's disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer's disease)?">
-<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>Alzheimer's (Alzheimer's disease)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (35)
+## Related News (32)
 
 ### [Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5)
 
@@ -285,30 +285,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFB
 2026-12-02
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5)
-
----
-
-### [Thousands to join groundbreaking dementia blood test study involving London - London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
-2026-12-02
-
-Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
----
-
-### [Digital games linked to reduced restlessness in people with dementia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
-
-2026-12-02
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
-
----
-
-### [Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
 
 ---
 

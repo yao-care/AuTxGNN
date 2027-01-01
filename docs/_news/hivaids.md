@@ -3,9 +3,9 @@ layout: default
 title: "hiv/aids (HIV/AIDS) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv/aids (HIV/AIDS). 14 articles, 10 related drugs."
+description: "Health news about hiv/aids (HIV/AIDS). 13 articles, 10 related drugs."
 permalink: /news/hivaids/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hiv/aids (HIV/AIDS) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hiv/aids (HIV/AIDS)?">
-<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>14 news articles</strong> and 10 related drugs.
+<strong>hiv/aids (HIV/AIDS)</strong> currently has <strong>13 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “hiv/aids” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
@@ -141,14 +141,6 @@ Source: [ABS-CBN](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU5OczlYT
 2026-12-02
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
 ---
 

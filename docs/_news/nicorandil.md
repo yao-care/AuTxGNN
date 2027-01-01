@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nicorandil News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
 
 ### [Salon focuses on women with hair loss: At San Mateo’s Bond Hair Bar, the power of hair loss solutions can be transformative - San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5)
 
@@ -67,6 +77,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNa
 <span class="news-basis">Link: “coronary artery disease” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeFN0alJRRFNoRl9pWDhjcW5JQjVXVmVyLTRmSlBmZXZ4eHQ1SHpIVXhfcE9ZTHZaVVBPR19WdThfQTBqb09SS2dQR2dhbzc5MWJYaXk1UXRrOVRNMFZucDR2X2hjRVM0RkJILXROaVQxNGFtbkdweFl1ODJQX0ZhV2g5a3h2SWdnWjZfNFZvY3Y4OVA2UGFCOTlUMXJUemdoU0h4RldZYlN6NDFjWlJDQmcweW41U0Zwc2RuTndLdU9FSllZVVJYWV9vUWRpWUhiMU9TeWFVN0ZOLTVpTEtsTXBsRHA4dW9GSkZnQXV0bjhDOVZzVDRvU3RHNWpvNUR6cmNhaGhsSkh1NU1PMFFEVmVyeUtLdG9Nc21UdVBNNHFpVXNlekltVlZvWXlrd9IBswJBVV95cUxPWWc1el82MlBzcV9yMDJXUnEyd0ppaHVrTDZDUnp0SnFlTkFSLUdlR3dSMWtYOHJYTGltOEQweE5PYjdJM3pMcXA0ZlY2dXBrNzNieHBaTVlzdkQ1bVRmVERnWWFlY1kydjJFcEJiRE1XNVlraWt2RU81WXE1S2ZDRUlsaGdybWhpODBkdUdZN2wzNzltUllzVnVDUWwtcWpLaUpweXZ5M0FCVmhjbGg1RC10ZWY3R1FBLUl4bGlQZTNGNlNZczVtM1ZEWGI1NkJteVJOSDJVT0ZkbW5nVTcxVmhRUFNmUWNwNVVyNV90WjNXLTRGNHR1aU4zNVRZRG13SVN3WkNEU1RNOENDZVdIMjU0Q0JUS0RJcDNSWnE1TlFuaWxRYWZfWmJ6U21WR3pmb1lR?oc=5)
+
+---
+
+### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+---
+
+### [SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
 
 ---
 
@@ -320,6 +350,16 @@ Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxQ
 
 ---
 
+### [Doctors Reveal How to Tell If Your Stiff, Painful Fingers Are Hinting at More Than Just Arthritis](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+---
+
 ### [Androgenetic alopecia linked to male hormones and metabolic health](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld1dsSHhhdzZTWmR2SHV4UWROSl8zMlBkalYzQzRCMGw0TmhjSmtHc1JUdVRyNzVKdjBzX29YSjIxUUtXbUl3bWJ1VHprSUw2ejZFbUJtY3E0VlRlSTdvdXpuaG9HNWpJb2hpTEIwZVZjdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">alopecia</span>
@@ -327,6 +367,16 @@ Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxQ
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld1dsSHhhdzZTWmR2SHV4UWROSl8zMlBkalYzQzRCMGw0TmhjSmtHc1JUdVRyNzVKdjBzX29YSjIxUUtXbUl3bWJ1VHprSUw2ejZFbUJtY3E0VlRlSTdvdXpuaG9HNWpJb2hpTEIwZVZjdw?oc=5)
+
+---
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZkWVQ4cHhFTWxpUFozVlUtTmRFY1RNZWtyOFE2blZoUFNWbEVHUHJNQ3d2aktWQ0Jrd3lFUmxQU2ozcklSckNaVWUyTXozZU5sSm1LbXRyT3NLMk8yeWs0Q1Z3YnBZcVJ6N0JvbHk4SEFGLVNRSWpVZVlETVBEdkhLdzZHZW81N21QTXVpblJtWmM2SmRLT2FIakVBa3p2aW5KRDNvM0ZyOHY3OEh5RUxLaw?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQT
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPczh0clU5a2JZMzd3a2VGWUhfb2lvVFdiOVpsRzdZQWw4MmpfSnZKTXVRVnRaRHJYLXRZdUc1ZGJTREUteFg3bVgwak1lSm1TUVJWR0l6SHhtdS1RRnBkUUJkLVFRaTBIYWRacThDRjYzVjU3YTFGWV9XLUgyVnpKSHZ6YnJhZm9taU45aGpDekZRa0Zh?oc=5)
-
----
-
-### [Adults with childhood trauma report higher rates of rheumatoid arthritis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
-
----
-
-### [New Ultrasound Score Could Aid Psoriatic Arthritis Diagnosis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkZwRFI3bDJyZnVyQkZBQi1jTHNhSGZlOGlyR2lyRUZZbFNfalBaTXhla1lRMTlia2xUUFhRdmNnOHkzbUFySnFZOGM1NTlxVUtkaWpvVll1SDZMS1JkT180UzhVaE1GOEJPelVFaGgyQUpBbWtIZDdnY2o5MTR1Q3ZsdkZPZjI5TW5NY0xlRTdhRkRTWi1YejkwWTBjamF4ZC0wMldnclhRQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkZwRFI3bDJyZnVyQkZBQi1jTHNhSGZlOGlyR2lyRUZZbFNfalBaTXhla1lRMTlia2xUUFhRdmNnOHkzbUFySnFZOGM1NTlxVUtkaWpvVll1SDZMS1JkT180UzhVaE1GOEJPelVFaGgyQUpBbWtIZDdnY2o5MTR1Q3ZsdkZPZjI5TW5NY0xlRTdhRkRTWi1YejkwWTBjamF4ZC0wMldnclhRQQ?oc=5)
-
----
-
-### [Shingles vaccine linked to lower risk of heart disease and stroke, study finds - The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
-
----
-
-### [Which hair loss drug will work for you? A first-of-its-kind test looks at DNA - India Today](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblRaWVNrSzE3UkR1UC1NeG9XYnZtUFZZei1RaTRSUnZ6UlRMbFA0RTl0aENNMk5YaFVvakE0TW5adUhrRnVhMUx6SHFnb0ZqdXRkVm8yeW51OFA0dzdoV0JZQ1Q5MkpkLURGTmNQczV3NmNvSW5CRjdWM2VxVnVURktxYUpscjhUZTZzX0d0c0sxWTJDYmVIaHNTbUtNRkZob0VQV3lsNF8xcVlDRWxqTmc5Sy1SX2NHVnBNX2V2eDFWczA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblRaWVNrSzE3UkR1UC1NeG9XYnZtUFZZei1RaTRSUnZ6UlRMbFA0RTl0aENNMk5YaFVvakE0TW5adUhrRnVhMUx6SHFnb0ZqdXRkVm8yeW51OFA0dzdoV0JZQ1Q5MkpkLURGTmNQczV3NmNvSW5CRjdWM2VxVnVURktxYUpscjhUZTZzX0d0c0sxWTJDYmVIaHNTbUtNRkZob0VQV3lsNF8xcVlDRWxqTmc5Sy1SX2NHVnBNX2V2eDFWczA?oc=5)
-
----
-
-### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
 
 ---
 

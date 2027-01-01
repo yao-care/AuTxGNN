@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Clonidine News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [5 Drinks with More Blood Pressure Benefits Than Green Tea](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0FUNWl2YllTRzVseWMzX29Td0oxZE14Q3QyXzlCVTh2Z3Vua0FmWVluX2NhX0tEal9aQU9QZWtmdVRhOUVQOU0zZHRDSlQxU0E0eUk1dEx1VnZUajY1SHJWRUxNbTlkcDdvV0hUTzJvZEU4MEpjNjdNS181YXJQSzM0ajEzNURMZjg3NTUtdHJfZjVZOHc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0FUNWl2YllTRzVseWMzX29Td0oxZE14Q3QyXzlCVTh2Z3Vua0FmWVluX2NhX0tEal9aQU9QZWtmdVRhOUVQOU0zZHRDSlQxU0E0eUk1dEx1VnZUajY1SHJWRUxNbTlkcDdvV0hUTzJvZEU4MEpjNjdNS181YXJQSzM0ajEzNURMZjg3NTUtdHJfZjVZOHc?oc=5)
+
+---
+
+### [Winter Cold Can Raise Blood Pressure And Cardiovascular Risks - BW Healthcare World](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDY2Vk5pb2M5NV8tTGx2YWZiYk1DdWo4bkZZTXJwMDg1RmQ1ZkhZcjdLU292Z2M1d0lYSGRlQmdGZzFSZXpGZ1k1X3c1X1RVNlNTam9HbWV5eHc1TUh6ZGlMLXNsaTIySWFqMTJFY2ZTbFhwV3UxYkJRZFR5bGk3VDlXZ25ucTU0b2w4ajFrVElTUWdVc25meEFFRVNWMWgwNzJFbDR0N3FvWTZkVWxB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDY2Vk5pb2M5NV8tTGx2YWZiYk1DdWo4bkZZTXJwMDg1RmQ1ZkhZcjdLU292Z2M1d0lYSGRlQmdGZzFSZXpGZ1k1X3c1X1RVNlNTam9HbWV5eHc1TUh6ZGlMLXNsaTIySWFqMTJFY2ZTbFhwV3UxYkJRZFR5bGk3VDlXZ25ucTU0b2w4ajFrVElTUWdVc25meEFFRVNWMWgwNzJFbDR0N3FvWTZkVWxB?oc=5)
+
+---
+
+### [Washington University Researcher Publishes New Study Findings on Hypertension (The Effects of Volunteering on Hypertension by Health Insurance Status Among U.S. Adults Aged 50-64): Cardiovascular Diseases and Conditions - Hypertension](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPeWdqMDVPMndPSEdUbjFxODZsYV9GOEpRQ3AyYUtpU25lZ1QtNTFlNVB0d2J1TUJQMHBJQWpqdkp5Z2djTm9lN3RibUZCbXZ1UVpma0xnQjRKNERRQ2RFdzZteUkxS19pZmpzWU54Wjg5UVRWYzhpQXE5cFZObDhaX3ZwdW9yRElzQUV0TGZvYWR4N0ItblJGQm94ZHVraVFxT0lpUEN4cmRMVUJibFVBVzRvbW1NU1ZaNzA0b3ZJU1YtT3dEbHNCWjNkYm9UWEVFbHpWckRCbVNFYjE0Y0FBZVVOVjB1cmtROHJMVXE4TTFseWk0UndMWHpUOVJ0QU9Wd1BPN3lIOGtYMnM1cS1RbEtySXZBeC1POU1rRXUtUm04M2l4X1FjcUUtR1g3NEVYcFR5eWxiS2trc3BhX0xXTlJuSHVXTW5uTVd6Z2RHYl9rWklX?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [InsuranceNewsNet](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPeWdqMDVPMndPSEdUbjFxODZsYV9GOEpRQ3AyYUtpU25lZ1QtNTFlNVB0d2J1TUJQMHBJQWpqdkp5Z2djTm9lN3RibUZCbXZ1UVpma0xnQjRKNERRQ2RFdzZteUkxS19pZmpzWU54Wjg5UVRWYzhpQXE5cFZObDhaX3ZwdW9yRElzQUV0TGZvYWR4N0ItblJGQm94ZHVraVFxT0lpUEN4cmRMVUJibFVBVzRvbW1NU1ZaNzA0b3ZJU1YtT3dEbHNCWjNkYm9UWEVFbHpWckRCbVNFYjE0Y0FBZVVOVjB1cmtROHJMVXE4TTFseWk0UndMWHpUOVJ0QU9Wd1BPN3lIOGtYMnM1cS1RbEtySXZBeC1POU1rRXUtUm04M2l4X1FjcUUtR1g3NEVYcFR5eWxiS2trc3BhX0xXTlJuSHVXTW5uTVd6Z2RHYl9rWklX?oc=5)
+
+---
+
+### [Bilateral Anterior Rectus Sheath Turnover Flaps for Recurrent Intra-abdominal Hypertension After Emergency Reduction of a Giant Inguinal Hernia: A Case Report](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+---
+
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+---
+
+### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+---
+
+### [Patients Seek Affordable Treatment For Millions Living With Hypertension - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMllfUnpVNVBFUG5PWnVkNTZVOXV4WXd6Q0dWeXphVnoxWncyZUo0cmN2cFN4ZWJCQUhkdGhDcnBMdzg5a3I5NzVtZDE3MmRfVGUzOUlRZFNYOE91WEJPeE9wSlZkVWR1cFNOWVEtZWE5Ym9tSmt2bFlyT0x5WUtkemNWX2dKZlZSdWxEUTdVOUNfbktFc2NXS1ZnZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMllfUnpVNVBFUG5PWnVkNTZVOXV4WXd6Q0dWeXphVnoxWncyZUo0cmN2cFN4ZWJCQUhkdGhDcnBMdzg5a3I5NzVtZDE3MmRfVGUzOUlRZFNYOE91WEJPeE9wSlZkVWR1cFNOWVEtZWE5Ym9tSmt2bFlyT0x5WUtkemNWX2dKZlZSdWxEUTdVOUNfbktFc2NXS1ZnZw?oc=5)
+
+---
+
+### [Alembic Pharma Secures USFDA Nod for Hypertension Drug Labetalol Injection - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2pUVzJtelFoc3p2alBqTktGelQzLTF6YmlHV19fWVZZTUpuLXZTZnVLbVNQTGRzNExjVzJCWk5uWkhxaTF2N1lsZjFhUTNTQjBha1BKZko2SFpvMzJMUV9UcFRVWDljOXVzelZsVDdDREF4ZUstUWF1REhvQVhQeGRseXFOcDRFak4xZWNSYkhhWXhSbkEwZjZYTTllLXFLYjdSOGJGS08tZm13M2RMcFd6aHJZSlBiNmtqTWpaMG5TU2wzMk4yREx30gHPAUFVX3lxTE5oVTU2TjVnamUweVhJZnFFRDU5a3VzRlBpUnIxWXVwTzk4bE9fekRkcV9DVzREQ3VwZlZWWHhDV2dMUjQxWWoyWkZuWGoxMmlCVmhnc3VpVE1tVk1FRGR0X0Z3bkg2TEVvempUcXp1cUl4T0JkTldZR2JEcjE4SXBad0x6UFdXX3FDUVVvM29GUm0xTXdEQk1ZZDJmTHAyMGhpcVhUTzRwODZZbmUxcmdTSkJHR01YQ3Vfczh3VENzUjJSa08yQy1YcVlLSC1Ocw?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Labetalol</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2pUVzJtelFoc3p2alBqTktGelQzLTF6YmlHV19fWVZZTUpuLXZTZnVLbVNQTGRzNExjVzJCWk5uWkhxaTF2N1lsZjFhUTNTQjBha1BKZko2SFpvMzJMUV9UcFRVWDljOXVzelZsVDdDREF4ZUstUWF1REhvQVhQeGRseXFOcDRFak4xZWNSYkhhWXhSbkEwZjZYTTllLXFLYjdSOGJGS08tZm13M2RMcFd6aHJZSlBiNmtqTWpaMG5TU2wzMk4yREx30gHPAUFVX3lxTE5oVTU2TjVnamUweVhJZnFFRDU5a3VzRlBpUnIxWXVwTzk4bE9fekRkcV9DVzREQ3VwZlZWWHhDV2dMUjQxWWoyWkZuWGoxMmlCVmhnc3VpVE1tVk1FRGR0X0Z3bkg2TEVvempUcXp1cUl4T0JkTldZR2JEcjE4SXBad0x6UFdXX3FDUVVvM29GUm0xTXdEQk1ZZDJmTHAyMGhpcVhUTzRwODZZbmUxcmdTSkJHR01YQ3Vfczh3VENzUjJSa08yQy1YcVlLSC1Ocw?oc=5)
+
+---
+
+### [Geographic Overlap in Maternal Hypertension and Preterm Birth in Mississippi, 2021–2025 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+---
 
 ### [Eating fruit at dinner is associated with better overnight blood glucose control in adults with obesity](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tZjc5RElJWm1ueEdhYmVzMk8yQndTOVk3LUc0U2lYSVpQM3NNQW9pTDlMN3FiTEJ5ZTlYRnJickNzalpScUVELS0wQlFFNy1ZWEZBV0hNNFhzNEkw?oc=5)
 
@@ -131,6 +221,16 @@ Source: [KED Global](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rREpCQn
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
+### [Early Pregnancy Blood Pressure Linked to Higher Pregnancy Risks](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTV0eDRldmNuUnJUZU1CM1pUbWhQUHNyMTc2MlVaYTllN2hiY2hnbTZuUTJTZ0FKdHdrRjk3VTBmdWMxUHdBaDY2VHZTOWNySTJ6VTZWdThWdEFmQ2tucWVYM053ZVpSRXZuaFlSZzhxLTByWE5wNjRycVBubTIxQXVUUENPZlFGVGZGOXRmbnFRdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTV0eDRldmNuUnJUZU1CM1pUbWhQUHNyMTc2MlVaYTllN2hiY2hnbTZuUTJTZ0FKdHdrRjk3VTBmdWMxUHdBaDY2VHZTOWNySTJ6VTZWdThWdEFmQ2tucWVYM053ZVpSRXZuaFlSZzhxLTByWE5wNjRycVBubTIxQXVUUENPZlFGVGZGOXRmbnFRdw?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [The Malaysian Reserve](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc2hJdXBDeTR4cFFIemowWXR0OUtPV2tSYkFQMFBJeGpLNk8zNzV3Mk1Uc3JKMzVwVU9mYkZqR1Z0QjlhdW50eHdZZFZxYjItWEFFMjlJRnNLZG1PWjdTLUdZUl9oTEZRVkF2WUsxUTNDQXlaMGJ4bHRZbjJrZ25zSDNNckdYeHM3WTdvb3FmNFFGWmxDb2VkU3IyUWQ2b1pwLVpjblkwOA?oc=5)
-
----
-
-### [Heart risk in young adults who run: What fitness tells us and why family history, blood pressure and chol - The Times of India](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUnFLaVE1TEd4MFp0d1pWZl9NY0NlU0UyQzlGZUVXcGd1Zk9vYjBNaEJHbzBVcmdwWi1ybm84YjlWSmVxNDVTelltRmdoVTNLLVAzcGlIbDVyN0V6SHFZM3JQV19QcmhFMjdKbGhwUnBsNXNqclA3SUY5NXB5MFA4MzVSdHJndkViMzhXYU9VWGk4NlhnUEVBMTFqOEYtb205eDhWWXk5N0t5VW0yNjh2UHNHQVc2VDFpZDkzZnlhNHAxR0N2Vnl6UHozSjgxVWZNRnk3a2NXWmFUalczSHFJV0tTTjZNVExFZ1pPM2NQM1ZFejBmY1p4dGNYeGFYRE5mWWdnQVJfWHVrQVA4YkJjNEU3R2RnaHR2M2dNOENGUk1pUkFBMVNpQdIBrgJBVV95cUxNc1hYVi1abGxSbFpkN1JGX0hTZWdrNGdjZVdnekVVY3VUOHk1WFE1RFJhMmtBZFBOVlU1TVVJQ00tQl9PUEZ5S3J1N0E5UjFCZnh0TUZMMmZMa2pFMTVNVHdoTkpiUmtaUjhjMHVDc2YwN3h3OTZ1dWQyZXFzcTV0S2doWnltMkVRaG5sbUd6QlVMaWx1alQtRFFXcEh1aTFpMXF5MUh4dFpOVlhXTE5NTlNfUDBIT2NjMkRQcDM1MHdhRC1OODk5Q0ZiZzB5OUpCX3dxZWtXSFJOaFhpamJXUUNZbDI0dEI4cGVCQ2F0OGx5RDd4dkxaZ2xLUkt0V19nbWhwc2hTTzJtbXJLRUxscDZickx2ZG4yN25oTXRNTkpkTmhEMzJZcGczMVAwQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUnFLaVE1TEd4MFp0d1pWZl9NY0NlU0UyQzlGZUVXcGd1Zk9vYjBNaEJHbzBVcmdwWi1ybm84YjlWSmVxNDVTelltRmdoVTNLLVAzcGlIbDVyN0V6SHFZM3JQV19QcmhFMjdKbGhwUnBsNXNqclA3SUY5NXB5MFA4MzVSdHJndkViMzhXYU9VWGk4NlhnUEVBMTFqOEYtb205eDhWWXk5N0t5VW0yNjh2UHNHQVc2VDFpZDkzZnlhNHAxR0N2Vnl6UHozSjgxVWZNRnk3a2NXWmFUalczSHFJV0tTTjZNVExFZ1pPM2NQM1ZFejBmY1p4dGNYeGFYRE5mWWdnQVJfWHVrQVA4YkJjNEU3R2RnaHR2M2dNOENGUk1pUkFBMVNpQdIBrgJBVV95cUxNc1hYVi1abGxSbFpkN1JGX0hTZWdrNGdjZVdnekVVY3VUOHk1WFE1RFJhMmtBZFBOVlU1TVVJQ00tQl9PUEZ5S3J1N0E5UjFCZnh0TUZMMmZMa2pFMTVNVHdoTkpiUmtaUjhjMHVDc2YwN3h3OTZ1dWQyZXFzcTV0S2doWnltMkVRaG5sbUd6QlVMaWx1alQtRFFXcEh1aTFpMXF5MUh4dFpOVlhXTE5NTlNfUDBIT2NjMkRQcDM1MHdhRC1OODk5Q0ZiZzB5OUpCX3dxZWtXSFJOaFhpamJXUUNZbDI0dEI4cGVCQ2F0OGx5RDd4dkxaZ2xLUkt0V19nbWhwc2hTTzJtbXJLRUxscDZickx2ZG4yN25oTXRNTkpkTmhEMzJZcGczMVAwQQ?oc=5)
-
----
-
-### [Sildenafil for PAH: Pulmonary Arterial Hypertension Review - View UM66xPPFC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
-
-2026-12-24 <span class="news-drug-tag">Sildenafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkZkaXU1TnFGd3l0X2d2bjNFM2tLVDZzRkNQbXFYRjNCeFVzUG5PZUNlSmowV2hoMm8yUlhqZ0xOUlRNd05FQXgtb0lBY0hTTnpmbzZJS0c0dkpsNjRIYVZnMTVzLXk4R2JITlZGaXZIdW1RN3ZhNER2R3JQZU83UUs4Wk9BVXlJY0pTb0dyX3U5cVRQVDE4?oc=5)
-
----
-
-### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
-
----
-
-### [Mentari Therapeutics (NASDAQ:MTRI) Stock Falls 8% as Migraine Pipeline and $490 Million Financing Stay in Focus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMWRHdUhvaHZqNXdJYTc5ZGdkOGowTmN0Y1k4MkRIemdvODNTZWo0U3RMaWl1RERFbjVnWUtBUFEwY3lnOTBuX0RSWXNWYl9RUjhQWk5YWVFNaWVFZUpnWDZGRXVHck5RZFJOV1lOaVdSTzBQeGRLWXpJVno5ZEpabVdQOUl6Q04wbTZSS3JLc3ZEcXB2YnMtcGlfSFRKMFdZOVp4eGFKaE1pQjBUSHdvcm9teDVpVUx0Vk1YclZwYy0yMUgyR1ozZ1NwOUFCVTRLOEJiOVhmTFFzUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [kalkine.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMWRHdUhvaHZqNXdJYTc5ZGdkOGowTmN0Y1k4MkRIemdvODNTZWo0U3RMaWl1RERFbjVnWUtBUFEwY3lnOTBuX0RSWXNWYl9RUjhQWk5YWVFNaWVFZUpnWDZGRXVHck5RZFJOV1lOaVdSTzBQeGRLWXpJVno5ZEpabVdQOUl6Q04wbTZSS3JLc3ZEcXB2YnMtcGlfSFRKMFdZOVp4eGFKaE1pQjBUSHdvcm9teDVpVUx0Vk1YclZwYy0yMUgyR1ozZ1NwOUFCVTRLOEJiOVhmTFFzUQ?oc=5)
-
----
-
-### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
-
----
-
-### [Medicare Should Treat Obesity - Pacific Research Institute](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FbWxJS1d4bnFLMW5vM3hzeHlHMGxrUzYzczd5THZiNjNYaElpcjlJX1pLbU5rVGtvRndHNUZ0T2I3MEg0UWNiVzRUUVZ3MDVJc0JILTlYWnZmOWNuekxwSzFDUV9fMlg2NUYwRUZJUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Pacific Research Institute](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FbWxJS1d4bnFLMW5vM3hzeHlHMGxrUzYzczd5THZiNjNYaElpcjlJX1pLbU5rVGtvRndHNUZ0T2I3MEg0UWNiVzRUUVZ3MDVJc0JILTlYWnZmOWNuekxwSzFDUV9fMlg2NUYwRUZJUQ?oc=5)
-
----
-
-### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
-
----
-
-### [Repurposed antiviral drug reverses pulmonary hypertension in animal models](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
-
----
-
-### [Ben Shapiro. . Yes, Obesity Is A High-Risk Factor For Death](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmw5eVo0WkRFcTRGTWhtNFptaFZkNU9TNmxCb3hHczdKOG9QMTNINlFSRGVjVWRwYmJEYTQ2V1VZNGlQUXBfXzk5NzFraGZvd1BjQlk0N3V3TzZoQ3hXYzdVVW1UbXM5dUIxdVd0WVd1N1BKU05Qd1l3YUd1SFRsZ05GOTNOSjR4bVN4TUFSeU9aLTI2c3V2VHRFT1FsQ01RSGhUbjIyZzBsNmRXLThWQTZB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmw5eVo0WkRFcTRGTWhtNFptaFZkNU9TNmxCb3hHczdKOG9QMTNINlFSRGVjVWRwYmJEYTQ2V1VZNGlQUXBfXzk5NzFraGZvd1BjQlk0N3V3TzZoQ3hXYzdVVW1UbXM5dUIxdVd0WVd1N1BKU05Qd1l3YUd1SFRsZ05GOTNOSjR4bVN4TUFSeU9aLTI2c3V2VHRFT1FsQ01RSGhUbjIyZzBsNmRXLThWQTZB?oc=5)
-
----
-
-### [Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
 
 ---
 

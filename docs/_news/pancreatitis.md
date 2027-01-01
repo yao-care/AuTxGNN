@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 15 articles, 1 related drugs."
+description: "Health news about pancreatitis. 16 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Review Estimates Lower Post-ERCP Pancreatitis Odds With Two Drugs](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzFfaW53VDYwWkNrdl8zYzdKYzlfSmw4SENkZFgyY2twWmZkVkQzY3VSN1M2b0lMRnZZUVFWOGVJbW1ZcnR4cDd2aXpKaEhJRWdXdEtaUEdEOUtOZGhlcUszSzg4NWY3c2p0Z3VhMkkzczV2NmR2ZWlhcHZ3SFBvcGFSWHpzWWRETEhhbDFRMkRUVFpI?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzFfaW53VDYwWkNrdl8zYzdKYzlfSmw4SENkZFgyY2twWmZkVkQzY3VSN1M2b0lMRnZZUVFWOGVJbW1ZcnR4cDd2aXpKaEhJRWdXdEtaUEdEOUtOZGhlcUszSzg4NWY3c2p0Z3VhMkkzczV2NmR2ZWlhcHZ3SFBvcGFSWHpzWWRETEhhbDFRMkRUVFpI?oc=5)
+
+---
 
 ### [This is Debbie, 39, and her 13-year old daughter Ella. Tragically, Debbie has been given days to live just before Christmas 💔
 

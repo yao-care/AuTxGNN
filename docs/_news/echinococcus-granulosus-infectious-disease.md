@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "echinococcosis (echinococcus granulosus infectious disease) News"
+title: "hydatid disease (echinococcus granulosus infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about echinococcosis (echinococcus granulosus infectious disease). 1 articles, 3 related drugs."
+description: "Health news about hydatid disease (echinococcus granulosus infectious disease). 2 articles, 3 related drugs."
 permalink: /news/echinococcus-granulosus-infectious-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# echinococcosis (echinococcus granulosus infectious disease) News
+# hydatid disease (echinococcus granulosus infectious disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about echinococcosis (echinococcus granulosus infectious disease)?">
-<strong>echinococcosis (echinococcus granulosus infectious disease)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about hydatid disease (echinococcus granulosus infectious disease)?">
+<strong>hydatid disease (echinococcus granulosus infectious disease)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “echinococcosis” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hydatid disease” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “echinococcosis” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Children With Hydatid Disease in Western Algeria: A 216-Patient Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk12Uy12LXViQktGZGlSVVBOSlFnaXRmNFR4dk04cHBmcy0xbzBseDZTbU1fM2FNYkdvMF9pUktVX19LVDFYblJ5bF9mLUFYRm5vakJrWElXNEY1WlVBVjhnQjhTZjJobVFBYTE0cVk3Qzhia2cyclIxOHMtMW9ZNnY4NUZTY2JEZjdMQ0xyYi1xMU9mcUV6Ug?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk12Uy12LXViQktGZGlSVVBOSlFnaXRmNFR4dk04cHBmcy0xbzBseDZTbU1fM2FNYkdvMF9pUktVX19LVDFYblJ5bF9mLUFYRm5vakJrWElXNEY1WlVBVjhnQjhTZjJobVFBYTE0cVk3Qzhia2cyclIxOHMtMW9ZNnY4NUZTY2JEZjdMQ0xyYi1xMU9mcUV6Ug?oc=5)
+
+---
 
 ### [Probiotic Therapies Show Promise as Adjunctive Interventions for Hepatic Echinococcosis in Animals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
 

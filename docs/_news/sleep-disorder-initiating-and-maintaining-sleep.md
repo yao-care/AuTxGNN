@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 11 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 13 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [In Adults With Insomnia Symptoms, GV20 Session Linked to MRI Change](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ZBdVR3OVlLN09ZSEdYZE5DcFlOaVFMMWdLT0xBUHEtb25qQVJxOXRhSkFRSEdOUXdjTkxuUFB6T1ZQTU9RUk1CcUlWRFNMRnpqcnJWM3Z3dXNfR1dxczc4dmYtTkFySWE1VWZvV0MybUNmQTE0SVREVGR1UXEzOW9kakh3eUM2NmJEQWZ1OHByVE5XOUE?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ZBdVR3OVlLN09ZSEdYZE5DcFlOaVFMMWdLT0xBUHEtb25qQVJxOXRhSkFRSEdOUXdjTkxuUFB6T1ZQTU9RUk1CcUlWRFNMRnpqcnJWM3Z3dXNfR1dxczc4dmYtTkFySWE1VWZvV0MybUNmQTE0SVREVGR1UXEzOW9kakh3eUM2NmJEQWZ1OHByVE5XOUE?oc=5)
+
+---
+
+### [Avecho (ASX:AVE): ASX Listed Biotech Widens Its CBD Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcE9QUlU2MWFEeW1INXJFRFRoSkZ3YnU4eUdTTmhnUWd3c0Rza1gzYlJYYkpiNXdJR1pWOFBtcFFEWm1PTy1IbUx2a2Fwd2Uta3dUVnA5SE5Wb1ZsaDV6aDVQUmNMejFtcFhzdXdBTEJPRExxT1BPdUxIRGZUXzY5Unp2NEhDUk1KWWstYUkyQUdtQnNLWUNsVVNJQ1cyV3laZjdRN2VZYmtEWDEz?oc=5)
+
+2026-12-30
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcE9QUlU2MWFEeW1INXJFRFRoSkZ3YnU4eUdTTmhnUWd3c0Rza1gzYlJYYkpiNXdJR1pWOFBtcFFEWm1PTy1IbUx2a2Fwd2Uta3dUVnA5SE5Wb1ZsaDV6aDVQUmNMejFtcFhzdXdBTEJPRExxT1BPdUxIRGZUXzY5Unp2NEhDUk1KWWstYUkyQUdtQnNLWUNsVVNJQ1cyV3laZjdRN2VZYmtEWDEz?oc=5)
+
+---
 
 ### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
 

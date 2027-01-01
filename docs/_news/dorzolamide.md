@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dorzolamide News
@@ -168,6 +168,16 @@ Source: [The Lufkin Daily News](https://news.google.com/rss/articles/CBMiugJBVV9
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
+
+### [Top 5 Most-Read Heart Failure Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMie0FVX3lxTE91azItN1BTYjJ2eHZUdFlRTFRlWWlqWkQ2VE9jRWhkTGdYc3B0VlFHVEdRa0x4Z3BYRmxTZkVwdlhLWjFPZUZRZHB5bWIteGhuUTEyT3YyTDFYb1l4VHhlYUJ5TDE1WWhQQ0VfLVI5TXB6QlQxWHZRMTVHMA?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
-
----
-
-### [Blood Methylation Scores Track Heart Failure Outcomes and Inflammatory Pathways](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
 
 ---
 

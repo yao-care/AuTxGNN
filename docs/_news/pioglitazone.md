@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pioglitazone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 </div>
 
 ## Related News (41)
+
+### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
+
+---
 
 ### [Older Adults Describe Care Beyond the Wound in Diabetes Ulcer Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWlPb21HM25kZ3FPUkZsTnNNNnBqQTV6OUQ4SFFsUU01WG9FT3NGRUxFUXF5bTlENE5SZHlISngwYzRseGNqeFMwSTdTclpvNFRVXzd5cEQtRDYyWnpWdFBqYTR3cWVnUlpDVjZoNjRYdEthUlFqNDUwYVF1aWtqRGRVWkZYQ214a1pydmlVeEJVQ29ybnd3?oc=5)
 
@@ -440,16 +450,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3duekdXNmNPUHJVU1MwYUNkZEdMRWJVTm0tYXlrMkZYT2JDZTBtRXJubUZjUlVBbkg2LTZOd2d0SklET2tBWWhRdlhtZ2VWTGllcTY0S0Vhc3JhLXpfcTVCUllTNUFVXzF6QUdaRW1MdGNzZ0FoUm83Ym9fNkN1OE5VT3otTlJyUFRPY0l4NlN2aTZQeXMxZ2UyNk53djA5anBYWG5Tbk1peC1saGc?oc=5)
-
----
-
-### [The Mystery of Frozen Shoulder May Be Linked to Blood Sugar, Evidence Shows](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWVISnVjQjlfTjNWdWJnSUg5VWh0bnlkajVmSEkwRDgzSERsYVRjRDVYOXBlS0tZNHVVUmhJOTM2NnlsNllHR0lpT0VKRklZMmRRaVdTd1p6c1d2OFg0WU1lRjc4QkphZ09FVS0wM182anAtc0sxVUJRRmZ2QThBSWFENnNBbmVjUWh1LW1NVXg1c0dWSVV2VHljNFFDekNRak8zMk1B?oc=5)
-
-2026-12-02 <span class="news-indication-tag">blood sugar</span>
-
-<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWVISnVjQjlfTjNWdWJnSUg5VWh0bnlkajVmSEkwRDgzSERsYVRjRDVYOXBlS0tZNHVVUmhJOTM2NnlsNllHR0lpT0VKRklZMmRRaVdTd1p6c1d2OFg0WU1lRjc4QkphZ09FVS0wM182anAtc0sxVUJRRmZ2QThBSWFENnNBbmVjUWh1LW1NVXg1c0dWSVV2VHljNFFDekNRak8zMk1B?oc=5)
 
 ---
 

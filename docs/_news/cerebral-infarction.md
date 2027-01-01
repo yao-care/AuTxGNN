@@ -3,9 +3,9 @@ layout: default
 title: "ischaemic stroke (cerebral infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ischaemic stroke (cerebral infarction). 10 articles, 2 related drugs."
+description: "Health news about ischaemic stroke (cerebral infarction). 9 articles, 2 related drugs."
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # ischaemic stroke (cerebral infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about ischaemic stroke (cerebral infarction)?">
-<strong>ischaemic stroke (cerebral infarction)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>ischaemic stroke (cerebral infarction)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ischaemic stroke” an
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Utilising Direct Oral Anticoagulant (DOAC) Plasma Concentration to Inform the Management of Breakthrough Cardioembolic Ischaemic Stroke](https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUJodS1TdTBFeW5yay1jS0djZDVNWmN3bW1Ua3Q1RHFmRUVsNnctSzEyXzFoWEZINXU0c0poRFo1Z05JbW0xZzU0MXF3M2lqWlF4Ri1JTjhzWDNJTzJ1NDMzLWk4NnVkdEM3akR2bG9uUjFLTDVmSmhzU1dNYzdhUlBRQUNHU1pGR1NibEFxU2dXc0V1Q3ZUN1Z4eDY5SERXbGhLUWpFOXpjX3A2Tzlkdnd3eWxYb2pHU21nem1KMFYyNElkOUFXcVlxUmlyX3lwZkkyRnZYQi1NOGhSU3BSQ3dOZkFYV1NJSHpHdThuOG02LURZTTF6bzlydkY1TkprOHc?oc=5)
 
@@ -101,14 +101,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNc
 2026-12-03
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHNlM2NNVWl4R2tORVpDMnRYY18tZ0JVVWlyTk1CMktad09xUVBTaEVqZWdSUDk4RUZvUzhoVDZaSUZoNTduTmJBbnBia2FVc0JKSEZmbVZneXJTVTRsR0QtQU9sTDAxZmRfak5OcnMzZnpLS2FsQUU3ZUN0ZGd4QmwzMXNaUmtqNlFTWGNOQVkyRGVQdnN4ZkI0aGlQVTNjelRtdjhaclRsTFhnYWdCaTdrVDdEbDF6TzRRbmFURVVMWWJTbGJCMw?oc=5)
-
----
-
-### [Case report details simultaneous cerebral infarction and hemorrhage in polycythemia vera](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczlZaVliTjhwU0lqc19mWkQxX0VoU0RxaHVhLXZmbER5MlJpd3hFTk1aMVRLSWktbkwydHNMZTFYUzN3OFZ4VmtkM0V3ZFRsY1prUjB0MjVkVFJOMjczR0JMVjV5Q3JvVWNrNmFTWmxTckFPU2o2UGMzeEM5TGhSam9mdFk2X214V3hhZVg1ZmEtYmxrT2RMbV83dzJDdlNQeUlzT2pCYVAzeDlkQnBqcjVpYw?oc=5)
 
 ---
 

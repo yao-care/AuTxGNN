@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactose. 10 predicted indications."
 permalink: /news/lactose/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Lactose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Lactose?">
-<strong>Lactose</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Lactose</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Lactose with the latest heal
 <li>mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies</li>
 <li>Immunoerythromyeloid hypoplasia</li>
 <li>familial apolipoprotein C-II deficiency</li>
-<li>hypophosphatasia</li>
+<li class="indication-matched">hypophosphatasia<span class="indication-tag">📰 hypophosphatasia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lactose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Navigating Hypophosphatasia: Genetic Testing, Family Planning, and Patient Care｜DNA Today](https://news.google.com/rss/articles/CBMiX0FVX3lxTE13TWRfN2xmREFxbjhDS1lVSFVFWjlCa01UemlLcDJQdmZ6VlhabFBqSW5sUXRwSW55X3QxWXJoaGNzc000YVZhMjhIckxOZFI5a3h3ckdCN1ZjbHBpZU9N?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypophosphatasia</span>
+
+<span class="news-basis">Link: “hypophosphatasia” → predicted indication “hypophosphatasia” (L5)</span>
+
+Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE13TWRfN2xmREFxbjhDS1lVSFVFWjlCa01UemlLcDJQdmZ6VlhabFBqSW5sUXRwSW55X3QxWXJoaGNzc000YVZhMjhIckxOZFI5a3h3ckdCN1ZjbHBpZU9N?oc=5)
+
+---
 
 ### [Advanced Vascular Centre proposes community talks on varicose veins - iHarare News](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdjV2UlBHY1lZMUM1WExSc3hvOWF3eklqekFZRE9HY21NSFpMNE1RZF9BTk9fVmpRaTh0aXJlOGUtUzgweXpoUkt2UkY0RXoxWGJudnYydTExS0JVall3VXZuanVxSHhHdU5PaVV5SGhjVE1XNTFUSzlyNlBvdEMxcTFkZWhPcGVxUlJ2c2FMX1pZMG5zNnhIY0lfSjlmRFRSVmxPc0UwcURqckhIX1VsYjBQU3pkZFRBdWdpYjRB?oc=5)
 
