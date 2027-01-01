@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Budesonide News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 vocal cord polyp</span></li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li>uterine polyp</li>
 <li>polyp of frontal sinus</li>
 <li>polyp of external auditory canal</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 </div>
 
 ## Related News (9)
+
+### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -121,16 +131,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS1
 <span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSWdWNzNlQzM0VEZSa0dHWmlvbVlDMlJKbE1NNmVIZTdkazRUVnllTExtSE9peXEwSXV2UFItRXJhWWN2UE5Oc1FLRWF4eXYzMWw3ODFXcnRkTklKb1JjMlpjTjFRVzhtWFE?oc=5)
-
----
-
-### [People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
 
 ---
 

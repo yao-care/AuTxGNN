@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trimethoprim. 1 predicted indications."
 permalink: /news/trimethoprim/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Trimethoprim News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Trimethoprim?">
-<strong>Trimethoprim</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Trimethoprim</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trimethoprim with the latest
 <p><a href="{{ '/drugs/trimethoprim/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Man treated for ear infection after recent hospital visit, Apopka FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
 
@@ -92,16 +92,6 @@ Source: [SNS Insider](https://news.google.com/rss/articles/CBMigwFBVV95cUxPanN4R
 <span class="news-basis">Link: “kidney infection” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
-
----
-
-### [Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ear infection</span>
-
-<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5)
 
 ---
 

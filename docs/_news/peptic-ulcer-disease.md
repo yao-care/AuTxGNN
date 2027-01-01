@@ -3,9 +3,9 @@ layout: default
 title: "ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcer (peptic ulcer disease). 27 articles, 5 related drugs."
+description: "Health news about ulcer (peptic ulcer disease). 26 articles, 5 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ulcer (peptic ulcer disease)?">
-<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>27 news articles</strong> and 5 related drugs.
+<strong>ulcer (peptic ulcer disease)</strong> currently has <strong>26 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “ulcer” and lists the
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Woman with shin ulcer has trouble following commands, Portland OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkdfTWk4WTMtUDBRR0NVZmh0WlFMWVpnNy15R0dPSEdtOXFTVUozelAzeThDb2hCalZuWlpzemg1XzVPcXljMGpQQzNod0dDVlRac0JMenUtWUtnWHFSYk9YVndiYkF5QUYxQjZwQ1pfWUtiZHNtR0ZBbGlHdHNldFBXZnlUTlc4Nm1TUk1McEItWDdxMFRQelh6XzVwQ2hreG9UaG10ZlVTX0lXdVM1bFlyU2djSjlnVEJNcktVWG1SZ2JEM2c?oc=5)
 
@@ -245,14 +245,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1Y0c3
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjhaSUdVOElPN1BLdzc3NkNkTVBXNHVEajNUekxZQmFNUzc3a3pnMjV2bU1kVVhlbHZlekw4LVU2dl9uV25CdzdkYTVrRUg4RDBXUEpDNlFPNHZHQWM0el93azZVSWdxb1RjZmlWOHJXXzctSnlhemlHMU9NMTlZOXRiNjlvODBTUHI1ZFlvYXJRMXZNZXRNVnppZW1WOERHbnln?oc=5)
-
----
-
-### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
-2026-12-02
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 
 ---
 

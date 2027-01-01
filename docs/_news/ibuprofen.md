@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ibuprofen. 7 predicted indications."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Ibuprofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Ibuprofen?">
-<strong>Ibuprofen</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Ibuprofen</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Veteran with cancer given ibuprofen for blood clots explained - The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
+
+Source: [The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+---
+
+### [Veteran with breast cancer says doctors admitted her for blood clots despite her objections, then they recommended ibuprofen: ‘Why am I here?’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+---
 
 ### [Urgent warning to Brits taking ibuprofen - 'could be fatal'](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS05VlQxRVJocmNRamlibVBrYmtucExrcU9BMU9hdmtlWW5zazBvTHczS3lxVUhyakRyMjdwVjJBMzZOTHhyQXdnQkVGYjhyNzFtLUdHdHA2dmdiWllOWUVVNDJ5VFloRnJxLVpnY180NmdJU2pfQUltVEM2eTRaQnBYdVVDOGo0MTJF?oc=5)
 

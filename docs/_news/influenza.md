@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 6 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 5 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
 
@@ -69,14 +69,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSUh3VU
 2026-12-06
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RNmU5UV90Z2JYV3gzZldTV1gwRk9GdjBVTjBrR2pIUTJaMmh2WFhpaG9OQVlxX3IxR0lpb3dnTFVyZ2lpSkFZTTlwT0JOeEtGTmRyZVlLeHIwVUVjTlVnQm5sVTZyLXFkNW1QNmJnNWxBNVhONjQ3MA?oc=5)
-
----
-
-### [Manila logs 52 new dengue cases, 41 influenza-like illnesses - Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
-
-2026-12-02
-
-Source: [Manila Bulletin](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicotine. 0 predicted indications."
 permalink: /news/nicotine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nicotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Nicotine?">
-<strong>Nicotine</strong> currently has <strong>34 news articles</strong>, with 0 predicted indications.
+<strong>Nicotine</strong> currently has <strong>33 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nicotine with the latest hea
 <p><a href="{{ '/drugs/nicotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [New York State Quitline offers free nicotine replacement medications and guidance to help residents quit - Mid Hudson News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdXpCQnhwTDVJc1dzS1Y4Mkk0Tk9iZUhoMDh1OXAzYXdIeFkybkd3emgxVWVNUFFxQWxMb1M5UGx4YjNmeVNkSW9fRENWZ0NZZVBSdldScThBdWd1amlEWnFyeldraGZzTWYtdkRWbDc3emhfQ0NDSnlCQlY2MEZ3NXZJZnFoenp4WWVTbGJlSFMyWHNmbHBXVFhFRFlIY0ktN0xfck1sX0hLalMzOGZ1VVFabjVhcmFCd0hBSHJudld0blR0cDVkU29hazY3bkRxNWREMDh6aXFTQQ?oc=5)
 
@@ -359,16 +359,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
 
 Source: [MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
-
----
-
-### [Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nicotine</span> <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine” → the news mentions this drug</span>
-
-Source: [Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
 
 ---
 

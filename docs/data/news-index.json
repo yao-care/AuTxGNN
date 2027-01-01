@@ -1,7 +1,1606 @@
 {
-  "generated": "2027-01-01T07:04:14.710084+00:00",
-  "count": 2232,
+  "generated": "2027-01-01T20:02:04.786677+00:00",
+  "count": 2229,
   "news": [
+    {
+      "id": "8f277ea54fc4",
+      "title": "The invisible burden of living with incurable breast cancer - Starts at 60",
+      "published": "2027-01-01T19:01:05+00:00",
+      "sources": [
+        {
+          "name": "Starts at 60",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFMc1VEVkdBeFZDSXd6eWwzOHUzMTl2MmJjeVQwWTNDMW92YXM3N0R6TWdmQ0hkcWJZZUZ0UjdYMVQ3TVhuVnZIdUpUNUtEdVFXYWQzWkJaWldSZUNfSUJCMDYxYU5nNnhLTVA3VmJyUUdZVEZvcFZKWmpvYy00V0M4d21oc29sanRqNzlLeDdJQ2Q0X3daMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eca3692cb189",
+      "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times",
+      "published": "2027-01-01T16:46:44+00:00",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzM0YXZoamctbEtOQXlyYm1rRDEwRWpJUlIyV0R4eTNMdHR3OEhBWS1zMS1MeUUtR3NCRVJlaDdKN3FOREx2ajBNWU5ZNFRBOVZ3MTdBTzBib2VQaS1VUXJQU3hzcjh5ZEhaWGRvOFEwU2F2NmFWMFdtZU5WM0VRM3hxYlh6YUMxdmF2Y1FOWkhNbnZHTkZOTlFYVmlCa1hTMWhWUklsTlVMZjNubVl2SEUyT0VJYWpVRXFkbGNUdVRmMXZ4b0h2dU9PbDMxYjVBZngzb3R5aHJzMElmbmM5NVVIR2xPSnJYVFF2TDdEYVVGaXIybW9HU3RNTGtVS0haV3B30gGIAkFVX3lxTE1pMmlZcmtIZHNuZGNCVkcwZ2p0ejZCc3RkMW01WHI2SHExUk42cENJdUFQa0hRMjB1NFQ4YVdJZFN6Z0FDb0szVEdQdkQzNVRJNkNKdkJMMjdXdlpZMHlXbG5VeUw3UFZTRk80TEs3RDluemNYSzJPYm5aRm1DQWFRdFhaRndvSERmNHZqbmNMSnZSVFBsT1duTjVsbU1VQmNUWTAxNWM0dElYZjBVOGJaZEpXT204TGNIT1ItRmczMTIxMm12bHpzeEJNYjdlY3lYQ290ZS01YWFfUmIzYnktVk4xV2JER1JJeHZMMlhtSGFDenNnUTVxb1htR0RHMldCaWtfY2dmOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6a929985d9a",
+      "title": "Jalen Hurts Increases Activity as He Recovers From Blood Clots - NFL News | Fantasy Football",
+      "published": "2027-01-01T16:33:00+00:00",
+      "sources": [
+        {
+          "name": "RotoBaller",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWVyLXFTbllDQ2RMLVFaSFViaE9wRGRjSjMxTWJGcnpYTlJpQ2N6ZEpqN2szVGNBVEF4bk16WTh1Vms0SXFjQUd1NURKeW1QdzZidUZYSHNoRUJyZzc4TWt2TEhFQm1yRVRIRlZ6NXd6QXUyQnBONzltN1hoYUlDQXYxT1FMMXBsNU1iY1FDNjN4UnJ5eHFzcmFReGxRZk1nX0ZIbFZ0OWV3dVo4cjhaYVBlNHJLcmdIRWtVR25B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b9048bcb453",
+      "title": "Eagles get encouraging update on Jalen Hurts' recovery from blood clots - Carlisle Sentinel",
+      "published": "2027-01-01T16:26:00+00:00",
+      "sources": [
+        {
+          "name": "Carlisle Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVAzXzdoMU9GUTB5MzdkeGFKZWRrbmpIRDNCOTBuQlV1UHd5Sk1CQU95SjBGd3M1b2JPWVhNeVItZXBBcS1nUTAzSHRTRFk3WUlXeEdtVVFpQjBKTTFCOEktMWRWdnFGeGoxVTR4QkY2R1NncENKSjllVW9ZZVhhRGdlaFhTMlMzLXdEQzdyYmtkTHRpMkI3WUl6d0c?oc=5"
+        },
+        {
+          "name": "Eagles Wire",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTXRCVGVSRng2RnZfSUVvbWszUi1SUnZFbjJ1SXl6OW9wY1FjbVNldjBMV2NuUnk5V2Z4OUhPZTVSb1FvLTNZeUxiRVRqai15anlsRUF2OGI2SFRITkQ1SkcyaVNkbXVKQURLTG13OE9kN09fdk1Rb3NYcTRNTTU5ekx0bHBHck1nM0huZGpVQ2RldzZac3pBS3ZpVUduSmhBbXM3RzhzTkt1NkhtcmJWdVQ0aXJOdVNvcm95SjJHdldWaTk0aHg2alRzYnBtcF9BNzZqMXZZZ1d2TWRJTUN1MUNaNm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8fad7e0f5496",
+      "title": "Brooke Valentine Suffers Heart Attack After Twins Amid Blood Clots",
+      "published": "2027-01-01T15:53:43+00:00",
+      "sources": [
+        {
+          "name": "Mediatakeout",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDgzY25BbkpiclhOUmVTWHVPYWEtNm1pS1EwUWNZREFYTXc2MjVHYzVZX1lVdnFGS2NwcDRhWFM0VVBJNmN3dlNLVW96b1AydGlvWVFUY1ZqUDJtNkVGRkhqYWE3SzVkWUEzTFpYNTlRdk15SjgybXlva3k0TUlZbkdLMThGZ28zVzVzUjdhMWg5MEJkdmxoM3REZ9IBoAFBVV95cUxQVU9tejdrSGN5bTEwS0h3RFJldVhacHJFS0NyQjk3TzQwd1ZueFhvenlvVWxMVHdYTm9LRkFPd3BCdzh1MDlHU2RyZlVLamxuSTRHT3RFZXlrS1F5TlVEVkl0RXdVeE5sY3RHQjY5REdwN0VoM2lCZVpLNG1UaFh4bmk2cEtYY2xEVjkxMm1GNnRWek1lX084UEtFcnRnMk81?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21e6798328a0",
+      "title": "Shorter radiation treatment could ease burden on breast cancer patients after reconstruction - Medical Dialogues",
+      "published": "2027-01-01T15:30:27+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRBRWF3ZVFHclFmeGN1ckp4bTlMVktXRk5OZ2JUcHoxb0EwcG1qVzllYWpJbmlEalFNWXNtQTFNVW5VQTZfSkxFUkxvUU1uQkdIM1ktM3hQLWxLN3hqbFFBQ0trSWFHeUNEZFkzSEdMNlBFeGRWWEpfV1NMRlRPZ280dUN5ejU0TC1tbmc5UDYya2h0RW5zZ2dCRWZaaFJHTTc5OTFheXg5UjRaT25xR0VudVlBNTF3ZmZ2QUNsdTIwajk4RXdsTVJEUmpFRjVwSWo5aVB0RXA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3ee5126f9cd5",
+      "title": "Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun",
+      "published": "2027-01-01T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Las Vegas Sun",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "41d6dfb466a1",
+      "title": "Ballston Spa man running to raise awareness for male breast cancer - NEWS10 ABC",
+      "published": "2027-01-01T08:26:16+00:00",
+      "sources": [
+        {
+          "name": "NEWS10 ABC",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dkU3JaOTNyaldBUWZ0YTdLM2hCWUIxZmFjZGg4ZlFZS19hS2hyQzBaZUFrQ29WTEU3VlpvWEc4a2NBell0VHBZUUs4akk2Yy1US1ZZTVFKUzAxb1pGdjViX2tEZmotRGdQMmIwYmFqR2pvUGg0WlhaSDV3UTVwR3VhMnZEWEhfWk8ydTFtcmMwbmlyWUktY1c0NmM2UDlBX2hMVHQ2ZlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a34ffade2172",
+      "title": "Veteran with cancer given ibuprofen for blood clots explained - The Mary Sue",
+      "published": "2027-01-01T07:45:00+00:00",
+      "sources": [
+        {
+          "name": "The Mary Sue",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        },
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad3638e69d70",
+      "title": "Veteran with breast cancer says doctors admitted her for blood clots despite her objections, then they recommended ibuprofen: ‘Why am I here?’",
+      "published": "2027-01-01T07:45:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        },
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a21f661d48ac",
+      "title": "Let's be honest about men's hair loss, barber urges",
+      "published": "2027-01-01T07:42:49+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LXzVuaUpaUGZMb1dCM1pxU3JHMmlqeHZNNlF6bDJUbzJGeTJWUEc1MTJhTDI4UVQ2WlczS0pyTHZTVU4wVERoa0M0ZmRFY2ZEVy02bGxRelpwUFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2dba8909907b",
+      "title": "Rotherham barber calls for honest conversation about hair loss",
+      "published": "2027-01-01T07:42:49+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XTnNGN1dZQXpBQjVjQkY0Qk9GdHRZU3NYendRV2hKZmJMYTY0RW9VLVMyX2pOSGsyQ1MzNmV5b0FoLTZFR1JPY1VVRXdjQjdrX1k0RmtvbzdORjNXcVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35de5feafb43",
+      "title": "Welfare check for person with bipolar disorder on meds, Houston TX - NewsBreak: Local News & Alerts",
+      "published": "2027-01-01T07:22:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66376a33ea40",
+      "title": "Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion market",
+      "published": "2027-01-01T07:10:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlZVbEo3Y0pLZHNnV3k4aG4wSmw2MFNpd1FsNUh3S3lmQWNwbjJnSXk0OVFoQnQyLTNKdmhzVUFVNVZrdWR1cmZjaWduMlZjYVhlMlcycE5mUnFNQ0lJMXh1azFlaE9IQ3pmdlZUTU9paTgzRFpwR09BTHoxU2lPbVNxcTU0YmNLOUJCemRIaU5zcWd5QTFoR0dTdEtlZDR2Nk5mQUhEQkVZS291VFFsb2c5SmxlR2FTRVU3VWdNQmJEdFdxT3ZMSVk3aktBbkNZY2NwM25UTzhLLTFfM0h0SkppbVZhUzR0ZlpwVTVPMm9YQ056YVQ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ab6b735915a2",
+      "title": "Brooke Valentine Suffers Heart Attack After Giving Birth To Twins: What Are Postpartum Blood Clots? - Health and Me",
+      "published": "2027-01-01T07:02:45+00:00",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZQdmdyUFdJNHRza1puR29heS1tb3J4T2FaUDVqRktLR0llMzE1UURsUDFvZkhEcHhraVNQTFVpVTBCZzlNNVM1MFB1NWtMOHZESVRVOXFKckZ0ajJIbVBkVVd4NktSU2gyVElWNlM4cW14WmwtdWpqRXRIZ1FXSGl4TGM1WGlzaUU2aXZIbTJvZEhGMUpPTEQ0czZOMlhmSkZNNHFBcUpVM21kTFhGdFR1czdnSng4cU1JUDlqVHBqMVQxRjdxQlZZVUh0TFVZNWRwYVFpeUh1RGdnRUpVZzBhWGJOTzJUb3BF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ffeefe17a33",
+      "title": "Dynamo's Lars Bünning: 'An emergency operation saved my life' after brain haemorrhage",
+      "published": "2027-01-01T05:33:00+00:00",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ec2xNRDlwUjlGQld4MWlxSlI0Q2Y3bDk3dEVKVEhlUUxkejhYTEJHVG0xNEd5SHBWMmF6Qk9WQXZOUVRIR01EazZsNlBLNzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1287b127ea60",
+      "title": "Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom",
+      "published": "2027-01-01T05:03:50+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Newsroom",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "flunitrazepam",
+              "name": "Flunitrazepam",
+              "url": "/drugs/flunitrazepam/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b82a5ab3f24e",
+      "title": "St. David's Medical Centers joins experimental stroke treatment trial - Community Impact",
+      "published": "2027-01-01T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEhiQmdfSW4tZTZ2SEg4a19FbjRIalZ0UnRRdzRQRjBsUmZnaW1QdGljSi1EMDFlbGhfX082ajUyM1hETUQtUi1Cb2dWT05vZURfWV9MTi1MMFZaaW1JeHpQSFR1S01TTGNmeEZqWTBrRWpXcGFWTHZnN2tTTExFeXlzMFFPSGxhM1Zoc19vZVlDOF9SeXFaSkJTWmthU1BIN2FMdEVQZnJFRGU1N211aVpKakVMb0Z6SGxV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cac3d507ecdc",
+      "title": "Woman recounts near death experience after having blood clots - Daily Mail",
+      "published": "2026-12-31T21:29:13+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nVGs0ZVRHVHl0Qnpld05MSWE5LXh1MXpHcmU4WEpWaGtKUFREN1FPMnlZVlREeGdoemJYQUxENUZDbHV3aEZ4UzZIVVRsSGlfdzRPblh5NUJIOUxOdENZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d66f7d6bbd61",
+      "title": "Equine asthma: from the first signs to treatment",
+      "published": "2026-12-31T19:45:35+00:00",
+      "sources": [
+        {
+          "name": "Hooforia",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a3db676c0144",
+      "title": "Getting the Diagnosis Right: Confirming Major Depressive Disorder When Bipolar Disorder Is Suspected",
+      "published": "2026-12-31T19:36:40+00:00",
+      "sources": [
+        {
+          "name": "Psychiatrist.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBsQW1Lbk1xQmUwNWRVaktyZUYwa2hVQV8zTGw5M0F6RGpta05uLS0zR01LaE9IS3FmV3d6QnF6S3pXS2h6WlRmbEtfTDBUU2c4QWVSTVZKaFFmTXE4b0ZvczJGcXlIY0doOWdnd2RfWkhpYXFsWmxLdi1rdlZrVDZfNnVKTmZRb3hlb3pOQTFXcHBlNERKazVreUVrSWN0YVJvTGhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ab3c1a96cc3",
+      "title": "Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T17:42:14+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar disorder",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03642b2f7e49",
+      "title": "93-year-old woman possible brain bleed at imaging center, Scranton PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T17:04:22+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3FpMVV0X2FIT0VjRXJ5aEhWdzJsODdlcUpZd0ktekRKbXJ6aUdVd3lnWE51NTIxbEZQajA0U2dnN1JMSWo4ckw5NlBtb0x1SU9UaktpWXpPR0ZUNGxLYjFGXzZUZzRlTGN0bEZWaWMwWlRQUGFNbk5fdnVLeTN3Y1l4TFlUNHZGR3NDUHA1ajNWTDVUOWRYTGE2WElWT3Ayalpndk1fQmZZTlZTNzNZOE9OZTVlQzM2NVBIc1Y5SDI2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a736eb6bff8",
+      "title": "Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T16:21:04+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc1882c98712",
+      "title": "Management of Small Bowel Obstruction Following Laparoscopic Totally Extraperitoneal Inguinal Hernia Repair and the Importance of Closing Peritoneal Defects: A Case Study and Discussion",
+      "published": "2026-12-31T13:49:47+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "690919829c71",
+      "title": "79-year-old male with bowel obstruction at Fryeburg, Fryeburg ME - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T13:41:06+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnV6WGE4dXhvR0FqVUZKV3h3bThwdTRsVThMV1VmejFCenoyMWRTSmNEVndIQzVoQ041dHVJeHBSQzE3M1RqaktSZWRQaEFsdVN4N2dKMG4tUU9vbk90WDFiaUNjVXg4ZklzclpJSTg1Ym16TFk3SHJXN3VnQXRJWXJ5ejVLVjA3bXFHeWFfNjh1dENZd3RqdHlRaG9wMmtGRUNZaWZMWENjVENUZ3J3ZFdnenpKWGxROHpGNmNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1f77eb2cdb9",
+      "title": "GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life \n\n“Bipolar is no longer a curse for me—it’s a gift.” \n\nCan the food on your plate actually help heal your mind? \n\nHowie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. \n\nJetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” \n\nHe recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.",
+      "published": "2026-12-31T12:45:51+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa10c723263c",
+      "title": "Unconscious elderly woman with brain aneurysm at Fenwick St, Hartford CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T12:16:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPenoydHR6WEdCcmsxR05VV1hQdDEzWXh0cGpCZ1k5UUNHZUNleUpJdC1xTWlLRmlnX1lsQTZKY2RCdzd4aXZGSzU1VkpmeXVhYzZxSkRvR2pLYjQ2SlBTM2ttNWVtb256cnprRWRLbGdCTUh6UmQtWkNYbEN3ZXFxU0FDUmJhU1VTQ3NMRTFZR0duREZnQVBkV0dydktycDhvSWdTZHdYTzg4dUI3dTJhenY4ODRyeGIzLWtYVWxDQmRNeEJkeGczd2V2NWZBVDQ?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelYzUTFwRDljeXh3OGs4ZXI3bDVpQjRHdmlFSW5SbjZGVWowaFJRM2o0bDZNdFd5TDFaVGM2elc0dUNacDZQLWJJa3BMaFZQLW90QVhTZlNWdUVTN1V0dFhvNnpKVmoyUGZsSHU1WXV2MHltNDFpRm91eGlvR2x1cVRIVHhpeUJLUkI5TkFLd25nMWgyblJMdFZCdDEtb0pBaWdSS0ZuR0VjOTlqMGNxWV85UmxxOU00blUxWlVScDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "brain aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22448669c4b2",
+      "title": "Dresden's Bünning targets football comeback after brain haemorrhage - Yahoo Sports",
+      "published": "2026-12-31T12:18:28+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f80f442d8596",
+      "title": "`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare",
+      "published": "2026-12-31T01:53:35+00:00",
+      "sources": [
+        {
+          "name": "Mid-Day",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "brain aneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "095c54c17712",
+      "title": "Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-31T00:40:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "bronchitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "cabotegravir",
+              "name": "Cabotegravir",
+              "url": "/drugs/cabotegravir/"
+            },
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "dupilumab",
+              "name": "Dupilumab",
+              "url": "/drugs/dupilumab/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e6471670900",
+      "title": "Five clogged arteries warning signs that could mean a heart attack is coming - Cork Beo",
+      "published": "2026-12-30T13:53:19+00:00",
+      "sources": [
+        {
+          "name": "Cork Beo",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "clogged arteries",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4c7987bad66",
+      "title": "Closed-Loop Small Bowel Obstruction Due to Internal Herniation Beneath the Right Common Iliac Artery After Radical Cystoprostatectomy: A Case Report",
+      "published": "2026-12-30T07:59:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMVdzQlVJM3FwTmRhQlNjU19WdEZSb3RtYTNRampMNGJNcktmak9hdWg2ZUdxZWdZLW5MNkxaZS1ITTYtMldxZy02OUNVWlZfczlWZTFNTW1oV0F3MzNuS2J0ejRtdzhpYWZ5blZfMEE1UUtHMDlnNVJ6ZU5IczZERER5WElrLUZ2SUliTVJrNzY5Q1h4Y2JaN2NaeHRGMG5pNUltaVQycEcyMk5mMHd0akhiN2dvWS1icUQwWjlMRkdwRlFiQklLR2ltYVNMRmRRTUVTTFJqcVpuc3RMRGxCRFhwdi1kXzNGMUhEcEh1blIyX0NWSTVVcVdSdWE1TVpORXFKb1UwanlyTFRSVzdGLWFqQko?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77f4f78e2772",
+      "title": "S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness",
+      "published": "2026-12-30T04:15:19+00:00",
+      "sources": [
+        {
+          "name": "WeirdKaya",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "baldness",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fb6f988e39a",
+      "title": "72-year-old female with possible small bowel obstruction, New Albany IN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T19:25:10+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHcxUXA2eVpmV3V1bF9IU0h5NHJ6Nnc5S0ZwMFV2TWFBU2d1T19EdjhaTTNmSWtiYk0yQzc5dElXdzkyel8zU05WQkhSQnM5MDhMeVl3NVotNGFtejNyZ21GWTFjYzk2NDJiR0xoMmgyQ19NSjI5U3d0a1Z3ZHFPbVpOdlh6TnJCVk9xSG5MQ2lZeGd0MWFmTUxibVh6OE8xYW5FMkVEYXotRHpSN2ZDWGd5UUEyVGtHTmliRkw3SWE4RGlBbDM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "475833b0b251",
+      "title": "More and more young people are seeking medical attention for hair loss and baldness.",
+      "published": "2026-12-29T13:22:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4945903f182f",
+      "title": "Elderly man with high blood sugar and pain transported, West Columbia SC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T02:07:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "blood sugar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "205135fc4790",
+      "title": "After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years",
+      "published": "2026-12-29T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "flecainide",
+              "name": "Flecainide",
+              "url": "/drugs/flecainide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "brain stem infarction",
+          "keyword": "brainstem stroke",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7eb05f30611",
+      "title": "Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T22:15:21+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "693a9c3d6d2c",
+      "title": "89-year-old woman with bowel obstruction abdominal pain, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T20:55:32+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2UyU0hOZV82dmFkZ05NNXFOMXJYODV2ZkxucmZNS0dVTWF4aEdHS0F0UTYwem11RFZiMzU4WWtDS3dfaUlYX25kbkxaUV9LbTQ1dmd3YTJoNE43cW5XSnp4TE9GQnlMaXVfY3ROZFR5Q01ITVVMMGtXdTR1Y19UTmM5UzJUSUNuNUZVZkUwR051UjJjVU81TFJ3UERhZWpGUEhsTzRpM3VDRUcwZG85Tm5WZkU5Wmd1RVRtTWR4WHNpaFl5VURPbU1yVjM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "864c0f2cf88b",
+      "title": "Woman treated for bowel obstruction near Wagner Street, Moosic PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T09:36:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFR6OWRiRDMydnFTWElPaGpHWU9GOUhXaGI5b1J0dE5OWjBEZFMyeV9Hakg1NXJfOU04X2pVRmlJLVBoakljTmRlMHBhZHp2TE5mak9kT3daRmZtVnlLelQ4QUphYnVnWTM0N0JQUjVjQ0tpRldId0k2MUV0VWk2SC1Jb0hjd19PYzZzRWpyWjBORUVrelBqMnFXdUVOd3lhVTlaYXdBZTVkcnZHbVdSV2dCRkxsYlkzVTlxWURxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e7b8c7de724",
+      "title": "‘Long hours exacerbated his flares’: SpaceX faces lawsuit over allegedly forcing arthritis-stricken technician to work 80-hour weeks before his death by suicide - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T02:21:14+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43f48caa6208",
+      "title": "68-year-old woman transported for bowel obstruction, Cedar Falls IA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T21:17:40+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0Q1eko5UGNDZzA1T2FudEdrUjdwNVRnaFZsY2RIbE43dVIxTXhHcUw2Nm5aSXJWWkRpSUJnb1dlVlc0ckhyZk5KcmxOS2F4d193eUxkekJzc1otakVqM0gxSUxMWTU2S1F2UmxpS1JPRVZMZXQ0a0tMTnFVemExN3JRS1d0YUFkc3V2OUR4SE9xUEd3VUFyVF9IUjA0NWJpZGZiWG5NMEh3ZEw1a3AxNzhVUjBEaGdCY2NsNG80VE5VUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1ec3326daf3",
+      "title": "Priest is fighting for his life after suffering a brain haemorrhage days after meeting the Pope - Daily Mail",
+      "published": "2026-12-27T20:35:39+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJDM292SzBWNHNSeThUNWUteWhweHpZTFY1dHJCdmdmeW05OG4waF9wNG5obW91TldkcDJHN3d2UHgySzFxR0RwSDVUaUhUeGJjeXZEc3M3Y1g1dm5FbGJrM2tpOU1GX0Q4Ry1WblBodUdfbFFKb3FBWVU1XzVxMzdHZ0JqSGtiZFVFUEVwRWRWVUFYQ2F1Vi1FMWF1WXdZcjRQOThYZFBvdTZESW5ra0V0amx5NjF0clM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c47924f9c355",
+      "title": "A 61-Year-Old Man Swallowed Grilled Shiitake Mushrooms He Could Not Chew, Was Sent Home as Constipated, and Had a Blocked Bowel - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T16:59:01+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTFFBbC1idVdwNlZrU1VoSHVvZzdMZ1lCTDNuMmc4b2FWaWhsdno4ZUlabGd5OU9mcDdfS3ZTQ1JXc1Q3ZEIzemhGNjhtVktPU3BmR0VBQUwyZ0NMZ3lmZGlvSi1wd2NpSDdhVHZxS2xzbzk5RmRlcjlCbVFycTdWWEFQam9Kc1d0Z1pOUEVkMUpRalFuQlJ3LU5fYlZGeFNRNnVRaHIwY0RFLWpabHQwTVNtaDl5MlFDU3ZqMzZuQTZjbk5POFZIMGkxamhtWkhyclZkV2k3eTdUNXNOUFgwblBDeTE1NS1Bei04Q3RhR2RKcy1KX3BpWHBNNnQtR19LSTl6QWxRY2pjXzNGVzNra3ZRa2NhcFJzcGNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "blocked bowel",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d42e14564f4f",
+      "title": "Woman with small bowel obstruction transferred to hospital, Pittsburgh PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T08:27:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXl0Vjd0TUhnVFZKY3N5eTJObno3SVNpNW5JX2QxbDNUUk5Gemp4VEQxVllhU1FoZ0J6NHhyeGN5b1ZicnlZN1NfdzhVWGNIUmZrSG1fYmxqbnE3YmhIUzFsb29JbGhyaGt3dWtXLWdybTFkQXpVZ2hyeVZEVU9ienVHRHJWdUtYd0xNZG5FamRjWmJpaTlqWjB5Z0FaejlXMkkzaXFPSFd0YTlTREZVVlljT3JlSXhPZEFobmpmSWhDQkFCZGxFdFh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a7b540e6c9d",
+      "title": "Chandkheda Man Suffers Brain Haemorrhage in Cow Attack",
+      "published": "2026-12-27T04:10:38+00:00",
+      "sources": [
+        {
+          "name": "DeshGujarat",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUVyVnpWaXhQOVV5T212SXlpQW82SllyVmdzX1p6VUZWQnNWYzIwQ2wyQkw0ZF8ydFZrZHlVRDlPeXBDLTI2UkJWRXl0VG5iWjhoTVJlMDhoaE9RTnV1ejQwMFAxRmwwWnlyQWp5NlZJQVdhY0R5SHBkMXNOeDJlUVVuVzNRT2tZT1IxY0VvUHhoMHN6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "7027ea7cdc00",
       "title": "5 Drinks with More Blood Pressure Benefits Than Green Tea",
@@ -2871,68 +4470,6 @@
       ]
     },
     {
-      "id": "205135fc4790",
-      "title": "After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years",
-      "published": "2026-12-29T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "brain stem infarction",
-          "keyword": "brainstem stroke",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "atorvastatin",
-              "name": "Atorvastatin",
-              "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "rosuvastatin",
-              "name": "Rosuvastatin",
-              "url": "/drugs/rosuvastatin/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "20bd95f08a6c",
       "title": "Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy",
       "published": "2026-12-28T20:23:11+00:00",
@@ -5598,71 +7135,6 @@
               "slug": "rivastigmine",
               "name": "Rivastigmine",
               "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "475833b0b251",
-      "title": "More and more young people are seeking medical attention for hair loss and baldness.",
-      "published": "2026-12-29T13:22:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -37690,31 +39162,6 @@
       ]
     },
     {
-      "id": "f80f442d8596",
-      "title": "`Was praying, with fear of dying`: Penelope Cruz on Brain Aneurysm scare",
-      "published": "2026-12-16T12:09:24+00:00",
-      "sources": [
-        {
-          "name": "Mid-Day",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXhQMUVtQWltZTVsUUxVY2NXM0N4endHeDNmNlZ6RWlIQTNRVE12ODE0cFpaVGdlYWVOeU5xZGVyOWhDTzh2LWpNUzlzYmM2SHVhNEZ5NjBlU2xERlNBTE1kZlNzRF9vLUxuUWNMWWxldjVhWjlDLS1FNlY2bE9OTU11Y2lGdkZOSUNXVXZtWFRlVDZVNjN6X0lfM0YwRGI1bnVUWW80NVlEMnNrdFNNQ1NaT0hlUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "brain aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "652f626559c1",
       "title": "Chinese Chef Jacky Liang Suffered Fractured Skull, Brain Haemorrhage and Swelling After Violent Subway Attack - International Business Times UK",
       "published": "2026-12-16T11:40:29+00:00",
@@ -64685,123 +66132,6 @@
       ]
     },
     {
-      "id": "91d4dbf0051b",
-      "title": "Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine",
-      "published": "2026-12-02T16:50:56+00:00",
-      "sources": [
-        {
-          "name": "Rock DNA Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "neurosis",
-          "related_drugs": [
-            {
-              "slug": "mianserin",
-              "name": "Mianserin",
-              "url": "/drugs/mianserin/"
-            },
-            {
-              "slug": "reboxetine",
-              "name": "Reboxetine",
-              "url": "/drugs/reboxetine/"
-            },
-            {
-              "slug": "tranylcypromine",
-              "name": "Tranylcypromine",
-              "url": "/drugs/tranylcypromine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3b95fce28a5c",
-      "title": "Mouth Ulcers Release New Single/Video \"The Figure\" - kool rock radio",
-      "published": "2026-12-02T14:19:00+00:00",
-      "sources": [
-        {
-          "name": "kool rock radio",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ulcerative stomatitis",
-          "keyword": "mouth ulcers",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ab8c30c40618",
-      "title": "Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette",
-      "published": "2026-12-02T12:46:39+00:00",
-      "sources": [
-        {
-          "name": "Bantu Gazette",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nicotine",
-          "name": "Nicotine",
-          "slug": "nicotine",
-          "url": "/drugs/nicotine/"
-        },
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "nicotine addiction",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7fe3615b13ff",
-      "title": "Exploring the Significance of MajesTEC-9 Data in R/R Myeloma",
-      "published": "2026-12-02T07:42:25+00:00",
-      "sources": [
-        {
-          "name": "OncLive",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f0204606268",
       "title": "Ultrasound Eases Delusions in Pilot Psychosis Study",
       "published": "2026-12-07T20:36:00+00:00",
@@ -65626,66 +66956,6 @@
               "url": "/drugs/tetrabenazine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "72ab62af83ce",
-      "title": "Early p53 Pathways Drive Cyclophosphamide Ovarian Damage - Scientific Frontline",
-      "published": "2026-12-02T11:24:00+00:00",
-      "sources": [
-        {
-          "name": "Scientific Frontline",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GenhyX3doZGNsdHljT2hYSGJDOC03NFFjTF9ZN1RpTWlaWDdmMDhXZkN5czBRZ3NsalBDSXZMeUxxcjNDV3hheUN2VGVDVjc4X1hJNEp5M1Bid1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
-        }
-      ]
-    },
-    {
-      "id": "3aa21b2c582c",
-      "title": "Cyclophosphamide triggers early p53 apoptosis signals in ex vivo mouse ovaries",
-      "published": "2026-12-02T10:13:28+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUNPTmpvbXVoaDh6UXlsQ2tuTTNFaE1wTnNpVnlrUmdxRDZOX3Fick14cC1VRU1Dc1RYM0hPRW1sSVhHTnc1eERBcEY4bkplVGpSOFVJczJ3cjIxaXpsU3h6dW1kNzZxZUtwQWdyRzY0elB2UlBZdHRtSllyVVFudlphbmNZSjU4TTdTV1d4YS1VWkdEOE1POUw0bkEyRHZBQmlHMHRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
-        }
-      ]
-    },
-    {
-      "id": "936a2ecc22cb",
-      "title": "Cyclophosphamide chemotherapy induces early p53-directed cytotoxic gene expression changes in ovarian gonadotoxicity",
-      "published": "2026-12-02T07:38:08+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SEJRWDNZbWNDLUJibldsRFRzeUUxSU56TU5DU182M25tM3BJNzExeU1yc293eTZKOUhJbW81OURpbkZXMTJBVWMxdUtWRGFvc1lwU3ZGdFg3MnpnTlFJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
         }
       ]
     },
@@ -67122,119 +68392,6 @@
       ]
     },
     {
-      "id": "88ea39be83b1",
-      "title": "From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes",
-      "published": "2026-12-02T17:12:36+00:00",
-      "sources": [
-        {
-          "name": "PhillyVoice",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tinea corporis",
-          "keyword": "ringworm",
-          "related_drugs": [
-            {
-              "slug": "lidocaine",
-              "name": "Lidocaine",
-              "url": "/drugs/lidocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ea990d975b40",
-      "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent",
-      "published": "2026-12-02T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tags",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "40e295fffecc",
-      "title": "ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress",
-      "published": "2026-12-02T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Jackson Progress-Argus",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "pimecrolimus",
-              "name": "Pimecrolimus",
-              "url": "/drugs/pimecrolimus/"
-            },
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ddf33912f32",
       "title": "What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today",
       "published": "2026-12-06T17:29:00+00:00",
@@ -68468,128 +69625,6 @@
       ]
     },
     {
-      "id": "794fa0ba1253",
-      "title": "Penélope Cruz opens up about brain aneurysm scare - Modern Ghana",
-      "published": "2026-12-02T16:40:00+00:00",
-      "sources": [
-        {
-          "name": "Modern Ghana",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkN2a3VheDc2dm9tRHo5R2ttOFBCNDNIMWlxU19qVEgwdF93NlhHQmpUQmgxQXQ2SFU5dDdLVHZUYjRYMWRJR1hheXVYNDVhN3I4SGR1cWNwZkZzWGs00gFcQVVfeXFMTnA1OHc1Q1BreGJ2VGtDMUY0UEFTaklQbFNkNXVDSUQ0TDA5T2wwaDV0T3V6UDZYeXE0eWJ3dzhJMDRydlZ0UmN1QlhmWWdVZC01UXhMOVplQzRuREM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "brain aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8344b096acc7",
-      "title": "Penélope Cruz opens up about brain aneurysm scare - ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-02T16:17:01+00:00",
-      "sources": [
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tSmRNM3M2QjZHbzNlcnhWQnFSZGh5RmEzVHRHdHBaT0tuS1JaeDQ0SlhLQlJYa0tFTVBPRmNBSWpkRlVkV2dBZjJwMnM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "brain aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "917208ec4bcb",
-      "title": "Penélope Cruz Reveals She Was 'Diagnosed' With A Brain Aneurysm - Ireland's Classic Hits Radio",
-      "published": "2026-12-02T15:03:37+00:00",
-      "sources": [
-        {
-          "name": "Ireland's Classic Hits Radio",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnQ1djb2pCVk0wMzIyZGFJRU9RMFZNTlNlYzl1R3lVQXdkOWJyeHVnT1BDUkNIR1NoQUh0azlBSkVyOW9kclktbUdMM2NlQUJXazF0RDBIQVlUeWNXTEtVajk2QTZ2ekp0ZFE1dnVmbmtCNEc5MnlNeVpMekxidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "brain aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "242e6d6c9f4b",
-      "title": "Nebivolol Lowers Placental Vascular Resistance Unlike Bisoprolol in Ex Vivo Study",
-      "published": "2026-12-02T11:29:27+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWl0RnVPc1hXUVRCX21xZ1FRNTQ3VUFxajlacElpUng0WHByVTlXdnhjWmNiSDBlZkdzWUtONkplZjg2M2VsM0h3NnZmaXVHemdUUDJlMVFhX25sQjJXLUhaYUNKajFlVVpuNmpGc1ludEJ0aEp2NVppMFJPbmdjT1A5MW0tOU1tb1ZaMHdnVzBFdEdUQ2FvdEpWcENPUFpDdEFONjBaTG02UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "bisoprolol",
-          "name": "Bisoprolol",
-          "slug": "bisoprolol",
-          "url": "/drugs/bisoprolol/"
-        },
-        {
-          "type": "drug",
-          "keyword": "nebivolol",
-          "name": "Nebivolol",
-          "slug": "nebivolol",
-          "url": "/drugs/nebivolol/"
-        }
-      ]
-    },
-    {
-      "id": "9208f787d510",
-      "title": "Bedtime Atropine Test Helped Three Patients Avoid Pacemakers in Case Series",
-      "published": "2026-12-02T11:09:52+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzk0RUZ4ZnkxNmc2RVlkWnk3TWRYUnJEWXE2RDJHaXBvbVg5MFBLTV9ockZ1TE1DOXd2VHBiQllyNXFPdkFFbHlyNnlCX2NveWJieF9wVHI4QURCVy03NnpsZ3NzY1hEUXlqV1BZRE1yekwtd0pQTDdqM1VRNE5NNi02WnFvemJoMVJWMGNCZjlNVi1pd1NKVk9pM2R1RjROSGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "atropine",
-          "name": "Atropine",
-          "slug": "atropine",
-          "url": "/drugs/atropine/"
-        }
-      ]
-    },
-    {
       "id": "94951fdd13d8",
       "title": "Serum iodine declines during methimazole treatment in pediatric Graves’ disease study",
       "published": "2026-12-06T06:28:07+00:00",
@@ -69157,174 +70192,6 @@
           "name": "cerebral infarction",
           "keyword": "ischaemic stroke",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e82d7f9d0c68",
-      "title": "Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort",
-      "published": "2026-12-02T14:51:46+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "hypertrophic cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "25a4bddc2785",
-      "title": "Thrombectomy Use Rises in Stroke, but Mortality Stays Stable",
-      "published": "2026-12-02T12:08:05+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2FlNDFTZ283STNMbkpuVzR4bHdreUdhV1FRVVVZa1ZlTkZ0dV9qYmZxeEExcll0SFY4OVJuell4WjRjVmw2aFVLVnRMN2lhdkd3alpvdTRnUmVMTTdZS1diQWg5U2RxSlNNMlduaU10eUo0WnFlSVJLVXhKaGRtbEVxSlRIa1RuME5Ed1Q4MVduVUJNY1BISGV5LTZOWjNFaEQ0MEtzWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fc0bbeceb2a",
-      "title": "FDA grants fast track status to Basking’s stroke therapy BB-031",
-      "published": "2026-12-02T10:38:01+00:00",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3c3Ykx1NzNvZ2NrTVRvMG5yaWoxR0w1Z0tJc0VNTjV5OVBvYXFSV0wwWXI5YmQ2NXI4b3JDX0dIMVdPaUhENXh3OV81TGp5dDMtTS1CYmpJbS0tWktZbWF1SFRqQkF1UnBLRWFuQjRhZ1pDNHRVTkFKNV9pYzRrUzc3dGpPSkl5TUVlQUV6Slc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e0e6815ec577",
-      "title": "Case report details infectious cerebral aneurysm found two days after normal MRI",
-      "published": "2026-12-02T08:02:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "cerebral aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6763e41770b3",
-      "title": "Stroke Survivors Still Face Elevated Dementia Risk",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUExsWGtUVGdjczZ2dFdSSldOb01pbmhwYVVkRE5oWGhoZGJ2MmNvMER4VE50Q0xtY1FmdlpBaHplbDVCUlJUMjJlUEYwRnd6Z3U4MGE1cGNwV2M3RFEyV3FwcUMteWVzWDEyZER4RW9WWjhTVXdLWEtpVkZManAzVEJ3bzNzSHhnRTg4a2t1RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "Alzheimer's disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "310ee27730b5",
-      "title": "CatBoost Tops External Evaluation for MAKE30 in Hemorrhagic Stroke ICU Patients",
-      "published": "2026-12-02T07:00:38+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1dsQ1A4QThOaGh2VTJ1dzZjTTNNMzg2Zkw4RVRpbDZXQVZhYnp6OFZvdDROdXBJTm5qUG5Lb0pmdXNFNkNhS3ZUM1IyZ2F4UEVWdjhjY1FGb2diNktwT1l1NTRfV2NOUWl4WWJnSWRRcW4zemRrWFhzVDRQaVZyQ2NFV2pQTU1JdHdDcXM4cTh6aGJhelAtTHctQjhsTTRFMWJ2dmZQVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
         }
       ]
     },
@@ -71462,95 +72329,6 @@
       ]
     },
     {
-      "id": "a76357f32a9a",
-      "title": "Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post",
-      "published": "2026-12-02T18:41:00+00:00",
-      "sources": [
-        {
-          "name": "New York Post",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergies",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "afd70f580ea2",
-      "title": "What’s Changing in Axial Spondyloarthritis Management - Physicians Weekly",
-      "published": "2026-12-02T16:23:29+00:00",
-      "sources": [
-        {
-          "name": "Physicians Weekly",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "axial spondyloarthritis",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17686d4fbe32",
-      "title": "[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review",
-      "published": "2026-12-02T07:27:32+00:00",
-      "sources": [
-        {
-          "name": "Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "ankylosing spondylitis",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ac650e92702",
       "title": "Back-to-School Anxiety: 3 Ways to Help Kids - Trend Hunter",
       "published": "2026-12-05T10:09:08+00:00",
@@ -72478,101 +73256,6 @@
       ]
     },
     {
-      "id": "20b12ef21ee9",
-      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma",
-      "published": "2026-12-02T16:03:01+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "sirolimus",
-          "name": "Sirolimus",
-          "slug": "sirolimus",
-          "url": "/drugs/sirolimus/"
-        },
-        {
-          "type": "indication",
-          "name": "hemangioendothelioma",
-          "keyword": "hemangioendothelioma",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2ffd3745ffea",
-      "title": "New Multidimensional COPD Criteria May Identify Patients at Increased Mortality Risk: JAMA - Medical Dialogues",
-      "published": "2026-12-02T15:00:45+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VuNUVCcjB0TG5kbGFlYlRnUElmaWtleUxxTk5JQ3VnR21lZVpyODV3d2R3SzZtNDRST1BKMlRXa3BhMndya09kU0tBY3J5NjZvczZ3SENmR3RLZ1Q4LVpRbHprMmZTMEpPM2RjQXREV3B5WHdKS0tHUVBxNFNZQWgta3UzZ0RtN2F2UXRtQmZ6UzY5d1ctd0taTFkwY21WdVpqUVJzY2o4NWtkNU5ZLUwyZzJyb01BMVVSMWhpV0Y2bVpVWGJWZVg1S05FcHh2ZjltYVJua3HSAd4BQVVfeXFMT09KdXBZMmM4a1NjNVozeUdSZDNnX282bE01eEx2RXhmZ0dLTkdPaWRzREtodnFWeHFodXdZa2Zkd05kdV9mZEdCZmxJNE5Eam9wV3c4YWZkR3ppTVZYMEFlRFA2SlMzUEJOOVBmeUl4Y3JXYWdsS1VIVVQzNzgwSmVPN2g4WnRWclhBd3pQbmluelBEOGtuWXRPY0x3WDBPREJaOW9YaEpFSTF4VWY2VDZFVU01XzZ3NVJEUkFjdGxoZmdyN2ZmR241WHctb0pnaXAtTWZnaEl3R3hLY3d3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b24342646fc3",
-      "title": "Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan",
-      "published": "2026-12-02T13:24:07+00:00",
-      "sources": [
-        {
-          "name": "| Associated Press Of Pakistan",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "heart disease",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b55a9cfdd076",
-      "title": "Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions",
-      "published": "2026-12-02T11:00:57+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b34bba125a86",
       "title": "A Wonderful Year for Warblers, Wood Thrush, and Woodlands! - National Audubon Society",
       "published": "2026-12-04T22:48:06+00:00",
@@ -73321,112 +74004,6 @@
               "url": "/drugs/oxybutynin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "bcc02a67d6c1",
-      "title": "Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News",
-      "published": "2026-12-02T15:54:46+00:00",
-      "sources": [
-        {
-          "name": "Pain Medicine News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            },
-            {
-              "slug": "primidone",
-              "name": "Primidone",
-              "url": "/drugs/primidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e54d25d96bc2",
-      "title": "ITP Diagnosis Requires More Than a Low Platelet Count",
-      "published": "2026-12-02T12:40:49+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombocytopenia",
-          "keyword": "low platelet count",
-          "related_drugs": [
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "783732979d58",
-      "title": "Manila logs 52 new dengue cases, 41 influenza-like illnesses - Manila Bulletin",
-      "published": "2026-12-02T08:02:51+00:00",
-      "sources": [
-        {
-          "name": "Manila Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0V4LXgwREw5YWxtel91bTV6QjdqMXd1MlVlalFRYmx5VVcxVUNMUnlNcWttdm9LRVJ4N2xyaUJHSEFpdWNfTmQyZE03VE5DWGlhRXRRbjE5YU1UMkFTdlNVMGhtTTJocUxLeHJhQ1BwNnU2bHlfUjhUWHpES3gxVnZ1bmxEeGlqR2ZNSHkwTG5uQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "influenza",
-          "related_drugs": []
         }
       ]
     },
@@ -74304,263 +74881,6 @@
               "url": "/drugs/tildrakizumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6a3e0c8ef280",
-      "title": "MoistureVue Clear eye guards bring moisture chamber design to dry eye care - Optometry Times",
-      "published": "2026-12-02T19:00:25+00:00",
-      "sources": [
-        {
-          "name": "Optometry Times",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2tiajkxT3dyakw3ZWhNdWZWODBZalNRcDZOcm5nZUc1TUxIR0l3RWdEY09Ja3JmOE4zWTlCSHBoQVB2NzVoNG5yV2FwRElIYm5PYmNrY2ZTVUx4Rk5rMHJrcnM2UnZLbkFWMGRoaEREN3dKSDlzamY4WXB4MUJ6ZTFva0tKT1pJNGZfeWpoQkJxSEtwOEZtT2FvYldVMnE0UGRj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ecbd9e00ada4",
-      "title": "Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire",
-      "published": "2026-12-02T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "EIN Presswire",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "ulcer",
-          "related_drugs": [
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1c1104b5c2a1",
-      "title": "Probiotic Therapies Show Promise as Adjunctive Interventions for Hepatic Echinococcosis in Animals",
-      "published": "2026-12-02T16:10:10+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "echinococcus granulosus infectious disease",
-          "keyword": "echinococcosis",
-          "related_drugs": [
-            {
-              "slug": "fosaprepitant",
-              "name": "Fosaprepitant",
-              "url": "/drugs/fosaprepitant/"
-            },
-            {
-              "slug": "griseofulvin",
-              "name": "Griseofulvin",
-              "url": "/drugs/griseofulvin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "00e117cd7fff",
-      "title": "Choroidal Neovascularization Market: Progress in Eye Disease",
-      "published": "2026-12-02T13:45:47+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGQyeGxzdWV0ZHk3ZGZVUjVudEdUcjl5UmRfQ2UxcHB2SEtGLWJ3VUh1M1E3ckV1X2t6ZGxJRWhWYlg2SFVUM09Hd3BPRkVnQWpLM1ZzbHdZYWk3X3JZS3doZjBtNkxJeXBqTGF0TkFjU3BMRUh0LUlzckNTamJYSi1POE0wWUFvVUVld1RmclhqREp1d1hEVFQ3bw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "eye disease",
-          "related_drugs": [
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6b638ad351c1",
-      "title": "Case report finds complete pleural mesothelioma response after pembrolizumab and lenvatinib",
-      "published": "2026-12-02T13:24:59+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "lenvatinib",
-          "name": "Lenvatinib",
-          "slug": "lenvatinib",
-          "url": "/drugs/lenvatinib/"
-        },
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "pleural mesothelioma",
-          "keyword": "pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "eribulin",
-              "name": "Eribulin",
-              "url": "/drugs/eribulin/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "56d1f45960ed",
-      "title": "Paralytic ileus resolves after plasma exchange in pembrolizumab-treated melanoma patient",
-      "published": "2026-12-02T13:09:58+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzV4QlZMb3ZtY29XZXZ2eHIwSWZuaWc2RlBkVzdSejVKX096b25YZVhoVGZkdTQxclFmOUdwaGNvWWtUQ3dCYlNDM2Q2eVVCYkNVdDNXblhUODMyRjk2YmpLQWpWNU53VFBDMHpidEdJbUZaems2OWdNdEZFbXA2N3pXZVJUeTNhVmtRODc5akFFYTlxWGJpMHVobU5kOTNvTlJyVGYxcE1jZDYxMzlRX2gyMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "melanoma",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "93c0566c4185",
-      "title": "Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN Presswire",
-      "published": "2026-12-02T12:00:00+00:00",
-      "sources": [
-        {
-          "name": "EIN Presswire",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "infectious otitis media",
-          "keyword": "ear infection",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "93efbb75f80a",
-      "title": "Analysis of Dysthymia Market Segmentation Highlights Significant Growth Prospects Through 2030 - EIN News",
-      "published": "2026-12-02T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2pJMUtyYm55dWNNUERzQTd2RDR0NmlZS0Q0SXZkZGFEWi1Ud1dWa1I5MjVJV2tyS19HMjBGS1ljM2dka1R2WXBBVnFpNVllT3F1MkVwZ3JDVXJXUDJSQTN1WlduaFdSb050ZWZkdTN1UXQ2MnRlRUdTckFHYVMtOHB3QWJKZFAxUHJkaHdtOHNyeDN4R2ZDUTEwSGlZZm1HekRhdkdWcy1CaVZONU5KLVV3Zi1pSTRBakFwSGc0b2FNUk5JSkJmdHlMajJGNzNwSmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dysthymic disorder",
-          "keyword": "dysthymia",
-          "related_drugs": [
-            {
-              "slug": "methylphenidate",
-              "name": "Methylphenidate",
-              "url": "/drugs/methylphenidate/"
-            },
-            {
-              "slug": "periciazine",
-              "name": "Periciazine",
-              "url": "/drugs/periciazine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9417c69232e3",
-      "title": "Zantac (Ranitidine) & Zantac 360 (Famotidine) | Uses & How They Work",
-      "published": "2026-12-02T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Drugwatch.com",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcjlhRVhteEVhV1NhdURZelVEdlFWVzJiTkxYeGgzTU5WZVI1Z015REpGVktZWWFiV2NzeTZLQ3REQUYzcFQ4Sw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "famotidine",
-          "name": "Famotidine",
-          "slug": "famotidine",
-          "url": "/drugs/famotidine/"
-        },
-        {
-          "type": "drug",
-          "keyword": "ranitidine",
-          "name": "Ranitidine",
-          "slug": "ranitidine",
-          "url": "/drugs/ranitidine/"
         }
       ]
     },
@@ -75720,191 +76040,6 @@
           "name": "HIV/AIDS",
           "keyword": "AIDS",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "eca02d49d65d",
-      "title": "World AIDS Day: Why are we seeing rising numbers in Eastern Europe?",
-      "published": "2026-12-02T19:54:11+00:00",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "AIDS",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2ca842170a3d",
-      "title": "First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod - Inside Precision Medicine",
-      "published": "2026-12-02T18:43:45+00:00",
-      "sources": [
-        {
-          "name": "Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "88fde86945cb",
-      "title": "Why breast cancer is a national and regional priority - The Manila Times",
-      "published": "2026-12-02T17:50:36+00:00",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5fe5fd66a811",
-      "title": "IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-02T16:06:21+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "99e425ed9e82",
-      "title": "Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030",
-      "published": "2026-12-02T13:18:38+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lymphoma",
-          "keyword": "lymphoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5b729988e872",
-      "title": "IMNM Dec 2026 27.000 put (IMNM261218P00027000) stock price, news, quote and history - Yahoo Finance UK",
-      "published": "2026-12-02T08:56:02+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5"
-        },
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUzg0eHZVU3JtbHN0YTZkM2xqRkRjMUVQMDFJd2NBVkJPX1IzdFZRZmw4c2R3VzhWcVEyeDA3TFliQjJwd0J3Y0hfX3laS2xqblpKWEswM3pDOFA0VnV4NXhCSVNHUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30d22dafe9bc",
-      "title": "IMNM Dec 2026 30.000 put (IMNM261218P00030000) interactive stock chart - Yahoo Finance UK",
-      "published": "2026-12-02T10:44:39+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
         }
       ]
     }

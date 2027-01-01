@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Resorcinol. 6 predicted indications."
 permalink: /news/resorcinol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Resorcinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Resorcinol?">
-<strong>Resorcinol</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
+<strong>Resorcinol</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Resorcinol with the latest h
 <p><a href="{{ '/drugs/resorcinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -507,16 +507,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZ
 <span class="news-basis">Link: “eczema” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
-
----
-
-### [ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eczema</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
 
 ---
 

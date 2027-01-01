@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (coronary artery disease). 50 articles, 2 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart disease (coronary artery disease) News
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNa
 2026-12-31
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeFN0alJRRFNoRl9pWDhjcW5JQjVXVmVyLTRmSlBmZXZ4eHQ1SHpIVXhfcE9ZTHZaVVBPR19WdThfQTBqb09SS2dQR2dhbzc5MWJYaXk1UXRrOVRNMFZucDR2X2hjRVM0RkJILXROaVQxNGFtbkdweFl1ODJQX0ZhV2g5a3h2SWdnWjZfNFZvY3Y4OVA2UGFCOTlUMXJUemdoU0h4RldZYlN6NDFjWlJDQmcweW41U0Zwc2RuTndLdU9FSllZVVJYWV9vUWRpWUhiMU9TeWFVN0ZOLTVpTEtsTXBsRHA4dW9GSkZnQXV0bjhDOVZzVDRvU3RHNWpvNUR6cmNhaGhsSkh1NU1PMFFEVmVyeUtLdG9Nc21UdVBNNHFpVXNlekltVlZvWXlrd9IBswJBVV95cUxPWWc1el82MlBzcV9yMDJXUnEyd0ppaHVrTDZDUnp0SnFlTkFSLUdlR3dSMWtYOHJYTGltOEQweE5PYjdJM3pMcXA0ZlY2dXBrNzNieHBaTVlzdkQ1bVRmVERnWWFlY1kydjJFcEJiRE1XNVlraWt2RU81WXE1S2ZDRUlsaGdybWhpODBkdUdZN2wzNzltUllzVnVDUWwtcWpLaUpweXZ5M0FCVmhjbGg1RC10ZWY3R1FBLUl4bGlQZTNGNlNZczVtM1ZEWGI1NkJteVJOSDJVT0ZkbW5nVTcxVmhRUFNmUWNwNVVyNV90WjNXLTRGNHR1aU4zNVRZRG13SVN3WkNEU1RNOENDZVdIMjU0Q0JUS0RJcDNSWnE1TlFuaWxRYWZfWmJ6U21WR3pmb1lR?oc=5)
+
+---
+
+### [Five clogged arteries warning signs that could mean a heart attack is coming - Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
+
+2026-12-30
+
+Source: [Cork Beo](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdjRVMW1VY3U0VUdfenFBdGNRUXVMRFBKbHp6eHVFVDg0UzVhZWUyUU9KUFRRRW52dVdrVmdZcGhBT3hGY3ZrWE5fUEVtN1hWOVA3c0kxa0FDUXBZSmhhVWVabFJyYzVhVmVIQTNLYTc5UUFyaHlVVDA2X1rSAYIBQVVfeXFMTmtFQ2pDYW9rR1dzdkctN0ZlQXV1SGRuZ2dZdHlqbktpSnRTd2hFT2kxSENRVDNXM2oxWl9Ic0JqSGNCX2g2Ym1ZSy0xbGpsZ1dUNnh1R2JzaWdPRERmV2c4eHRwWW9GMnJsOFVzYjBOZ2xSOEtvd2lkcGQxN293MVVLQQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMFB
 2026-12-12
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5)
-
----
-
-### [Natural Food Dyes Linked to Higher Risk of Heart Disease, Study Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5)
-
-2026-12-12
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWl9iLTIteEgtOVhVMFlzdEhlNDFBQUdzb3F4M0FNNW9nOUJzOGN6b1RfZU1hRjhEWkppY2JhUE1Yb0hBQWpPcWp0a0UxSkZtODE1UVBVcUZWQUNoVFBjQVBENk8tYjl4cEVxNUxHWG9tQndHXy10YXJadHZwSEY2c0owMTAwbl9jSExGYV9HY0NFaWwxdnBRSFZYUQ?oc=5)
 
 ---
 

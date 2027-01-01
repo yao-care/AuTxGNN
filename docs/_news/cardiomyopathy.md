@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 28 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 27 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Reverse Takotsubo Cardiomyopathy Secondary to Traumatic Subarachnoid Hemorrhage: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTk11UlVHXzRiekpSOVhsWjBXNXItWHpWLXQwMloxVzdVekFkcnpESmVEY2pFNXY1cXg5cGlyZmtsRm9aby1XdVZCNFo5X2FyLU8yd2FwOWtqVnQxYlEwZGZRdHFFdnc3UXE5OG9hYjBNMWJvTjk5bGtEMnl4Smg1azhBVlRJODhDUG10UVpWcTFvTS1wanFaWVNNYVBKSUh5Q2dFcUJJZ1ZkbFh0VUgyUFRKWWJ2Y19ubDBHTFBMRHJlVUhuM2c5SHhEeHI?oc=5)
 
@@ -245,14 +245,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV
 2026-12-04
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
-
----
-
-### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 
 ---
 

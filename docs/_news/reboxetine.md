@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
 
@@ -168,16 +168,6 @@ Source: [Consequence of Sound](https://news.google.com/rss/articles/CBMilAFBVV95
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
----
-
-### [Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
 
 ---
 

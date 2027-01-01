@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ribociclib News
@@ -37,6 +37,66 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 </div>
 
 ## Related News (50)
+
+### [The invisible burden of living with incurable breast cancer - Starts at 60](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFMc1VEVkdBeFZDSXd6eWwzOHUzMTl2MmJjeVQwWTNDMW92YXM3N0R6TWdmQ0hkcWJZZUZ0UjdYMVQ3TVhuVnZIdUpUNUtEdVFXYWQzWkJaWldSZUNfSUJCMDYxYU5nNnhLTVA3VmJyUUdZVEZvcFZKWmpvYy00V0M4d21oc29sanRqNzlLeDdJQ2Q0X3daMw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Starts at 60](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFMc1VEVkdBeFZDSXd6eWwzOHUzMTl2MmJjeVQwWTNDMW92YXM3N0R6TWdmQ0hkcWJZZUZ0UjdYMVQ3TVhuVnZIdUpUNUtEdVFXYWQzWkJaWldSZUNfSUJCMDYxYU5nNnhLTVA3VmJyUUdZVEZvcFZKWmpvYy00V0M4d21oc29sanRqNzlLeDdJQ2Q0X3daMw?oc=5)
+
+---
+
+### [Shorter radiation treatment could ease burden on breast cancer patients after reconstruction - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRBRWF3ZVFHclFmeGN1ckp4bTlMVktXRk5OZ2JUcHoxb0EwcG1qVzllYWpJbmlEalFNWXNtQTFNVW5VQTZfSkxFUkxvUU1uQkdIM1ktM3hQLWxLN3hqbFFBQ0trSWFHeUNEZFkzSEdMNlBFeGRWWEpfV1NMRlRPZ280dUN5ejU0TC1tbmc5UDYya2h0RW5zZ2dCRWZaaFJHTTc5OTFheXg5UjRaT25xR0VudVlBNTF3ZmZ2QUNsdTIwajk4RXdsTVJEUmpFRjVwSWo5aVB0RXA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRBRWF3ZVFHclFmeGN1ckp4bTlMVktXRk5OZ2JUcHoxb0EwcG1qVzllYWpJbmlEalFNWXNtQTFNVW5VQTZfSkxFUkxvUU1uQkdIM1ktM3hQLWxLN3hqbFFBQ0trSWFHeUNEZFkzSEdMNlBFeGRWWEpfV1NMRlRPZ280dUN5ejU0TC1tbmc5UDYya2h0RW5zZ2dCRWZaaFJHTTc5OTFheXg5UjRaT25xR0VudVlBNTF3ZmZ2QUNsdTIwajk4RXdsTVJEUmpFRjVwSWo5aVB0RXA?oc=5)
+
+---
+
+### [Three-time breast cancer survivor inspires new Nevada fertility preservation insurance law - Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Las Vegas Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1FoeHVpRzVsMVhhc1pzNEFITVAzdHQ2a2oyRFUwQ041M0V2X0ZPUVN5QVRMVXZLa1dxLUROSHVYOWI1T3N2UXNnUDBUMkJEV19fX08zV3YzWmxXZnBvUDE1TnFuX2lTRVEzSnpVUXU2TUE2WDlMeHhVMl9wMXNtS1ZVTEQ1Zjl4eFBJYk1VT0tzREN1bS1R?oc=5)
+
+---
+
+### [Ballston Spa man running to raise awareness for male breast cancer - NEWS10 ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dkU3JaOTNyaldBUWZ0YTdLM2hCWUIxZmFjZGg4ZlFZS19hS2hyQzBaZUFrQ29WTEU3VlpvWEc4a2NBell0VHBZUUs4akk2Yy1US1ZZTVFKUzAxb1pGdjViX2tEZmotRGdQMmIwYmFqR2pvUGg0WlhaSDV3UTVwR3VhMnZEWEhfWk8ydTFtcmMwbmlyWUktY1c0NmM2UDlBX2hMVHQ2ZlU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [NEWS10 ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dkU3JaOTNyaldBUWZ0YTdLM2hCWUIxZmFjZGg4ZlFZS19hS2hyQzBaZUFrQ29WTEU3VlpvWEc4a2NBell0VHBZUUs4akk2Yy1US1ZZTVFKUzAxb1pGdjViX2tEZmotRGdQMmIwYmFqR2pvUGg0WlhaSDV3UTVwR3VhMnZEWEhfWk8ydTFtcmMwbmlyWUktY1c0NmM2UDlBX2hMVHQ2ZlU?oc=5)
+
+---
+
+### [Veteran with breast cancer says doctors admitted her for blood clots despite her objections, then they recommended ibuprofen: ‘Why am I here?’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+---
+
+### [Alembic Pharma shares gain over 1% on USFDA tentative nod for breast cancer drug with $3 billion market](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlZVbEo3Y0pLZHNnV3k4aG4wSmw2MFNpd1FsNUh3S3lmQWNwbjJnSXk0OVFoQnQyLTNKdmhzVUFVNVZrdWR1cmZjaWduMlZjYVhlMlcycE5mUnFNQ0lJMXh1azFlaE9IQ3pmdlZUTU9paTgzRFpwR09BTHoxU2lPbVNxcTU0YmNLOUJCemRIaU5zcWd5QTFoR0dTdEtlZDR2Nk5mQUhEQkVZS291VFFsb2c5SmxlR2FTRVU3VWdNQmJEdFdxT3ZMSVk3aktBbkNZY2NwM25UTzhLLTFfM0h0SkppbVZhUzR0ZlpwVTVPMm9YQ056YVQ0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlZVbEo3Y0pLZHNnV3k4aG4wSmw2MFNpd1FsNUh3S3lmQWNwbjJnSXk0OVFoQnQyLTNKdmhzVUFVNVZrdWR1cmZjaWduMlZjYVhlMlcycE5mUnFNQ0lJMXh1azFlaE9IQ3pmdlZUTU9paTgzRFpwR09BTHoxU2lPbVNxcTU0YmNLOUJCemRIaU5zcWd5QTFoR0dTdEtlZDR2Nk5mQUhEQkVZS291VFFsb2c5SmxlR2FTRVU3VWdNQmJEdFdxT3ZMSVk3aktBbkNZY2NwM25UTzhLLTFfM0h0SkppbVZhUzR0ZlpwVTVPMm9YQ056YVQ0?oc=5)
+
+---
 
 ### [FLI1 Variant Linked to Thrombocytopenia in a Child’s Case Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
 
@@ -475,66 +535,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpUSGRJeEhmWXJNdFpHV05KWHhMS1p4VlBKM3FTVXlaSEhtaTNwUnlJUTEyc3NIWDdZdWhtLVBEUzhOVGZpMzNKQVFxVlN2ejFVRG1OcVNfYXZXMkxUa3FYTnQyYl9PSVNQYm9tc2o2T0NNRHBob0QwWXM3WTRzZXdjbmNpX3pfMW50c0hWQXBELXBid3Z1aDhOdHBXSjZyNmtHVFlPdGZjV2NCaGpCT3NMYUpBQm52?oc=5)
-
----
-
-### [PREVENT equations underestimate cardiovascular risk in women with breast cancer](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
-
----
-
-### [A widely used tool may underestimate heart disease risk among breast cancer survivors - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTlWOUF1dUhpc0lmN2tIZFVTTGpkLVdIWFc2Q21GVGxSelE1TkVITy1CUE5OeDRjeGZFd3gwLXdtYXZvYUdaWVcwb2F6VVVtdThxdi11NnZ1VFlaNDI4alFpMF8yQkdCU1o1M1l4UW5mTDB2dGVialNJb0paSFU4M3ZKblczWlVQejZZ?oc=5)
-
----
-
-### [What Does a Breast Cancer Lump Actually Feel Like?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
-
-2026-12-21 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjdrdkRCRHRsYktSWDA5Z0dxNlBQd3R0bnk5OEJJRExjcF9Bb1lfN2hmSEhLQ0VVVWlPbG04RnhieV9tU1ktd1daN2dWRGNXTE5INDk2aGs0Q2lkZ2pUaXh3Q1NfRm5zbFJvakkyYndVMmFLZy02SnNFTXJoVGdJek82dnl0Z0UzZXRINU1BRWNUSm40?oc=5)
-
----
-
-### [Dr Tolaney on the Design of the Phase 3 KANDELA-302 Trial in HR+ Breast Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblJ1RlpEbHF3TWlXNHZiMUNKZnZSQk9aVnEwd0liVXVFM1pad1NURjRNZV9yVEhRVjR1NzF3MDBkVHhDVDFWbW9XU0VVV2VUd1BiR05jQVVTTzQwRldRTXJzWEc2LWljZGpQUElwUDJOSzVSbUJHa25jMFRNbURHbkNWc3JXT2VJQWVJTHY3RHNuVWZlbWZ2MVNDUmFILXMwX1FXNGV2RXV6dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblJ1RlpEbHF3TWlXNHZiMUNKZnZSQk9aVnEwd0liVXVFM1pad1NURjRNZV9yVEhRVjR1NzF3MDBkVHhDVDFWbW9XU0VVV2VUd1BiR05jQVVTTzQwRldRTXJzWEc2LWljZGpQUElwUDJOSzVSbUJHa25jMFRNbURHbkNWc3JXT2VJQWVJTHY3RHNuVWZlbWZ2MVNDUmFILXMwX1FXNGV2RXV6dw?oc=5)
-
----
-
-### [Breast Cancer Radiation and Shoulder Pain: What Helps - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
----
-
-### [Carboplatin Linked to Higher Response, Toxicity in HER2 IHC 2+/FISH-Positive Breast Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzZ2OEdmMGRrTXZDUE5tUzZuNjhPd25adUgyS0R4dUdNMFZJTFhMaUhMZy01czV6LXB4MEo2blkyQ1RzNHp1aFFmU3pCVWc2R3pPZElBQlhQVmc5V29kOVBXZlh2MHFoSFpiY0o2YTRWX2ZyTDYtLUJzeS1DWWkwcVRLTk1vUXMxeHItbXZ0NFJjb3JBczluaC0wek53ZlowY0U0T2puOXFxbFhrYk5LcUF6RQ?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Carboplatin</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzZ2OEdmMGRrTXZDUE5tUzZuNjhPd25adUgyS0R4dUdNMFZJTFhMaUhMZy01czV6LXB4MEo2blkyQ1RzNHp1aFFmU3pCVWc2R3pPZElBQlhQVmc5V29kOVBXZlh2MHFoSFpiY0o2YTRWX2ZyTDYtLUJzeS1DWWkwcVRLTk1vUXMxeHItbXZ0NFJjb3JBczluaC0wek53ZlowY0U0T2puOXFxbFhrYk5LcUF6RQ?oc=5)
 
 ---
 

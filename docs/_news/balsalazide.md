@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Balsalazide. 10 predicted indications."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Balsalazide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Balsalazide?">
-<strong>Balsalazide</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Balsalazide</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Balsalazide with the latest 
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>congenital hypotrichosis with juvenile macular dystrophy</li>
-<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 axial spondyloarthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>rheumatoid vasculitis</li>
 <li>hypermobility of coccyx</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Balsalazide with the latest 
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (34)
 
 ### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
@@ -381,26 +381,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L5)</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
-
----
-
-### [What’s Changing in Axial Spondyloarthritis Management - Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">axial spondyloarthritis</span>
-
-<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L5)</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
-
----
-
-### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
 
 ---
 

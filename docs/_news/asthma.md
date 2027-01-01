@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 7 articles, 2 related drugs."
+description: "Health news about asthma. 8 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
 
 ### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
 

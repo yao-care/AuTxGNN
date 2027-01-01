@@ -3,9 +3,9 @@ layout: default
 title: "ear infection (infectious otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear infection (infectious otitis media). 5 articles, 2 related drugs."
+description: "Health news about ear infection (infectious otitis media). 4 articles, 2 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ear infection (infectious otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about ear infection (infectious otitis media)?">
-<strong>ear infection (infectious otitis media)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>ear infection (infectious otitis media)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “ear infection” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Man treated for ear infection after recent hospital visit, Apopka FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTZCODdjdlUzQnZQamFhU2pPWXRWbEtUSnlkTGJwRk1hVUw2WUM0MXN6WmRQaWVwbWJ3amNmQmlzVGtyTzd3V183LVlnUHQxaUkyS0JpWFVSSlVKSDhOOVRCTUdhMmxPcFVidGN2NW9fQjhmSi1jcGpzZFZBZ0pQNzFYSWNuNTJDU0lNTUhYdDRDdlZZbFhUTlZLX19rSXBlaFNsaF8wUFRiclhUQS1KaC1GaDhSdUtzUWRIRE1FOFdSXzRKUjBB?oc=5)
 
@@ -69,14 +69,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-20
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONG5XQzAzNFl6LTNPRk5nTExEMnczZE9DUllHOV9YUGtqOUFGLWRlak4zUmdsZjY3VUNDMlpkTUF1NEExcDJoUXFZQzJUZ2JtMlFtblNjQ2FWbnFmN2VtQkpxSVVSNk0xMVZmRGFVVnFsbkt4cHMyQlFoR1p1MkpicHNZYnZFVUpQQktwVVV4eU8zVVZrZFFjMGtJTTZ3RXg5YzJ4a281WXFrSUxJYnVGZXNVc0NyOXZJRW5NVFVUeUNFUQ?oc=5)
-
----
-
-### [Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5)
-
-2026-12-02
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0xKdFFJVDNwb1NBcnczQm92YUktclBVZkZvekdDYnVGVXp0OURjZ3N4dC13RlpzT3c1ZG1rVnpYOHJjdXhNcDhKWmdwcV9CM2xydlNSVzlwN3lrZVFCVGhPblRhYUoxMEVJbkEzNmRBa0tkVWRha2VYSTRRaWFhS2UxNm5XSmlZUXY3cjZMLWY0QUtpSDRycmdUbm5penFTN3c2OTk1ak5rbWtBY3FabHFXS0l3UjBjdnRaMzhraGFhUQ?oc=5)
 
 ---
 

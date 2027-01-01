@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (35)
 
 ### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
@@ -391,36 +391,6 @@ Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
----
-
-### [IMNM Dec 2026 30.000 put (IMNM261218P00030000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5)
-
----
-
-### [IMNM Dec 2026 27.000 put (IMNM261218P00027000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUzg0eHZVU3JtbHN0YTZkM2xqRkRjMUVQMDFJd2NBVkJPX1IzdFZRZmw4c2R3VzhWcVEyeDA3TFliQjJwd0J3Y0hfX3laS2xqblpKWEswM3pDOFA0VnV4NXhCSVNHUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunitrazepam. 8 predicted indications."
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Flunitrazepam News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Flunitrazepam with the lates
 </div>
 
 ## Related News (50)
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
 
 ### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2Tj
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [The Courier Mail](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVHJzOWJpT2JHOWdTX1AtcWtnUWNkcWNKQV9ybXlhRU41MlVMMUpPaDZReUdIYTlHdkVsSjN4aEtRRHJFbW9UVllFeFQ4dlpZcDZ0VXNfbHlWQjJMWGEtWTk2RHhnenYtUmswcFNBUjlpVWtHNjRMMFhzT2thY05jSEVJSUp3MFBhR0tMS2M0NGd4YWVtdmNwQWxKcDM1UUNPUkJWMzAwX1hFeTFkdXZWQ3NpWU01anR4Sm5aenpsbUZTR3h3Q3NkU3Nha1dyUlJuak5MdHUyUlI5VzV1WTIwUy01dXNRMnRHQUtaREZ6QU96R2ZKdVpN?oc=5) · [NT News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWXI3dkdEcTZqRk43Q1RpWXFSVE51aHJGdklLNWNJUDFCNVh0QWRRNWNWeEp0MTVTRHpBem5EUjZWQWt0SEp1c3c4bERjNU10a2U0RmFnQzFHNkZ2a3ItNlpqVHFZaWs1ZVdIeUxMVU80TFVTb0RONi12MG5kTkJFV3IzLUpkdkZxYzlFRWVMdVpkWW9VZTZUUFpkUXI0YnFac0p2ck9semFNYTBhaFRGT0EwdnYwc3c0eDRJSy1nLWQ3d3FyWXM4bk1NQzd0RUNrUHBKS0dfcjJlcG9rRGtJV2ZRbHFHcExXdGJ0a3d0Rjg?oc=5) · [Herald Sun](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ3NSeWVhLUYyajZhMk9yOXIyWmpicFRvOU1DU3RSUUo3STVaTVRvRlJjMlZkbUQwRTZhX3ZhVHpZMzJncC1vVDN2OXEzUGREZkFHb0lMZXpyTVdhbmh3Rnd0Tkk1Y3FES1p2dnplWUtRWWFLLXJmMnBLcUFyWnpneFBOemNfc0Q3SVBEVllnVWpGXy1yRmJDNzA0eEUzdGRJdEZpbnBVdlZvUlV2clR3dWtWa3h1Y2JrdXJfa3lRSlFCYWVLX2toV0dtOEFZai0zUk9ZZEFDaE5rNlB4SW5naGkxelFaeFdCUTU4MUR6NTN3bkF0?oc=5) · [The Daily Telegraph](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUUzQmZOemsxYzRWZ3RqdVUxTTY5bkliSVpuTnZTRHBUOE4td0R6akx2dE02ZVZHckRnVGFoaUV1SUtZTnVpOXBzd0cwS21NX0dBTWkwSzA3WHI5QmdDMHdqa3FzUUNtOHFydlJtMHczaFRuM25sdE9MQk90U0lpTVY4VDFweG9DZFA3MEZrRzc5MGRuM0JTX2tOeTNsOTdQeFFUeWxOcDFqZXRCSHcyX2JDMTNzdHItR085UHc5c09UZ0pjNU9vSVpxSkhWU21xVXc1dHZxUHVzZXprbGdQamhiNDNPU243RXE2U1dpQ0Z6Tm5TREFJa3YxMA?oc=5) · [Toowoomba Chronicle](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSnJVY20xY1llU1JySzlrM1JUODFfSEtFTjhGS1BPR1NMMHZMZTRwQzR3UXM5cnJiTmVSNjRpOEIxSzNEQ29pT1hRemp5b2N3VnZTMk5VbExJV3cxalZ2Tnl1Ukl2VUh0OGZuTGUySlB6WGp5Qm1mWDF4YlZkdHhWVDZuakJVQkJaQWMtZFZSdFVTVHE4V3RFdC1COEhQajhicU83azlpRWdPNEwtOHRFck9lbHBOOTByVWtLOUJ2S0FPUDR2ZHdPNlZzbm1ua2kyNzFGZ3pZcVZpbjFpMFMtb0VRUVM2RTBMRWpqdlRWQnFsQm5MLTI3QQ?oc=5) · [The Cairns Post](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZlVBTW9yVXRYWVkwNEV5bVgtOW9XZVdpalktaHhVUEZaTFZhZ1pFWnZ6RVlxa3hfQ2RkQ014b3kwVGlJWHVUM3VEM1JNdkFLb1lLTWFoUmhiWG5lcGpsbzM0V2RhdWpBaC00eEx4c0dMQWZqOWZmUkljMFh6TmFlOUFGYTNqUDByTXo0YlZBM0t1MHVsdmRxZS1WaGZicWdaTkx3dENMcUZPaUJLV21JNEtOaHp4RzEwX3F2WVQ0eXVTekpYTGJ2dTlyV1pGNE9jWUNGN0JDbnJHcmtHWkdZTjc2R0VOZjBqTTZrZVdxRlpHYVhQQmc?oc=5) · [Townsville Bulletin](https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2pYaVlXdkh6aUViOVB5bXI1eU42ZUVCWm5qdVRTbGVGZTR1eUQ3d05DWl9NbV8zaVAxd2lhWUhGeXFSY1RJcXYwV2dHQWY3emxLYTRiY04xUXJ1RXVKVkRZUWZDeDdiU0NZc1J5ekp4UTZmVGFpcElSZ0h4T3RNVkNzOUZCMGU0SlR6WHNtQjNFNlZaazA0eEJzN2ZWRkh5dktjSHAtLW1NZFd0Ym83NzNEV1FNRjM4NW5oQzgybkZTZzlXTW50WUtCZ1NHV2IwbDdBQlhfNFB3ZXBXcXF4dlFCTHlLOXV0VVFNaVFkajFXRzdiaUlOOUxhT25UMU1l?oc=5)
-
----
-
-### [Back-to-School Anxiety: 3 Ways to Help Kids - Trend Hunter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3FiVTM4cjk2c2xNVmUzdHFCVmRvUDJyeDZJQkoxVEtnVExZV0tTZ2p0VDBUVDU1UU8ybmgwU1UxeDFDMzZVR3BZTTJqZzYyRE03VmN1RldJNGRXbUpsVEpPbGtPeThhNXBaMHV2bW54c0N4V0QzUmdVYl8yUXRMR3M1NzlGSFB6c3hhb3gyQ2VBNGNSMXZLQThXLV9xUkxyTjdSb0h4V09FOWpjazAwT1YtR3ZzNkF1TE9KT1pzRFZxT3htQTBSZkFLdFJzSUlU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Trend Hunter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc3FiVTM4cjk2c2xNVmUzdHFCVmRvUDJyeDZJQkoxVEtnVExZV0tTZ2p0VDBUVDU1UU8ybmgwU1UxeDFDMzZVR3BZTTJqZzYyRE03VmN1RldJNGRXbUpsVEpPbGtPeThhNXBaMHV2bW54c0N4V0QzUmdVYl8yUXRMR3M1NzlGSFB6c3hhb3gyQ2VBNGNSMXZLQThXLV9xUkxyTjdSb0h4V09FOWpjazAwT1YtR3ZzNkF1TE9KT1pzRFZxT3htQTBSZkFLdFJzSUlU?oc=5)
 
 ---
 

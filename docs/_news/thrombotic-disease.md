@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 22 articles, 5 related drugs."
+description: "Health news about blood clots (thrombotic disease). 30 articles, 5 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>22 news articles</strong> and 5 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>30 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,71 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (22)
+## Related News (30)
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzM0YXZoamctbEtOQXlyYm1rRDEwRWpJUlIyV0R4eTNMdHR3OEhBWS1zMS1MeUUtR3NCRVJlaDdKN3FOREx2ajBNWU5ZNFRBOVZ3MTdBTzBib2VQaS1VUXJQU3hzcjh5ZEhaWGRvOFEwU2F2NmFWMFdtZU5WM0VRM3hxYlh6YUMxdmF2Y1FOWkhNbnZHTkZOTlFYVmlCa1hTMWhWUklsTlVMZjNubVl2SEUyT0VJYWpVRXFkbGNUdVRmMXZ4b0h2dU9PbDMxYjVBZngzb3R5aHJzMElmbmM5NVVIR2xPSnJYVFF2TDdEYVVGaXIybW9HU3RNTGtVS0haV3B30gGIAkFVX3lxTE1pMmlZcmtIZHNuZGNCVkcwZ2p0ejZCc3RkMW01WHI2SHExUk42cENJdUFQa0hRMjB1NFQ4YVdJZFN6Z0FDb0szVEdQdkQzNVRJNkNKdkJMMjdXdlpZMHlXbG5VeUw3UFZTRk80TEs3RDluemNYSzJPYm5aRm1DQWFRdFhaRndvSERmNHZqbmNMSnZSVFBsT1duTjVsbU1VQmNUWTAxNWM0dElYZjBVOGJaZEpXT204TGNIT1ItRmczMTIxMm12bHpzeEJNYjdlY3lYQ290ZS01YWFfUmIzYnktVk4xV2JER1JJeHZMMlhtSGFDenNnUTVxb1htR0RHMldCaWtfY2dmOQ?oc=5)
+
+2027-01-01
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzM0YXZoamctbEtOQXlyYm1rRDEwRWpJUlIyV0R4eTNMdHR3OEhBWS1zMS1MeUUtR3NCRVJlaDdKN3FOREx2ajBNWU5ZNFRBOVZ3MTdBTzBib2VQaS1VUXJQU3hzcjh5ZEhaWGRvOFEwU2F2NmFWMFdtZU5WM0VRM3hxYlh6YUMxdmF2Y1FOWkhNbnZHTkZOTlFYVmlCa1hTMWhWUklsTlVMZjNubVl2SEUyT0VJYWpVRXFkbGNUdVRmMXZ4b0h2dU9PbDMxYjVBZngzb3R5aHJzMElmbmM5NVVIR2xPSnJYVFF2TDdEYVVGaXIybW9HU3RNTGtVS0haV3B30gGIAkFVX3lxTE1pMmlZcmtIZHNuZGNCVkcwZ2p0ejZCc3RkMW01WHI2SHExUk42cENJdUFQa0hRMjB1NFQ4YVdJZFN6Z0FDb0szVEdQdkQzNVRJNkNKdkJMMjdXdlpZMHlXbG5VeUw3UFZTRk80TEs3RDluemNYSzJPYm5aRm1DQWFRdFhaRndvSERmNHZqbmNMSnZSVFBsT1duTjVsbU1VQmNUWTAxNWM0dElYZjBVOGJaZEpXT204TGNIT1ItRmczMTIxMm12bHpzeEJNYjdlY3lYQ290ZS01YWFfUmIzYnktVk4xV2JER1JJeHZMMlhtSGFDenNnUTVxb1htR0RHMldCaWtfY2dmOQ?oc=5)
+
+---
+
+### [Jalen Hurts Increases Activity as He Recovers From Blood Clots - NFL News | Fantasy Football](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWVyLXFTbllDQ2RMLVFaSFViaE9wRGRjSjMxTWJGcnpYTlJpQ2N6ZEpqN2szVGNBVEF4bk16WTh1Vms0SXFjQUd1NURKeW1QdzZidUZYSHNoRUJyZzc4TWt2TEhFQm1yRVRIRlZ6NXd6QXUyQnBONzltN1hoYUlDQXYxT1FMMXBsNU1iY1FDNjN4UnJ5eHFzcmFReGxRZk1nX0ZIbFZ0OWV3dVo4cjhaYVBlNHJLcmdIRWtVR25B?oc=5)
+
+2027-01-01
+
+Source: [RotoBaller](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWVyLXFTbllDQ2RMLVFaSFViaE9wRGRjSjMxTWJGcnpYTlJpQ2N6ZEpqN2szVGNBVEF4bk16WTh1Vms0SXFjQUd1NURKeW1QdzZidUZYSHNoRUJyZzc4TWt2TEhFQm1yRVRIRlZ6NXd6QXUyQnBONzltN1hoYUlDQXYxT1FMMXBsNU1iY1FDNjN4UnJ5eHFzcmFReGxRZk1nX0ZIbFZ0OWV3dVo4cjhaYVBlNHJLcmdIRWtVR25B?oc=5)
+
+---
+
+### [Eagles get encouraging update on Jalen Hurts' recovery from blood clots - Carlisle Sentinel](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVAzXzdoMU9GUTB5MzdkeGFKZWRrbmpIRDNCOTBuQlV1UHd5Sk1CQU95SjBGd3M1b2JPWVhNeVItZXBBcS1nUTAzSHRTRFk3WUlXeEdtVVFpQjBKTTFCOEktMWRWdnFGeGoxVTR4QkY2R1NncENKSjllVW9ZZVhhRGdlaFhTMlMzLXdEQzdyYmtkTHRpMkI3WUl6d0c?oc=5)
+
+2027-01-01
+
+Source: [Carlisle Sentinel](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVAzXzdoMU9GUTB5MzdkeGFKZWRrbmpIRDNCOTBuQlV1UHd5Sk1CQU95SjBGd3M1b2JPWVhNeVItZXBBcS1nUTAzSHRTRFk3WUlXeEdtVVFpQjBKTTFCOEktMWRWdnFGeGoxVTR4QkY2R1NncENKSjllVW9ZZVhhRGdlaFhTMlMzLXdEQzdyYmtkTHRpMkI3WUl6d0c?oc=5) · [Eagles Wire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTXRCVGVSRng2RnZfSUVvbWszUi1SUnZFbjJ1SXl6OW9wY1FjbVNldjBMV2NuUnk5V2Z4OUhPZTVSb1FvLTNZeUxiRVRqai15anlsRUF2OGI2SFRITkQ1SkcyaVNkbXVKQURLTG13OE9kN09fdk1Rb3NYcTRNTTU5ekx0bHBHck1nM0huZGpVQ2RldzZac3pBS3ZpVUduSmhBbXM3RzhzTkt1NkhtcmJWdVQ0aXJOdVNvcm95SjJHdldWaTk0aHg2alRzYnBtcF9BNzZqMXZZZ1d2TWRJTUN1MUNaNm8?oc=5)
+
+---
+
+### [Brooke Valentine Suffers Heart Attack After Twins Amid Blood Clots](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDgzY25BbkpiclhOUmVTWHVPYWEtNm1pS1EwUWNZREFYTXc2MjVHYzVZX1lVdnFGS2NwcDRhWFM0VVBJNmN3dlNLVW96b1AydGlvWVFUY1ZqUDJtNkVGRkhqYWE3SzVkWUEzTFpYNTlRdk15SjgybXlva3k0TUlZbkdLMThGZ28zVzVzUjdhMWg5MEJkdmxoM3REZ9IBoAFBVV95cUxQVU9tejdrSGN5bTEwS0h3RFJldVhacHJFS0NyQjk3TzQwd1ZueFhvenlvVWxMVHdYTm9LRkFPd3BCdzh1MDlHU2RyZlVLamxuSTRHT3RFZXlrS1F5TlVEVkl0RXdVeE5sY3RHQjY5REdwN0VoM2lCZVpLNG1UaFh4bmk2cEtYY2xEVjkxMm1GNnRWek1lX084UEtFcnRnMk81?oc=5)
+
+2027-01-01
+
+Source: [Mediatakeout](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDgzY25BbkpiclhOUmVTWHVPYWEtNm1pS1EwUWNZREFYTXc2MjVHYzVZX1lVdnFGS2NwcDRhWFM0VVBJNmN3dlNLVW96b1AydGlvWVFUY1ZqUDJtNkVGRkhqYWE3SzVkWUEzTFpYNTlRdk15SjgybXlva3k0TUlZbkdLMThGZ28zVzVzUjdhMWg5MEJkdmxoM3REZ9IBoAFBVV95cUxQVU9tejdrSGN5bTEwS0h3RFJldVhacHJFS0NyQjk3TzQwd1ZueFhvenlvVWxMVHdYTm9LRkFPd3BCdzh1MDlHU2RyZlVLamxuSTRHT3RFZXlrS1F5TlVEVkl0RXdVeE5sY3RHQjY5REdwN0VoM2lCZVpLNG1UaFh4bmk2cEtYY2xEVjkxMm1GNnRWek1lX084UEtFcnRnMk81?oc=5)
+
+---
+
+### [Veteran with cancer given ibuprofen for blood clots explained - The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+2027-01-01
+
+Source: [The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+---
+
+### [Veteran with breast cancer says doctors admitted her for blood clots despite her objections, then they recommended ibuprofen: ‘Why am I here?’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+2027-01-01
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+---
+
+### [Brooke Valentine Suffers Heart Attack After Giving Birth To Twins: What Are Postpartum Blood Clots? - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZQdmdyUFdJNHRza1puR29heS1tb3J4T2FaUDVqRktLR0llMzE1UURsUDFvZkhEcHhraVNQTFVpVTBCZzlNNVM1MFB1NWtMOHZESVRVOXFKckZ0ajJIbVBkVVd4NktSU2gyVElWNlM4cW14WmwtdWpqRXRIZ1FXSGl4TGM1WGlzaUU2aXZIbTJvZEhGMUpPTEQ0czZOMlhmSkZNNHFBcUpVM21kTFhGdFR1czdnSng4cU1JUDlqVHBqMVQxRjdxQlZZVUh0TFVZNWRwYVFpeUh1RGdnRUpVZzBhWGJOTzJUb3BF?oc=5)
+
+2027-01-01
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZQdmdyUFdJNHRza1puR29heS1tb3J4T2FaUDVqRktLR0llMzE1UURsUDFvZkhEcHhraVNQTFVpVTBCZzlNNVM1MFB1NWtMOHZESVRVOXFKckZ0ajJIbVBkVVd4NktSU2gyVElWNlM4cW14WmwtdWpqRXRIZ1FXSGl4TGM1WGlzaUU2aXZIbTJvZEhGMUpPTEQ0czZOMlhmSkZNNHFBcUpVM21kTFhGdFR1czdnSng4cU1JUDlqVHBqMVQxRjdxQlZZVUh0TFVZNWRwYVFpeUh1RGdnRUpVZzBhWGJOTzJUb3BF?oc=5)
+
+---
+
+### [Woman recounts near death experience after having blood clots - Daily Mail](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nVGs0ZVRHVHl0Qnpld05MSWE5LXh1MXpHcmU4WEpWaGtKUFREN1FPMnlZVlREeGdoemJYQUxENUZDbHV3aEZ4UzZIVVRsSGlfdzRPblh5NUJIOUxOdENZ?oc=5)
+
+2026-12-31
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nVGs0ZVRHVHl0Qnpld05MSWE5LXh1MXpHcmU4WEpWaGtKUFREN1FPMnlZVlREeGdoemJYQUxENUZDbHV3aEZ4UzZIVVRsSGlfdzRPblh5NUJIOUxOdENZ?oc=5)
+
+---
 
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tXy1kRmFWZmIwOFc2bl9WOTkwa2V1djBYTnJ4UmhUQlhCb2ZNVTRLLWxQUGNsMVFCYUVZeWMxemtvMEpvUXlCS2oxaW50bWd5SVJIMTdlRzJDZUoyWHBZX3pB?oc=5)
 

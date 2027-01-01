@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,13 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <li>pediatric leptomeningeal melanoma</li>
 <li>epithelioid cell uveal melanoma</li>
 <li>vulvar melanoma (disease)</li>
-<li class="indication-matched">melanoma<span class="indication-tag">📰 melanoma</span></li>
+<li class="indication-matched">melanoma<span class="indication-tag">📰 skin cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [NuCana presents data showing NUC-7738 enhances carfilzomib activity](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkc1T1dlbDVpOEJOOFJrUE1wU19IS1RoOHFzVVFZWGRaZlNoRnZOdmx0eXoxWEQ1NkVoN0NTZjlJYTROY3FJUFducEZrdDQ1MGk5RXVQWUl3NEpPV0NVZk9CZ1h0c0pYRHVfX0RCemV0cXpRX1ByWGs0bzExYzI3bm5PdTllM1l5ZzM4WEp5eXpxaHdmUTZSSlIwRUZtUVFLOC1wMHAtZExTVUVqVkVvLW9UWFZweXlFT2l6eVVHYXlFQQ?oc=5)
 
@@ -302,16 +302,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkppdnRz
 <span class="news-basis">Link: “skin cancer” → predicted indication “melanoma” (L5)</span>
 
 Source: [NST Online](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2c9IBvAFBVV95cUxQTDU0Nl9zV0U4TW5kX0pBWjlHNlZ6dFl5dFhSdXI4cUt2bU5MSGJtQ3U5TkNER0RoQWIxNkw5TDlRUDB2b1dMcXdhWVNtTWZON1ZDTmVxVW9OWkc5YWl1UThzejFRUzNqbEFnRElFWG5UemduQmlHN2pualdLTzA1eUduWnhiZzliYjQydnNyT1lVOVNRN3BwWWNMZ25VLXY0N1h6ZlNxVUpHYWN5eTVSNFo1cUdnVmZwMTA2cw?oc=5)
-
----
-
-### [Paralytic ileus resolves after plasma exchange in pembrolizumab-treated melanoma patient](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzV4QlZMb3ZtY29XZXZ2eHIwSWZuaWc2RlBkVzdSejVKX096b25YZVhoVGZkdTQxclFmOUdwaGNvWWtUQ3dCYlNDM2Q2eVVCYkNVdDNXblhUODMyRjk2YmpLQWpWNU53VFBDMHpidEdJbUZaems2OWdNdEZFbXA2N3pXZVJUeTNhVmtRODc5akFFYTlxWGJpMHVobU5kOTNvTlJyVGYxcE1jZDYxMzlRX2gyMA?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzV4QlZMb3ZtY29XZXZ2eHIwSWZuaWc2RlBkVzdSejVKX096b25YZVhoVGZkdTQxclFmOUdwaGNvWWtUQ3dCYlNDM2Q2eVVCYkNVdDNXblhUODMyRjk2YmpLQWpWNU53VFBDMHpidEdJbUZaems2OWdNdEZFbXA2N3pXZVJUeTNhVmtRODc5akFFYTlxWGJpMHVobU5kOTNvTlJyVGYxcE1jZDYxMzlRX2gyMA?oc=5)
 
 ---
 

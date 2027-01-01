@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
 
@@ -141,16 +141,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNThra25odn
 <span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
-
----
-
-### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ringworm</span>
-
-<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
-
-Source: [PhillyVoice](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 
 ---
 

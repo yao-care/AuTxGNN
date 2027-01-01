@@ -53,6 +53,16 @@ Source: [Brimbank & North West | Star Weekly](https://news.google.com/rss/articl
 
 ---
 
+### [St. David's Medical Centers joins experimental stroke treatment trial - Community Impact](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEhiQmdfSW4tZTZ2SEg4a19FbjRIalZ0UnRRdzRQRjBsUmZnaW1QdGljSi1EMDFlbGhfX082ajUyM1hETUQtUi1Cb2dWT05vZURfWV9MTi1MMFZaaW1JeHpQSFR1S01TTGNmeEZqWTBrRWpXcGFWTHZnN2tTTExFeXlzMFFPSGxhM1Zoc19vZVlDOF9SeXFaSkJTWmthU1BIN2FMdEVQZnJFRGU1N211aVpKakVMb0Z6SGxV?oc=5)
+
+2027-01-01 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Community Impact](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEhiQmdfSW4tZTZ2SEg4a19FbjRIalZ0UnRRdzRQRjBsUmZnaW1QdGljSi1EMDFlbGhfX082ajUyM1hETUQtUi1Cb2dWT05vZURfWV9MTi1MMFZaaW1JeHpQSFR1S01TTGNmeEZqWTBrRWpXcGFWTHZnN2tTTExFeXlzMFFPSGxhM1Zoc19vZVlDOF9SeXFaSkJTWmthU1BIN2FMdEVQZnJFRGU1N211aVpKakVMb0Z6SGxV?oc=5)
+
+---
+
 ### [Memory Complaints Track Dependence in Oldest Stroke Survivors](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGc1d3ZNODU4M2tydHRpUkkxanZrQnRHcUFPVnNJdjBPRG5MbFE1MGx0OWRVWHRFMUpyam1JT0NRR1ktYkI5bDF0aHRmbTBKMVFBNWgzTkJzZndiMmhsTk1tYklZcHRCc0JKbWxkWWU2TTZKQ3l4bWFJc3hKeFpCVGZyXzRIY1JuVXFPZDI0cw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">stroke</span>
@@ -536,16 +546,6 @@ Megan was taken to Whiston Hospital and underwent various tests, with doctors in
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
-
----
-
-### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 

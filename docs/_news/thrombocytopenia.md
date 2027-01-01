@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "low platelet count (thrombocytopenia) News"
+title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low platelet count (thrombocytopenia). 13 articles, 1 related drugs."
+description: "Health news about thrombocytopenia. 12 articles, 1 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# low platelet count (thrombocytopenia) News
+# thrombocytopenia News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about low platelet count (thrombocytopenia)?">
-<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about thrombocytopenia?">
+<strong>thrombocytopenia</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “low platelet count” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thrombocytopenia” and lists the drugs in the AuTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “low platelet count” 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [FLI1 Variant Linked to Thrombocytopenia in a Child’s Case Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
 
@@ -125,14 +125,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPd
 2026-12-03
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWVJ3bGlSUE91WHkxSGFYYzIwakh4cm1DdUtkUWl0U2pEbGdISy1GbDR0Tk1aU3dSNVZyUVF6U3pOR2dCYUJCdWNsM3ZNTW5FUjRrempmenB0Mzd3?oc=5)
-
----
-
-### [ITP Diagnosis Requires More Than a Low Platelet Count](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
-
-2026-12-02
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
 
 ---
 

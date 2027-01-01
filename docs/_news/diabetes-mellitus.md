@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 41 articles, 2 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 42 articles, 2 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPO
 2026-12-30
 
 Source: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9iOXBIZ0lqMW9EdnBHNjBIYUcxaWNGZUFLYVVnTDlwQ08wNGZUNnRqOHpUOGxiOGtxMXFpSXhZN0ZXZWhHUUpOeFlPVWhPWjlBN2JhRUVtSUhfbGFTTGpuMFRrXy00ZkJwVDN6LW9pZmpBN3g0VUlRYXZUOA?oc=5)
+
+---
+
+### [Elderly man with high blood sugar and pain transported, West Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
 
 ---
 

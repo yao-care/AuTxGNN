@@ -3,7 +3,7 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 19 articles, 1 related drugs."
+description: "Health news about bipolar (bipolar disorder). 23 articles, 1 related drugs."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,49 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Welfare check for person with bipolar disorder on meds, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+---
+
+### [Getting the Diagnosis Right: Confirming Major Depressive Disorder When Bipolar Disorder Is Suspected](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBsQW1Lbk1xQmUwNWRVaktyZUYwa2hVQV8zTGw5M0F6RGpta05uLS0zR01LaE9IS3FmV3d6QnF6S3pXS2h6WlRmbEtfTDBUU2c4QWVSTVZKaFFmTXE4b0ZvczJGcXlIY0doOWdnd2RfWkhpYXFsWmxLdi1rdlZrVDZfNnVKTmZRb3hlb3pOQTFXcHBlNERKazVreUVrSWN0YVJvTGhR?oc=5)
+
+2026-12-31
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBsQW1Lbk1xQmUwNWRVaktyZUYwa2hVQV8zTGw5M0F6RGpta05uLS0zR01LaE9IS3FmV3d6QnF6S3pXS2h6WlRmbEtfTDBUU2c4QWVSTVZKaFFmTXE4b0ZvczJGcXlIY0doOWdnd2RfWkhpYXFsWmxLdi1rdlZrVDZfNnVKTmZRb3hlb3pOQTFXcHBlNERKazVreUVrSWN0YVJvTGhR?oc=5)
+
+---
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### [Akhilesh Yadav | 'Gaddar Or Wafadar: Fight Bipolar'](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhtMUV4MVBNRkNWTXZBeHo3RnRkWEp6T1p2c2psNVA5YVVDVW1OYmdHUm1BWHZZaDFmYll2M3diQW5mY1Q2ek1ja0VxNXFtU1dYZ3ZkazZ6ZnFPVFZOUUZBMW5TSUdJN3ZRc0dIMUpmRlhFdUJycTBCemtUbTdGYjZoTUtMSXFDUlE?oc=5)
 

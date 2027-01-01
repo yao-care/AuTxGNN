@@ -3,9 +3,9 @@ layout: default
 title: "mouth ulcers (ulcerative stomatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mouth ulcers (ulcerative stomatitis). 5 articles, 1 related drugs."
+description: "Health news about mouth ulcers (ulcerative stomatitis). 4 articles, 1 related drugs."
 permalink: /news/ulcerative-stomatitis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # mouth ulcers (ulcerative stomatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about mouth ulcers (ulcerative stomatitis)?">
-<strong>mouth ulcers (ulcerative stomatitis)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>mouth ulcers (ulcerative stomatitis)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “mouth ulcers” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Huge medical breakthrough as experts now think they can cure mouth ulcers quicker - Daily Express](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5)
 
@@ -61,14 +61,6 @@ Source: [SIDE-LINE](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMHpnVS1
 2026-12-03
 
 Source: [Scientists of Sound](https://news.google.com/rss/articles/CBMibEFVX3lxTE0teENYRFJTNDBCMzlHSTMtRjA2QUNNWnI0YTNuY2x2aElyNXBIXzNxS2hJd2NuejVCS1pobjd5c082OXpzYS1aYllyU3RSZDR3V0RIVG1xV3ZXNnNXWmxTOGNuemsteVVQMlZwOA?oc=5)
-
----
-
-### [Mouth Ulcers Release New Single/Video "The Figure" - kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
-
-2026-12-02
-
-Source: [kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
 
 ---
 

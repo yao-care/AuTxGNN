@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Periciazine. 5 predicted indications."
 permalink: /news/periciazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Periciazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Periciazine?">
-<strong>Periciazine</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
+<strong>Periciazine</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,14 @@ This page combines the AI-predicted indications for Periciazine with the latest 
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>migraine with brainstem aura</li>
 <li>atrophoderma vermiculata</li>
-<li class="indication-matched">dysthymic disorder<span class="indication-tag">📰 dysthymia</span></li>
+<li>dysthymic disorder</li>
 <li>ulerythema ophryogenesis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/periciazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5)
 
@@ -166,16 +166,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmN
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Analysis of Dysthymia Market Segmentation Highlights Significant Growth Prospects Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2pJMUtyYm55dWNNUERzQTd2RDR0NmlZS0Q0SXZkZGFEWi1Ud1dWa1I5MjVJV2tyS19HMjBGS1ljM2dka1R2WXBBVnFpNVllT3F1MkVwZ3JDVXJXUDJSQTN1WlduaFdSb050ZWZkdTN1UXQ2MnRlRUdTckFHYVMtOHB3QWJKZFAxUHJkaHdtOHNyeDN4R2ZDUTEwSGlZZm1HekRhdkdWcy1CaVZONU5KLVV3Zi1pSTRBakFwSGc0b2FNUk5JSkJmdHlMajJGNzNwSmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dysthymia</span>
-
-<span class="news-basis">Link: “dysthymia” → predicted indication “dysthymic disorder” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2pJMUtyYm55dWNNUERzQTd2RDR0NmlZS0Q0SXZkZGFEWi1Ud1dWa1I5MjVJV2tyS19HMjBGS1ljM2dka1R2WXBBVnFpNVllT3F1MkVwZ3JDVXJXUDJSQTN1WlduaFdSb050ZWZkdTN1UXQ2MnRlRUdTckFHYVMtOHB3QWJKZFAxUHJkaHdtOHNyeDN4R2ZDUTEwSGlZZm1HekRhdkdWcy1CaVZONU5KLVV3Zi1pSTRBakFwSGc0b2FNUk5JSkJmdHlMajJGNzNwSmc?oc=5)
 
 ---
 

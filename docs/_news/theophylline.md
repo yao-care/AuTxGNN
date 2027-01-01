@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Theophylline News
@@ -39,6 +39,106 @@ This page combines the AI-predicted indications for Theophylline with the latest
 </div>
 
 ## Related News (50)
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzM0YXZoamctbEtOQXlyYm1rRDEwRWpJUlIyV0R4eTNMdHR3OEhBWS1zMS1MeUUtR3NCRVJlaDdKN3FOREx2ajBNWU5ZNFRBOVZ3MTdBTzBib2VQaS1VUXJQU3hzcjh5ZEhaWGRvOFEwU2F2NmFWMFdtZU5WM0VRM3hxYlh6YUMxdmF2Y1FOWkhNbnZHTkZOTlFYVmlCa1hTMWhWUklsTlVMZjNubVl2SEUyT0VJYWpVRXFkbGNUdVRmMXZ4b0h2dU9PbDMxYjVBZngzb3R5aHJzMElmbmM5NVVIR2xPSnJYVFF2TDdEYVVGaXIybW9HU3RNTGtVS0haV3B30gGIAkFVX3lxTE1pMmlZcmtIZHNuZGNCVkcwZ2p0ejZCc3RkMW01WHI2SHExUk42cENJdUFQa0hRMjB1NFQ4YVdJZFN6Z0FDb0szVEdQdkQzNVRJNkNKdkJMMjdXdlpZMHlXbG5VeUw3UFZTRk80TEs3RDluemNYSzJPYm5aRm1DQWFRdFhaRndvSERmNHZqbmNMSnZSVFBsT1duTjVsbU1VQmNUWTAxNWM0dElYZjBVOGJaZEpXT204TGNIT1ItRmczMTIxMm12bHpzeEJNYjdlY3lYQ290ZS01YWFfUmIzYnktVk4xV2JER1JJeHZMMlhtSGFDenNnUTVxb1htR0RHMldCaWtfY2dmOQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzM0YXZoamctbEtOQXlyYm1rRDEwRWpJUlIyV0R4eTNMdHR3OEhBWS1zMS1MeUUtR3NCRVJlaDdKN3FOREx2ajBNWU5ZNFRBOVZ3MTdBTzBib2VQaS1VUXJQU3hzcjh5ZEhaWGRvOFEwU2F2NmFWMFdtZU5WM0VRM3hxYlh6YUMxdmF2Y1FOWkhNbnZHTkZOTlFYVmlCa1hTMWhWUklsTlVMZjNubVl2SEUyT0VJYWpVRXFkbGNUdVRmMXZ4b0h2dU9PbDMxYjVBZngzb3R5aHJzMElmbmM5NVVIR2xPSnJYVFF2TDdEYVVGaXIybW9HU3RNTGtVS0haV3B30gGIAkFVX3lxTE1pMmlZcmtIZHNuZGNCVkcwZ2p0ejZCc3RkMW01WHI2SHExUk42cENJdUFQa0hRMjB1NFQ4YVdJZFN6Z0FDb0szVEdQdkQzNVRJNkNKdkJMMjdXdlpZMHlXbG5VeUw3UFZTRk80TEs3RDluemNYSzJPYm5aRm1DQWFRdFhaRndvSERmNHZqbmNMSnZSVFBsT1duTjVsbU1VQmNUWTAxNWM0dElYZjBVOGJaZEpXT204TGNIT1ItRmczMTIxMm12bHpzeEJNYjdlY3lYQ290ZS01YWFfUmIzYnktVk4xV2JER1JJeHZMMlhtSGFDenNnUTVxb1htR0RHMldCaWtfY2dmOQ?oc=5)
+
+---
+
+### [Jalen Hurts Increases Activity as He Recovers From Blood Clots - NFL News | Fantasy Football](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWVyLXFTbllDQ2RMLVFaSFViaE9wRGRjSjMxTWJGcnpYTlJpQ2N6ZEpqN2szVGNBVEF4bk16WTh1Vms0SXFjQUd1NURKeW1QdzZidUZYSHNoRUJyZzc4TWt2TEhFQm1yRVRIRlZ6NXd6QXUyQnBONzltN1hoYUlDQXYxT1FMMXBsNU1iY1FDNjN4UnJ5eHFzcmFReGxRZk1nX0ZIbFZ0OWV3dVo4cjhaYVBlNHJLcmdIRWtVR25B?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [RotoBaller](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWVyLXFTbllDQ2RMLVFaSFViaE9wRGRjSjMxTWJGcnpYTlJpQ2N6ZEpqN2szVGNBVEF4bk16WTh1Vms0SXFjQUd1NURKeW1QdzZidUZYSHNoRUJyZzc4TWt2TEhFQm1yRVRIRlZ6NXd6QXUyQnBONzltN1hoYUlDQXYxT1FMMXBsNU1iY1FDNjN4UnJ5eHFzcmFReGxRZk1nX0ZIbFZ0OWV3dVo4cjhaYVBlNHJLcmdIRWtVR25B?oc=5)
+
+---
+
+### [Eagles get encouraging update on Jalen Hurts' recovery from blood clots - Carlisle Sentinel](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVAzXzdoMU9GUTB5MzdkeGFKZWRrbmpIRDNCOTBuQlV1UHd5Sk1CQU95SjBGd3M1b2JPWVhNeVItZXBBcS1nUTAzSHRTRFk3WUlXeEdtVVFpQjBKTTFCOEktMWRWdnFGeGoxVTR4QkY2R1NncENKSjllVW9ZZVhhRGdlaFhTMlMzLXdEQzdyYmtkTHRpMkI3WUl6d0c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Carlisle Sentinel](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUVAzXzdoMU9GUTB5MzdkeGFKZWRrbmpIRDNCOTBuQlV1UHd5Sk1CQU95SjBGd3M1b2JPWVhNeVItZXBBcS1nUTAzSHRTRFk3WUlXeEdtVVFpQjBKTTFCOEktMWRWdnFGeGoxVTR4QkY2R1NncENKSjllVW9ZZVhhRGdlaFhTMlMzLXdEQzdyYmtkTHRpMkI3WUl6d0c?oc=5) · [Eagles Wire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTXRCVGVSRng2RnZfSUVvbWszUi1SUnZFbjJ1SXl6OW9wY1FjbVNldjBMV2NuUnk5V2Z4OUhPZTVSb1FvLTNZeUxiRVRqai15anlsRUF2OGI2SFRITkQ1SkcyaVNkbXVKQURLTG13OE9kN09fdk1Rb3NYcTRNTTU5ekx0bHBHck1nM0huZGpVQ2RldzZac3pBS3ZpVUduSmhBbXM3RzhzTkt1NkhtcmJWdVQ0aXJOdVNvcm95SjJHdldWaTk0aHg2alRzYnBtcF9BNzZqMXZZZ1d2TWRJTUN1MUNaNm8?oc=5)
+
+---
+
+### [Brooke Valentine Suffers Heart Attack After Twins Amid Blood Clots](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDgzY25BbkpiclhOUmVTWHVPYWEtNm1pS1EwUWNZREFYTXc2MjVHYzVZX1lVdnFGS2NwcDRhWFM0VVBJNmN3dlNLVW96b1AydGlvWVFUY1ZqUDJtNkVGRkhqYWE3SzVkWUEzTFpYNTlRdk15SjgybXlva3k0TUlZbkdLMThGZ28zVzVzUjdhMWg5MEJkdmxoM3REZ9IBoAFBVV95cUxQVU9tejdrSGN5bTEwS0h3RFJldVhacHJFS0NyQjk3TzQwd1ZueFhvenlvVWxMVHdYTm9LRkFPd3BCdzh1MDlHU2RyZlVLamxuSTRHT3RFZXlrS1F5TlVEVkl0RXdVeE5sY3RHQjY5REdwN0VoM2lCZVpLNG1UaFh4bmk2cEtYY2xEVjkxMm1GNnRWek1lX084UEtFcnRnMk81?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Mediatakeout](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDgzY25BbkpiclhOUmVTWHVPYWEtNm1pS1EwUWNZREFYTXc2MjVHYzVZX1lVdnFGS2NwcDRhWFM0VVBJNmN3dlNLVW96b1AydGlvWVFUY1ZqUDJtNkVGRkhqYWE3SzVkWUEzTFpYNTlRdk15SjgybXlva3k0TUlZbkdLMThGZ28zVzVzUjdhMWg5MEJkdmxoM3REZ9IBoAFBVV95cUxQVU9tejdrSGN5bTEwS0h3RFJldVhacHJFS0NyQjk3TzQwd1ZueFhvenlvVWxMVHdYTm9LRkFPd3BCdzh1MDlHU2RyZlVLamxuSTRHT3RFZXlrS1F5TlVEVkl0RXdVeE5sY3RHQjY5REdwN0VoM2lCZVpLNG1UaFh4bmk2cEtYY2xEVjkxMm1GNnRWek1lX084UEtFcnRnMk81?oc=5)
+
+---
+
+### [Veteran with cancer given ibuprofen for blood clots explained - The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+---
+
+### [Veteran with breast cancer says doctors admitted her for blood clots despite her objections, then they recommended ibuprofen: ‘Why am I here?’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUZ6NkU1aEdfdnNSaEtLMWVnVUdMZTNoX3dLbVJpcDVIWlFmenJDM0xJMmRKaEdZVHItSmZWU003ZUZoRVcxUWg5NDY1VlRiM29zRTJVckpkakFTZm5hMWZxdDhqU2NtVnBJeVFUSVdvUUM2MWFmYjdad2psS3hDcUI1SlNmR2g1YUNwc3ZVMldDZw?oc=5)
+
+---
+
+### [Brooke Valentine Suffers Heart Attack After Giving Birth To Twins: What Are Postpartum Blood Clots? - Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZQdmdyUFdJNHRza1puR29heS1tb3J4T2FaUDVqRktLR0llMzE1UURsUDFvZkhEcHhraVNQTFVpVTBCZzlNNVM1MFB1NWtMOHZESVRVOXFKckZ0ajJIbVBkVVd4NktSU2gyVElWNlM4cW14WmwtdWpqRXRIZ1FXSGl4TGM1WGlzaUU2aXZIbTJvZEhGMUpPTEQ0czZOMlhmSkZNNHFBcUpVM21kTFhGdFR1czdnSng4cU1JUDlqVHBqMVQxRjdxQlZZVUh0TFVZNWRwYVFpeUh1RGdnRUpVZzBhWGJOTzJUb3BF?oc=5)
+
+2027-01-01 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZQdmdyUFdJNHRza1puR29heS1tb3J4T2FaUDVqRktLR0llMzE1UURsUDFvZkhEcHhraVNQTFVpVTBCZzlNNVM1MFB1NWtMOHZESVRVOXFKckZ0ajJIbVBkVVd4NktSU2gyVElWNlM4cW14WmwtdWpqRXRIZ1FXSGl4TGM1WGlzaUU2aXZIbTJvZEhGMUpPTEQ0czZOMlhmSkZNNHFBcUpVM21kTFhGdFR1czdnSng4cU1JUDlqVHBqMVQxRjdxQlZZVUh0TFVZNWRwYVFpeUh1RGdnRUpVZzBhWGJOTzJUb3BF?oc=5)
+
+---
+
+### [Woman recounts near death experience after having blood clots - Daily Mail](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nVGs0ZVRHVHl0Qnpld05MSWE5LXh1MXpHcmU4WEpWaGtKUFREN1FPMnlZVlREeGdoemJYQUxENUZDbHV3aEZ4UzZIVVRsSGlfdzRPblh5NUJIOUxOdENZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nVGs0ZVRHVHl0Qnpld05MSWE5LXh1MXpHcmU4WEpWaGtKUFREN1FPMnlZVlREeGdoemJYQUxENUZDbHV3aEZ4UzZIVVRsSGlfdzRPblh5NUJIOUxOdENZ?oc=5)
+
+---
+
+### [Equine asthma: from the first signs to treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hooforia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEgxU0lTOGdrUWJXLW5iZFJQY1o5bGV5N05kN1pHcVVnS0VHcXU3bXJSdUw3QUpNZnNhWDhSUGJSclJ3OGFHRmRhT3l5OGpVeFlzY3V6TjNTTi1GMXhSQ29wV1dkTlBPSlJlbmotUmU2Vy1ESVpMOWQzejJaVTNtVEM4OU92cXhkN2dHOHlLaXU4alFycXN0WkRicnR4QjhYSjZMLWRnc1RTZw?oc=5)
+
+---
+
+### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
+
+---
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -437,106 +537,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE92M
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [The West Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXV0aGk0ZXVFY2VKUkdPc3pBS1hjTGd2OWIycThTSXRCRExocWp3MGxmR3B1X3lKT1NjNFljZFd4djh2a2diMWZtVUxGRWxrcUNTNXp0dFpxZFYxcEFQeHpvNEVqS0VNRzg3T1l5U2tabGk4XzRHblA4N0NqczdHQi1KeE1ZY255M0FiQXhURXVubTRSb0tkd3dTQlliQUtFNkdVT1RsZnE0YzhhOGJxaWVrYVNUNm9ITXlxWkJpTEVfeFNzQnZ0SUNZY1VGTXhtV3JsdlRla1FzR3pXMHdVM0ZuVGRFYlYtSENPcg?oc=5)
-
----
-
-### [Platelet-Related Biomarkers in COPD: Associations with Systemic Inflammation and Prognosis](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU5kSzZYcUJiYVhzTFRBYkotczRTV1Z5ejFQX0dTTmozdmlYbXpZeHFsZW44eVFYMFBqWmg5RzhtR0xGeDhOVmhMTXJOeVVVXzJnR2dJLVdYNnpiYzEtTG9NNmVVbUtJOGFnOURJZDZ4MUhObWZENDk0QVNnYU5ZVHhzam1TSms0eGQ0d012YmoyclhFcnkyN2tscW1ncWZDY1JndEl2NDJDdGVmOFA0ZzNxNnk2N004YVRLSmJ0R0xtd3NnSzFFWFN0MnJPTkNMVmNUWA?oc=5)
-
----
-
-### [COPD Pain’s Mortality Link Fades After Accounting for Disease Burden](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTk9nOTFzRlpJTEVhdnIxczBIMTBCVlpqT09wOE1LZWpWLXB6S05Eb1l4aklJaXRlN25TQTg0WFFkNFYzczNpbFdxSDhzWG5aUGVaQ0pmTVJJR25oY000eFUycjlsSUtDNTM1VEEtSlJmRm91czNkdDlVbldZckQxYWthaWJkNzdtdEhRd25NbDBVWGdWc1Jz?oc=5)
-
----
-
-### [Vietnam has 2.2 million COPD patients, but only 25% are diagnosed early - Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
-2026-12-12 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3NWTHZ6V1dzQjB3OFFqb3BHS3Y5bGRSRFFzZENDLW5wSjdVdFhfTzZmR244eHVlanR1aVBDTEM2bXFqSjNjMVE0eDdsY0gwT1BOcWN5OFVIOTlsckg0ZkRISWhrZUFzLXE5VHJKVTNlbjZfQ00xRXdlelAxM3ZRR1l6Z1M4Z0RSLUQwWW81NUpmLWN0SVJtdTl5dFZKeGo2NXJwMHREdWhVRW93V2pGek5KV18?oc=5)
-
----
-
-### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
-
----
-
-### [For Mildly Obstructed COPD, Report Offers Treatment Algorithm - MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
-
-2026-12-11 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZHNLLW1ramE2V3p2LUdDWW1DOFZ5V2Y4Z3FzTVM2N19IcFk4YVJJNUhGZ2hOTU9EeGxzdUJSQzljWGRXNzJWQTFIbnJQR2RXWVQ5b2cwejZXZWJ6TWtLT3doU25HZzl4OWtz?oc=5)
-
----
-
-### [Promoting policies to respond to chronic obstructive pulmonary disease.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFlqbFBnQnAybjlsNXFENC11b2ZwdldNa3hYQWZnaXFWb1JqNjJLY1NteWduekFtcWhyRkRXcEw0bEZGaUdLUXo5YTkzaC1PVTNhdkVvVWprdVRqWkVYOHhVNmpDVTBsTXhPb1poSkljY2ViMnhGX2pTUWFrYmk0QVFCX2UybEROTXQ0ZnVIWQ?oc=5)
-
----
-
-### [Jalen Hurts’ Blood Clots Are Under Review, and Every Man Should Be Paying Attention - The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
-
----
-
-### [Gyeonggi Province Operates 982 Atopy and Asthma Safe Schools, the Most in the Country](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leXlRaEFxYkNvUXpaek0tR1RwZW9MNWhFOGIza2hEYjV5OVEyNjNxZkxSQ013elUzazkzRUMtd0Zua2R1SXpYa2Y4anFrMzdQRFl5YjYzeThBTUVhek5EYjBOODM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leXlRaEFxYkNvUXpaek0tR1RwZW9MNWhFOGIza2hEYjV5OVEyNjNxZkxSQ013elUzazkzRUMtd0Zua2R1SXpYa2Y4anFrMzdQRFl5YjYzeThBTUVhek5EYjBOODM?oc=5)
-
----
-
-### [Study looks at coffee and blood clots](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [WDBO](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
-
----
-
-### [Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUGVscnp2SWFPdnJmUWJEZk9tckJYMnB1QjFiMVppZDBIODhPU0JtbkZkYUlrRFJhanY5d2NqU1lMdGg3N0w4R2MwdjM1X0NKa0xXUXg0WmpfempaNUpVR2Z3clFnRUVDY3VLaW1QRU9qbDhyQWhXdEt4bTcwUjVEY1llSzVfcVRLOHVpQWJ0Q3ZuNzhQaWN4cUQ5WlBqZmF5ZkJOVW1kM2ZPeTZ4UkVGckVaZ0x3Wjc3UTRXQXRnN2VMLWNGLUZmT3NyNEdHcVlNb3BHZ2oyaHNDdHJQd3JwNGdXS3I3RlJhMXVIQy1INnBraUtRMkFZSVdmTmpYRFdRWVBvS05mSmtYMnNNZ1pNbkduRnF5M1pRT3lfc1JRUm1Ob01BVjd6QURXdkNzcVZmNnVscWhLVFAyWEVINE9RTU02VV9BSTUzRzZYNDVtRGRiT21mZnRFdVp0ajQzVzJoNGcxUVhGVXU5Nk5tTzRTU3B6MA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUGVscnp2SWFPdnJmUWJEZk9tckJYMnB1QjFiMVppZDBIODhPU0JtbkZkYUlrRFJhanY5d2NqU1lMdGg3N0w4R2MwdjM1X0NKa0xXUXg0WmpfempaNUpVR2Z3clFnRUVDY3VLaW1QRU9qbDhyQWhXdEt4bTcwUjVEY1llSzVfcVRLOHVpQWJ0Q3ZuNzhQaWN4cUQ5WlBqZmF5ZkJOVW1kM2ZPeTZ4UkVGckVaZ0x3Wjc3UTRXQXRnN2VMLWNGLUZmT3NyNEdHcVlNb3BHZ2oyaHNDdHJQd3JwNGdXS3I3RlJhMXVIQy1INnBraUtRMkFZSVdmTmpYRFdRWVBvS05mSmtYMnNNZ1pNbkduRnF5M1pRT3lfc1JRUm1Ob01BVjd6QURXdkNzcVZmNnVscWhLVFAyWEVINE9RTU02VV9BSTUzRzZYNDVtRGRiT21mZnRFdVp0ajQzVzJoNGcxUVhGVXU5Nk5tTzRTU3B6MA?oc=5)
 
 ---
 

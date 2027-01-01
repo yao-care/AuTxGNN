@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 48 articles, 2 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 47 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [FDA Expands Myeloma Therapy Indications and Approves First Generic Crinone](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT21XbGpPRHRYRVdEZ0xWNG5HLXBlTU04REpGNGZJSkVJcVBmd29oS3BUa1VtcDlibkxGc3BTdmp5N19WNTVtR1Fub3lielhhTG4tSlRBVFFYTXhFV25PZ3htTGxrRlBTNnJ2cl94VFUwcTFRLW12Ym5rRGV3bU51TC1RNGFvMHhBWEJsN1I5WVVWd2VvNFdibmNmWEczQjlDRUlJUA?oc=5)
 
@@ -413,14 +413,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJiV
 2026-12-05
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5sMV9ORFJNR09RZXJwbWFHSXhSOS1LWDVkbE5TVDNwbEQyMll6WUpsNGJDY2tCUEt1OVRidGZreGs2WEdVbF9yLXdoRDZIYm9ZQ0Y3azFxdU5EV3lTV3hPdFNWLUJWaml5Nk11NmtTZDVfUQ?oc=5)
-
----
-
-### [Exploring the Significance of MajesTEC-9 Data in R/R Myeloma](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
-
-2026-12-02
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGxHRkxrRWJOSGNHRUZzVEZRNWZPc2FKd05jV09BUk9XVjFydmlOTWt0MnJQMG84NDZacEM1M0Zvd2RWNjRKcUx5b3JvbmNmU1h3VTZzQVhWUEJUYVFUQkt4RXdqNkVOeGxxZDFqN29TXzBWTldsTWl4X3dEZFN3WUdfQzB0bl83dGF2N3BWMFV0NlpVakE?oc=5)
 
 ---
 

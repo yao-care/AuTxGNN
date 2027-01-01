@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Apomorphine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
 
 ### [Newron (NWRN.SW) Gains EUR 5.5 Mln Funding To Advance Evenamide In Phase 3 Schizophrenia Study](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW54cVl3dTc1SG5rWkxlWjd0TWRPSUJqOFAxS2JydjhnS29UN0NrN1JlWkloeHc3bUJlTnp6QTJienBpN1JYSzBOaTN1OUpsV2dSbHNJRXpqTnNIWTBhdWx2NElBWC1xc2x3SVNlUEs5RnZna1FYUEZ6MW03MWJOQm85WW9Edm5LTjNmcGNlVS1xMDhtd0M2QVVYcElwWWdTU3I1RmdwRWNiZi1wa043ZjFUNUFjLTA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNV
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Mad In America](https://news.google.com/rss/articles/CBMinAFBVV95cUxObUlqZU9EQjVrdlFwWllRem5JeEV0MHlpUklWbGQyS010TkRmTVJjN0k4bngzUDN3WVVPVi12ck13QmdTYTNnaFd2YWhPTFRMYnlESFNyZDY0VEh2amR2MndPN1JYQXNPT2dVaWdvR2xpVXN1M3JKbi1mZ0kyR2plS3lrRG96LVViVzVMV2c4OEhsY0xBeHpGVU00LVo?oc=5)
-
----
-
-### [Stephen Hung Admits to Having Parkinson's Disease, Reveals a Lifetime of Hardship in a Thousand-word Essay](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">parkinson's disease</span>
-
-<span class="news-basis">Link: “parkinson's disease” → original (approved) indication</span>
-
-Source: [联合日报](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLTlsQnQwZ3paQ2RMb2lvX0NDaFJyNHBIRmJfOXJoblY4ZHNkMmtmN2l5WllUYVlTalZlV21kbGpDWUFaMVpLQXVMX3ZuU3AtSWVxT29rWkVEMjVSekd3MzZqeUhyVmlkM2kxQzRKc29za2pGdEMtZElGaHBmUlRsMHpIa0k3OUQ1X0JKS1pPTFFpM2haTTdHQUhLbXh2WW1pdkNEWjZwdFF6QjlMWC1lQmNaekJFWGEwYmg2MTlaQmo1cUZPbUxsQmFyM05ISUFkX0p1SjRZTWJ0VGtzQTNzU3dORmJjajN4NGZRRUZ3aVBoQ3dkb1pfNFQxdS1yc3RYeHlPcE8tYldySmJWZHYyWWZ5TXJMVmUzQklieXlsUXFUMjlvRmdfbWdCU3ZiNjBuT1FZSlg4clRzd1dQTXM4LTRyT3pmU2g3?oc=5)
 
 ---
 

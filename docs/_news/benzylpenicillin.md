@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Mentholatum Updates Red Cross Canker Sore Ointment Labeling in DailyMed Database](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeld0d2NMaFBBclNHUGhTenQwWDF2OFZrNUFRVTdZTG96cy0tVzV1ZG8wNjJmS2pwQnd6T3g3MlNEMWY2Wl9YeUswd044VC12QjRmRG9yWENzLTRGLUo1NkxCMk9YNS1Vam9qVExGTlFuX0VXYVpQLTBhWHczVmdIOGZzQkJvVkd5ank2RVNiNFJQMElJRHpKMkYzdjh0XzhBVDFhd1lOZEZyTlRu?oc=5)
 
@@ -148,16 +148,6 @@ Source: [Scientists of Sound](https://news.google.com/rss/articles/CBMibEFVX3lxT
 <span class="news-basis">Link: “mouth ulcer” → predicted indication “canker sore” (L5)</span>
 
 Source: [Fact.MR](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybnh4UzNtQWtqczZyZkZSRlZwTE5MOGdVdU5ocFlDS3VKTDVJVktDS3pKVC13eGludUcteFNtOURHYWd6VXNQNFF4OEJsREFLV2JsS2g0RUpST2R2VE1kemdNSUV4MGRRQmc?oc=5)
-
----
-
-### [Mouth Ulcers Release New Single/Video "The Figure" - kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">mouth ulcers</span>
-
-<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
-
-Source: [kool rock radio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEVlYXMyX3BuNXFJTnlmRzh1VFFfNmdKVnFFaG5pcXNPSGRhNjFTOTd0MTh2dTdkdjY4Z1J1eF9LSFhyUmk2TW9UZWVVejJDRURUWDgtZE9leHR5YU9VTjlva0ljUkRRZjdJYk5LQWUxYmNZN2pxeU1aeGY2cXN2dA?oc=5)
 
 ---
 

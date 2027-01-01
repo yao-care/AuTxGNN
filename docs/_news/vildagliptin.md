@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Vildagliptin?">
-<strong>Vildagliptin</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
+<strong>Vildagliptin</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [FG Releases N4.1bn For Hypertension, Diabetes Care - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMifEFVX3lxTE52V3NtQUlmdWpvSnhsVUFreWM0R0k2OF9kZEppeERqbmtOb0Voa05HQ2RVd1hBejQ2X1FWWXdiWEl0ZG9kNks0d09PbENOTDZOaGdVSHRlT3JwM0YyZWRqdDNfZHNXMVNxZWZ6aDZuR05aU29JeGN3ZmltWms?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPO
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTE9iOXBIZ0lqMW9EdnBHNjBIYUcxaWNGZUFLYVVnTDlwQ08wNGZUNnRqOHpUOGxiOGtxMXFpSXhZN0ZXZWhHUUpOeFlPVWhPWjlBN2JhRUVtSUhfbGFTTGpuMFRrXy00ZkJwVDN6LW9pZmpBN3g0VUlRYXZUOA?oc=5)
+
+---
+
+### [Elderly man with high blood sugar and pain transported, West Columbia SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">blood sugar</span>
+
+<span class="news-basis">Link: “blood sugar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkxOalhLaFltYVV6TllXMUMxSGVxSEh6R3htQlhMaWFEcTBBZ3d1MlBuaFJnTHBfVlRHWC0xVkZZYkpSLUxobzdnVUhtTE1uVzZlM2pOYkZnQjNITlo2MWt6RDY1ZzFnNlhsYjB4WVI2cVBHNGZ6NXBmeGhhdFpOSTNraDBCektOWEtmQmh5YzQzYXJKckJaTVFtSXNUeEJpSWpTaVc1TWxndjBsS3kxVUFLZVpxYkxaVDNpWW5YOGhpNXlFQThiNXRYRnZUdW8?oc=5)
 
 ---
 

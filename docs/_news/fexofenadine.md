@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Fexofenadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Fexofenadine?">
-<strong>Fexofenadine</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
+<strong>Fexofenadine</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 <p><a href="{{ '/drugs/fexofenadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Severe cold weather, people with chronic allergies need to proactively prevent the disease](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEFMTVFaR1Jid245VU1HdFc4QlVnbVM2X3U5cVh5eFBnOUR2UEFLRVpjdnpVeTVmZ0NrR0hHYzM1bDY0RmZ0THJGa0FvR3llQW9FVWdGTGJTSkNDRE5EU29hLTEzM2J4VXZkcmY1Nmt2RWhGdE82MFg4c1A4UERnbTdvWFZoWjFpSHY2dUNXRDdWb0ZQeEpIdkFRdjVoaVBsRHNHbTV3N0NtSVlTWDVKdQ?oc=5)
 
@@ -172,16 +172,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZF
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [Teen with dairy allergies dies after eating pizza in Italy, prosecutors open probe - New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">allergies</span>
-
-<span class="news-basis">Link: “allergies” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3IzM292THA3anZfTHVFcVY4c2Q0TnBWMHFaTmJzNE1MMEdMTF9ISHc3ck9teWpFLUhyTTBkanVqNzc2N3llOEh3U01Hazd3VF9mcHdLdnk5UFpkM1hoT3djNExsYlRLQTJfMkNKcDBfTUN6QXM2SkFwTl85TG9ESzFMT3M3ZG9hbTZqWEFZYWZkN2ZmRzVub0NNLWg3bU45LVB2bmNrZ1QtRFN3SzNhWlBQM3JSbXMycDlzNU9MYw?oc=5)
 
 ---
 
