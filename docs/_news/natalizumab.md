@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>43 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>parapsoriasis</li>
-<li class="indication-matched">psoriasis<span class="indication-tag">📰 skin condition</span></li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (48)
+
+### [Woman with psoriasis says she 'hid in layers' but £12 buy 'got me living life again' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMURSZl9RZXR3bkIyanRGamJXV3IwTjVtZTA0cl9icExBRUxwOHRyeFcxTVNsUjNwZXFJRXBsSUhLNWIxbmlKQ2doUkxnaHYwQy1KNmpLYnlFdms2N2o1UGtOMlJGaU56bDNpREZybUZBVWVoQlAwLWFLeVNaUnVhS2pqNERpb0JGeUpNdG5VQVVTbE4wQjBZ0gGcAUFVX3lxTE5SM0xMZHMtdTY1OE1oQnQzcHlSd2VfZnpSeGRwQWRNQm5ES0xrd2VJNW5oWEpWU0ZrWGI5YmthejZpWS1WZkJ5bzBZUTFNTU4zTlZOdFBhT05mRUtsUkFreWM0LWxHM2VfTFNYU3pNMlZkT3JKTGpvWmJlajVVRGV5amh2ZDU3bUFDRi1WNHllYXNwTW5nemhfS29MZQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMURSZl9RZXR3bkIyanRGamJXV3IwTjVtZTA0cl9icExBRUxwOHRyeFcxTVNsUjNwZXFJRXBsSUhLNWIxbmlKQ2doUkxnaHYwQy1KNmpLYnlFdms2N2o1UGtOMlJGaU56bDNpREZybUZBVWVoQlAwLWFLeVNaUnVhS2pqNERpb0JGeUpNdG5VQVVTbE4wQjBZ0gGcAUFVX3lxTE5SM0xMZHMtdTY1OE1oQnQzcHlSd2VfZnpSeGRwQWRNQm5ES0xrd2VJNW5oWEpWU0ZrWGI5YmthejZpWS1WZkJ5bzBZUTFNTU4zTlZOdFBhT05mRUtsUkFreWM0LWxHM2VfTFNYU3pNMlZkT3JKTGpvWmJlajVVRGV5amh2ZDU3bUFDRi1WNHllYXNwTW5nemhfS29MZQ?oc=5)
+
+---
+
+### [Dermatologist explains why psoriasis and eczema symptoms flare up in winter, shares preventive measures to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+2027-01-02 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+---
+
+### [New Psoriasis Pill Outperforms Apremilast in Two Major Trials - Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Apremilast</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5)
+
+---
+
+### [Early Dermoscopic Changes and Treatment Response in Plaque Psoriasis: | CCID - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5)
+
+---
 
 ### [Patient with bronchitis breathing difficulty near Jiles Rd, Kennesaw GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxORkRxNVZqWUdqdWRJTlFtOGZ1b3lsd2M1YkhodDVfRHUtakhyUFA1WUc3aWtZU0JmNTg5OWY5dkVzZDhtNXRMd1pXSHNvX0tabTlsblhlb243WGdqc19GSF9WZndZWlBiaERLSW9PRERrcFJBV2h2bzgxNEhoSzFJWVdhMEtXWVNVeXJLREFxSFNKRjllZVdMWDNaUnFWLTFCS0dBZklJN0QtX25qVmk2STh1YkxuOUtMcDZDM0RLVFk2QlFNSFlUS2pkXzBLZw?oc=5)
 
@@ -79,13 +119,13 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 
 ---
 
-### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care® (AJMC®)](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
 
 2026-12-28 <span class="news-indication-tag">psoriasis</span>
 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+Source: [The American Journal of Managed Care® (AJMC®)](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
 
 ---
 
@@ -96,6 +136,36 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+---
+
+### [Socioeconomic factors affect psoriasis treatment outcomes - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdi04Z0hlQTFQdWxYYU04ZDBtTGlFMERnendPb1hqYzhfMVBrcGNkSzNYYXg5X2xKMEd3TDkzT1VRQ3gyMkdKYVZ1RWctelpBNkRWRW5zNFRrOFRKbl84X0Qwbk9kM0oweTBfOVlWSWxydGhjSzJiWFVfZ3VxRlN1NmJwZlZwOXVURHhxNVhybzFsUFl4bHRiRG9hbw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdi04Z0hlQTFQdWxYYU04ZDBtTGlFMERnendPb1hqYzhfMVBrcGNkSzNYYXg5X2xKMEd3TDkzT1VRQ3gyMkdKYVZ1RWctelpBNkRWRW5zNFRrOFRKbl84X0Qwbk9kM0oweTBfOVlWSWxydGhjSzJiWFVfZ3VxRlN1NmJwZlZwOXVURHhxNVhybzFsUFl4bHRiRG9hbw?oc=5)
+
+---
+
+### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+---
+
+### [Brodalumab effective for psoriasis patients with skin of color - Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
 
 ---
 
@@ -446,26 +516,6 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZld
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L5)</span>
 
 Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
-
----
-
-### [KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">skin condition</span> <span class="news-indication-tag">butterfly skin</span>
-
-<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5)
-
----
-
-### [Kansas City rallies again for Tucker, a 4-year-old with butterfly skin condition - KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
-
-2026-12-03 <span class="news-indication-tag">skin condition</span> <span class="news-indication-tag">butterfly skin</span>
-
-<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L5)</span>
-
-Source: [KSHB 41 Kansas City](https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5)
 
 ---
 

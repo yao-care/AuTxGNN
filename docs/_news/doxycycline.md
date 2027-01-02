@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [gum disease erectile dysfunction reddit: What the Community Actually Says vs. Medical Reality - View 5mcDGT1xH](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
 
@@ -221,16 +221,6 @@ Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2
 <span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
 
 Source: [Bota Sot](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmxGQ0JSREw2YzhDamFpcnBMcC1KckdMSnVLZFlhMEdBeU52aUJxSk80OWc4QVhYS25RdVc2Ry16YWx3VVV2cjNmZzhLZmFhVTJPUzVESzBuYnNmWUNQVWdsd05iSTFJcnhLY3hfalMxUUVCckZHNkJvZC0wNWtFMUQxNDZhcDIzdE5CSWJFdWdheG5GSjJoX1d3RHpUcTJTTGdWZDlQeUJVM1FMZ0pKdjdfWk5fWUtBc3haWlo2N1duNG9sZG85Vnc0ZGxUOUU?oc=5)
-
----
-
-### [Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">bleeding gums</span>
-
-<span class="news-basis">Link: “bleeding gums” → predicted indication “chronic gingivitis” (L5)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
 
 ---
 

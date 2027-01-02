@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Oxazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>47 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
 
@@ -502,16 +502,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
-
----
-
-### [Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
 
 ---
 

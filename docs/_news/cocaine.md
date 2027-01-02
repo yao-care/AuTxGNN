@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [NDLEA Intercepts 21.45kg Cocaine Hidden In Dried Fish - Head Topics](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFZieWtvN2ZHcU9WUUxxYXVqR2NkUlJkQnpQQU9wbF81blJIazVGWUxzTmQxb3BZWTdnSmRQYktzOThLTW1DbGtFSTh6MWRIMUtpNnR5d1VRUzJvLWVIYkl0V04xQWhFNjFvaHR5a2tKbGoySzB3ZVZON0tfN0R2QmFVWFV1ZFFuY0VteDZ4ODdlM2VyVHh6Wg?oc=5)
 
@@ -341,16 +341,6 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR
 <span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
-
----
-
-### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
 ---
 

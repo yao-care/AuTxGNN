@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lopinavir. 3 predicted indications."
 permalink: /news/lopinavir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lopinavir News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lopinavir?">
-<strong>Lopinavir</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
+<strong>Lopinavir</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Lopinavir with the latest he
 <p><a href="{{ '/drugs/lopinavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
@@ -194,16 +194,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNkEwMV
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
-
----
-
-### [National council corrects misconceptions about HIV and AIDS](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU5OczlYTGdTQkhUbTBfWmdwRncxcHhZMzdRRko5Y3B0b3AyeEs0UjNHOENQZWs4SkpGS29US3RZTHBNWjZvdGY3NTJwTjNFV2Yzbi1wWi1IdFlKNnZsR3JVTVJ4Z1RtNUlkU0huQzRuSVFUb3ozQlBNc0xtTUtoQ29PdndlUG9VTWNkMFE5YkI1RTA0T0d0S05uZVYybXFnZzVKcWVGNUlBU3I4cmNHVVhwdlMzUlF4MkE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [ABS-CBN](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU5OczlYTGdTQkhUbTBfWmdwRncxcHhZMzdRRko5Y3B0b3AyeEs0UjNHOENQZWs4SkpGS29US3RZTHBNWjZvdGY3NTJwTjNFV2Yzbi1wWi1IdFlKNnZsR3JVTVJ4Z1RtNUlkU0huQzRuSVFUb3ozQlBNc0xtTUtoQ29PdndlUG9VTWNkMFE5YkI1RTA0T0d0S05uZVYybXFnZzVKcWVGNUlBU3I4cmNHVVhwdlMzUlF4MkE?oc=5)
 
 ---
 

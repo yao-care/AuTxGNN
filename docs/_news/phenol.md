@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Phenol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 </div>
 
 ## Related News (50)
+
+### [Dermatologist explains why psoriasis and eczema symptoms flare up in winter, shares preventive measures to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+2027-01-02 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi0A
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5)
-
----
-
-### [Expert Panel Issues Pediatric Eczema Care Consensus](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlNLQkh4eGgtbHFWUlE1T1ZCa09mYmhnTDVEVG9vbG9UNXdoQm5iREpmcHNkbzBHa2htSmVBejdzWkN3U3BZYmxTaDdDcDRWdmRKU19hb1pXeDMwLTI0S3pNZ05rbF9YTlVMeHRQVXh1aGd5d24yQ2FnWmNsanpPWXBjZEFkZFkxaXZTZjNObk5KWDQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlNLQkh4eGgtbHFWUlE1T1ZCa09mYmhnTDVEVG9vbG9UNXdoQm5iREpmcHNkbzBHa2htSmVBejdzWkN3U3BZYmxTaDdDcDRWdmRKU19hb1pXeDMwLTI0S3pNZ05rbF9YTlVMeHRQVXh1aGd5d24yQ2FnWmNsanpPWXBjZEFkZFkxaXZTZjNObk5KWDQ?oc=5)
 
 ---
 

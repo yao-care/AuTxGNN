@@ -3,9 +3,9 @@ layout: default
 title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic eye disease (diabetic retinopathy). 11 articles, 10 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 10 articles, 10 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # diabetic eye disease (diabetic retinopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
-<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>11 news articles</strong> and 10 related drugs.
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>10 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about â€œdiabetic eye diseaseâ€
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -113,14 +113,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUx
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzFDWDRWWEYxRDRySkoyVEhEWTljQjk5b00xTTJyeW13LXlGV1JsWmlwTkJWMnI1MmxLZVltRlliNS1qd0Q2MzJkQ3o2czE4VFRBby0yRjlIWFVtUUZYUXlKZkExcEw2cjVBQ3R2RE03SjZDdXVhSkNiNDZ4QWhGLTkwR20xSXQyaXVZTTZvMlNRdEhpekFB?oc=5)
-
----
-
-### [Explainable Graph Transformer Model Grades Diabetic Retinopathy Severity on Public Dataset](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5)
 
 ---
 

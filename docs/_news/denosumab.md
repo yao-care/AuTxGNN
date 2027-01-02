@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -133,16 +133,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUx
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzFDWDRWWEYxRDRySkoyVEhEWTljQjk5b00xTTJyeW13LXlGV1JsWmlwTkJWMnI1MmxLZVltRlliNS1qd0Q2MzJkQ3o2czE4VFRBby0yRjlIWFVtUUZYUXlKZkExcEw2cjVBQ3R2RE03SjZDdXVhSkNiNDZ4QWhGLTkwR20xSXQyaXVZTTZvMlNRdEhpekFB?oc=5)
-
----
-
-### [Explainable Graph Transformer Model Grades Diabetic Retinopathy Severity on Public Dataset](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5)
 
 ---
 

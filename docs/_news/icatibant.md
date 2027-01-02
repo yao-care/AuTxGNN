@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Icatibant. 6 predicted indications."
 permalink: /news/icatibant/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Icatibant News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Icatibant?">
-<strong>Icatibant</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
+<strong>Icatibant</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Icatibant with the latest he
 <p><a href="{{ '/drugs/icatibant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkx3ZzhyTUYzclp1V0pONkxiWDRLMmJYMDZuNzY0Z0lxNmthRUdNVXBHQTlza1RoN2Zla3U0WUl1bTRxbGc1aFNCNlNQNWtsQnVOdlh5V0s1enhYejd1dFd4ZWV3TTFzZ29TSF9tNVg1WnE5cmhOa2tNSHVFOU1GaEJ0UGdWc0REd25hZFFBM2dYWnNEQnRFLTZKQjhjQ2hreXNSaDN1R0pQa01oU0VpMERlRkk1YVV3R2hqYWV0VWRLTWtoV0dsd1JRVDAxSnVLenVhYXJ4SU90RHBJRjNSeQ?oc=5)
 
@@ -217,16 +217,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV9
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUXVXakJ4R25vT0FGX0tZamVsd3UtQjRlUjJNeXNkNHdJYjQ0aWJrRzctSFA4YnQ4dm1qeWk5LWstS3E4UUNkeERLM09jM0pzZk5vcDVqVjM5NHdpNzJ5U0F0aXdIX3MzR3BTV01R?oc=5)
-
----
-
-### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
 
 ---
 

@@ -1,7 +1,535 @@
 {
-  "generated": "2027-01-01T20:02:04.786677+00:00",
-  "count": 2229,
+  "generated": "2027-01-02T06:32:44.793207+00:00",
+  "count": 2216,
   "news": [
+    {
+      "id": "5e1bc4e96ac5",
+      "title": "Woman with psoriasis says she 'hid in layers' but £12 buy 'got me living life again' - The Mirror",
+      "published": "2027-01-02T04:03:00+00:00",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMURSZl9RZXR3bkIyanRGamJXV3IwTjVtZTA0cl9icExBRUxwOHRyeFcxTVNsUjNwZXFJRXBsSUhLNWIxbmlKQ2doUkxnaHYwQy1KNmpLYnlFdms2N2o1UGtOMlJGaU56bDNpREZybUZBVWVoQlAwLWFLeVNaUnVhS2pqNERpb0JGeUpNdG5VQVVTbE4wQjBZ0gGcAUFVX3lxTE5SM0xMZHMtdTY1OE1oQnQzcHlSd2VfZnpSeGRwQWRNQm5ES0xrd2VJNW5oWEpWU0ZrWGI5YmthejZpWS1WZkJ5bzBZUTFNTU4zTlZOdFBhT05mRUtsUkFreWM0LWxHM2VfTFNYU3pNMlZkT3JKTGpvWmJlajVVRGV5amh2ZDU3bUFDRi1WNHllYXNwTW5nemhfS29MZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6425fc6df960",
+      "title": "Dermatologist explains why psoriasis and eczema symptoms flare up in winter, shares preventive measures to take | Health - Hindustan Times",
+      "published": "2027-01-02T03:03:09+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "809e439cbbfe",
+      "title": "Man in psychosis at Circle K on North Braeswood, Houston TX - NewsBreak: Local News & Alerts",
+      "published": "2027-01-02T00:42:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRWdkVEFzajNUVENJRE1vYkE4WUROMmR0blJTc2lPUFdrbXdNMTBJMDhjcDRjbElXSVRVWERfdi1MY3ZvLUhidklFSHAzTTdLUzk2VTlfVDVUZ085VU5RUURYZ2I0c0pCb2FZVC1QLUNyRXplLUVwbW1OOVhoaHlwSndKYS1WRHB6QV83NWtkMmNFQVVrR1NzcjdIck90WUhEYXdCV2RUa0FjWUJTLWhkVkdId1U3NjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d9a60ce7f91",
+      "title": "New Psoriasis Pill Outperforms Apremilast in Two Major Trials - Medical Dialogues",
+      "published": "2027-01-01T14:30:26+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "apremilast",
+          "name": "Apremilast",
+          "slug": "apremilast",
+          "url": "/drugs/apremilast/"
+        },
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e4d0c41b5f1",
+      "title": "Early Dermoscopic Changes and Treatment Response in Plaque Psoriasis: | CCID - Dove Medical Press",
+      "published": "2027-01-01T06:26:10+00:00",
+      "sources": [
+        {
+          "name": "Dove Medical Press",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd1730180259",
+      "title": "AI psychosis versus religion - Trinidad Guardian",
+      "published": "2026-12-31T13:21:06+00:00",
+      "sources": [
+        {
+          "name": "Trinidad Guardian",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUFYYjV4YVdnUDdweVllWThKcktFRFVpbHFTenVDQ0Ezd0lZdmFqQVNIYV9sTVNVYmVUZ092Xzh4MzNYY0M4dzJ1bnlMWm5EY3c5SU13N2plaXZhMkl2VXBGYmtBT3U4U0xmZGlWNmtHaGhDZDFOdzRlVmZoU0tOdy1WYk1pb1ZJalBKc0tB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12935717a1db",
+      "title": "\"The first big streamer to literally overdose live this year\" - Sneako goes off on Clavicular after he claimed he was in \"religious psychosis\"",
+      "published": "2026-12-31T12:56:00+00:00",
+      "sources": [
+        {
+          "name": "primetimer.com",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd2VwVF9NblV5RlFxYzgzOXdZZTNvMlNOUVB2WmZSTEJ3SkVHdGp2Sk5YNUxob0FlajVncU4xSWRCX1ZoWV9JdXJNM0U2OXhSUW1iMTJmeklTU1ZnMThSUmZvMU9GbTd0YktqdUlraVA5b3pxOFkwVklCRkxZUml3XzRZNnVwLUVVR2kzclBxNjR5XzhwZ0plcFBOVlVab0RWX2haZnBzblJxN0NhNmh2Y3BYWVVCRVlwQUl6SWZVR2YtYzhkSjVnTzdMZE5NRTdnWEcxNGpNUV9DX01VT2NMbmJ5aDVVQXhiTXhicTdLYXUyUmVhaXlsZG5jcXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "306e69cfc3b8",
+      "title": "Cannabis-Linked Psychosis Shows Distinct Changes in Thought and Body Perception, Study Finds - The Indian Practitioner",
+      "published": "2026-12-31T10:59:40+00:00",
+      "sources": [
+        {
+          "name": "The Indian Practitioner",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2pTSlNvdzVOeENKU2lyZFNhVnFqSkdZZEFtc2xBUWI5QWk4WGZJdy1NejhhVGpoaEhKSGtFelphR1hsTFF3RDlOUjJGeHBoMHdVS1MxTlhlSjVUZE1xYXppTmx4eXFyNjMtaFdhUTNQeDRieVZKTTNZaXpJdzZXamFRZnBvY1QzTkJlNWZqamJpekhTNW9oMXBKaTJlNkNRcGxZVElpZFllN1lFUk9oQklzZTZsRGhudjNVNlEyb2lzWVg3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef86d51d8db3",
+      "title": "Family therapy linked to better functioning in young people at risk of psychosis — News-Medical",
+      "published": "2026-12-31T06:10:33+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVjMjB6X1lHNWluajZKRDBsemx1NVRJUUxCWVY2b2hNcXQzaGFIRU9sdVdqOFJUUFI1SXRKZGxNYkxUdWV3X1hScVBwbXIyVWU1dHBkMUJGUXlNZEE3T2JPaDFmVjFvakFNLVdHQjVoYnVfOU1PRzZLMXFqWWdOY29Pd1JyS1BRQU9FQUhSWG5Kb01XaUdEeGlzQ29wbGVDWFpMMHBGaExCMkFhWmpXMlRmTkJzSEl1bHktVHprOEUtZmlsSGFN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1e3985ecd89",
+      "title": "Watch: Jung Kyung Ho Gets Defensive As Jeon Yeo Been Suspects Him Of Premature Menopause In New Drama “Synaptic Romance” Teasers",
+      "published": "2026-12-30T06:07:53+00:00",
+      "sources": [
+        {
+          "name": "Soompi",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLWZLZ3d4TF9CM1l4THpEbjB1NmRzaDU0RHYyS1FkMFZnOWdhdWRsX18zeXc2SVVZMFZiYjZ2SGpyeHZDTjRKcXp5QUo0Um5xcnIwZEhCQmcxb1NlWUlub194aHphOE9MSVNZM0I0ZjhrNDNteDdBSExCSWVaVGNHV3BwRERUTlNtZVkxMUN0a2lVZXBoRkQwd01MQ0xJRFNRZVg1alpPYW5rNEg4LUJxSmlma3BiYmZUb3RjQ3IyUWdaejNmdFhBTWhyLTloLWlLY3NuWk01cU5JNkNwQmhGekg2bUlBempDM0x5NjRyeEtUNE9GMjJfOTFjSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "premature menopause",
+          "related_drugs": [
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82cba44b0fda",
+      "title": "Oral Estrogen Therapy Associated with Increased Risk of Porphyria Cutanea Tarda: JAMA - Medical Dialogues",
+      "published": "2026-12-29T14:30:13+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acute intermittent porphyria",
+          "keyword": "porphyria",
+          "related_drugs": [
+            {
+              "slug": "amifampridine",
+              "name": "Amifampridine",
+              "url": "/drugs/amifampridine/"
+            },
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "tetrabenazine",
+              "name": "Tetrabenazine",
+              "url": "/drugs/tetrabenazine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21ab6baedd57",
+      "title": "Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care® (AJMC®)",
+      "published": "2026-12-28T10:37:07+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care® (AJMC®)",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dec00e73e63",
+      "title": "Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times",
+      "published": "2026-12-27T19:05:48+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ceeb569a366",
+      "title": "Socioeconomic factors affect psoriasis treatment outcomes - Dermatology Times",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdi04Z0hlQTFQdWxYYU04ZDBtTGlFMERnendPb1hqYzhfMVBrcGNkSzNYYXg5X2xKMEd3TDkzT1VRQ3gyMkdKYVZ1RWctelpBNkRWRW5zNFRrOFRKbl84X0Qwbk9kM0oweTBfOVlWSWxydGhjSzJiWFVfZ3VxRlN1NmJwZlZwOXVURHhxNVhybzFsUFl4bHRiRG9hbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53824d9dfe86",
+      "title": "Leg psoriasis improves with topical lotion - Dermatology Times",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3abb1b93df0c",
+      "title": "Brodalumab effective for psoriasis patients with skin of color - Dermatology Times",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8f277ea54fc4",
       "title": "The invisible burden of living with incurable breast cancer - Starts at 60",
@@ -8107,31 +8635,6 @@
       ]
     },
     {
-      "id": "58d3ff5e4b35",
-      "title": "Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care",
-      "published": "2026-12-28T10:37:07+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "32f7768b2d42",
       "title": "FDA Advisory No.2026-1983 || Public Health Warning on the Presence of Sildenafil Citrate in Muscleman Food Supplement for Men",
       "published": "2026-12-28T07:50:19+00:00",
@@ -8148,31 +8651,6 @@
           "name": "Sildenafil",
           "slug": "sildenafil",
           "url": "/drugs/sildenafil/"
-        }
-      ]
-    },
-    {
-      "id": "5dec00e73e63",
-      "title": "Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times",
-      "published": "2026-12-27T19:05:48+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
         }
       ]
     },
@@ -66112,26 +66590,6 @@
       ]
     },
     {
-      "id": "b13276031c5e",
-      "title": "Zuberitamab Shows No Significant Remission Difference From Rituximab in Retrospective Study",
-      "published": "2026-12-02T21:30:33+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFWMllydjM3cVdBZnpqVFhUS2JlZ2h3WGFmNnNXcjU5clVUT2FBS2xDaFJGUTJyYUlkWGRWX3ZaNkpLdUdibVdJNnZCaVVVa0ZVUS1JaXdKLVN5TFRRd2tUNENjMzZTOWQ2RHV4ejAtWnN1TVZLY0xFdVQtZm1EZXREV09MQXpZSGVZdFNNcmNZQU9tcEhWNmEyd0lBVGJrSzNkY1NHTy1uRm1PR0dZYU9TNHV1QW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "rituximab",
-          "name": "Rituximab",
-          "slug": "rituximab",
-          "url": "/drugs/rituximab/"
-        }
-      ]
-    },
-    {
       "id": "6f0204606268",
       "title": "Ultrasound Eases Delusions in Pilot Psychosis Study",
       "published": "2026-12-07T20:36:00+00:00",
@@ -66914,46 +67372,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cd88e6a72a43",
-      "title": "Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News",
-      "published": "2026-12-03T01:05:09+00:00",
-      "sources": [
-        {
-          "name": "Porphyria News",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acute intermittent porphyria",
-          "keyword": "porphyria",
-          "related_drugs": [
-            {
-              "slug": "amifampridine",
-              "name": "Amifampridine",
-              "url": "/drugs/amifampridine/"
-            },
-            {
-              "slug": "buprenorphine",
-              "name": "Buprenorphine",
-              "url": "/drugs/buprenorphine/"
-            },
-            {
-              "slug": "galantamine",
-              "name": "Galantamine",
-              "url": "/drugs/galantamine/"
-            },
-            {
-              "slug": "tetrabenazine",
-              "name": "Tetrabenazine",
-              "url": "/drugs/tetrabenazine/"
             }
           ]
         }
@@ -68305,93 +68723,6 @@
       ]
     },
     {
-      "id": "225c3137df1b",
-      "title": "Annual rituximab maintained efficacy in MS in Swedish study",
-      "published": "2026-12-03T03:26:08+00:00",
-      "sources": [
-        {
-          "name": "UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmpiakZGOGp3MWJNcF84cW93MUhQVkhuYnFiY3BGWHBlR3I0ZjFPWjREdGtpYnR2TEZESHB0bUxsSlJHNFBmT0xVclNROWNBcUZLUVhvYk5tTm5FSGJTUVRvb2RNT3RPWmpEbFcxUE9HWkI5YTQ4LTdTWHY1ZWQ4QjVUN3kya3FDZmFRODJwNXhnNnppdzhRSm11bFJTbkp1cDlzcFBWNy1LeUoxVXlvRTlYcjZQeTFMYUlJdXFWZWw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "rituximab",
-          "name": "Rituximab",
-          "slug": "rituximab",
-          "url": "/drugs/rituximab/"
-        }
-      ]
-    },
-    {
-      "id": "f043c73dc379",
-      "title": "Once-yearly rituximab controls relapsing-remitting multiple sclerosis",
-      "published": "2026-12-03T02:59:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "rituximab",
-          "name": "Rituximab",
-          "slug": "rituximab",
-          "url": "/drugs/rituximab/"
-        },
-        {
-          "type": "indication",
-          "name": "relapsing-remitting multiple sclerosis",
-          "keyword": "relapsing-remitting multiple sclerosis",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "mechlorethamine",
-              "name": "Mechlorethamine",
-              "url": "/drugs/mechlorethamine/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b1398f36b0fa",
-      "title": "Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk",
-      "published": "2026-12-03T00:59:21+00:00",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rhinitis",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ddf33912f32",
       "title": "What to know about Jalen Hurts' blood clots as NFL, NFLPA launch investigation - USA Today",
       "published": "2026-12-06T17:29:00+00:00",
@@ -69454,171 +69785,6 @@
               "slug": "granisetron",
               "name": "Granisetron",
               "url": "/drugs/granisetron/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e7c0183ebffd",
-      "title": "KC rallies again for Tucker, a 4-year-old with butterfly skin condition - NewsBreak: Local News & Alerts",
-      "published": "2026-12-03T03:12:00+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhpa1hJcTZsbmxwbU1VeVJGS25iSXBobDQyb0dmcVV0c0YzanM5U25jZGJVRkJPQ284bWd1XzVzZ3UyYmhTSy1adml1VjRSd2E4d2t1UnJTMFU3MDlFT2RLUFBiSUhBdmZSQVpONW01Tm1Dd21SSGFXOFJZSVZJQXB4RFpaYVR4WURmRU9OV2p5M0Q0MmVtQWY4bzIwWk1HZk9fT3dNdkhzUEJPVDdPdHQ0dTJ6LTZReU16WVA3LTEwRDVldlcxaU1DN1lBSFRBRVVv?oc=5"
-        },
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43c0tHaVc2YVZHVEdiN0lKakRTTTFySVp6LUsxckVKTkhQakRBZHNPSURDS09wektuaFpfUUpKR1g4ZG80bWVpWmh3ekc0b3dSNjI3bjR0a3huaWNCY3c1VzVzV1A0VG10UXUxdEdmUnFtSEVZam83LWNaNXNMQ1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "skin condition",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "junctional epidermolysis bullosa",
-          "keyword": "butterfly skin",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "brigatinib",
-              "name": "Brigatinib",
-              "url": "/drugs/brigatinib/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "crizotinib",
-              "name": "Crizotinib",
-              "url": "/drugs/crizotinib/"
-            },
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            },
-            {
-              "slug": "lorlatinib",
-              "name": "Lorlatinib",
-              "url": "/drugs/lorlatinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c8c297133db7",
-      "title": "Kansas City rallies again for Tucker, a 4-year-old with butterfly skin condition - KSHB 41 Kansas City",
-      "published": "2026-12-03T01:33:00+00:00",
-      "sources": [
-        {
-          "name": "KSHB 41 Kansas City",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3dSdm9VQ2l6UTI5UkYxdTBVa2d2TS1fdWcxMUV0TXhydFk2cy11elVBenRxZ0JmdlQ2aTZHNjZ2T0VzT3puaE1RLVBOdVl0VDdXX2RibWVuVTVlNms4RVBEWDRqQm95TXBGVGJzZHlQSUlpbmc1STJ5WEYxSGhGUTMxbzhvUmxnSnVjTGJYSE90SFMzczNUS0twS1FodUpNaEdvaU52VUl3SDR6aFd1RDhNMlJqcnNLU25rRzdGa3RSajVfSmhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "skin condition",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "junctional epidermolysis bullosa",
-          "keyword": "butterfly skin",
-          "related_drugs": [
-            {
-              "slug": "alectinib",
-              "name": "Alectinib",
-              "url": "/drugs/alectinib/"
-            },
-            {
-              "slug": "brigatinib",
-              "name": "Brigatinib",
-              "url": "/drugs/brigatinib/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "crizotinib",
-              "name": "Crizotinib",
-              "url": "/drugs/crizotinib/"
-            },
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            },
-            {
-              "slug": "lorlatinib",
-              "name": "Lorlatinib",
-              "url": "/drugs/lorlatinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "56a734b367d5",
-      "title": "Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily",
-      "published": "2026-12-02T21:21:31+00:00",
-      "sources": [
-        {
-          "name": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "flecainide",
-              "name": "Flecainide",
-              "url": "/drugs/flecainide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "chronic gingivitis",
-          "keyword": "bleeding gums",
-          "related_drugs": [
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
             }
           ]
         }
@@ -72150,185 +72316,6 @@
       ]
     },
     {
-      "id": "7f5e48c4bd1d",
-      "title": "Hereditary Angioedema (HAE) Market to Reach US$9.7 Billion",
-      "published": "2026-12-03T06:10:39+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e8057b054222",
-      "title": "Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review",
-      "published": "2026-12-03T02:19:12+00:00",
-      "sources": [
-        {
-          "name": "Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "sulfasalazine",
-              "name": "Sulfasalazine",
-              "url": "/drugs/sulfasalazine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "ankylosing spondylitis",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7513a8a5b08d",
-      "title": "Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News",
-      "published": "2026-12-02T21:45:00+00:00",
-      "sources": [
-        {
-          "name": "Mirage News",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "flunitrazepam",
-              "name": "Flunitrazepam",
-              "url": "/drugs/flunitrazepam/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7ad2b2f374fa",
-      "title": "Applying 2026 Guidance to Axial Spondyloarthritis Care - Physicians Weekly",
-      "published": "2026-12-02T21:04:17+00:00",
-      "sources": [
-        {
-          "name": "Physicians Weekly",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "axial spondyloarthritis",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6ac650e92702",
       "title": "Back-to-School Anxiety: 3 Ways to Help Kids - Trend Hunter",
       "published": "2026-12-05T10:09:08+00:00",
@@ -73186,70 +73173,6 @@
               "slug": "fludrocortisone",
               "name": "Fludrocortisone",
               "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c7514246a015",
-      "title": "Can Tho launches the second phase of the high-dose vitamin A supplementation campaign in 2026.",
-      "published": "2026-12-03T00:59:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF8tQV85ZUJSZmx1SEgzS2s2XzVNZlVZNk9RLUs0VXgzMUVZd1kyTEM4V2Y4TXEwUHBtNHRyUXNwTjdqMlhwSjdRZXhLWlNfRnNnb3Vac2I2eUt0RklwMG9KLVIyTmtlc3RKNVlrVHI0cnlNWGlhTkNRdnZnRWM0TDdRSXowN0I3b0g1RFN2RmlqVGN4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "vitamin a",
-          "name": "Vitamin A",
-          "slug": "vitamin-a",
-          "url": "/drugs/vitamin-a/"
-        }
-      ]
-    },
-    {
-      "id": "494565d821bf",
-      "title": "Study explains how air pollution can trigger COPD airway inflammation - COPD News Today",
-      "published": "2026-12-02T23:06:43+00:00",
-      "sources": [
-        {
-          "name": "COPD News Today",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRxVUY1TTF2U09zMzUwbFdrVjFDVnd5a21xRGRJVUx0MmRTbTVkQzk1T0xmRURIbWx6bkZJWmdEa3JXN0VSaGRsTUc2dENOOGRIUG5WSzktdWJyTUltWUVtQVk2bGY3NVE4TEpzYnpIT1VPYTNnU0gwTzh5ZHNndFNKNFIwZXJCZllhY1haaHpTYkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "73bbfe5d45d7",
-      "title": "Owner Shares What Life Is Like for Dog with Narcolepsy and Cataplexy (Exclusive)",
-      "published": "2026-12-02T21:14:11+00:00",
-      "sources": [
-        {
-          "name": "People.com",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "narcolepsy",
-          "keyword": "narcolepsy",
-          "related_drugs": [
-            {
-              "slug": "lisdexamfetamine",
-              "name": "Lisdexamfetamine",
-              "url": "/drugs/lisdexamfetamine/"
             }
           ]
         }
@@ -74840,51 +74763,6 @@
       ]
     },
     {
-      "id": "9458f5d22228",
-      "title": "Explainable Graph Transformer Model Grades Diabetic Retinopathy Severity on Public Dataset",
-      "published": "2026-12-02T19:59:06+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDJlaWY3a0dkSk5fNlFFakg0VDRsZnUtelAxNUEyUzhvZXk3b2lCLUJaTWg0VlV6S2pRSWszcDlBUlFuVjZfRFlURjdxTXZTNmJNdmFDdWpUSmhOdlQ1aXR3cmhlQ1BVOXp3cFZBZDZPc2oyX3o2VlNDUGJNSXBIdF9KZ3JreXZJTjluOUFGNWxyWVYwamZuSV80Mkd3WU84bTcyYVNISzJ6OE1QVExPelhZYUljUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "lipegfilgrastim",
-              "name": "Lipegfilgrastim",
-              "url": "/drugs/lipegfilgrastim/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0bdd6ff6537c",
       "title": "Arvinas stock rises as FDA grants fast track status for lymphoma drug - Investing.com India",
       "published": "2026-12-03T13:49:00+00:00",
@@ -75484,561 +75362,6 @@
           "type": "indication",
           "name": "breast cancer",
           "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5e9d6a333364",
-      "title": "What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?",
-      "published": "2026-12-03T05:50:00+00:00",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6550d0e040e9",
-      "title": "Review finds most breast cancer multi-omics platforms remain investigational tools",
-      "published": "2026-12-03T05:21:06+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdk1Jd3haTzF5RldJQ3oyWEJNbVFzNldCOGYxcmtOdmpRaG1VVmJPLTNUWUN2U2ZCaVZkanZhTXdYaEZFUlByNGc4RnlXMkRRaGF3QWhGY1VyMW51MnhwdjRhYTZJcHk5VHVaOUxMS1Q5OHZ4c2ZidzBLSU5KaThkZUEwOEFvVm4tWVhXSWVuT1g1bTV5bnE4QmdvcGxETkpfR2xfZXJHV0p1akk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "795d447a2f3b",
-      "title": "Insufficient Evidence of Systemic Autism and ADHD Overdiagnosis, Debate Argues",
-      "published": "2026-12-03T05:04:18+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVC0zVV9PaTlXZExHMEZfcGpFUzZxWU1rRkxhZnVqYWhpNEUzZ3BVYzkxdGlLektHZm9uOWdrbERUZGo4VzJlX1VGaUxCVklnTWZFeEY0QlBEYlRjU3RSbVQ2VGc1eUx6SWlFUjY2NWZZMWVXQXdyV2NaUDdvd05KWDhNUDRRa1JsRDg3NmVtZk1NZWQ2Nzh5cUtTOW52SkdnQXhLeg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "benzatropine",
-              "name": "Benzatropine",
-              "url": "/drugs/benzatropine/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d9a6ed8f57f9",
-      "title": "Watch and Wait for Lymphoma and CLL: Your Questions Answered - Cure Today",
-      "published": "2026-12-03T02:57:59+00:00",
-      "sources": [
-        {
-          "name": "Cure Today",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXFYSzBhSFFBRjh1ZVJnQUdUa21rZUN2ZEl4bXRjNENSb0h5c1dGc3VzV29tdlhiUzg2Z056WXBZMzA2OEhQTEpVTmZObGI1X3FncW55NXd6T3pvMmJkMTc3NUhaY3VLV1lsUVRTeUhkSnJ5cThKOU5HMHhZcVJxNFd0NlhYQTVmby1sd0txcG56dHg0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lymphoma",
-          "keyword": "lymphoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "493d8cde4c2c",
-      "title": "Transcenta's Breast Cancer Drug Candidate Completes Phase II Enrollment; Shares Gap Up More Than 8% in Early Trading - BigGo Finance",
-      "published": "2026-12-03T02:25:00+00:00",
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVW1hVmNOWVdmMnNDNWFyZ0c5Y0lORTY5WDFqbTdNRy1jSGdrbVU4N1VEZ05laFBkOUxOV2VDMmtYdU1wQi1MVGV4d3NfWEpPR3NLT1NxaGFsNThSWml3UjBJR2k1UDFaQWdMNjBXQzJWdmg2TEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "79544186c870",
-      "title": "GPs look for further training as ADHD clinics offer wider access - New Zealand Doctor",
-      "published": "2026-12-03T01:32:55+00:00",
-      "sources": [
-        {
-          "name": "New Zealand Doctor",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "benzatropine",
-              "name": "Benzatropine",
-              "url": "/drugs/benzatropine/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "22128a891552",
-      "title": "James Acaster discusses ADHD and autism diagnoses",
-      "published": "2026-12-03T01:28:55+00:00",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkZpSmtJUXFuY2ZQN1JhWVkyVHJUUlJUTnhTOUVzdlMzY0xDN0J4Q1Z1TFRmNkRQS2Z6NTMwN1A1NkRsT3dXTEdGOGNBMFhTNkRkb1pmYkJjM0dyYUdhZ3pFRUNLekFqNUdKTWxhTjRoMUhXRTlkaEpJQmdTMWZhNmpHanRYMk9Sb2RVa2tGZFIzdG83cXNOeTZGb3hvVzR5VXFCeVNHUEFVYzR1azBVNHlDdFU0TXpTMzBEZ2NOWkJkZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "benzatropine",
-              "name": "Benzatropine",
-              "url": "/drugs/benzatropine/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "86561b44ab85",
-      "title": "What Happens Next After Imagion Biosystems (ASX:IBX) Opens Recruitment for Its HER2+ Breast Cancer Imaging Trial?",
-      "published": "2026-12-03T01:18:00+00:00",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc18wWmdmbWpXaldlR0kwQUxTQ2tseXJmbElHQmYzaTRJZjJHTVhCWEdnb3llRUxKUi1GUzlNMzV4V0p2TnVFMzdBZkx4YzBSZy1PWDRtOF9kWElLdEpuaHBUSmpuRDdWdUV5bXpoSEJHcHg5UUVJX0hJRDA3anNRZlZuUTVBdTZyRzVlamctX2pYRWcwdThVZE5Hb1VOV3pDZDIzRDYxYjBCa011UHdJVm5jZF9rWHlPaXBYT2JOUXhjVl9lOHF4eEdya0lWVHdmdTVRRDNxaTZhVkVTeTVQQg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ebebe159a89d",
-      "title": "Pre-recruitment ADHD not linked to recognized service-related PTSD in IDF conscripts",
-      "published": "2026-12-03T01:08:59+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "benzatropine",
-              "name": "Benzatropine",
-              "url": "/drugs/benzatropine/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7a96c3cfd685",
-      "title": "Live Webinar December 3: The Invisible Connections Between ADHD, Autism, and Chronic Pain Syndromes",
-      "published": "2026-12-03T00:16:40+00:00",
-      "sources": [
-        {
-          "name": "ADDitude",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "benzatropine",
-              "name": "Benzatropine",
-              "url": "/drugs/benzatropine/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "22a3902cfd70",
-      "title": "National council corrects misconceptions about HIV and AIDS",
-      "published": "2026-12-02T21:16:47+00:00",
-      "sources": [
-        {
-          "name": "ABS-CBN",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU5OczlYTGdTQkhUbTBfWmdwRncxcHhZMzdRRko5Y3B0b3AyeEs0UjNHOENQZWs4SkpGS29US3RZTHBNWjZvdGY3NTJwTjNFV2Yzbi1wWi1IdFlKNnZsR3JVTVJ4Z1RtNUlkU0huQzRuSVFUb3ozQlBNc0xtTUtoQ29PdndlUG9VTWNkMFE5YkI1RTA0T0d0S05uZVYybXFnZzVKcWVGNUlBU3I4cmNHVVhwdlMzUlF4MkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV/AIDS",
-          "keyword": "AIDS",
           "related_drugs": []
         }
       ]

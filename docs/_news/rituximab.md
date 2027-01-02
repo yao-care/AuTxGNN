@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rituximab. 0 predicted indications."
 permalink: /news/rituximab/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # Rituximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Rituximab?">
-<strong>Rituximab</strong> currently has <strong>12 news articles</strong>, with 0 predicted indications.
+<strong>Rituximab</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Rituximab with the latest he
 <p><a href="{{ '/drugs/rituximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (9)
 
 ### [Yucai Wang, MD, PhD, on Previously Untreated Mantle Cell Lymphoma: Pirtobrutinib, Venetoclax, and Rituximab - The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
 
@@ -119,36 +119,6 @@ Source: [Clinical Pain Advisor](https://news.google.com/rss/articles/CBMivAFBVV9
 <span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHBpcGd5cDdudzJyblhsY0RzS1dFV3BVendhREpWTm1jenVHVWNXRVhBZTAyQm1LbjVxWVp4UExTR0FabEFCbFRKQ3dOYUJDU1RtZ3U4d05hdWM?oc=5)
-
----
-
-### [Annual rituximab maintained efficacy in MS in Swedish study](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmpiakZGOGp3MWJNcF84cW93MUhQVkhuYnFiY3BGWHBlR3I0ZjFPWjREdGtpYnR2TEZESHB0bUxsSlJHNFBmT0xVclNROWNBcUZLUVhvYk5tTm5FSGJTUVRvb2RNT3RPWmpEbFcxUE9HWkI5YTQ4LTdTWHY1ZWQ4QjVUN3kya3FDZmFRODJwNXhnNnppdzhRSm11bFJTbkp1cDlzcFBWNy1LeUoxVXlvRTlYcjZQeTFMYUlJdXFWZWw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Rituximab</span>
-
-<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmpiakZGOGp3MWJNcF84cW93MUhQVkhuYnFiY3BGWHBlR3I0ZjFPWjREdGtpYnR2TEZESHB0bUxsSlJHNFBmT0xVclNROWNBcUZLUVhvYk5tTm5FSGJTUVRvb2RNT3RPWmpEbFcxUE9HWkI5YTQ4LTdTWHY1ZWQ4QjVUN3kya3FDZmFRODJwNXhnNnppdzhRSm11bFJTbkp1cDlzcFBWNy1LeUoxVXlvRTlYcjZQeTFMYUlJdXFWZWw?oc=5)
-
----
-
-### [Once-yearly rituximab controls relapsing-remitting multiple sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Rituximab</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
-
-<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazFndWJLTkNTNWQzXzNBODU2YWczSjJuRDFtamNpXzFJTC1ic2pnZXhzTkJORnQ5dlVCcjFnN2pCWGFUejRZdmlTLVlXSDFsRFdsM243VmR6NGxub1JEci1lMFZqT2pTNWE0amhiU0w0R3haeC1pcW9ibkVxRmFINEM1Wk9OUmdST2RFMGxIRGFTVExUWjFoaFFwV3F1VVcxSk5fNG02X3YzVWtJM015QWNMNHdJTHlC?oc=5)
-
----
-
-### [Zuberitamab Shows No Significant Remission Difference From Rituximab in Retrospective Study](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFWMllydjM3cVdBZnpqVFhUS2JlZ2h3WGFmNnNXcjU5clVUT2FBS2xDaFJGUTJyYUlkWGRWX3ZaNkpLdUdibVdJNnZCaVVVa0ZVUS1JaXdKLVN5TFRRd2tUNENjMzZTOWQ2RHV4ejAtWnN1TVZLY0xFdVQtZm1EZXREV09MQXpZSGVZdFNNcmNZQU9tcEhWNmEyd0lBVGJrSzNkY1NHTy1uRm1PR0dZYU9TNHV1QW8?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Rituximab</span>
-
-<span class="news-basis">Link: “rituximab” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFWMllydjM3cVdBZnpqVFhUS2JlZ2h3WGFmNnNXcjU5clVUT2FBS2xDaFJGUTJyYUlkWGRWX3ZaNkpLdUdibVdJNnZCaVVVa0ZVUS1JaXdKLVN5TFRRd2tUNENjMzZTOWQ2RHV4ejAtWnN1TVZLY0xFdVQtZm1EZXREV09MQXpZSGVZdFNNcmNZQU9tcEhWNmEyd0lBVGJrSzNkY1NHTy1uRm1PR0dZYU9TNHV1QW8?oc=5)
 
 ---
 

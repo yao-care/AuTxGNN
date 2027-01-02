@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (eczema). 47 articles, 2 related drugs."
+description: "Health news about dermatitis (eczema). 48 articles, 2 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis (eczema)?">
-<strong>dermatitis (eczema)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
+<strong>dermatitis (eczema)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Dermatologist explains why psoriasis and eczema symptoms flare up in winter, shares preventive measures to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+2027-01-02
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1lhcEx5OV9QaTNMdkZUd2E3cVpkQlVQSWE5U054TUtzb0ppeFpNa0w2U0QzQnRSdEt1ZjFRai1VU05yaXBvTE1PYkp1d1paTlRHYVY5TEwydm01ODIyOFF4Vk1MYWkzUHJpdlVCNXFZTWFoUWtYS1BwT3FPVkZEQ3NTRDhHRmVpVGphU21QTUw0cEhfMURiS2U1UTJaTVliSklwRVRrbHVOQl8wRHphOVBoR184c3ZybmNOblRKU0ctMnBYTkY5dGpOY0JZVUQtc1p4SXRWZ2IwcWw5U25rQlJQMnJwUm05UVN0Y0ZWQWZMYTFMYmVYdjlDSjY0TlpDYWJUb0xqaWItSlXSAZACQVVfeXFMTkR4NHc0Nk1QUTBwUXBaZVZTRkFpNWpzOHU0OUduSUdYcWR2WHFQVjBTRlhBNnk5YWV2Z3JTQUNVbXhvYkE0M1FtejJlOWxXTVlHd3lvSTdpMlh3RjRxYTVTMHl1Ri1CM2xfVEEyQnlPZGdTci16WVB1LWNMM3diZFJwN1ZvQlBWeHdaVEp2dzhqSkxjMGZidzEwcXYyM0d1YkhoLTA4UlBrLTNkVHNMSTBEYWhlR0owUG9wQy10S0pqWTB4SWZNY3JzLTREVjQ4cEU2M3pYZlRnZ0E1bFhCLU05T2RQT1FHMWRKSWp4ZjNDVmlvaFVUcUNfNTdCRXBPZWxqa0N1WnVXcHBFWTdCVnM?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 

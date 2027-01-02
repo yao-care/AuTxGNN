@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Armodafinil. 1 predicted indications."
 permalink: /news/armodafinil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Armodafinil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Armodafinil?">
-<strong>Armodafinil</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Armodafinil</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Armodafinil with the latest 
 <p><a href="{{ '/drugs/armodafinil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Dr Bilal Aslam highlights advances that could reshape future of narcolepsy treatment and diagnosis - The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0xuYUZadDNKSjBCbjFiT1JfbDBTR2VtbkpFRmR0NGczdXZjRnllNFpCUXpOTlF1bWZYWTVhZjAxY194YV9lQjBFdDFTc21yREw3eFU2bTdPam9aaGpORTVRSnB2clVuWUdjdi1rWldBRjNzb2MzUjNkUXJnNlNkXzllZk96UlZ3QXl4dGpacWpjRUlRMW1YVElEVkNjMHFvYTBIbnI4STZDMkNBek8tcVhJaE43VEFRRmxEWG1icDRmMlZxd0R3?oc=5)
 
@@ -102,16 +102,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc
 <span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
-
----
-
-### [Owner Shares What Life Is Like for Dog with Narcolepsy and Cataplexy (Exclusive)](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">narcolepsy</span>
-
-<span class="news-basis">Link: “narcolepsy” → original (approved) indication</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNW1pdXZXdFZIdkZHNk94cndLN25FTWd0VFBVM01LRndid0pYLVdDSVRQbzdQWElqcFRqTG51YVVQZHlSRXZyMXdIUXdkUTNoZkI0S3QwZ202RkJydGotUFNBRW5BQnBzXzJxSzh3cE1PNkRCUHNUZFhnNzNvVkhvRkI1UTlQb0dqdEZ3S3ZLRjYzZjB0dEt4WkpPRXduSlNjVEUwVUpGWUJ6cjBVMkF2M2JiamhWcmxEMEdzdlhXekh1Q3BSX3hlZVozUkptLWVnQ2lqajRnQWQ5UDg?oc=5)
 
 ---
 

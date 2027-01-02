@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Rotigotine News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 
 ## Related News (50)
 
+### [Man in psychosis at Circle K on North Braeswood, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRWdkVEFzajNUVENJRE1vYkE4WUROMmR0blJTc2lPUFdrbXdNMTBJMDhjcDRjbElXSVRVWERfdi1MY3ZvLUhidklFSHAzTTdLUzk2VTlfVDVUZ085VU5RUURYZ2I0c0pCb2FZVC1QLUNyRXplLUVwbW1OOVhoaHlwSndKYS1WRHB6QV83NWtkMmNFQVVrR1NzcjdIck90WUhEYXdCV2RUa0FjWUJTLWhkVkdId1U3NjQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRWdkVEFzajNUVENJRE1vYkE4WUROMmR0blJTc2lPUFdrbXdNMTBJMDhjcDRjbElXSVRVWERfdi1MY3ZvLUhidklFSHAzTTdLUzk2VTlfVDVUZ085VU5RUURYZ2I0c0pCb2FZVC1QLUNyRXplLUVwbW1OOVhoaHlwSndKYS1WRHB6QV83NWtkMmNFQVVrR1NzcjdIck90WUhEYXdCV2RUa0FjWUJTLWhkVkdId1U3NjQ?oc=5)
+
+---
+
 ### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
@@ -51,6 +61,46 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
+
+### [AI psychosis versus religion - Trinidad Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUFYYjV4YVdnUDdweVllWThKcktFRFVpbHFTenVDQ0Ezd0lZdmFqQVNIYV9sTVNVYmVUZ092Xzh4MzNYY0M4dzJ1bnlMWm5EY3c5SU13N2plaXZhMkl2VXBGYmtBT3U4U0xmZGlWNmtHaGhDZDFOdzRlVmZoU0tOdy1WYk1pb1ZJalBKc0tB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Trinidad Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUFYYjV4YVdnUDdweVllWThKcktFRFVpbHFTenVDQ0Ezd0lZdmFqQVNIYV9sTVNVYmVUZ092Xzh4MzNYY0M4dzJ1bnlMWm5EY3c5SU13N2plaXZhMkl2VXBGYmtBT3U4U0xmZGlWNmtHaGhDZDFOdzRlVmZoU0tOdy1WYk1pb1ZJalBKc0tB?oc=5)
+
+---
+
+### ["The first big streamer to literally overdose live this year" - Sneako goes off on Clavicular after he claimed he was in "religious psychosis"](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd2VwVF9NblV5RlFxYzgzOXdZZTNvMlNOUVB2WmZSTEJ3SkVHdGp2Sk5YNUxob0FlajVncU4xSWRCX1ZoWV9JdXJNM0U2OXhSUW1iMTJmeklTU1ZnMThSUmZvMU9GbTd0YktqdUlraVA5b3pxOFkwVklCRkxZUml3XzRZNnVwLUVVR2kzclBxNjR5XzhwZ0plcFBOVlVab0RWX2haZnBzblJxN0NhNmh2Y3BYWVVCRVlwQUl6SWZVR2YtYzhkSjVnTzdMZE5NRTdnWEcxNGpNUV9DX01VT2NMbmJ5aDVVQXhiTXhicTdLYXUyUmVhaXlsZG5jcXI?oc=5)
+
+2026-12-31 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [primetimer.com](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd2VwVF9NblV5RlFxYzgzOXdZZTNvMlNOUVB2WmZSTEJ3SkVHdGp2Sk5YNUxob0FlajVncU4xSWRCX1ZoWV9JdXJNM0U2OXhSUW1iMTJmeklTU1ZnMThSUmZvMU9GbTd0YktqdUlraVA5b3pxOFkwVklCRkxZUml3XzRZNnVwLUVVR2kzclBxNjR5XzhwZ0plcFBOVlVab0RWX2haZnBzblJxN0NhNmh2Y3BYWVVCRVlwQUl6SWZVR2YtYzhkSjVnTzdMZE5NRTdnWEcxNGpNUV9DX01VT2NMbmJ5aDVVQXhiTXhicTdLYXUyUmVhaXlsZG5jcXI?oc=5)
+
+---
+
+### [Cannabis-Linked Psychosis Shows Distinct Changes in Thought and Body Perception, Study Finds - The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2pTSlNvdzVOeENKU2lyZFNhVnFqSkdZZEFtc2xBUWI5QWk4WGZJdy1NejhhVGpoaEhKSGtFelphR1hsTFF3RDlOUjJGeHBoMHdVS1MxTlhlSjVUZE1xYXppTmx4eXFyNjMtaFdhUTNQeDRieVZKTTNZaXpJdzZXamFRZnBvY1QzTkJlNWZqamJpekhTNW9oMXBKaTJlNkNRcGxZVElpZFllN1lFUk9oQklzZTZsRGhudjNVNlEyb2lzWVg3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2pTSlNvdzVOeENKU2lyZFNhVnFqSkdZZEFtc2xBUWI5QWk4WGZJdy1NejhhVGpoaEhKSGtFelphR1hsTFF3RDlOUjJGeHBoMHdVS1MxTlhlSjVUZE1xYXppTmx4eXFyNjMtaFdhUTNQeDRieVZKTTNZaXpJdzZXamFRZnBvY1QzTkJlNWZqamJpekhTNW9oMXBKaTJlNkNRcGxZVElpZFllN1lFUk9oQklzZTZsRGhudjNVNlEyb2lzWVg3?oc=5)
+
+---
+
+### [Family therapy linked to better functioning in young people at risk of psychosis — News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVjMjB6X1lHNWluajZKRDBsemx1NVRJUUxCWVY2b2hNcXQzaGFIRU9sdVdqOFJUUFI1SXRKZGxNYkxUdWV3X1hScVBwbXIyVWU1dHBkMUJGUXlNZEE3T2JPaDFmVjFvakFNLVdHQjVoYnVfOU1PRzZLMXFqWWdOY29Pd1JyS1BRQU9FQUhSWG5Kb01XaUdEeGlzQ29wbGVDWFpMMHBGaExCMkFhWmpXMlRmTkJzSEl1bHktVHprOEUtZmlsSGFN?oc=5)
+
+2026-12-31 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVjMjB6X1lHNWluajZKRDBsemx1NVRJUUxCWVY2b2hNcXQzaGFIRU9sdVdqOFJUUFI1SXRKZGxNYkxUdWV3X1hScVBwbXIyVWU1dHBkMUJGUXlNZEE3T2JPaDFmVjFvakFNLVdHQjVoYnVfOU1PRzZLMXFqWWdOY29Pd1JyS1BRQU9FQUhSWG5Kb01XaUdEeGlzQ29wbGVDWFpMMHBGaExCMkFhWmpXMlRmTkJzSEl1bHktVHprOEUtZmlsSGFN?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [NBC 5 Chicago](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanF
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOR015TFFoQjZNUG90ME9rbk1ua2FTc0Rza2tueHZDZldkN3FHSm5LbERDZ2dzQWZ0N3Fablc1U25ic0JTcnpMLUMxTFJWQmxDR0JIcjFabUlJajg1Q3VCZDNxdXUtN1piRFVjOGNrVWFrSmd2RTF5VTJDSkpYekduOXZ0MzFqX0NnakRlaDJjazZ2dnBRU2Z3UjI5QkllRllmQl9Z?oc=5)
-
----
-
-### [“Every Time I Took a Pill, I Felt I Was No Longer Myself”: Young Adults Describe Antipsychotic Use After First-Episode Psychosis - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMjE0Q296bFdWYW5ObEhXdndrRlMtV3Vya25xRHpjX3g2VVd4QkV5N3ZMZVdIT1FjVG1zR3B2ME1DSXJqUlZFRzlDWUROWFVWUlRKdFBxY0RxejB4S08xcVFFTUFLcWlGbjZpbWpBSDRLRkNpODVkRnF4TnpDWXo0RWQ2WERMVmVzVi1ocUZ6dVQxXzYtOUxiY2NZcnk5ZkhfZ2RBUHE1U2hOUVdGRXlYRGdYRU9iQklhUFp3blVjNkZQZlN6aXZ6eDVEeUZobjM5clA2VFBFbHJYWkdvaTVJZXlkN3JCNzdFQU54ZGNXSXhtWFBCNmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMjE0Q296bFdWYW5ObEhXdndrRlMtV3Vya25xRHpjX3g2VVd4QkV5N3ZMZVdIT1FjVG1zR3B2ME1DSXJqUlZFRzlDWUROWFVWUlRKdFBxY0RxejB4S08xcVFFTUFLcWlGbjZpbWpBSDRLRkNpODVkRnF4TnpDWXo0RWQ2WERMVmVzVi1ocUZ6dVQxXzYtOUxiY2NZcnk5ZkhfZ2RBUHE1U2hOUVdGRXlYRGdYRU9iQklhUFp3blVjNkZQZlN6aXZ6eDVEeUZobjM5clA2VFBFbHJYWkdvaTVJZXlkN3JCNzdFQU54ZGNXSXhtWFBCNmc?oc=5)
-
----
-
-### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">parkinsonism</span> <span class="news-indication-tag">juvenile parkinsonism</span>
-
-<span class="news-basis">Link: “parkinsonism” → original (approved) indication</span>
-
-Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
-
----
-
-### [Yunyun Syndrome!? Rhythm Psychosis Surpasses 200,000 Units Sold Worldwide - Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
-
----
-
-### [George Conway flags a disturbing 'manifestation of Trump’s psychosis'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [AlterNet](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
-
----
-
-### [Professionals Describe Gaps in Children’s ADHD Care Pathways](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
 
 ---
 

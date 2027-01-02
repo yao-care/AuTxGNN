@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Watch: Jung Kyung Ho Gets Defensive As Jeon Yeo Been Suspects Him Of Premature Menopause In New Drama “Synaptic Romance” Teasers](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLWZLZ3d4TF9CM1l4THpEbjB1NmRzaDU0RHYyS1FkMFZnOWdhdWRsX18zeXc2SVVZMFZiYjZ2SGpyeHZDTjRKcXp5QUo0Um5xcnIwZEhCQmcxb1NlWUlub194aHphOE9MSVNZM0I0ZjhrNDNteDdBSExCSWVaVGNHV3BwRERUTlNtZVkxMUN0a2lVZXBoRkQwd01MQ0xJRFNRZVg1alpPYW5rNEg4LUJxSmlma3BiYmZUb3RjQ3IyUWdaejNmdFhBTWhyLTloLWlLY3NuWk01cU5JNkNwQmhGekg2bUlBempDM0x5NjRyeEtUNE9GMjJfOTFjSQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">premature menopause</span>
+
+<span class="news-basis">Link: “premature menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Soompi](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLWZLZ3d4TF9CM1l4THpEbjB1NmRzaDU0RHYyS1FkMFZnOWdhdWRsX18zeXc2SVVZMFZiYjZ2SGpyeHZDTjRKcXp5QUo0Um5xcnIwZEhCQmcxb1NlWUlub194aHphOE9MSVNZM0I0ZjhrNDNteDdBSExCSWVaVGNHV3BwRERUTlNtZVkxMUN0a2lVZXBoRkQwd01MQ0xJRFNRZVg1alpPYW5rNEg4LUJxSmlma3BiYmZUb3RjQ3IyUWdaejNmdFhBTWhyLTloLWlLY3NuWk01cU5JNkNwQmhGekg2bUlBempDM0x5NjRyeEtUNE9GMjJfOTFjSQ?oc=5)
+
+---
 
 ### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (chronic gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (chronic gingivitis). 12 articles, 1 related drugs."
+description: "Health news about gum disease (chronic gingivitis). 11 articles, 1 related drugs."
 permalink: /news/chronic-gingivitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # gum disease (chronic gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (chronic gingivitis)?">
-<strong>gum disease (chronic gingivitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>gum disease (chronic gingivitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [gum disease erectile dysfunction reddit: What the Community Actually Says vs. Medical Reality - View 5mcDGT1xH](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
 
@@ -117,14 +117,6 @@ Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2
 2026-12-04
 
 Source: [Bota Sot](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmxGQ0JSREw2YzhDamFpcnBMcC1KckdMSnVLZFlhMEdBeU52aUJxSk80OWc4QVhYS25RdVc2Ry16YWx3VVV2cjNmZzhLZmFhVTJPUzVESzBuYnNmWUNQVWdsd05iSTFJcnhLY3hfalMxUUVCckZHNkJvZC0wNWtFMUQxNDZhcDIzdE5CSWJFdWdheG5GSjJoX1d3RHpUcTJTTGdWZDlQeUJVM1FMZ0pKdjdfWk5fWUtBc3haWlo2N1duNG9sZG85Vnc0ZGxUOUU?oc=5)
-
----
-
-### [Bleeding Gums Linked to Higher Stroke, Aortic Disease Risk - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
-
-2026-12-02
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjNNeWJZME1fcE81WUZUMm9PVi1IajZ1NG94RlJsbndEMk54REFDWk5jRzdyUlJTdl9LSTlSYWctWmljakJfTzlzcXZWbzZtd1M2STVZWDlULVR6Y2hPVm01bHJfeUt0dDQzSjQwYVpvbEZTRmhWNjYtWEJFdXNsUUtuNjIweW43V1cyMTVBMmhVSFMyZzZLSE5TYUJmTTR3a1E?oc=5)
 
 ---
 
